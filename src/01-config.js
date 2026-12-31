@@ -10,9 +10,9 @@ const CONFIG = {
     startHour: 14.2,              // first shift starts mid-afternoon
   },
   quality: {                      // section 4 budgets
-    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadow:2048, lights:12, detail:330, texSize:512, trees:84000, treeNear:90, grass:26000, grassR:62, ao:true,  bloom:true, farStep:4 },
-    medium: { fps:60, people:28, mid:70,  cars:18, view:1300, dpr:1.5, cascades:2, shadow:1024, lights:6,  detail:210, texSize:256, trees:26000,  treeNear:34, grass:9000,  grassR:40, ao:false, bloom:true, farStep:8 },
-    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadow:1024, lights:3,  detail:140, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8 },
+    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadow:2048, lights:12, detail:230, floors:5, sh:2, texSize:512, trees:84000, treeNear:80, grass:9500, grassR:44, ao:true,  bloom:true, farStep:4 },
+    medium: { fps:60, people:28, mid:70,  cars:18, view:1300, dpr:1.5, cascades:2, shadow:1024, lights:6,  detail:120, floors:2, sh:1, texSize:256, trees:26000,  treeNear:34, grass:3600,  grassR:30, ao:false, bloom:true, farStep:8 },
+    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadow:1024, lights:3,  detail:80,  floors:0, sh:0, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8 },
   },
   render: { near:0.12, dynMin:0.7, dynMax:1.0, slowMs:19, fastMs:14, propR:190, propRShadow:60 },
   sim: {
@@ -112,7 +112,7 @@ const CONFIG = {
     temperPow:8.5,                // higher means calmer people
     base:0.0048, k:14, mid:45,
     hunger:45, hungerAt:35, broke:26, brokeMeals:3, jobless:12, debt:20, debtAt:1500,
-    grudgeMax:35, grudgeFade:0.15, crew:42, nerveMax:28, nerveGain:9, nerveFade:0.04,
+    grudgeMax:35, grudgeFade:0.15, crew:42, nerveMax:36, nerveGain:18, nerveFade:0.08,
     trust:20, patrol:25, patrolAvg:0.3,
     night:1.7, dawn:0.5, retired:0.3,
     solvedTrust:0.04, unsolvedTrust:-0.06, grudgeAdd:14,

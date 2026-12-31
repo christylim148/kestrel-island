@@ -154,7 +154,7 @@ function placeBuildings(rng){
     return true};
   const add=b=>{b.id=B.length;B.push(b);const R=hyp(b.w,b.d)/2;G.add(b,b.x-R,b.z-R,b.x+R,b.z+R);
     b.y=0;const cs=obbCorners(b);let mx=-1e9,mn=1e9;for(let i=0;i<8;i+=2){const h=terrainH(cs[i],cs[i+1]);mx=Math.max(mx,h);mn=Math.min(mn,h)}
-    b.y=Math.max(b.roadY+0.15,lerp(mn,mx,0.75));b.base=mn-1.2;b.h=b.gf+(b.fl-1)*b.st;
+    const mean=lerp(mn,mx,0.5);b.y=b.garden||b.yard||b.set>4?clamp(mean,b.roadY-1.2,b.roadY+2.2)+0.15:Math.max(b.roadY+0.15,Math.min(mean,b.roadY+2.5));b.base=Math.min(mn,b.y)-2.5;b.h=b.gf+(b.fl-1)*b.st;
     const s=Math.sin(b.rot),c=Math.cos(b.rot);b.doorOff=b.doorOff??0;b.dx=b.x+b.doorOff*c+(b.d/2)*s;b.dz=b.z-b.doorOff*s+(b.d/2)*c; // door faces the street, +d side
     b.out={x:b.dx+s*1.4,z:b.dz+c*1.4};return b};
   const slot=(E,side,s,w,d,set)=>{ // building centred at distance s along the edge
@@ -187,7 +187,14 @@ function placeBuildings(rng){
         Object.assign(ok,{t:k,dist:E.dist,fl,st:T.st,gf:T.gf,wall:rng.chance(0.25)&&T.wall==='brick'?'render':T.wall,win:T.win,roof:T.roof,tint:rng.pick(T.tint),use:T.use,balcony:T.balcony&&rng.chance(0.8),garden:T.garden,gate:T.gate,yard:T.yard,seed:rng.i(1,1e6)});
         add(ok);s+=w+(out?(T.garden?rng.r(3,7):T.yard?rng.r(4,10):k==='court'||k==='flats'||k==='slab'?rng.r(4,11):rng.chance(0.2)?rng.r(3,6):0.12):D.style==='suburb'?rng.r(2.2,4.5):D.style==='villas'?rng.r(9,18):D.style==='farm'?rng.r(18,60):D.style==='marsh'?rng.r(10,30):D.style==='factory'?rng.r(5,12):D.style==='resort'?rng.r(1,5):D.style==='towers'?rng.r(3,12):D.style==='mountain'?rng.r(5,14):rng.chance(0.15)?rng.r(3,5):0.12)}}}
   for(const b of B)b.chunk=chunkKey(b.x,b.z);
+  levelPlots();
 }
+function levelPlots(){ // press or fill the ground so houses, hedges and parked cars all stand on it
+  const best=new Float32Array(GN*GN).fill(9),y=new Float32Array(GN*GN);
+  for(const b of W.buildings){const front=(b.set||0)+1,R=hyp(b.w,b.d)/2+front+15,c=Math.cos(b.rot),s=Math.sin(b.rot);const i0=Math.floor((b.x-R+HALF)/GC),i1=Math.ceil((b.x+R+HALF)/GC),j0=Math.floor((b.z-R+HALF)/GC),j1=Math.ceil((b.z+R+HALF)/GC);
+    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const dx=i*GC-HALF-b.x,dz=j*GC-HALF-b.z,u=Math.abs(dx*c-dz*s)-b.w/2,vv=dx*s+dz*c,v=vv>0?vv-b.d/2-front:-vv-b.d/2;const d=hyp(Math.max(u,0),Math.max(v,0));const q=smooth(7,16,d);const k=j*GN+i;if(q<best[k]){best[k]=q;y[k]=b.y-0.13}}}
+  for(let k=0;k<best.length;k++)if(best[k]<1&&W.CD[k]>6)W.H[k]=lerp(y[k],W.H[k],best[k]);
+  pressRoads();for(const b of W.buildings){const cs=obbCorners(b);let mn=1e9;for(let i=0;i<8;i+=2)mn=Math.min(mn,terrainH(cs[i],cs[i+1]));b.base=Math.min(b.y,mn)-1}}
 function segRectDist(ax,az,bx,bz,b){ // distance from a segment to a rotated rectangle
   const c=Math.cos(b.rot),s=Math.sin(b.rot),hw=b.w/2,hd=b.d/2;const L=(x,z)=>{x-=b.x;z-=b.z;return[x*c-z*s,x*s+z*c]};
   const [x0,y0]=L(ax,az),[x1,y1]=L(bx,bz);
@@ -245,9 +252,9 @@ function scatter(rng){
   { const keep=PC.filter(q=>{let n=0;for(const e of W.eGrid.at(q.x,q.z)){const E=W.edges[e],c=CONFIG.roads[E.cls];if(segDist(q.x,q.z,W.nx[E.a],W.nz[E.a],W.nx[E.b],W.nz[E.b])<c.hw+1)n++}return n<2});PC.length=0;keep.forEach((q,i)=>{q.id=i;PC.push(q)}) }
   // yards, gardens
   for(const b of W.buildings){const c=Math.cos(b.rot),s=Math.sin(b.rot),L=(u,v)=>[b.x+u*c+v*s,b.z-u*s+v*c];const r=new RNG(b.seed);
-    if(b.garden){const f=b.d/2+b.set-0.7;for(let u=-b.w/2-1;u<b.w/2+1;u+=2){if(Math.abs(u-b.doorOff)<1.4)continue;const[x,z]=L(u+1,f);if(!nearRoad(x,z,0.1)&&!inB(x,z,0.3))prop(b.gate?'hedge':r.f()<0.5||b.seed%3?'hedge':'fence',x,z,b.rot,b.y-0.05,b.gate?1.5:0.8)}
+    if(b.garden){const f=b.d/2+b.set-0.7;for(let u=-b.w/2-1;u<b.w/2+1;u+=2){if(Math.abs(u-b.doorOff)<1.4)continue;const[x,z]=L(u+1,f);if(!nearRoad(x,z,0.1)&&!inB(x,z,0.3))prop(b.gate?'hedge':r.f()<0.5||b.seed%3?'hedge':'fence',x,z,b.rot,terrainH(x,z)-0.03,b.gate?1.5:0.8)}
       for(let i=0;i<(b.gate?6:2);i++){const[x,z]=L(r.r(-b.w/2-2,b.w/2+2),r.chance(0.4)?b.d/2+r.r(2,Math.max(2.1,b.set-2)):-b.d/2-r.r(3,9));if(!inB(x,z,1.6)&&!nearRoad(x,z,0.8))T.push(x,terrainH(x,z),z,r.r(0.45,0.85),r.i(0,1))}
-      if(r.chance(0.55)&&b.set>5){const[x,z]=L(b.w/2-1.4,b.d/2+b.set-3.6);if(!inB(x,z,1))PC.push({x,z,y:b.y-0.02,rot:b.rot,m:r.i(0,11),c:r.f(),id:PC.length})}}
+      if(r.chance(0.55)&&b.set>5){const[x,z]=L(b.w/2-1.4,b.d/2+b.set-3.6);if(!inB(x,z,1))PC.push({x,z,y:terrainH(x,z)+0.02,rot:b.rot,m:r.i(0,11),c:r.f(),id:PC.length})}}
     if(b.yard){for(let i=0;i<7;i++){const[x,z]=L(r.r(-b.w/2,b.w/2),b.d/2+r.r(1.2,Math.max(1.4,b.set-1.2)));if(Math.abs(x-b.dx)+Math.abs(z-b.dz)<5||inB(x,z,0.5)||nearRoad(x,z,0.5))continue;prop(r.pick(b.use==='farm'?['bale','bale','barrel','pallet']:['pallet','barrel','skip','pallet','cone']),x,z,r.r(0,6),terrainH(x,z))}}
     if(b.t==='barn'&&r.chance(0.8)){for(let i=0;i<r.i(1,3);i++){const[x,z]=L(b.w/2+4+i*5.2,-b.d/4);if(!inB(x,z,2.4)&&!nearRoad(x,z,3))prop('silo',x,z,0)}}
     if(b.t==='shed'&&r.chance(0.5)){const[x,z]=L(-b.w/2-3,-b.d/4);if(!inB(x,z,1.6)&&!nearRoad(x,z,2))prop('silo',x,z,0,undefined,0.7)}

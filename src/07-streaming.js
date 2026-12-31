@@ -18,6 +18,7 @@ function wallWithHoles(g,b,F,y0,y1,holes,seed){ // holes: [u0,u1,ya,yb] sorted a
   g.mat(b.wall==='curtain'?'paint':b.wall,b.tint,0,seed);let u=0;const P=F.p,q=(a,c,d,e)=>{if(c-a>0.005&&e-d>0.005)g.quad(P(a,d),P(c,d),P(c,e),P(a,e))};
   for(const h of holes){q(u,h[0],y0,y1);q(h[0],h[1],y0,h[2]);q(h[0],h[1],h[3],y1);u=h[1]}q(u,F.L,y0,y1)}
 const isShop=b=>b.shop||['shopflat','market','bank','hotel','ferry','airport'].includes(b.use);
+const fineFloors=()=>R.q?.floors??5;
 function detailBuilding(g,b){
   g.at(b.x,0,b.z,b.rot);g.dist=b.dist;const r=new RNG(b.seed),y=b.y,style=b.win,seed=b.seed%251;const top=y+b.h,upF=b.fl-1;
   g.mat('concrete','#a8a49b',0);for(let k=0;k<4;k++){const F=wallFrame(b,k);g.quad(F.p(0,b.base,0.03),F.p(F.L,b.base,0.03),F.p(F.L,y+0.18,0.03),F.p(0,y+0.18,0.03));g.quad(F.p(0,y+0.18,0.03),F.p(F.L,y+0.18,0.03),F.p(F.L,y+0.18,0),F.p(0,y+0.18,0))}
@@ -25,9 +26,9 @@ function detailBuilding(g,b){
     if(k!==0){const st=side&&['shopflat'].includes(b.use)?'none':style;if(b.wall==='curtain')flatWall(g,b,F,y,top,'curtain','plain',b.tint,b.fl,seed);else{flatWall(g,b,F,y,y+b.gf,b.use==='industry'||b.use==='farm'?'none':st,b.wall,b.tint,1,seed+k*7);if(upF>0)flatWall(g,b,F,y+b.gf,top,st,b.wall,b.tint,upF,seed+k*13)}continue}
     // street side
     const P=F.p;groundFloor(g,b,F,r,seed);
-    if(b.wall==='curtain'){flatWall(g,b,F,y+b.gf,top,'curtain','plain',b.tint,upF,seed);g.mat('paint','#4c5356',0);for(let f=0;f<=Math.min(upF,14);f++){const q=y+b.gf+f*b.st;g.box(...bx(F,-0.02,F.L+0.02,q-0.09,q+0.09,0,0.09))}const n=Math.max(1,Math.round(F.L/WBAY.curtain/2));for(let i=0;i<=n;i++){const u=F.L*i/n;g.box(...bx(F,u-0.05,u+0.05,y+b.gf,Math.min(top,y+b.gf+14*b.st),0,0.13))}continue}
+    if(b.wall==='curtain'){flatWall(g,b,F,y+b.gf,top,'curtain','plain',b.tint,upF,seed);g.mat('paint','#4c5356',0);const fl=fineFloors();for(let f=0;f<=Math.min(upF,fl*2);f++){const q=y+b.gf+f*b.st;g.box(...bx(F,-0.02,F.L+0.02,q-0.09,q+0.09,0,0.09))}const n=Math.max(1,Math.round(F.L/WBAY.curtain/2));if(fl)for(let i=0;i<=n;i++){const u=F.L*i/n;g.box(...bx(F,u-0.05,u+0.05,y+b.gf,Math.min(top,y+b.gf+14*b.st),0,0.13))}continue}
     if(!upF)continue;
-    const nd=Math.min(upF,7),bay=WBAY[style]||3,n=Math.max(1,Math.round(F.L/bay)),bw=F.L/n,R=WRECT[WST[style]];
+    const nd=Math.min(upF,fineFloors()),bay=WBAY[style]||3,n=Math.max(1,Math.round(F.L/bay)),bw=F.L/n,R=WRECT[WST[style]];
     for(let f=0;f<nd;f++){const fy=y+b.gf+f*b.st,holes=[];for(let i=0;i<n;i++){const w=bw*R[0],u0=(i+0.5)*bw-w/2;const bal=b.balcony&&(i%2===(b.seed%2));holes.push([u0,u0+w,fy+(bal?0.08:b.st*R[1]),fy+b.st*R[2]])}
       wallWithHoles(g,b,F,fy,fy+b.st,holes,seed);
       holes.forEach((h,i)=>{windowGeo(g,b,F,h[0],h[1],h[2],h[3],style,seed+i*31+f*57,1,b.wall==='render'||b.wall==='timber'?0.12:0.17,!(b.balcony&&i%2===(b.seed%2)));
@@ -41,7 +42,7 @@ function detailBuilding(g,b){
     if(b.wall!=='curtain'){g.mat('paint',b.seed%2?'#2c2f31':'#dcd9cf',0);const u=b.seed%2?0.22:F.L-0.22;g.tube(P(u,y+0.2,0.09),P(u,top-0.1,0.09),0.045,6)}
     if(b.t==='mixed'&&b.seed%4===0&&upF>1)fireEscape(g,b,wallFrame(b,2),y+b.gf,upF);
   }
-  roofOf(g,b,r,true);
+  roofOf(g,b,r,(fineFloors())>0||b.fl<3);
 }
 const bx=(F,u0,u1,y0,y1,o0,o1)=>{const a=F.p(u0,y0,o0),b=F.p(u1,y1,o1);return[Math.min(a[0],b[0]),y0,Math.min(a[2],b[2]),Math.max(a[0],b[0]),y1,Math.max(a[2],b[2])]};
 function balcony(g,F,u0,u1,y,r,b){g.mat('concrete','#cfcac0',0);g.box(...bx(F,u0,u1,y-0.14,y+0.04,0,1.25));const m=b.seed%3;g.mat('paint',m===0?'#30363a':'#dfe0dc',0);const P=F.p;const rail=(a,c)=>{g.beam(a,c,0.05,0.05)};rail(P(u0,y+1.05,1.22),P(u1,y+1.05,1.22));rail(P(u0,y+1.05,0),P(u0,y+1.05,1.22));rail(P(u1,y+1.05,0),P(u1,y+1.05,1.22));
@@ -113,6 +114,7 @@ function roofOf(g,b,r,detail){const t=b.y+b.h,w=b.w/2,d=b.d/2,k=b.roof;
 }
 function gutter(g,W,D,e){g.mat('paint','#2f3133',0);g.beam([-W,e+0.03,D+0.05],[W,e+0.03,D+0.05],0.1);g.beam([-W,e+0.03,-D-0.05],[W,e+0.03,-D-0.05],0.1);g.beam([W+0.05,e+0.03,-D],[W+0.05,e+0.03,D],0.1);g.beam([-W-0.05,e+0.03,-D],[-W-0.05,e+0.03,D],0.1)}
 function chimney(g,b,x,z,y,r){g.mat('brick','#9d5b46',0);g.box(x-0.45,y-1.4,z-0.32,x+0.45,y+1.05,z+0.32,'d');g.mat('concrete','#b8b2a4',0);g.box(x-0.52,y+1.05,z-0.39,x+0.52,y+1.17,z+0.39);g.mat('rooftile','#b0603f',0);for(const s of[-0.2,0.2])g.lathe(x+s,z,[[0.13,y+1.17],[0.11,y+1.55]],8)}
+function shadowBox(g,b){g.at(b.x,0,b.z,b.rot);const w=b.w/2,d=b.d/2,y0=b.base,t=b.y+b.h+(b.roof==='flat'?0.8:0);g.box(-w,y0,-d,w,t,d,'d');if(b.roof!=='flat'&&b.roof!=='saw')roofOf(g,b,new RNG(1),false)}
 function simpleBuilding(g,b){g.at(b.x,0,b.z,b.rot);g.dist=b.dist;const y=b.y,top=y+b.h,seed=b.seed%251;for(let k=0;k<4;k++){const F=wallFrame(b,k),side=(k===1||k===3)&&b.use==='shopflat';const st=b.use==='industry'||b.use==='farm'?(b.t==='shed'?'strip':'none'):side?'none':b.win;if(b.wall==='curtain')flatWall(g,b,F,b.base,top,'curtain','plain',b.tint,b.fl,seed);else flatWall(g,b,F,k===0?b.base:b.base,top,st,b.wall,b.tint,b.fl,seed+k*13)}
   if(isShop(b)){const F=wallFrame(b,0);g.mat('plain','#ffffff',2,seed,Math.min(250,F.L*20/3),(b.gf-1.4)*20,0);const n=3;for(let i=0;i<n;i++)g.quad(F.p(0.4+i*(F.L-0.8)/n,y+0.4,0.06),F.p(0.4+(i+1)*(F.L-0.8)/n-0.15,y+0.4,0.06),F.p(0.4+(i+1)*(F.L-0.8)/n-0.15,y+b.gf-1,0.06),F.p(0.4+i*(F.L-0.8)/n,y+b.gf-1,0.06),[0,0,1,0,1,1,0,1],F.N)}
   roofOf(g,b,new RNG(b.seed),false)}
@@ -197,7 +199,8 @@ function buildFar(step){ // whole island, coarse, indexed by chunk so near chunk
   const B=[];for(let cz=0;cz<32;cz++)for(let cx=0;cx<32;cx++){const id=[];let deep=true;for(let j=0;j<per;j++)for(let i=0;i<per;i++){const a=(cz*per+j)*n+cx*per+i;id.push(a,a+n,a+1,a+1,a+n,a+n+1)}
     for(let j=0;j<=32&&deep;j+=4)for(let i=0;i<=32;i+=4)if(at(cx*32+i,cz*32+j)>-36){deep=false;break}
     const side=(f,flip)=>{const s=k;for(let q=0;q<=per;q++){const[i,j]=f(q);put((cx*per+i)*step,(cz*per+j)*step,-14)}for(let q=0;q<per;q++){const[i,j]=f(q),[a,b]=f(q+1);const u=(cz*per+j)*n+cx*per+i,v=(cz*per+b)*n+cx*per+a;if(flip)id.push(u,s+q,v,v,s+q,s+q+1);else id.push(u,v,s+q,v,s+q+1,s+q)}};
-    side(q=>[q,0],false);side(q=>[q,per],true);side(q=>[0,q],true);side(q=>[per,q],false);B.push(deep?null:new Uint32Array(id))}
+    side(q=>[q,0],false);side(q=>[q,per],true);side(q=>[0,q],true);side(q=>[per,q],false);let flat=!deep;if(flat)for(let j=0;j<=32&&flat;j+=4)for(let i=0;i<=32;i+=4){const a=i>>3<<3,b=j>>3<<3,a1=Math.min(32,a+8),b1=Math.min(32,b+8),fx=a1>a?(i-a)/(a1-a):0,fz=b1>b?(j-b)/(b1-b):0;const h=lerp(lerp(at(cx*32+a,cz*32+b),at(cx*32+a1,cz*32+b),fx),lerp(at(cx*32+a,cz*32+b1),at(cx*32+a1,cz*32+b1),fx),fz);if(Math.abs(h-at(cx*32+i,cz*32+j))>2.6){flat=false;break}}
+    if(flat){const sk=id.slice(per*per*6);id.length=0;for(let j=0;j<per;j+=2)for(let i=0;i<per;i+=2){const a=(cz*per+j)*n+cx*per+i;id.push(a,a+2*n,a+2,a+2,a+2*n,a+2*n+2)}for(const q of sk)id.push(q)}B.push(deep?null:new Uint32Array(id))}
   const tot=B.reduce((s,b)=>s+(b?b.length:0),0);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('normal',new THREE.BufferAttribute(nr,4,true));const ib=new THREE.BufferAttribute(new Uint32Array(tot),1);ib.setUsage(THREE.DynamicDrawUsage);g.setIndex(ib);g.boundingSphere=new THREE.Sphere(new THREE.Vector3(),7000);ST.farIdx=B;const m=new THREE.Mesh(g,terrMat);m.receiveShadow=true;m.frustumCulled=false;ST.far=m;ST.root.add(m);ST.dirtyFar=true}
 function refreshFar(){let o=0;const a=ST.far.geometry.index.array;for(let i=0;i<1024;i++){const b=ST.farIdx[i];if(!b||ST.chunks.get(i)?.ready)continue;a.set(b,o);o+=b.length}ST.far.geometry.index.needsUpdate=true;ST.far.geometry.setDrawRange(0,o);ST.dirtyFar=false}
 // ---- splat, height and lamp maps ----
@@ -231,7 +234,7 @@ function makeTerrainMaterial(){return lit(new THREE.MeshStandardMaterial({color:
     lay(11.,p,1.,c2,m,r2);float w=clamp((s.b*1.5-.55+(n2-.5)*1.2),0.,1.)*.8;c=mix(c,mix(c2*vec3(.55,.5,.4),c*.7,.35),w);n=mix(n,m,w);
     float bare=smoothstep(.66,.74,n2+.06*(n1-.5))*.65;c=mix(c,c2*.85,bare);n=mix(n,m,bare);
     // fields
-    if(s.g>.1){float cr=s.g*255.;vec3 fc=cr<100.?vec3(.40,.29,.17):cr<150.?vec3(.60,.49,.20):cr<205.?vec3(.50,.44,.22):vec3(.13,.23,.07);vec3 f;vec4 fm;float fr;lay(19.,p,1.,f,fm,fr);float k=smoothstep(.12,.22,s.g);c=mix(c,fc*(.4+f*2.2)*(.75+.5*n1),k);n=mix(n,fm,k);}
+    if(s.g>.1){float cr=s.g*255.;vec3 fc=cr<100.?vec3(.40,.29,.17):cr<150.?vec3(.60,.49,.20):cr<205.?vec3(.50,.44,.22):vec3(.17,.22,.09);vec3 f;vec4 fm;float fr;lay(19.,p,1.,f,fm,fr);float k=smoothstep(.12,.22,s.g);c=mix(c,fc*(.4+f*2.2)*(.75+.5*n1),k);n=mix(n,fm,k);}
     // sand
     if(s.a>.01){lay(12.,p,1.,c2,m,r2);float k=smoothstep(.3,.62,s.a+(n2-.5)*.4);c2*=mix(.52,1.,smoothstep(.15,1.3,vWP.y+(n2-.5)*.4));c=mix(c,c2,k);n=mix(n,m,k);r=mix(r,mix(.35,r2,smoothstep(.1,.9,vWP.y)),k);}
     // rock on steep and high ground
@@ -240,7 +243,7 @@ function makeTerrainMaterial(){return lit(new THREE.MeshStandardMaterial({color:
     if(s.r>.02){lay(2.,p,1.,c2,m,r2);float k=smoothstep(.25,.6,s.r+(n2-.5)*.7);c2=c2*vec3(.62,.60,.56)*(.72+.5*n1);c=mix(c,c2,k);n=mix(n,m,k);r=mix(r,r2,k);}
     // road network when far away
     vec4 rd=texture2D(uIsland,(p+4096.)/8192.);float fk=smoothstep(110.,240.,dist);c=mix(c,vec3(.30,.29,.27),rd.g*fk*.9);c=mix(c,vec3(.085,.085,.088),rd.r*fk);c=mix(c,vec3(.27,.22,.15),rd.b*fk);
-    vec4 lm=lampAt(vWP);gE2=c*vec3(1.,.66,.34)*lm.r*uNight*4.6;
+    vec4 lm=lampAt(vWP);gE2=c*vec3(1.,.73,.46)*lm.r*uNight*3.1;
     if(uWet>.01){float pud=smoothstep(.60,.72,n2+.05*uWet)*smoothstep(.06,.02,slope);c*=mix(1.,.62,uWet);r=mix(r,r*.6,uWet);r=mix(r,.06,pud*uWet);n.xyz=mix(n.xyz,vec3(.5,.5,1.),pud*uWet);}
     gR2=r;gA2=mix(.55,1.,n.z);gN2=vec3(n.xy*2.-1.,0.)*mix(1.,.25,far);return c;}`,
   replace:{'#include <map_fragment>':'diffuseColor.rgb=ground();','#include <roughnessmap_fragment>':'float roughnessFactor=gR2;',
@@ -255,7 +258,8 @@ function* buildChunk(key){const cx=key%32,cz=Math.floor(key/32);const C={key,rea
   for(const n of ST.nodesBy.get(key)||EMPTY){junctionPiece(g,n);if(++k%14===0)yield}
   C.doors=[];for(const bi of ST.bldBy.get(key)||EMPTY){const b=W.buildings[bi];detailBuilding(g,b);if(b.door)C.doors.push(b);if(++k%3===0)yield}
   for(const s of W.sites)if(chunkKey(s.x,s.z)===key){siteGeo(g,s,true);yield}
-  if(g.ni){const geo=g.geo();yield;geo.computeBoundingSphere();const m=new THREE.Mesh(geo,worldMat);m.castShadow=m.receiveShadow=true;C.meshes.push(m)}
+  if(g.ni){const geo=g.geo();yield;geo.computeBoundingSphere();const m=new THREE.Mesh(geo,worldMat);m.receiveShadow=true;C.meshes.push(m);C.main=m}
+  if(C.doors.length){const s=new GB(3000);for(const bi of ST.bldBy.get(key)||EMPTY)shadowBox(s,W.buildings[bi]);const geo=s.geo();geo.computeBoundingSphere();ST.proxyMat=ST.proxyMat||new THREE.MeshBasicMaterial({colorWrite:false,depthWrite:false});const m=new THREE.Mesh(geo,ST.proxyMat);m.castShadow=true;C.meshes.push(m);C.proxy=m}
   return C}
 function initStreaming(q){
   ST.root=new THREE.Group();R.scene.add(ST.root);worldMat=makeWorldMaterial();MAT.world=worldMat;terrMat=makeTerrainMaterial();MAT.terr=terrMat;
@@ -277,14 +281,15 @@ function streamUpdate(px,pz,budget){ // returns true when everything near is loa
   for(const [k,c] of ST.chunks)if(!keep.has(k)){for(const m of c.meshes){ST.root.remove(m);m.geometry.dispose()}ST.chunks.delete(k);if(c.ready){ST.dirtyFar=true;markRegion(k)}if(ST.building?.key===k)ST.building=null;ST.doorsDirty=true}
   while(nowMs()-t0<budget){
     if(!ST.building){const n=want.find(v=>!ST.chunks.has(v[1]));if(!n)break;ST.chunks.set(n[1],{key:n[1],ready:false,meshes:[]});ST.building={key:n[1],it:buildChunk(n[1])}}
-    const s=ST.building.it.next();if(s.done){const c=s.value;c.ready=true;for(const m of c.meshes){m.matrixAutoUpdate=false;ST.root.add(m)}ST.chunks.set(c.key,c);ST.building=null;ST.dirtyFar=true;markRegion(c.key);ST.doorsDirty=true;break}}
+    let s;try{s=ST.building.it.next()}catch(e){console.error('chunk',ST.building.key,e);s={done:true,value:{key:ST.building.key,meshes:[],doors:[]}}}if(s.done){const c=s.value;c.ready=true;for(const m of c.meshes){m.matrixAutoUpdate=false;ST.root.add(m)}ST.chunks.set(c.key,c);ST.building=null;ST.dirtyFar=true;markRegion(c.key);ST.doorsDirty=true;break}}
   if(ST.dirtyFar&&(R.frame%6===0||budget>50)){refreshFar();for(const r of ST.regions)if(r.dirty)refreshRegion(r)}
-  if(R.frame%15===0||budget>50)for(const r of ST.regions){const d=hyp(Math.max(0,Math.abs(r.x-px)-512),Math.max(0,Math.abs(r.z-pz)-512));r.m.visible=d<q.view&&r.m.geometry.drawRange.count>0;r.m.castShadow=d<450}
+  if(R.frame%15===0||budget>50)for(const r of ST.regions){const d=hyp(Math.max(0,Math.abs(r.x-px)-512),Math.max(0,Math.abs(r.z-pz)-512));r.m.visible=d<q.view&&r.m.geometry.drawRange.count>0;r.m.castShadow=d<420&&q.sh>1}
+  if(R.frame%15===3||budget>50)for(const c of ST.chunks.values())if(c.main&&c.proxy){const x0=(c.key%32)*256-HALF,z0=Math.floor(c.key/32)*256-HALF;const near=px>x0-30&&px<x0+286&&pz>z0-30&&pz<z0+286;c.main.castShadow=near;c.proxy.castShadow=!near;c.proxy.visible=!near}
   R.streamMs=nowMs()-t0;return!ST.building&&want.every(v=>ST.chunks.get(v[1])?.ready)}
 function markRegion(k){for(const r of ST.regions)if(r.parts.has(k))r.dirty=true}
 
 // ---- props ----
-const PRANGE={lamp:230,signal:220,container:900,silo:900,busstop:220,boat:420,hedge:210,pole:260,reed:90,rock:260,umbrella:300,bale:260,skip:180,tree:0,bin:110,bench:120,bollard:80,cabinet:110,hydrant:80,pallet:120,barrel:120,cone:90,fence:160};
+const PRANGE={lamp:230,signal:220,container:900,silo:900,busstop:220,boat:420,hedge:150,pole:260,reed:90,rock:260,umbrella:300,bale:260,skip:180,tree:0,bin:110,bench:120,bollard:80,cabinet:110,hydrant:80,pallet:120,barrel:120,cone:90,fence:160};
 function propGeo(k){const g=new GB(600);g.dist=15;
   if(k==='lamp'){g.mat('paint','#4a5154',0);g.lathe(0,0,[[0.16,0],[0.13,0.9],[0.075,1.1],[0.055,7.4]],8);g.beam([0,7.35,0],[0,7.75,2.0],0.07);g.mat('paint','#5d6568',0);g.box(-0.14,7.66,1.55,0.14,7.8,2.45);g.mat('plain','#ffd09a',3,0,0,70);g.box(-0.11,7.635,1.6,0.11,7.66,2.4)}
   else if(k==='bench'){g.mat('timber','#8a6a4a',0);for(let i=0;i<4;i++)g.box(-0.85,0.44,-0.2+i*0.12,0.85,0.47,-0.1+i*0.12);for(let i=0;i<3;i++)g.box(-0.85,0.55+i*0.13,-0.29-i*0.03,0.85,0.65+i*0.13,-0.26-i*0.03);g.mat('paint','#26292b',0);for(const s of[-0.68,0.68]){g.beam([s,0,0.2],[s,0.44,0.16],0.05);g.beam([s,0,-0.2],[s,0.95,-0.34],0.05);g.beam([s,0.42,0.2],[s,0.42,-0.25],0.05)}}
@@ -295,7 +300,7 @@ function propGeo(k){const g=new GB(600);g.dist=15;
   else if(k==='hydrant'){g.mat('paint','#9b2a22',0);g.lathe(0,0,[[0.16,0],[0.16,0.06],[0.11,0.09],[0.11,0.55],[0.14,0.58],[0.11,0.7],[0.04,0.78]],10);g.tube([-0.2,0.42,0],[0.2,0.42,0],0.055,8)}
   else if(k==='cabinet'){g.mat('paint','#5c6b62',0);g.box(-0.5,0.08,-0.2,0.5,1.25,0.2);g.mat('concrete','#9b988f',0);g.box(-0.55,0,-0.25,0.55,0.08,0.25);g.mat('plain','#2b322e',0);g.box(-0.005,0.15,0.2,0.005,1.2,0.206)}
   else if(k==='fence'){g.mat('timber','#a08a6e',0);for(let i=0;i<13;i++)g.box(-0.98+i*0.155,0.08,-0.012,-0.85+i*0.155,1.15,0.012);g.box(-1.0,0.3,-0.05,1.0,0.38,-0.012);g.box(-1.0,0.85,-0.05,1.0,0.93,-0.012);g.box(-1.04,0,-0.09,-0.94,1.2,0.02)}
-  else if(k==='hedge'){g.mat('leaves','#f2f4e4',0);const r=new RNG(5);const pts=[];for(let j=0;j<4;j++)for(let i=0;i<7;i++){}g.box(-1.04,-0.1,-0.42,1.04,1.02,0.42);for(let i=0;i<16;i++){const x=r.r(-0.9,0.9),y=r.r(0.2,1.0),z=r.r(-0.3,0.3),s=r.r(0.16,0.3);g.box(x-s,y-s*0.6,z-s,x+s,y+s*0.6,z+s)}}
+  else if(k==='hedge'){g.mat('leaves','#f2f4e4',0);const r=new RNG(5);const pts=[];for(let j=0;j<4;j++)for(let i=0;i<7;i++){}g.box(-1.04,-0.1,-0.42,1.04,1.02,0.42);for(let i=0;i<4;i++){const x=r.r(-0.9,0.9),y=r.r(0.2,1.0),z=r.r(-0.3,0.3),s=r.r(0.16,0.3);g.box(x-s,y-s*0.6,z-s,x+s,y+s*0.6,z+s)}}
   else if(k==='bale'){g.mat('field','#d9b765',0);g.tube([-0.6,0.65,0],[0.6,0.65,0],0.65,18);for(const s of[-1,1]){const c=[];for(let i=0;i<18;i++){const t=i/18*TAU,u=(i+1)/18*TAU;const A=[s*0.6,0.65,0],B=[s*0.6,0.65+Math.cos(t)*0.65,Math.sin(t)*0.65],D=[s*0.6,0.65+Math.cos(u)*0.65,Math.sin(u)*0.65];s>0?g.tri3(A,B,D,[1,0,0]):g.tri3(A,D,B,[-1,0,0])}}}
   else if(k==='silo'){g.mat('metal','#d0d4d2',0);g.lathe(0,0,[[2.2,-1],[2.2,9.5],[1.4,10.8],[0.3,11.5],[0,11.5]],22);g.mat('paint','#7d8688',0);for(const x of[-0.22,0.22])g.beam([x,0,2.32],[x,9.6,2.32],0.05);for(let y=0.4;y<9.6;y+=0.4)g.beam([-0.22,y,2.32],[0.22,y,2.32],0.03)}
   else if(k==='container'){g.mat('metal','#ffffff',0);g.box(-6.05,0.05,-1.22,6.05,2.59,1.22);g.mat('paint','#e9e9e9',0);for(const x of[-6.06,6.06])for(const z of[-1.22,1.22])g.beam([x,0.03,z],[x,2.6,z],0.16);for(const z of[-1.22,1.22])for(const y of[0.08,2.55])g.beam([-6.06,y,z],[6.06,y,z],0.14);g.mat('plain','#333',0);for(const z of[-0.7,-0.35,0.35,0.7])g.beam([6.1,0.2,z],[6.1,2.45,z],0.05)}
@@ -312,7 +317,7 @@ function propGeo(k){const g=new GB(600);g.dist=15;
   else{g.mat('paint','#888888',0);g.box(-0.2,0,-0.2,0.2,0.5,0.2)}
   return g.geo()}
 const CONTC=['#8e3b2d','#2e5872','#4c6b4a','#a87b36','#6d6f70','#7a2f3d','#2f7276','#b9b5a8'].map(h=>new THREE.Color(h));
-const PCAP={hedge:1500,lamp:260,reed:900,rock:260,container:900,fence:420,bollard:120,bin:90,umbrella:220,pole:80};
+const PCAP={hedge:620,lamp:260,reed:900,rock:260,container:900,fence:420,bollard:120,bin:90,umbrella:220,pole:80};
 let DOORM=null;
 function initProps(){ST.props=[];const g0=new THREE.Color(1,1,1);PROPN.forEach((k,i)=>{if(!W.props.some(p=>p.k===i)){ST.props[i]=null;return}const m=new THREE.InstancedMesh(propGeo(k),worldMat,PCAP[k]||140);m.count=0;m.frustumCulled=false;m.castShadow=!['reed','bollard','bin','cone','hydrant'].includes(k);m.receiveShadow=true;m.setColorAt(0,g0);m.instanceColor.array.fill(1);R.scene.add(m);ST.props[i]=m});
   const g=new GB(300);DOORM=[];const mk=(f)=>{g.reset();g.dist=15;f(g);const m=new THREE.InstancedMesh(g.geo(),worldMat,260);m.count=0;m.frustumCulled=false;m.castShadow=m.receiveShadow=true;m.setColorAt(0,g0);R.scene.add(m);DOORM.push(m)};

@@ -130,10 +130,12 @@ function carve(){ // press the terrain to the roads
     for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=segDist(i*GC-HALF,j*GC-HALF,ax,az,bx,bz,o);if(d>R)continue;const k=j*GN+i,q=Math.max(0,(d-full)/(R-full));if(q===0){const w=1/(0.5+d);if(best[k]!==0||!W.cw)
           {if(best[k]>0){best[k]=0;by[k]=0;CW[k]=0}}by[k]+=lerp(W.ny[e.a],W.ny[e.b],o.t)*w*w;CW[k]+=w*w}else if(q<best[k]&&best[k]>0){best[k]=q;by[k]=lerp(W.ny[e.a],W.ny[e.b],o.t);CW[k]=1}}}
   for(let k=0;k<best.length;k++)if(best[k]<1){const y=by[k]/CW[k]-0.22;W.H[k]=lerp(y,W.H[k],smooth(0,1,best[k]))}
-  // never let the ground rise through a carriageway or footpath
-  for(const e of W.edges){if(e.bridge)continue;const c=CONFIG.roads[e.cls],R=c.hw+c.walk+7;const ax=W.nx[e.a],az=W.nz[e.a],bx=W.nx[e.b],bz=W.nz[e.b];
+  pressRoads();
+}
+function pressRoads(){const o={};for(const up of[1,0]) // never let the ground rise through a carriageway or footpath
+  for(const e of W.edges){if(e.bridge)continue;const c=CONFIG.roads[e.cls],R=c.hw+c.walk+13;const ax=W.nx[e.a],az=W.nz[e.a],bx=W.nx[e.b],bz=W.nz[e.b];
     const i0=Math.floor((Math.min(ax,bx)-R+HALF)/GC),i1=Math.ceil((Math.max(ax,bx)+R+HALF)/GC),j0=Math.floor((Math.min(az,bz)-R+HALF)/GC),j1=Math.ceil((Math.max(az,bz)+R+HALF)/GC);
-    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=segDist(i*GC-HALF,j*GC-HALF,ax,az,bx,bz,o);if(d>R)continue;const k=j*GN+i,y=lerp(W.ny[e.a],W.ny[e.b],o.t)-0.16;if(W.H[k]>y)W.H[k]=y}}
+    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=segDist(i*GC-HALF,j*GC-HALF,ax,az,bx,bz,o);if(d>R)continue;const k=j*GN+i,y=lerp(W.ny[e.a],W.ny[e.b],o.t)-0.16;if(up){const g=y-0.05-Math.max(0,d-c.hw-c.walk-1.5)*0.13;if(W.H[k]<g)W.H[k]=g}else if(d<c.hw+c.walk+7&&W.H[k]>y)W.H[k]=y}}
 }
 const CW=new Float32Array(GN*GN);
 // ground height including roads, kerbs and bridge decks. y is where the asker stands, so people can pass under bridges

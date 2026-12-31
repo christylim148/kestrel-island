@@ -162,7 +162,7 @@ void surface(inout vec4 diffuse){
   }else if(kind==6.){vec4 s=texture2D(uSigns,vUvM);if(s.a<.4)discard;gAlb=toLin(s.rgb);gRough=.45;gEm=gAlb*vW.x*.1*uNight*uPower[int(clamp(dist,0.,15.))];gAlb*=tint;}
   else{gAlb=tint;gRough=.6;}
   if(kind!=10.){
-    vec3 lampc=vec3(1.,.66,.34);float hf=smoothstep(9.,0.,hg)*(up<.4?.75:1.);gEm+=gAlb*lampc*lm.r*uNight*hf*4.6;
+    vec3 lampc=vec3(1.,.73,.46);float hf=smoothstep(9.,0.,hg)*(up<.4?.75:1.);gEm+=gAlb*lampc*lm.r*uNight*hf*3.1;
     if(uWet>.01){float puddle=up>.8&&(layer<3.)?smoothstep(.50,.66,fb(vWP.xz*.42)+.10*uWet):0.;float k=uWet*(up>.3?1.:.45);gAlb*=mix(1.,.62,k*step(2.,20.-layer));gRough=mix(gRough,gRough*.46,k);gRough=mix(gRough,.05,puddle*uWet);gNt=normalize(mix(gNt,vec3(0,0,1),puddle*uWet*.92));}
   }
   diffuse.rgb=gAlb;}
