@@ -30,7 +30,7 @@ function scoreCall(C,resp){ // 0..1 on five things, shown afterwards
 function dispatchTick(dt){ // calls come in, others fade, the AI desk picks up what I leave
   for(const I of DSP.list.slice()){if(I.over)continue;if(!I.called&&S.time>=I.callAt&&S.time<I.end+240){I.called=true;I.ringAt=R.t;DSP.ring.push(I);BUS.emit('call',I)}
     if(I.called&&!I.taken&&!I.mine&&!I.units.length&&R.t-I.ringAt>(S.pl.seat==='desk'?26:9)){aiDispatch(I)}
-    const near=R.me&&dist2(I.x,I.z,R.me.x,R.me.z)<(I.T.arch==='vehicle'||I.T.arch==='stop'?420*420:200*200);if(near&&!I.on&&!I.done)materialise(I);else if(I.on&&!near&&!I.chase&&dist2(I.x,I.z,R.me.x,R.me.z)>330*330&&!I.live.some(b=>b.cuffBy))fold(I);
+    const near=R.me&&(dist2(I.x,I.z,R.me.x,R.me.z)<(I.T.arch==='vehicle'||I.T.arch==='stop'?420*420:200*200)||I.tx!==undefined&&dist2(I.tx,I.tz,R.me.x,R.me.z)<200*200);if(near&&!I.on&&!I.done)materialise(I);else if(I.on&&!near&&!I.chase&&dist2(I.x,I.z,R.me.x,R.me.z)>330*330&&!I.live.some(b=>b.cuffBy))fold(I);
     if(I.on)runIncident(I,dt);else if(S.time>I.end&&I.st==='open')endAway(I);
     if(I.st==='after'&&S.time>I.end+300&&!I.mine)closeInc(I,'cold')}
   if(DSP.list.length>60)DSP.list=DSP.list.filter(i=>!i.over)}

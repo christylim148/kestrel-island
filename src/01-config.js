@@ -52,7 +52,7 @@ const CONFIG = {
   roads: { // half width of carriageway, footpath width, speed limit m/s, lanes each way
     motorway: { hw:11,  walk:0,   v:31, lanes:2 },
     main:     { hw:6.6, walk:3.4, v:15, lanes:2 },
-    street:   { hw:4.3, walk:2.5, v:11, lanes:1 },
+    street:   { hw:4.7, walk:2.5, v:11, lanes:1 },
     country:  { hw:3.9, walk:0,   v:22, lanes:1 },
     track:    { hw:2.6, walk:0,   v:9,  lanes:1 },
   },

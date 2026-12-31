@@ -30,7 +30,7 @@ function setupWork(){ // choose real buildings for every workplace. depends only
 }
 function newPopulation(){
   const n=CONFIG.pop.n,r=new RNG(S.seed+501),C=CONFIG.pop;P={n,rel:new Int16Array(n*8).fill(-1)};for(const k in PF)P[k]=new PF[k](n);
-  const homes=CONFIG.districts.map(()=>[]);for(const b of W.buildings){if(b.biz!==undefined&&b.use==='home')continue;const u=unitsOf(b);if(u&&b.dist>=0){const D=CONFIG.districts[b.dist];const q=hyp(b.x-D.x,b.z-D.z)/D.r;homes[b.dist].push([b.id,u,q<1?3:q<1.8?1:0.25])}}
+  const homes=CONFIG.districts.map(()=>[]);for(const b of W.buildings){if(b.biz!==undefined&&b.use==='home')continue;const u=unitsOf(b);if(u&&b.dist>=0){const D=CONFIG.districts[b.dist];const q=hyp(b.x-D.x,b.z-D.z)/D.r;homes[b.dist].push([b.id,u,q<0.75?3:q<1.15?1.5:q<1.9?0.22:0.05])}}
   for(let d=0;d<14;d++)if(!homes[d].length){const D=CONFIG.districts[d];homes[d]=W.buildings.filter(b=>unitsOf(b)&&hyp(b.x-D.x,b.z-D.z)<1500).map(b=>[b.id,unitsOf(b),3])}
   // one shuffled list of ages so the totals match the spec exactly
   let i=0,fam=0;let kids=C.children,old=C.retired;const pops=CONFIG.districts.map(d=>d.pop);

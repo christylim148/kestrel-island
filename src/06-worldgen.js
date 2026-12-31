@@ -218,6 +218,7 @@ function scatter(rng){
   const nearRoad=(x,z,m)=>{for(const e of W.eGrid.at(x,z)){const E=W.edges[e],c=CONFIG.roads[E.cls];if(segDist(x,z,W.nx[E.a],W.nz[E.a],W.nx[E.b],W.nz[E.b])<c.hw+c.walk+m)return true}return false};
   const inB=(x,z,m)=>{for(const b of W.bGrid.at(x,z)){const c=Math.cos(b.rot),s=Math.sin(b.rot),dx=x-b.x,dz=z-b.z;if(Math.abs(dx*c-dz*s)<b.w/2+m&&Math.abs(dx*s+dz*c)<b.d/2+m)return true}return false};
   const prop=(k,x,z,rot,y,s=1)=>P.push({k:PROP[k],x,z,rot,y:y??terrainH(x,z),s});
+  const onCarriageway=(x,z,m)=>{for(const e of W.eGrid.at(x,z)){const E=W.edges[e];if(segDist(x,z,W.nx[E.a],W.nz[E.a],W.nx[E.b],W.nz[E.b])<CONFIG.roads[E.cls].hw+m)return true}return false};
   // street furniture follows the kerb
   for(const E of W.edges){const c=CONFIG.roads[E.cls],ax=W.nx[E.a],az=W.nz[E.a],ux=(W.nx[E.b]-ax)/E.len,uz=(W.nz[E.b]-az)/E.len;const ya=W.ny[E.a],yb=W.ny[E.b];
     const pt=(s,o)=>({x:ax+ux*s-uz*o,z:az+uz*s+ux*o,y:lerp(ya,yb,s/E.len)+(Math.abs(o)>c.hw?(c.walk?0.15:-0.12):0)});const face=Math.atan2(ux,uz);
@@ -231,13 +232,17 @@ function scatter(rng){
         else if(q<0.56&&st!=='brick'&&st!=='factory'&&c.walk>2)T.push(p.x,p.y,p.z,rng.r(0.62,0.95),rng.f()<0.7?0:1)}
       if(E.cls==='main'&&E.len>60&&rng.chance(0.45)){const p=pt(E.len*0.5,(c.hw+1.5));prop('busstop',p.x,p.z,face-Math.PI/2,p.y);E.bus=1}
       // parked cars along ordinary streets
-      if(E.cls==='street'&&D&&D.style!=='farm'){for(const side of[1,-1])for(let s=E.trimA+8;s<E.len-E.trimB-8;s+=rng.r(6.2,17)){if(rng.chance(0.42)){const p=pt(s,(c.hw-1.02)*side);PC.push({x:p.x,z:p.z,y:p.y,rot:side>0?face+Math.PI:face,m:rng.i(0,11),c:rng.f(),id:PC.length})}}}
+      if(E.cls==='street'&&D&&D.style!=='farm'){for(const side of[1,-1])for(let s=E.trimA+13;s<E.len-E.trimB-13;s+=rng.r(6.2,17)){if(rng.chance(0.42)){const p=pt(s,(c.hw-0.97)*side);PC.push({x:p.x,z:p.z,y:p.y,rot:side>0?face+Math.PI:face,m:rng.i(0,11),c:rng.f(),id:PC.length})}}}
     }
     if(!urban&&E.cls==='country'){for(let s=10;s<E.len;s+=42){if(rng.chance(0.75)){const p=pt(s,c.hw+3.2);if(!nearRoad(p.x,p.z,0.6))prop('pole',p.x,p.z,face,terrainH(p.x,p.z))}}}
   }
   // traffic signals at busy junctions
   for(let n=0;n<W.nx.length;n++){const N=W.adj[n];if(W.nsig[n]){for(const e of N){const E=W.edges[e],c=CONFIG.roads[E.cls],o=E.a===n?1:-1,far=E.a===n?E.b:E.a;const ux=(W.nx[far]-W.nx[n])/E.len,uz=(W.nz[far]-W.nz[n])/E.len,t=(E.a===n?E.trimA:E.trimB)+0.6;
-      P.push({k:PROP.signal,x:W.nx[n]+ux*t+uz*(c.hw+0.5),z:W.nz[n]+uz*t-ux*(c.hw+0.5),y:W.ny[n]+0.15,rot:Math.atan2(ux,uz),s:1,node:n,edge:e})}}}
+      for(let k=0;k<7;k++){const q=t+k*1.6,sx=W.nx[n]+ux*q+uz*(c.hw+0.55),sz=W.nz[n]+uz*q-ux*(c.hw+0.55);if(q>E.len*0.5||onCarriageway(sx,sz,0.42))continue;P.push({k:PROP.signal,x:sx,z:sz,y:W.ny[n]+0.15,rot:Math.atan2(ux,uz),s:1,node:n,edge:e});break}}}}
+  // nothing solid may stand on a road, whatever junction it ended up beside
+  for(let i=P.length-1;i>=0;i--){const q=P[i];if(q.k!==PROP.signal&&!['reed','rock','umbrella','boat'].includes(PROPN[q.k])&&onCarriageway(q.x,q.z,PROPN[q.k]==='bench'||PROPN[q.k]==='busstop'?0.7:0.25))P.splice(i,1)}
+  for(let i=T.length-5;i>=0;i-=5)if(onCarriageway(T[i],T[i+2],0.45))T.splice(i,5);
+  { const keep=PC.filter(q=>{let n=0;for(const e of W.eGrid.at(q.x,q.z)){const E=W.edges[e],c=CONFIG.roads[E.cls];if(segDist(q.x,q.z,W.nx[E.a],W.nz[E.a],W.nx[E.b],W.nz[E.b])<c.hw+1)n++}return n<2});PC.length=0;keep.forEach((q,i)=>{q.id=i;PC.push(q)}) }
   // yards, gardens
   for(const b of W.buildings){const c=Math.cos(b.rot),s=Math.sin(b.rot),L=(u,v)=>[b.x+u*c+v*s,b.z-u*s+v*c];const r=new RNG(b.seed);
     if(b.garden){const f=b.d/2+b.set-0.7;for(let u=-b.w/2-1;u<b.w/2+1;u+=2){if(Math.abs(u-b.doorOff)<1.4)continue;const[x,z]=L(u+1,f);if(!nearRoad(x,z,0.1)&&!inB(x,z,0.3))prop(b.gate?'hedge':r.f()<0.5||b.seed%3?'hedge':'fence',x,z,b.rot,b.y-0.05,b.gate?1.5:0.8)}

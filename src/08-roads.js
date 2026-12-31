@@ -143,6 +143,7 @@ function groundH(x,z,y=1e9){
   for(const ei of W.eGrid.at(x,z)){const e=W.edges[ei],c=CONFIG.roads[e.cls];const d=segDist(x,z,W.nx[e.a],W.nz[e.a],W.nx[e.b],W.nz[e.b],_g);const lim=c.hw+(c.walk||0);if(d>lim)continue;
     const ry=lerp(W.ny[e.a],W.ny[e.b],_g.t);if(e.bridge&&y<ry-2.2)continue;const on=d<=c.hw;
     if(on){if(kind!==1||d<bd){road=kind===1?Math.max(road,ry):ry;kind=1;bd=d}}else if(kind!==1){road=Math.max(road,ry+0.15);kind=2}}
+  if(Math.abs(z-RUNWAY.z)<RUNWAY.w/2&&Math.abs(x-RUNWAY.x)<RUNWAY.len/2){road=9.14;kind=1}
   for(const s of W.sites)if(s.len&&s.w){const c=Math.cos(s.rot),q=Math.sin(s.rot),dx=x-s.x,dz=z-s.z,v=dx*q+dz*c,u=dx*c-dz*q;if(v>-12&&v<s.len&&Math.abs(u)<s.w/2){const top=s.k==='pier'?3.6:1.5;if(top>road&&y>top-1.6){road=top;kind=3}}}
   groundH.kind=kind;return kind?Math.max(road,kind===3?road:h):h}
 groundH.kind=0;

@@ -23,7 +23,7 @@ class CarBody{ // planar rigid body with tyre slip, load transfer and sprung hea
     const s=Math.sin(this.yaw),c=Math.cos(this.yaw);let u=this.vx*s+this.vz*c,v=this.vx*c-this.vz*s; // forward, and sideways to the left
     const top=C.top/3.6,g=9.81;const kind=groundH.kind;const wet=grip();const road=this.onRoad?1:0.62;const mu=(C.two?1.02:1.0)*wet*road*(assist?1.12:0.98);const hurt=lerp(0.45,1,clamp01(this.hp/C.hp*1.6));
     const maxSt=lerp(0.62,assist?0.075:0.10,Math.pow(clamp01(Math.abs(u)/42),0.55));const want=steer*maxSt;this.steer=damp(this.steer,want,assist?9:7,dt);
-    const a0=27.8/C.acc*1.42*hurt,pw=clamp01(1-Math.pow(Math.abs(u)/(top*hurt),2.4));let fx=0;const alive=this.hp>0&&this.fuel>0;
+    const a0=27.8/C.acc*1.24*hurt,pw=clamp01(1-Math.pow(Math.abs(u)/(top*hurt),2.4));let fx=0;const alive=this.hp>0&&this.fuel>0;
     if(gas>0&&alive){fx+=u<-0.6?gas*9.5:gas*a0*pw}
     if(brake>0){if(u>0.6)fx-=brake*(9.4*mu);else if(alive)fx-=brake*a0*0.55*clamp01(1+u/9)}
     const roll=0.12+Math.abs(u)*0.012+u*u*0.00042+(road<1?0.9*clamp01(Math.abs(u)/3):0);fx-=Math.sign(u)*Math.min(roll+(gas+brake<0.05?0.55:0),Math.abs(u)/dt);if(hb)fx-=Math.sign(u)*Math.min(5.2*mu,Math.abs(u)/dt);

@@ -114,7 +114,7 @@ vec3 vehicle(){float part=floor(vC.y+.5);cR=.38;cM=.0;cCC=0.;cE=vec3(0.);vec3 pa
   if(part==0.){cR=.34;cM=.45;cCC=1.;float x=abs(vN.x),h=vN.y,f=vN.z,r=vN.w,cb=vC.x;
     if(liv==1.&&h<1.6){ // patrol livery: white upper, navy sweep, chequer band
       c=vec3(.80,.81,.82);cM=.1;float sw=h-.36-.22*smoothstep(1.4,3.6,f);float navy=aa(sw*.7);float bandz=aa(abs(h-.60)-.105);if(x>.90&&f>.55&&r>.35){c=mix(c,vec3(.015,.045,.15),navy);vec2 q=vec2(f*7.2,(h-.60)*9.5);float ck=mod(floor(q.x)+floor(q.y+1.),2.);c=mix(c,mix(vec3(.02,.06,.20),vec3(.82,.72,.10),ck),bandz);if(cb>.10&&cb<.44&&h>.10&&h<.44){float u=(cb-.10)/.34;if(vN.x>0.)u=1.-u;vec4 s=texture2D(uSigns,mix(uPolS.xy,uPolS.zw,vec2(1.-u,(h-.10)/.34)));c=mix(c,vec3(.9),step(.35,s.b-s.r));}}else if(f<.0&&h<.35)c=vec3(.02,.05,.16);}
-    bool rf=abs(vC.x-5.)<.01;if(liv==1.&&rf&&vP.z<-.2){vec2 u=vec2(.5+vP.x/1.15,(vP.z+1.05)/.55);u.x=1.-u.x;if(u.x>0.&&u.x<1.&&u.y>0.&&u.y<1.)c=decal(uPolR,vec2(u.x,1.-u.y),vec3(.80,.81,.82),1.);else c=vec3(.80,.81,.82);}else if(liv==1.&&h>1.6)c=vec3(.80,.81,.82);
+    bool rf=abs(vC.x-5.)<.01;if(liv==1.&&rf&&vP.z<-.2){vec2 u=vec2(.5+vP.x/1.15,(vP.z+1.05)/.55);u.x=1.-u.x;if(u.x>0.&&u.x<1.&&u.y>0.&&u.y<1.)c=decal(uPolR,u,vec3(.80,.81,.82),1.);else c=vec3(.80,.81,.82);}else if(liv==1.&&h>1.6)c=vec3(.80,.81,.82);
     if(liv==2.){c=vec3(.78,.46,.05);cM=.1;if(x>.9&&h>.40&&h<.52){c=mix(vec3(.02),vec3(.85),mod(floor(f*8.),2.));}}
     if(liv==3.){c=vec3(.82,.70,.08);cM=.05;if(x>.9&&h<1.6){vec2 q=vec2(f*2.6,h*2.2);float ck=mod(floor(q.x)+floor(q.y),2.);c=h<.9?mix(vec3(.82,.70,.08),vec3(.03,.22,.10),ck):c;}}
     if(liv==4.){c=vec3(.028,.032,.036);cM=.2;cR=.55;cCC=.3;if(x>.92&&h>.42&&h<.52)c=vec3(.55);}

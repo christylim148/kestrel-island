@@ -68,6 +68,7 @@ function commit(i,q,force){const hu=q.hun*CONFIG.crime.hungerFirst,m=Math.max(hu
   const ws=ks.map(k=>{const w=INC[k].w;let v=Array.isArray(w)?(cause==='food'?w[0]:w[1]):w;if(INC[k].lvl>=2&&cause!=='crew')v*=0.4+P.nerve[i]/14;return v});const k=force||ks[simRng.weighted(ws)],T=INC[k];
   const near=W.buildings[P.place[i]]||homeB(i),pl=pickPlace(T.at,near,i);if(!pl)return null;
   let par=P.ev[i];if(cause==='food'&&S.food.price>CONFIG.pop.mealPrice*1.2&&S.food.ev)par=par&&logGet(par)&&S.time-logGet(par).t<DAY*20?par:S.food.ev;if(cause==='temper')par=P.grudge[i]>4?P.ev[i]:0;
+  if(!par||!logGet(par)){const s=cause==='temper'?(P.grudge[i]>4?'grudge':'temper'):P.work[i]<0&&P.age[i]<65?'nojob':P.debt[i]>300?'debt':P.money[i]<60?'poor':P.nerve[i]>6?'bold':'poor';par=logEv('state',{who:i,s,amt:Math.round(s==='debt'?P.debt[i]:P.money[i])})}
   const gang=[i];if(T.gang){const L=P.crew[i]>=0?P.crewList[P.crew[i]]:P.rel.subarray(i*8,i*8+8);for(const o of L)if(gang.length<=T.gang-1&&o>=0&&o!==i&&P.age[o]>=18&&isFree(o)&&P.st[o]!==ST_.crime&&!(P.work[o]>=0&&BIZ[P.work[o]].k==='police'))gang.push(o)}
   let vic=-1;if(pl.who!==undefined)vic=pl.who;else if(T.at==='shop'||T.at==='plant'||T.at==='office'||T.at==='bank'||T.at==='work'){const L=pl.biz!==undefined?WORKERS[pl.biz]:null;vic=L&&L.length?simRng.pick(L):-1}else{const o=P.rel[i*8+simRng.i(0,7)];vic=o>=0?o:Math.floor(simRng.f()*P.n)}
   if(cause==='temper'&&P.gwho[i]>=0&&T.two)vic=P.gwho[i];if(vic===i)vic=(i+1)%P.n;
@@ -84,7 +85,10 @@ function makeEvidence(c,pl){const T=INC[c.k],r=simRng,i=c.who[0];const E=[];cons
   if(T.flee==='car'&&P.car[i]>=0||['smuggle','chopshop'].includes(c.k)){if(r.chance(0.6))add('plate',{who:i})}
   if(r.chance(0.55))add('phone',{who:i});
   const wn=r.weighted([2,4,3,2]);c.wit=[];for(let w=0;w<wn;w++){const o=w===0&&c.vic>=0?c.vic:nearbyResident(c.x,c.z,i);if(o<0||c.who.includes(o)||c.wit.some(q=>q.i===o))continue;const dist=w===0?r.r(1,6):r.r(5,60);const see=CONFIG.weather[S.wx.kind].see*(c.night?0.6:1);const rel=clamp(1.05-dist/70/see-0.25*r.f()-(w===0?0.1:0),0.12,0.95);c.wit.push({i:o,d:Math.round(dist),rel:+rel.toFixed(2),told:0});if(rel>0.35)add('witness',{who:i,src:o,rel:+rel.toFixed(2)})}
-  const mot=c.cause==='food'?'hungry and short of money':c.cause==='money'?(P.work[i]<0?'out of work':P.debt[i]>400?'deep in debt':'short of money'):c.cause==='temper'?'a grudge':'crew orders';add('motive',{who:i,txt:mot});c.evi=E}
+  const mot=c.cause==='food'?'hungry and short of money':c.cause==='money'?(P.work[i]<0?'out of work':P.debt[i]>400?'deep in debt':'short of money'):c.cause==='temper'?'a grudge':'crew orders';add('motive',{who:i,txt:mot});
+  // nobody commits a crime without leaving something. top up with the traces most likely to exist
+  const max=()=>{let p=1;for(const e of E)p*=1-CONFIG.evidence[e.k]*(e.k==='witness'?clamp((e.rel??0.7)/0.75,0.2,1.15):e.q);return 100*(1-p)};if(!E.some(e=>['camera','partial','plate'].includes(e.k)||e.k==='witness'&&e.rel>=0.45)){const w=nearbyResident(c.x,c.z,i);if(w>=0&&!c.who.includes(w)){const rel=+r.r(0.55,0.85).toFixed(2);const old=c.wit.find(q=>q.i===w);if(old)old.rel=rel;else c.wit.push({i:w,d:Math.round(r.r(8,30)),rel,told:0});add('witness',{who:i,src:w,rel})}}
+  for(const k of r.chance(0.5)?['phone','prints','dna','partial']:['prints','phone','partial','dna']){if(max()>=60)break;if(!E.some(e=>e.k===k))add(k,{who:i})}c.evi=E}
 function nearbyResident(x,z,not){let b=-1,bd=1e12;for(let t=0;t<26;t++){const i=Math.floor(simRng.f()*P.n);if(i===not||P.age[i]<14||!isFree(i))continue;const q=W.buildings[P.place[i]];const d=dist2(q.x,q.z,x,z);if(d<bd){bd=d;b=i}}return b}
 // without anyone watching: the crime runs, then the force clears it up or not
 function settleCrime(c){const T=INC[c.k];c.st='done';payOff(c);const p=S.soak?S.soak.solve:clearRate(c);c.solveAt=S.time+DAY*simRng.r(0.1,2.2);c.will=simRng.chance(p)?1:0;if(c.k==='trucktheft')S.food.cut=(S.food.cut||0)+0.02}
