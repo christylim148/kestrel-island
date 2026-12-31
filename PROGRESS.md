@@ -1,13 +1,31 @@
 # Kestrel Island progress
 
-Build: `python3 build.py` joins `src/*.js`, `src/head.html`, `src/style.css`, `src/body.html` into `index.html`.
-Pictures: `./shot.sh prefix quality views.json`. World check: `node test/map.mjs`, `node test/dbg.mjs`.
+Build: `python3 build.py` joins `src/*` into `index.html`. Open `index.html` through any web server.
 
-## Phase 1: First Shift (in progress)
-- Done: config, utils, island terrain, roads, buildings, props, streaming, materials, sky, weather visuals, trees, post effects
-- In progress: whole island becomes one continuous city (player request)
-- To do: people, vehicles, physics, input, UI, save, audio, first loop
+## State
+All ten phases are built and playable. The whole island is one city with 14 districts (player request).
 
-## Known bugs
-- Terrain pokes above the road at about 0.5% of sampled points
-- Some pavements look like plain concrete, not slabs
+## Tests (all in `test/`, run with node)
+| Test | Checks | Last result |
+|---|---|---|
+| `loop.mjs keys` / `touch` | A bot plays the whole first shift | both finish, 0 errors |
+| `types.mjs me1 me2 me3 units` | All 39 incident types, alone and with units | 39 of 39 both ways |
+| `deep.mjs cases` | Cases solved from evidence only | 51 of 51 right person, 50 chargeable |
+| `deep.mjs crews terror rating` | Crews, 6 operations with 3 endings, ratings | pass |
+| `systems.mjs life craft events rooms` | Home, sleep, boat, helicopter, 10 events, 16 rooms | pass |
+| `input.mjs` | 15 input release cases, save, export, import, old saves | pass |
+| `screens.mjs w h mouse/touch` | 30 screens per size, overflow and tap size | 0 problems |
+| `soak.mjs`, `bal.mjs`, `drift.mjs` | Island balance | see below |
+| `drive.mjs` | 12 driving routes | pass |
+| `tris.mjs`, `dist.mjs`, `mem.mjs` | Triangles, pictures, memory | see below |
+
+## Known misses
+- Triangles in busy streets, shadows included: high 1.4-2.0M (limit 1.6M), medium 0.8-1.1M (limit 600k), low 0.3-0.5M (limit 300k). Draw calls are inside the limits (about 205, 140 and 95).
+- Frame rate on a real iPad or graphics card has not been measured.
+- With 65% solved plus help, crime settles at 30.5 a day (target 26-30). At 15% solved it is 49.1 (target 49-65).
+- Left alone for 150 days, crime rises slowly from about 40 to 54 a day, mostly revenge by victims whose case was never solved.
+- 20 of 26,856 sampled road points have ground above the road, 1 m at most.
+
+## Differences from the spec
+- The simulation uses up to 4 variable steps of at most 1/60 s a frame, not a strict fixed step with interpolation.
+- The helicopter must land on open ground before you can get out. Roofs cannot be walked on.
