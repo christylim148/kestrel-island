@@ -155,7 +155,8 @@ const CONFIG = {
     { k:'copperline', n:'Copperline', trade:'Cars and warehouses',     home:[6,2,11], members:30, colour:'#b8763a' },
     { k:'ledger',     n:'The Ledger', trade:'Fraud and corruption',    home:[0,3,8],  members:22, colour:'#8b84b8' },
   ],
-  crewSim: { opChance:0.09, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
+  crewSim: { sizeBase:36, sizeTerr:7, // most members a crew can hold: base + per district held
+    opChance:0.09, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
   terror: { firstDay:3, stageDays:0.8, startChance:0.10, cooldown:12, members:[7,11], leadChance:0.5, falseLead:0.25, mistakes:3 },
   force: { n:92, duty:30, stress:0.12, budgetDay:26000, patrolCost:7000, trainCost:3200, kitCost:2600, communityCost:3400 },
   weather: { // chance weight, wet grip, witness range, wind m/s, cloud

@@ -158,7 +158,8 @@ const CONFIG = {
     { k:'copperline', n:'Copperline', trade:'Cars and warehouses',     home:[6,2,11], members:30, colour:'#b8763a' },
     { k:'ledger',     n:'The Ledger', trade:'Fraud and corruption',    home:[0,3,8],  members:22, colour:'#8b84b8' },
   ],
-  crewSim: { opChance:0.09, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
+  crewSim: { sizeBase:36, sizeTerr:7, // most members a crew can hold: base + per district held
+    opChance:0.09, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
   terror: { firstDay:3, stageDays:0.8, startChance:0.10, cooldown:12, members:[7,11], leadChance:0.5, falseLead:0.25, mistakes:3 },
   force: { n:92, duty:30, stress:0.12, budgetDay:26000, patrolCost:7000, trainCost:3200, kitCost:2600, communityCost:3400 },
   weather: { // chance weight, wet grip, witness range, wind m/s, cloud
@@ -2908,7 +2909,7 @@ function crewDay(){const X=CONFIG.crewSim;S.crews.forEach((C,k)=>{const L=P.crew
     // leaders are replaced
     if(!isFree(C.boss)&&P.until[C.boss]-S.time>DAY*2||P.crew[C.boss]!==k){const n=C.lts.find(i=>P.crew[i]===k&&isFree(i))??active[0];if(n!==undefined){C.boss=n;C.shake=day();P.nerve[n]=10}}C.lts=C.lts.filter(i=>P.crew[i]===k);while(C.lts.length<3){const n=active.find(i=>i!==C.boss&&!C.lts.includes(i));if(n===undefined)break;C.lts.push(n)}
     // recruits come from people who are broke and distrust the police
-    const max=60+terr*18;let pr=X.recruitBase*(C.money>4000?1.5:0.7)*(press?0.25:1)*(L.length<max?1:0)*(1-C.heat*0.4);for(let t=0;t<6;t++)if(simRng.f()<pr/1.6){let b=-1,bs=14;for(let q=0;q<60;q++){const i=Math.floor(simRng.f()*P.n);if(P.age[i]<17||P.age[i]>50||P.crew[i]>=0||!isFree(i)||P.work[i]>=0&&BIZ[P.work[i]].k==='police')continue;const s=(P.money[i]<30?16:0)+(P.work[i]<0?12:0)+(0.6-P.trust[i])*40+P.nerve[i]*0.5+(C.terr[homeB(i).dist]?10:0);if(s>bs){bs=s;b=i}}if(b>=0){P.crew[b]=k;P.ev[b]=logEv('recruit',{who:b,crew:k,par:P.ev[b]});P.crewList[k].push(b)}}
+    const max=X.sizeBase+terr*X.sizeTerr;let pr=X.recruitBase*(C.money>4000?1.5:0.7)*(press?0.25:1)*(L.length<max?1:0)*(1-C.heat*0.4);for(let t=0;t<6;t++)if(simRng.f()<pr/1.6){let b=-1,bs=14;for(let q=0;q<60;q++){const i=Math.floor(simRng.f()*P.n);if(P.age[i]<17||P.age[i]>50||P.crew[i]>=0||!isFree(i)||P.work[i]>=0&&BIZ[P.work[i]].k==='police')continue;const s=(P.money[i]<30?16:0)+(P.work[i]<0?12:0)+(0.6-P.trust[i])*40+P.nerve[i]*0.5+(C.terr[homeB(i).dist]?10:0);if(s>bs){bs=s;b=i}}if(b>=0){P.crew[b]=k;P.ev[b]=logEv('recruit',{who:b,crew:k,par:P.ev[b]});P.crewList[k].push(b)}}
     if(C.money<0){const q=L[Math.floor(simRng.f()*L.length)];if(q!==undefined&&q!==C.boss){P.crew[q]=-1;C.money=400}}
     // under police focus members are found and people leave
     if(press){C.intel=Math.min(100,C.intel+2.2);const n=simRng.chance(0.42+C.intel*0.004)?1:0;for(let q=0;q<n;q++){const i=active[Math.floor(simRng.f()*active.length)];if(i!==undefined&&!P.busy[i]&&i!==C.boss){jailPerson(i,simRng.pick([2,4,4,9]),0);if(simRng.chance(0.5)){P.crew[i]=-1}}}if(simRng.chance(0.35)){const i=active[Math.floor(simRng.f()*active.length)];if(i!==undefined&&i!==C.boss)P.crew[i]=-1}for(const d in C.terr)C.terr[d]=Math.max(0,C.terr[d]-X.territoryStep)}
