@@ -202,7 +202,9 @@ function buildFar(step){ // whole island, coarse, indexed by chunk so near chunk
     side(q=>[q,0],false);side(q=>[q,per],true);side(q=>[0,q],true);side(q=>[per,q],false);let flat=!deep;if(flat)for(let j=0;j<=32&&flat;j+=4)for(let i=0;i<=32;i+=4){const a=i>>3<<3,b=j>>3<<3,a1=Math.min(32,a+8),b1=Math.min(32,b+8),fx=a1>a?(i-a)/(a1-a):0,fz=b1>b?(j-b)/(b1-b):0;const h=lerp(lerp(at(cx*32+a,cz*32+b),at(cx*32+a1,cz*32+b),fx),lerp(at(cx*32+a,cz*32+b1),at(cx*32+a1,cz*32+b1),fx),fz);if(Math.abs(h-at(cx*32+i,cz*32+j))>2.6){flat=false;break}}
     if(flat){const sk=id.slice(per*per*6);id.length=0;for(let j=0;j<per;j+=2)for(let i=0;i<per;i+=2){const a=(cz*per+j)*n+cx*per+i;id.push(a,a+2*n,a+2,a+2,a+2*n,a+2*n+2)}for(const q of sk)id.push(q)}B.push(deep?null:new Uint32Array(id))}
   const tot=B.reduce((s,b)=>s+(b?b.length:0),0);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('normal',new THREE.BufferAttribute(nr,4,true));const ib=new THREE.BufferAttribute(new Uint32Array(tot),1);ib.setUsage(THREE.DynamicDrawUsage);g.setIndex(ib);g.boundingSphere=new THREE.Sphere(new THREE.Vector3(),7000);ST.farIdx=B;const m=new THREE.Mesh(g,terrMat);m.receiveShadow=true;m.frustumCulled=false;ST.far=m;ST.root.add(m);ST.dirtyFar=true}
-function refreshFar(){let o=0;const a=ST.far.geometry.index.array;for(let i=0;i<1024;i++){const b=ST.farIdx[i];if(!b||ST.chunks.get(i)?.ready)continue;a.set(b,o);o+=b.length}ST.far.geometry.index.needsUpdate=true;ST.far.geometry.setDrawRange(0,o);ST.dirtyFar=false}
+const blockSeen=(k,far)=>{const x=(k%32)*256-HALF+128,z=Math.floor(k/32)*256-HALF+128;return(!far||hyp(x-VIEWC.x,z-VIEWC.z)<far+181)&&inCone(x,z,320)}; // is any of this 256 m block worth drawing
+const sendIndex=(m,o)=>{const q=m.geometry.index;q.clearUpdateRanges();q.addUpdateRange(0,o);q.needsUpdate=true;m.geometry.setDrawRange(0,o)};
+function refreshFar(){let o=0;const a=ST.far.geometry.index.array;for(let i=0;i<1024;i++){const b=ST.farIdx[i];if(!b||ST.chunks.get(i)?.ready||!blockSeen(i,0))continue;a.set(b,o);o+=b.length}sendIndex(ST.far,o);ST.dirtyFar=false}
 // ---- splat, height and lamp maps ----
 function buildMaps(q){
   const n=1024,s=new Uint8Array(n*n*4),px=CONFIG.island.size/n;const nm={};
@@ -273,7 +275,7 @@ function* buildRegions(){ // simple buildings for the skyline, 8 x 8 regions
   for(const [k,list] of by){const g=new GB(list.length*90);const parts=new Map();list.sort((a,b)=>chunkKey(a.x,a.z)-chunkKey(b.x,b.z));
     for(const b of list){const c=chunkKey(b.x,b.z),i0=g.ni;if(b.use)simpleBuilding(g,b);else siteGeo(g,b,false);let p=parts.get(c);if(!p)parts.set(c,p=[i0,0]);p[1]=g.ni}
     const geo=g.geo();geo.computeBoundingSphere();geo.index.setUsage(THREE.DynamicDrawUsage);const m=new THREE.Mesh(geo,worldMat);m.receiveShadow=true;m.castShadow=true;ST.root.add(m);ST.regions.push({m,parts,all:geo.index.array.slice(),x:(k%8)*1024-HALF+512,z:Math.floor(k/8)*1024-HALF+512,dirty:false});yield}}
-function refreshRegion(r){const a=r.m.geometry.index.array;let o=0;for(const [c,[i0,i1]] of r.parts){if(ST.chunks.get(c)?.ready)continue;a.set(r.all.subarray(i0,i1),o);o+=i1-i0}r.m.geometry.index.needsUpdate=true;r.m.geometry.setDrawRange(0,o);r.m.visible=o>0;r.dirty=false}
+function refreshRegion(r){const a=r.m.geometry.index.array;let o=0;for(const [c,[i0,i1]] of r.parts){if(ST.chunks.get(c)?.ready||!blockSeen(c,R.q.view))continue;a.set(r.all.subarray(i0,i1),o);o+=i1-i0}r.n=o;sendIndex(r.m,o);r.m.visible=o>0;r.dirty=false}
 function wantChunks(x,z,r){const o=[];const i0=Math.floor((x-r+HALF)/256),i1=Math.floor((x+r+HALF)/256),j0=Math.floor((z-r+HALF)/256),j1=Math.floor((z+r+HALF)/256);for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){if(i<0||j<0||i>31||j>31)continue;const x0=i*256-HALF,z0=j*256-HALF;const d=hyp(Math.max(x0-x,0,x-x0-256),Math.max(z0-z,0,z-z0-256));if(d<r)o.push([d,i+j*32])}o.sort((a,b)=>a[0]-b[0]);return o}
 function streamUpdate(px,pz,budget){ // returns true when everything near is loaded
   const t0=nowMs(),q=R.q,want=wantChunks(px,pz,q.detail);
@@ -284,7 +286,7 @@ function streamUpdate(px,pz,budget){ // returns true when everything near is loa
     let s;try{s=ST.building.it.next()}catch(e){console.error('chunk',ST.building.key,e);s={done:true,value:{key:ST.building.key,meshes:[],doors:[]}}}if(s.done){const c=s.value;c.ready=true;for(const m of c.meshes){m.matrixAutoUpdate=false;ST.root.add(m)}ST.chunks.set(c.key,c);ST.building=null;ST.dirtyFar=true;markRegion(c.key);ST.doorsDirty=true;break}}
   if(ST.dirtyFar&&(R.frame%6===0||budget>50)){refreshFar();for(const r of ST.regions)if(r.dirty)refreshRegion(r)}
   if(R.frame%15===0||budget>50)for(const r of ST.regions){const d=hyp(Math.max(0,Math.abs(r.x-px)-512),Math.max(0,Math.abs(r.z-pz)-512));r.m.visible=d<q.view&&r.m.geometry.drawRange.count>0;r.m.castShadow=d<420&&q.sh>1}
-  if(R.frame%15===3||budget>50)for(const c of ST.chunks.values())if(c.main&&c.proxy){const x0=(c.key%32)*256-HALF,z0=Math.floor(c.key/32)*256-HALF;const near=px>x0-30&&px<x0+286&&pz>z0-30&&pz<z0+286;c.main.castShadow=near;c.proxy.castShadow=!near;c.proxy.visible=!near}
+  if(R.frame%15===3||budget>50)for(const c of ST.chunks.values())if(c.main&&c.proxy){const x0=(c.key%32)*256-HALF,z0=Math.floor(c.key/32)*256-HALF;const near=px>x0-30&&px<x0+286&&pz>z0-30&&pz<z0+286;const fine=near&&q.sh>1;c.main.castShadow=fine;c.proxy.castShadow=!fine;c.proxy.visible=!fine}
   R.streamMs=nowMs()-t0;return!ST.building&&want.every(v=>ST.chunks.get(v[1])?.ready)}
 function markRegion(k){for(const r of ST.regions)if(r.parts.has(k))r.dirty=true}
 
@@ -331,7 +333,7 @@ const _m4=new THREE.Matrix4(),_qt=new THREE.Quaternion(),_v3=new THREE.Vector3()
 const DOORC=['#27463c','#5c2420','#22324a','#d8d2c2','#6b4a2c','#30302e','#7b8a80'].map(h=>new THREE.Color(h));
 const _pq=[];
 function refreshProps(x,z){const full=PROPN.map((_,i)=>0),scale=R.q.view/2500*0.5+0.5;
-  const R0=900*scale;const c=64;for(let i=Math.floor((x-R0)/c);i<=Math.floor((x+R0)/c);i++)for(let j=Math.floor((z-R0)/c);j<=Math.floor((z+R0)/c);j++){const a=W.pGrid.m.get(W.pGrid.key(i,j));if(!a)continue;for(let n=0;n<a.length;n++){const p=W.props[a[n]];if(p.gone)continue;const k=p.k,m=ST.props[k],r=(PRANGE[PROPN[k]]||120)*scale;const d=dist2(p.x,p.z,x,z);if(d>r*r||full[k]>=m.instanceMatrix.count)continue;
+  const R0=900*scale;const c=64;for(let i=Math.floor((x-R0)/c);i<=Math.floor((x+R0)/c);i++)for(let j=Math.floor((z-R0)/c);j<=Math.floor((z+R0)/c);j++){const a=W.pGrid.m.get(W.pGrid.key(i,j));if(!a)continue;for(let n=0;n<a.length;n++){const p=W.props[a[n]];if(p.gone)continue;const k=p.k,m=ST.props[k],r=(PRANGE[PROPN[k]]||120)*scale;const d=dist2(p.x,p.z,x,z);if(d>r*r||full[k]>=m.instanceMatrix.count||!inCone(p.x,p.z,26))continue;
       _qt.setFromAxisAngle(YAX,p.rot);const s=p.s;_m4.compose(_v3.set(p.x,p.y,p.z),_qt,_s3.set(PROPN[k]==='hedge'?1:s,s,PROPN[k]==='hedge'?Math.max(0.8,s*0.8):s));m.setMatrixAt(full[k],_m4);if(k===PROP.container)m.setColorAt(full[k],CONTC[p.c]);full[k]++}}
   for(let k=0;k<full.length;k++){const m=ST.props[k];if(!m)continue;m.count=full[k];m.visible=full[k]>0;m.instanceMatrix.needsUpdate=true;if(k===PROP.container)m.instanceColor.needsUpdate=true}
   // signal lenses follow the nearest junctions

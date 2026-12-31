@@ -62,13 +62,13 @@ function carGeo(k,lod){const C=CARS[k],b=new VB(),L2=C.L/2,hw=C.W/2,box=C.boxy||
     for(const a of[fw,rw]){const dz=Math.abs(z-a);if(dz<ra+.0005){const ay=C.r+Math.sqrt(Math.max(0,ra*ra-dz*dz));if(y<ay&&q>=4)y=Math.min(ay,t-.07)}const fl=smooth(ra+.16,ra,Math.hypot(z-a,y-C.r));if(q>=4&&q<=9)x+=fl*.018}
     return[s*x,y,z,[x/hw*s,(y-gc)/(C.belt-gc),L2-z,z+L2],0,0,cab(z)]};
   b.part=VP.paint;const inCab=C.bus?0:1;
-  for(const s of[1,-1])b.grid(zs.length-1,J,(i,j)=>sec(zs[i],j,s),s<0);
+  for(const s of[1,-1])b.grid(zs.length-1,J,(i,j)=>sec(zs[i],j,s),s>0);
   // nose and tail faces
-  for(const e of[0,1]){const z=e?-L2:L2;for(const s of[1,-1])b.grid(4,lod?2:6,(i,j)=>{const w=plan(z)*.97*i/4,t=topY(z)+(i<3?.012:-.01),bt=botY(z),v=j/(lod?2:6);const bul=Math.sin(v*Math.PI)*.045*(1-(i/4)**2*.6);return[s*w,lerp(t,bt,v),z+(e?-bul:bul),[w/hw*s,(lerp(t,bt,v)-gc)/(C.belt-gc),e?C.L+.001:-.001,e?-.001:C.L+.001],0,0,e?9:-9]},(s<0)!==(e===1))}
+  for(const e of[0,1]){const z=e?-L2:L2;for(const s of[1,-1])b.grid(4,lod?2:6,(i,j)=>{const w=plan(z)*.97*i/4,t=topY(z)+(i<3?.012:-.01),bt=botY(z),v=j/(lod?2:6);const bul=Math.sin(v*Math.PI)*.045*(1-(i/4)**2*.6);return[s*w,lerp(t,bt,v),z+(e?-bul:bul),[w/hw*s,(lerp(t,bt,v)-gc)/(C.belt-gc),e?C.L+.001:-.001,e?-.001:C.L+.001],0,0,e?9:-9]},(s<0)===(e===1))}
   // greenhouse
   b.part=VP.house;const rwd=hw*(box?.86:.745),bwd=hw*(box?.965:.93),N=lod?4:14;const roofY=z=>C.H-(box?.03:.06)*Math.pow(Math.abs((z-(zrf+zrr)/2)/((zrf-zrr)/2)),2.2);const sideP=(c,t)=>{ // c 0..1 from screen base to rear base, t 0 belt..1 roof
       const z=lerp(zw,zrb,c),zt=clamp(z,zrr,zrf);const zr=lerp(z,lerp(zrf,zrr,c),1);const Zt=lerp(z,zr,t);const by=topY(z)-.03,ry=roofY(zr)-.035;const x=lerp(Math.min(bwd,plan(z)*.95),rwd,t)+Math.sin(t*Math.PI)*(box?.008:.022);return[x,lerp(by,ry,t),Zt]};
-  for(const s of[1,-1])b.grid(N,lod?2:6,(i,j)=>{const c=i/N,p=sideP(c,j/(lod?2:6));return[s*p[0],p[1],p[2],[s,.0,L2-p[2],p[2]+L2],c,j/(lod?2:6),1]},s>0);
+  for(const s of[1,-1])b.grid(N,lod?2:6,(i,j)=>{const c=i/N,p=sideP(c,j/(lod?2:6));return[s*p[0],p[1],p[2],[s,.0,L2-p[2],p[2]+L2],c,j/(lod?2:6),1]},s<0);
   const lat=lod?4:12;
   const front=(j,i,rear)=>{const u=i/lat*2-1,p=sideP(rear?1:0,j);const bow=(1-u*u)*(rear?-.05:.10)*(1-j*.5);return[p[0]*u,p[1]+(1-u*u)*lerp(.0,.035,j),p[2]+bow,[u,.0,L2-p[2],p[2]+L2],i/lat,j,rear?3:2]};
   b.grid(lat,lod?2:6,(i,j)=>front(j/(lod?2:6),i,0),false);b.grid(lat,lod?2:6,(i,j)=>front(j/(lod?2:6),i,1),true);
@@ -78,7 +78,7 @@ function carGeo(k,lod){const C=CARS[k],b=new VB(),L2=C.L/2,hw=C.W/2,box=C.boxy||
   b.part=VP.belly;b.quad([-hw*.8,gc-.02,-L2+.1],[hw*.8,gc-.02,-L2+.1],[hw*.8,gc-.02,L2-.1],[-hw*.8,gc-.02,L2-.1].map(v=>v));for(const w of[fw,rw])for(const s of[1,-1]){const x0=s*hw*.60,x1=s*hw*.94;b.grid(lod?4:8,1,(i,j)=>{const a=i/(lod?4:8)*Math.PI;return[j?x1:x0,C.r+Math.sin(a)*(ra-.004),w+Math.cos(a)*(ra-.004)]},s>0);b.quad(...(s>0?[[x0,gc-.02,w-ra],[x0,gc-.02,w+ra],[x0,C.r+ra,w+ra],[x0,C.r+ra,w-ra]]:[[x0,gc-.02,w+ra],[x0,gc-.02,w-ra],[x0,C.r+ra,w-ra],[x0,C.r+ra,w+ra]]))}
   // cabin: floor, dash, seats
   if(!lod){b.part=VP.inside;const fy=gc+.10,dz=zw-.12;b.box(-hw*.86,fy,zrb+.05,hw*.86,fy+.02,zw);b.box(-hw*.84,fy+.02,dz-.26,hw*.84,C.belt-.03,dz+.10);b.box(-hw*.86,fy,zrb,hw*.86,C.belt-.05,zrb+.14);for(const s of[1,-1])b.box(s*hw*.86-.03,fy,zrb,s*hw*.86+.03,C.belt-.06,zw);
-    b.part=VP.seat;const sy=fy+(C.H>1.6?.34:.20),rows=C.glassTo||C.doors===2?1:2;for(let r=0;r<rows;r++){const z=dz-.98-r*.88;for(const s of(C.bus?[-1]:[-1,1])){const x=s*hw*.43;b.box(x-.25,sy-.10,z-.24,x+.25,sy+.10,z+.28);b.box(x-.24,sy+.08,z-.36,x+.24,sy+.66,z-.20);b.box(x-.12,sy+.68,z-.35,x+.12,sy+.86,z-.24)}}
+    b.part=VP.seat;const sy=fy+(C.H>1.6?.34:.20),rows=C.glassTo||C.doors===2?1:2;for(let r=0;r<rows;r++){const z=dz-.98-r*.88;for(const s of(C.bus?[-1]:[-1,1])){const x=s*hw*.43;b.box(x-.25,sy-.10,z-.24,x+.25,sy+.10,z+.28);const hd=Math.min(sy+.86,C.H-.15);b.box(x-.24,sy+.08,z-.36,x+.24,hd-.20,z-.20);b.box(x-.12,hd-.18,z-.35,x+.12,hd,z-.24)}}
     b.part=VP.trim;const sx=hw*.43,swy=sy+.42,swz=dz-.42;for(let i=0;i<14;i++){const a=i/14*TAU,c=(i+1)/14*TAU,P=t=>[sx+Math.cos(t)*.185,swy+Math.sin(t)*.17,swz+Math.sin(t)*.07];b.tube(P(a),P(c),.015,5)}b.box(sx-.16,swy-.02,swz-.01,sx+.16,swy+.03,swz+.03);b.tube([sx,swy,swz],[sx,swy-.10,swz+.24],.03,6);b.C=C}
   C.seat=[hw*.43,(gc+.10+(C.H>1.6?.34:.20)),zw-.12-.98];
   // mirrors, handles, plates, wipers
@@ -161,11 +161,11 @@ function initVehicles(){const m0=VR.m0=carMaterial({},0),m1=VR.m1=carMaterial({s
 const CARC=['#c9ccce','#2a2d31','#8f959a','#f0f0ec','#5a1c1e','#1e3350','#3b4a42','#7d6a52','#a9341f','#16181b','#47637c','#b8b09c'].map(h=>new THREE.Color(h));
 const _wm=new THREE.Matrix4(),_wm2=new THREE.Matrix4(),_wp=new THREE.Vector3(),_wq=new THREE.Quaternion(),_wq2=new THREE.Quaternion(),_ws=new THREE.Vector3(),_e2=new THREE.Euler(0,0,0,'YXZ');
 function vehColour(v){return v.colour||(v.colour=CARC[Math.floor(hash1((v.id||0)*31+7)*CARC.length)])}
-function putVehicle(v,cam){const C=VSPEC[v.k],e=VR.mesh[v.k];if(!e)return;const d=hyp(v.x-cam.x,v.z-cam.z);let m=e.lo&&(d>28||e.hi.count>=11)?e.lo:e.hi;const n=m.count;if(n>=m.instanceMatrix.count)return;_e2.set(v.pitch||0,v.yaw,v.roll||0);_wq.setFromEuler(_e2);_wm.compose(_wp.set(v.x,v.y+(v.heave||0),v.z),_wq,_ws.set(1,1,1));
+function putVehicle(v,cam){const C=VSPEC[v.k],e=VR.mesh[v.k];if(!e)return;const d=hyp(v.x-cam.x,v.z-cam.z);let m=e.lo&&(d>28*Math.min(1,R.q.lod+.25)&&!v.dyn||VR.hiN>=R.q.hiCars&&v!==R.car||e.hi.count>=11)?e.lo:e.hi;const n=m.count;if(n>=m.instanceMatrix.count)return;_e2.set(v.pitch||0,v.yaw,v.roll||0);_wq.setFromEuler(_e2);_wm.compose(_wp.set(v.x,v.y+(v.heave||0),v.z),_wq,_ws.set(1,1,1));
   const set=(m,n)=>{m.setMatrixAt(n,_wm);const c=vehColour(v),[A,B,D,H]=m.a;const liv=C.liv||0;A.setXYZW(n,c.r,c.g,c.b,liv/10);B.setXYZW(n,v.lights?1:0,v.brk?1:0,v.ind||0,v.siren?1:0);D.setXYZW(n,1-clamp01((v.hp??C.hp)/C.hp),v.dirt??.35,C.glassTo?-C.glassTo:(C.doors||4),v.rev?1:0);const h=v.hit||NOHIT;H.setXYZW(n,h[0],h[1],h[2],v.plate??((v.id||0)%48));m.count=n+1};
-  set(m,n);if(m===e.hi&&e.gl&&e.gl.count<12)set(e.gl,e.gl.count);
+  set(m,n);if(m===e.hi&&e.lo)VR.hiN++;if(m===e.hi&&e.gl&&e.gl.count<12)set(e.gl,e.gl.count);
   if(v.k==='heli'){const r=VR.rotor;_wm2.makeRotationY(v.rot||0);_wm2.premultiply(_wm);r.setMatrixAt(r.count,_wm2);r.a[0].setXYZW(r.count,1,1,1,0);r.count++;return}if(v.k==='boat')return;
-  const near=d<34,W2=v.k==='bike'?VR.wheel[2]:near&&VR.wheel[0].count<116?VR.wheel[0]:VR.wheel[1];if(d>(v.p||v.dyn?130:75))return;const dual=C.r>.44;for(let i=0;i<(C.two?2:4);i++){const f=i<2&&!C.two||C.two&&i===0,s=C.two?1:(i%2?-1:1);const cx=C.two?0:s*C.tw,cz=f?C.fw:C.rw;const sx=v.sus?v.sus[i]:0;_e2.set(v.spin||0,(f?(v.steer||0):0)+(s<0?Math.PI:0),0);if(s<0)_e2.x=-_e2.x;_wq2.setFromEuler(_e2);_wm2.compose(_wp.set(cx,C.r+sx-(v.heave||0)*.8,cz),_wq2,_ws.set(1,C.r,C.r));_wm2.premultiply(_wm);const k=W2.count;if(k>=W2.instanceMatrix.count)break;W2.setMatrixAt(k,_wm2);W2.a[0].setXYZW(k,1,1,1,0);W2.count++}}
+  const near=m===e.hi&&d<34,W2=v.k==='bike'?VR.wheel[2]:near&&VR.wheel[0].count<116?VR.wheel[0]:VR.wheel[1];if(d>(v.p||v.dyn?130:75))return;const dual=C.r>.44;for(let i=0;i<(C.two?2:4);i++){const f=i<2&&!C.two||C.two&&i===0,s=C.two?1:(i%2?-1:1);const cx=C.two?0:s*C.tw,cz=f?C.fw:C.rw;const sx=v.sus?v.sus[i]:0;_e2.set(v.spin||0,(f?(v.steer||0):0)+(s<0?Math.PI:0),0);if(s<0)_e2.x=-_e2.x;_wq2.setFromEuler(_e2);_wm2.compose(_wp.set(cx,C.r+sx-(v.heave||0)*.8,cz),_wq2,_ws.set(1,C.r,C.r));_wm2.premultiply(_wm);const k=W2.count;if(k>=W2.instanceMatrix.count)break;W2.setMatrixAt(k,_wm2);W2.a[0].setXYZW(k,1,1,1,0);W2.count++}}
 const NOHIT=[0,-9,0];
-function drawVehicles(list,cam){for(const k in VR.mesh)for(const q in VR.mesh[k])VR.mesh[k][q].count=0;for(const w of VR.wheel)w.count=0;VR.rotor.count=0;for(const v of list)if(!v.hidden)putVehicle(v,cam);
+function drawVehicles(list,cam){for(const k in VR.mesh)for(const q in VR.mesh[k])VR.mesh[k][q].count=0;VR.hiN=0;for(const w of VR.wheel)w.count=0;VR.rotor.count=0;for(const v of list)if(!v.hidden&&inCone(v.x,v.z,14))putVehicle(v,cam);
   const fin=m=>{m.visible=m.count>0;if(m.count){m.instanceMatrix.needsUpdate=true;for(const a of m.a)a.needsUpdate=true}};for(const k in VR.mesh)for(const q in VR.mesh[k])fin(VR.mesh[k][q]);VR.wheel.forEach(fin);fin(VR.rotor)}

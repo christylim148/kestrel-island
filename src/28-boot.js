@@ -82,12 +82,15 @@ function update(dt){R.t+=dt;const p=S.pl;const dm=dt/CONFIG.time.realSecPerGameM
   if(R.t-(R.lastSave||0)>CONFIG.save.every&&!S.op?.inside){R.lastSave=R.t;saveGame('auto')}}
 BUS.on('day',d=>{if(R.live&&!R.title){payDay();checkRank()}});
 function view(dt){ // everything that only draws
-  camStep(dt);const cx=R.cam.x,cz=R.cam.z;const st=streamUpdate(cx,cz,CONFIG.sim.streamMs);
+  camStep(dt);const cx=R.cam.x,cz=R.cam.z;R.camera.updateMatrixWorld();aimCone(R.camera,0.5);const turned=Math.abs(wrapPi(VIEWC.yaw-(R.coneYaw??9)))>0.38||VIEWC.all!==R.coneAll||Math.abs(R.camera.fov-(R.coneFov||0))>8;if(turned){R.coneYaw=VIEWC.yaw;R.coneAll=VIEWC.all;R.coneFov=R.camera.fov}
+  if(turned||hyp(cx-(R.blkX??1e9),cz-(R.blkZ??1e9))>70){R.blkX=cx;R.blkZ=cz;if(ST.far){refreshFar();for(const r of ST.regions)if(r.n||hyp(r.x-cx,r.z-cz)<R.q.view+900)refreshRegion(r)}}
+  const st=streamUpdate(cx,cz,CONFIG.sim.streamMs);
+  if(turned&&!R.propsDirty&&hyp(cx-propAt[0],cz-propAt[1])<=13)refreshProps(cx,cz);
   if(R.propsDirty||hyp(cx-propAt[0],cz-propAt[1])>13){propAt=[cx,cz];R.propsDirty=false;refreshProps(cx,cz);parked=[];const c=64,r0=R.q.view>2000?230:R.q.view>1000?150:100;for(let i=Math.floor((cx-r0)/c);i<=Math.floor((cx+r0)/c);i++)for(let j=Math.floor((cz-r0)/c);j<=Math.floor((cz+r0)/c);j++)for(const k of W.cGrid.m.get(W.cGrid.key(i,j))||EMPTY){const q=W.parked[k];if(!q.gone&&dist2(q.x,q.z,cx,cz)<r0*r0)parked.push(q.v||(q.v={k:CIV[q.m],x:q.x,y:q.y,z:q.z,yaw:q.rot,id:q.id,dirt:q.c*0.8,plate:q.id%48}))}}
-  if(hyp(cx-treeAt[0],cz-treeAt[1])>9){treeAt=[cx,cz];refreshTrees(cx,cz)}if(ST.doorsDirty)refreshDoors();
+  if(turned||hyp(cx-treeAt[0],cz-treeAt[1])>9){treeAt=[cx,cz];refreshTrees(cx,cz)}if(ST.doorsDirty)refreshDoors();
   if(hyp(cx-CR.org.x,cz-CR.org.z)>60){setCrowdOrigin(cx,cz);for(const b of LV.bodies)solvePose(b.a.F,b.a.row,b.a.x,b.a.y,b.a.z,b.a.yaw,b.a.sc,b.a.hsc)}
   const A=ME.a;const c=R.car;if(c){const C=c.C,q=C.seat;if(q){_e2.set(c.pitch,c.yaw,c.roll);_wq.setFromEuler(_e2);const k=C.two?0.42:0.02;_v3.set(q[0],q[1]-0.36-k*0,q[2]).applyQuaternion(_wq);A.x=c.x+_v3.x;A.y=c.y+_v3.y-0.12*A.sc;A.z=c.z+_v3.z;A.yaw=c.yaw;A.v=0;A.steer=c.steer*1.6;A.play('drive');A.hidden=!(C.two||C.sea||C.fly||hyp(c.x-cx,c.z-cz)<28)}}else{A.x=ME.x;A.y=ME.y;A.z=ME.z;A.yaw=ME.yaw}A.lookAt=R.dialog||null;A.update(dt,false);
-  const list=[];for(const b of LV.bodies)if(b.a.vis&&!(b.inCar)){b.a.hidden=b.a.hidden&&b.inCar;list.push(b.a)}if(!R.title)list.push(A);driversIn(list,dt);drawCrowd(list,R.cam);drawVehicles(parked.concat(LV.cars,R.fleet),R.cam);if(R.title)UNIT9.g.visible=false;
+  const list=[];for(const b of LV.bodies)if(b.a.vis&&!(b.inCar)){b.a.hidden=b.a.hidden&&b.inCar;list.push(b.a)}if(!R.title)list.push(A);driversIn(list,dt);R.camera.updateMatrixWorld();aimCone(R.camera);drawCrowd(list,R.cam);drawVehicles(parked.concat(LV.cars,R.fleet),R.cam);if(R.title)UNIT9.g.visible=false;
   SKY.sea.position.set(Math.round(cx/4)*4,0,Math.round(cz/4)*4);U.uTime.value=R.t;U.uSnowT.value=0;fxStep(dt);lightStep();updateSky(dt);if(R.grass)R.grass.visible=!R.indoors&&R.cam.y<R.q.grassR+90;
   const o=PIPE.mOut.uniforms;o.uHurt.value=R.hurtF||0;o.uStun.value=S.settings.reduced?Math.min(0.3,R.stunF||0):R.stunF||0;R.fade=damp(R.fade||0,R.fadeTo||0,4.5,dt);o.uFade.value=R.fade}
 // drivers sit in the nearest cars

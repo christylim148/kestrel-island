@@ -84,9 +84,9 @@ const CONFIG = {
     startHour: 14.2,              // first shift starts mid-afternoon
   },
   quality: {                      // section 4 budgets
-    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadowFar:380, msaa:4, stars:7000, lod:0.85, shadow:2048, lights:12, detail:190, floors:3, sh:2, texSize:512, trees:84000, treeNear:64, grass:8000, grassR:44, ao:true,  bloom:true, farStep:4 },
-    medium: { fps:60, people:28, mid:70,  cars:18, view:1300, dpr:1.5, cascades:2, shadowFar:190, msaa:4, stars:2600, lod:0.6, shadow:1024, lights:6,  detail:120, floors:2, sh:1, texSize:256, trees:26000,  treeNear:34, grass:3600,  grassR:30, ao:false, bloom:true, farStep:8 },
-    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadowFar:110, msaa:0, stars:2600, lod:0.5, shadow:1024, lights:3,  detail:80,  floors:0, sh:0, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8 },
+    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadowFar:380, msaa:4, stars:7000, hiCars:11, lod:0.85, shadow:2048, lights:12, detail:190, floors:3, sh:2, texSize:512, trees:84000, treeNear:52, grass:6000, grassR:44, ao:true,  bloom:true, farStep:4 },
+    medium: { fps:60, people:28, mid:70,  cars:18, view:1100, dpr:1.5, cascades:2, shadowFar:190, msaa:4, stars:2600, hiCars:3, lod:0.45, shadow:1024, lights:6,  detail:74,  floors:1, sh:1, texSize:256, trees:26000,  treeNear:24, grass:1800,  grassR:30, ao:false, bloom:true, farStep:8 },
+    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadowFar:110, msaa:0, stars:2600, hiCars:2, lod:0.45, shadow:1024, lights:3,  detail:46,  floors:0, sh:0, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8  },
   },
   render: { near:0.12, dynMin:0.7, dynMax:1.0, slowMs:19, fastMs:14, propR:190, propRShadow:60 },
   sim: {
@@ -893,7 +893,9 @@ function buildFar(step){ // whole island, coarse, indexed by chunk so near chunk
     side(q=>[q,0],false);side(q=>[q,per],true);side(q=>[0,q],true);side(q=>[per,q],false);let flat=!deep;if(flat)for(let j=0;j<=32&&flat;j+=4)for(let i=0;i<=32;i+=4){const a=i>>3<<3,b=j>>3<<3,a1=Math.min(32,a+8),b1=Math.min(32,b+8),fx=a1>a?(i-a)/(a1-a):0,fz=b1>b?(j-b)/(b1-b):0;const h=lerp(lerp(at(cx*32+a,cz*32+b),at(cx*32+a1,cz*32+b),fx),lerp(at(cx*32+a,cz*32+b1),at(cx*32+a1,cz*32+b1),fx),fz);if(Math.abs(h-at(cx*32+i,cz*32+j))>2.6){flat=false;break}}
     if(flat){const sk=id.slice(per*per*6);id.length=0;for(let j=0;j<per;j+=2)for(let i=0;i<per;i+=2){const a=(cz*per+j)*n+cx*per+i;id.push(a,a+2*n,a+2,a+2,a+2*n,a+2*n+2)}for(const q of sk)id.push(q)}B.push(deep?null:new Uint32Array(id))}
   const tot=B.reduce((s,b)=>s+(b?b.length:0),0);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('normal',new THREE.BufferAttribute(nr,4,true));const ib=new THREE.BufferAttribute(new Uint32Array(tot),1);ib.setUsage(THREE.DynamicDrawUsage);g.setIndex(ib);g.boundingSphere=new THREE.Sphere(new THREE.Vector3(),7000);ST.farIdx=B;const m=new THREE.Mesh(g,terrMat);m.receiveShadow=true;m.frustumCulled=false;ST.far=m;ST.root.add(m);ST.dirtyFar=true}
-function refreshFar(){let o=0;const a=ST.far.geometry.index.array;for(let i=0;i<1024;i++){const b=ST.farIdx[i];if(!b||ST.chunks.get(i)?.ready)continue;a.set(b,o);o+=b.length}ST.far.geometry.index.needsUpdate=true;ST.far.geometry.setDrawRange(0,o);ST.dirtyFar=false}
+const blockSeen=(k,far)=>{const x=(k%32)*256-HALF+128,z=Math.floor(k/32)*256-HALF+128;return(!far||hyp(x-VIEWC.x,z-VIEWC.z)<far+181)&&inCone(x,z,320)}; // is any of this 256 m block worth drawing
+const sendIndex=(m,o)=>{const q=m.geometry.index;q.clearUpdateRanges();q.addUpdateRange(0,o);q.needsUpdate=true;m.geometry.setDrawRange(0,o)};
+function refreshFar(){let o=0;const a=ST.far.geometry.index.array;for(let i=0;i<1024;i++){const b=ST.farIdx[i];if(!b||ST.chunks.get(i)?.ready||!blockSeen(i,0))continue;a.set(b,o);o+=b.length}sendIndex(ST.far,o);ST.dirtyFar=false}
 // ---- splat, height and lamp maps ----
 function buildMaps(q){
   const n=1024,s=new Uint8Array(n*n*4),px=CONFIG.island.size/n;const nm={};
@@ -964,7 +966,7 @@ function* buildRegions(){ // simple buildings for the skyline, 8 x 8 regions
   for(const [k,list] of by){const g=new GB(list.length*90);const parts=new Map();list.sort((a,b)=>chunkKey(a.x,a.z)-chunkKey(b.x,b.z));
     for(const b of list){const c=chunkKey(b.x,b.z),i0=g.ni;if(b.use)simpleBuilding(g,b);else siteGeo(g,b,false);let p=parts.get(c);if(!p)parts.set(c,p=[i0,0]);p[1]=g.ni}
     const geo=g.geo();geo.computeBoundingSphere();geo.index.setUsage(THREE.DynamicDrawUsage);const m=new THREE.Mesh(geo,worldMat);m.receiveShadow=true;m.castShadow=true;ST.root.add(m);ST.regions.push({m,parts,all:geo.index.array.slice(),x:(k%8)*1024-HALF+512,z:Math.floor(k/8)*1024-HALF+512,dirty:false});yield}}
-function refreshRegion(r){const a=r.m.geometry.index.array;let o=0;for(const [c,[i0,i1]] of r.parts){if(ST.chunks.get(c)?.ready)continue;a.set(r.all.subarray(i0,i1),o);o+=i1-i0}r.m.geometry.index.needsUpdate=true;r.m.geometry.setDrawRange(0,o);r.m.visible=o>0;r.dirty=false}
+function refreshRegion(r){const a=r.m.geometry.index.array;let o=0;for(const [c,[i0,i1]] of r.parts){if(ST.chunks.get(c)?.ready||!blockSeen(c,R.q.view))continue;a.set(r.all.subarray(i0,i1),o);o+=i1-i0}r.n=o;sendIndex(r.m,o);r.m.visible=o>0;r.dirty=false}
 function wantChunks(x,z,r){const o=[];const i0=Math.floor((x-r+HALF)/256),i1=Math.floor((x+r+HALF)/256),j0=Math.floor((z-r+HALF)/256),j1=Math.floor((z+r+HALF)/256);for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){if(i<0||j<0||i>31||j>31)continue;const x0=i*256-HALF,z0=j*256-HALF;const d=hyp(Math.max(x0-x,0,x-x0-256),Math.max(z0-z,0,z-z0-256));if(d<r)o.push([d,i+j*32])}o.sort((a,b)=>a[0]-b[0]);return o}
 function streamUpdate(px,pz,budget){ // returns true when everything near is loaded
   const t0=nowMs(),q=R.q,want=wantChunks(px,pz,q.detail);
@@ -975,7 +977,7 @@ function streamUpdate(px,pz,budget){ // returns true when everything near is loa
     let s;try{s=ST.building.it.next()}catch(e){console.error('chunk',ST.building.key,e);s={done:true,value:{key:ST.building.key,meshes:[],doors:[]}}}if(s.done){const c=s.value;c.ready=true;for(const m of c.meshes){m.matrixAutoUpdate=false;ST.root.add(m)}ST.chunks.set(c.key,c);ST.building=null;ST.dirtyFar=true;markRegion(c.key);ST.doorsDirty=true;break}}
   if(ST.dirtyFar&&(R.frame%6===0||budget>50)){refreshFar();for(const r of ST.regions)if(r.dirty)refreshRegion(r)}
   if(R.frame%15===0||budget>50)for(const r of ST.regions){const d=hyp(Math.max(0,Math.abs(r.x-px)-512),Math.max(0,Math.abs(r.z-pz)-512));r.m.visible=d<q.view&&r.m.geometry.drawRange.count>0;r.m.castShadow=d<420&&q.sh>1}
-  if(R.frame%15===3||budget>50)for(const c of ST.chunks.values())if(c.main&&c.proxy){const x0=(c.key%32)*256-HALF,z0=Math.floor(c.key/32)*256-HALF;const near=px>x0-30&&px<x0+286&&pz>z0-30&&pz<z0+286;c.main.castShadow=near;c.proxy.castShadow=!near;c.proxy.visible=!near}
+  if(R.frame%15===3||budget>50)for(const c of ST.chunks.values())if(c.main&&c.proxy){const x0=(c.key%32)*256-HALF,z0=Math.floor(c.key/32)*256-HALF;const near=px>x0-30&&px<x0+286&&pz>z0-30&&pz<z0+286;const fine=near&&q.sh>1;c.main.castShadow=fine;c.proxy.castShadow=!fine;c.proxy.visible=!fine}
   R.streamMs=nowMs()-t0;return!ST.building&&want.every(v=>ST.chunks.get(v[1])?.ready)}
 function markRegion(k){for(const r of ST.regions)if(r.parts.has(k))r.dirty=true}
 
@@ -1022,7 +1024,7 @@ const _m4=new THREE.Matrix4(),_qt=new THREE.Quaternion(),_v3=new THREE.Vector3()
 const DOORC=['#27463c','#5c2420','#22324a','#d8d2c2','#6b4a2c','#30302e','#7b8a80'].map(h=>new THREE.Color(h));
 const _pq=[];
 function refreshProps(x,z){const full=PROPN.map((_,i)=>0),scale=R.q.view/2500*0.5+0.5;
-  const R0=900*scale;const c=64;for(let i=Math.floor((x-R0)/c);i<=Math.floor((x+R0)/c);i++)for(let j=Math.floor((z-R0)/c);j<=Math.floor((z+R0)/c);j++){const a=W.pGrid.m.get(W.pGrid.key(i,j));if(!a)continue;for(let n=0;n<a.length;n++){const p=W.props[a[n]];if(p.gone)continue;const k=p.k,m=ST.props[k],r=(PRANGE[PROPN[k]]||120)*scale;const d=dist2(p.x,p.z,x,z);if(d>r*r||full[k]>=m.instanceMatrix.count)continue;
+  const R0=900*scale;const c=64;for(let i=Math.floor((x-R0)/c);i<=Math.floor((x+R0)/c);i++)for(let j=Math.floor((z-R0)/c);j<=Math.floor((z+R0)/c);j++){const a=W.pGrid.m.get(W.pGrid.key(i,j));if(!a)continue;for(let n=0;n<a.length;n++){const p=W.props[a[n]];if(p.gone)continue;const k=p.k,m=ST.props[k],r=(PRANGE[PROPN[k]]||120)*scale;const d=dist2(p.x,p.z,x,z);if(d>r*r||full[k]>=m.instanceMatrix.count||!inCone(p.x,p.z,26))continue;
       _qt.setFromAxisAngle(YAX,p.rot);const s=p.s;_m4.compose(_v3.set(p.x,p.y,p.z),_qt,_s3.set(PROPN[k]==='hedge'?1:s,s,PROPN[k]==='hedge'?Math.max(0.8,s*0.8):s));m.setMatrixAt(full[k],_m4);if(k===PROP.container)m.setColorAt(full[k],CONTC[p.c]);full[k]++}}
   for(let k=0;k<full.length;k++){const m=ST.props[k];if(!m)continue;m.count=full[k];m.visible=full[k]>0;m.instanceMatrix.needsUpdate=true;if(k===PROP.container)m.instanceColor.needsUpdate=true}
   // signal lenses follow the nearest junctions
@@ -1316,6 +1318,10 @@ function renderFrame(){const r=R.renderer,q=R.q;r.info.reset();
   if(q.bloom){const B=PIPE.bloom;PIPE.mPre.uniforms.tC.value=PIPE.main.texture;PIPE.mPre.uniforms.uPx.value.set(0.5/B[0].width,0.5/B[0].height);pass(PIPE.mPre,B[0]);for(let i=1;i<B.length;i++){PIPE.mDown.uniforms.tC.value=B[i-1].texture;PIPE.mDown.uniforms.uPx.value.set(0.5/B[i].width,0.5/B[i].height);pass(PIPE.mDown,B[i])}
     for(let i=B.length-1;i>0;i--){PIPE.mUp.uniforms.tC.value=B[i].texture;PIPE.mUp.uniforms.uPx.value.set(1/B[i].width,1/B[i].height);pass(PIPE.mUp,B[i-1],false)}}
   const o=PIPE.mOut.uniforms;o.tC.value=PIPE.main.texture;o.tA.value=PIPE.ao.texture;o.tB.value=PIPE.bloom[0].texture;o.uAOk.value=q.ao?1:0;o.uBk.value=q.bloom?0.055+0.05*U.uNight.value:0;o.uPx.value.set(1/PIPE.ao.width,1/PIPE.ao.height);pass(PIPE.mOut,null)}
+// what the camera can see on the ground plan, with a margin so nearby shadows never pop
+const VIEWC={x:0,z:0,fx:0,fz:1,t:9,all:true,yaw:0};
+function aimCone(cam,spread=0){const e=cam.matrixWorld.elements,x=-e[8],y=-e[9],z=-e[10],l=hyp(x,z)||1;const v=Math.tan(cam.fov*Math.PI/360);VIEWC.all=!!VIEWC.force||Math.abs(y)>0.55;VIEWC.x=e[12];VIEWC.z=e[14];VIEWC.fx=x/l;VIEWC.fz=z/l;VIEWC.yaw=Math.atan2(x,z);VIEWC.t=Math.tan(Math.min(1.45,Math.atan(v*cam.aspect/Math.max(0.5,l-Math.abs(y)*v))+spread))}
+function inCone(x,z,pad){if(VIEWC.all)return true;const dx=x-VIEWC.x,dz=z-VIEWC.z,f=dx*VIEWC.fx+dz*VIEWC.fz;if(f<-pad)return false;return Math.abs(dx*VIEWC.fz-dz*VIEWC.fx)<VIEWC.t*Math.max(0,f)+pad*Math.sqrt(1+VIEWC.t*VIEWC.t)}
 // draw a pooled mesh only in the shadow layers that can show it: near things skip the far layer, far things skip the near one
 function shadowBand(m,far){const crowd=!m.isInstancedMesh;let keep=0;
   m.onBeforeShadow=(a,b,d,sc)=>{const n=csm.lights.length;let i=0;while(i<n&&csm.lights[i].shadow.camera!==sc)i++;const skip=n>1&&(far?i===0||n===3&&i===2:i===n-1&&n===3);if(crowd){keep=m.geometry.instanceCount;if(skip)m.geometry.instanceCount=0}else{keep=m.count;if(skip)m.count=0}};
@@ -1367,10 +1373,14 @@ function initTrees(){TR.geo=[0,1,2].map(treeGeometry);TR.tex=[0,1,2].map(leafTex
     replaceV:{'#include <defaultnormal_vertex>':'vec3 on=normalize(vec3((position.x)*1.6*normalize(cameraPosition.xz-aT.xz).y,.75,-(position.x)*1.6*normalize(cameraPosition.xz-aT.xz).x)+vec3(normalize(cameraPosition.xz-aT.xz).x,0.,normalize(cameraPosition.xz-aT.xz).y)*.55);vec3 transformedNormal=(viewMatrix*vec4(on,0.)).xyz;'},
     fragHead:'uniform sampler2D uImp;varying vec2 vTU;varying vec3 vWP;varying float vTint;varying vec2 vB;',replace:{'#include <map_fragment>':'vec4 l=texture2D(uImp,vTU);if(l.a<.36)discard;diffuseColor.rgb=l.rgb*mix(vec3(.80,.88,.76),vec3(1.24,1.12,.92),vTint)*mix(.6,1.1,vB.y);','#include <normal_fragment_begin>':'vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;float faceDirection=1.;','#include <aomap_fragment>':'reflectedLight.indirectSpecular*=.2;'}});
   TR.far=new THREE.Mesh(g,fm);TR.far.frustumCulled=false;TR.far.receiveShadow=true;R.scene.add(TR.far)}
-function farTrees(x,z){const V=R.q.view*(R.q.view>2000?0.92:1.1),V2=V*V,n=TR.fb.length,T=W.trees;let k=0;const step=R.q.view<1000?2:1;for(let i=0;i<W.nTrees&&k<n;i+=step){const t=i*5,dx=T[t]-x,dz=T[t+2]-z;if(dx*dx+dz*dz>V2)continue;TR.fa[k*4]=T[t];TR.fa[k*4+1]=T[t+1];TR.fa[k*4+2]=T[t+2];TR.fa[k*4+3]=T[t+3];TR.fb[k++]=T[t+4]}const g=TR.far.geometry;g.instanceCount=k;g.attributes.aT.needsUpdate=g.attributes.aK.needsUpdate=true;TR.fx=x;TR.fz=z}
+let TCELL=null;
+function treeCells(){const m=new Map(),T=W.trees;for(let i=0;i<W.nTrees;i++){const a=Math.floor((T[i*5]+HALF)/128),b=Math.floor((T[i*5+2]+HALF)/128),k=a*128+b;let c=m.get(k);if(!c)m.set(k,c={x:a*128-HALF+64,z:b*128-HALF+64,l:[]});c.l.push(i*5)}return[...m.values()]}
+function farTrees(x,z){TCELL=TCELL||treeCells();const V=R.q.view*(R.q.view>2000?0.92:1.1),n=TR.fb.length,T=W.trees,A=TR.fa,B=TR.fb;const step=R.q.view<1000?2:1;let k=0;
+  for(const c of TCELL){const d=hyp(c.x-x,c.z-z);if(d>V+91||!inCone(c.x,c.z,240))continue;const L=c.l;for(let i=0;i<L.length&&k<n;i+=step){const t=L[i];A[k*4]=T[t];A[k*4+1]=T[t+1];A[k*4+2]=T[t+2];A[k*4+3]=T[t+3];B[k++]=T[t+4]}}
+  const g=TR.far.geometry,u=g.attributes.aT,w=g.attributes.aK;g.instanceCount=k;for(const[a,q]of[[u,4],[w,1]]){a.clearUpdateRanges();a.addUpdateRange(0,k*q);a.needsUpdate=true}TR.fx=x;TR.fz=z}
 const _tq=[];
-function refreshTrees(x,z){if(TR.fx===undefined||hyp(TR.fx-x,TR.fz-z)>140)farTrees(x,z);const cap=R.q.treeNear,L=[];let rad=64;for(;;){W.tGrid.query(x,z,rad,_tq);if(_tq.length>=cap*1.6||rad>420)break;rad*=1.6}for(const i of _tq){const t=i*5;L.push([dist2(W.trees[t],W.trees[t+2],x,z),t])}L.sort((a,b)=>a[0]-b[0]);const n=Math.min(cap,L.length);const c=[0,0,0];const st=W.nTrees/Math.min(R.q.trees,W.nTrees);
-  for(let i=0;i<n;i++){const t=L[i][1],k=W.trees[t+4],s=W.trees[t+3];_qt.setFromAxisAngle(YAX,W.trees[t]*7.3);_m4.compose(_v3.set(W.trees[t],W.trees[t+1]-0.1,W.trees[t+2]),_qt,_s3.setScalar(s));TR.near[k].setMatrixAt(c[k]++,_m4)}
+function refreshTrees(x,z){if(TR.fx===undefined||hyp(TR.fx-x,TR.fz-z)>130||TR.fyaw!==R.coneYaw){TR.fyaw=R.coneYaw;farTrees(x,z)}const cap=R.q.treeNear,L=[];let rad=64;for(;;){W.tGrid.query(x,z,rad,_tq);if(_tq.length>=cap*1.6||rad>420)break;rad*=1.6}for(const i of _tq){const t=i*5;L.push([dist2(W.trees[t],W.trees[t+2],x,z),t])}L.sort((a,b)=>a[0]-b[0]);const n=Math.min(cap,L.length);const c=[0,0,0];const st=W.nTrees/Math.min(R.q.trees,W.nTrees);
+  for(let i=0;i<n;i++){const t=L[i][1],k=W.trees[t+4],s=W.trees[t+3];if(!inCone(W.trees[t],W.trees[t+2],26))continue;_qt.setFromAxisAngle(YAX,W.trees[t]*7.3);_m4.compose(_v3.set(W.trees[t],W.trees[t+1]-0.1,W.trees[t+2]),_qt,_s3.setScalar(s));TR.near[k].setMatrixAt(c[k]++,_m4)}
   for(let k=0;k<3;k++){TR.near[k].count=c[k];TR.near[k].visible=c[k]>0;TR.near[k].instanceMatrix.needsUpdate=true}U.uTreeNear.value=n<L.length?Math.sqrt(L[n][0]):Math.min(rad,n?Math.sqrt(L[n-1][0])+1:rad)}
 // ---- grass: blades wrap around the camera, height comes from the terrain map ----
 function initGrass(){const n=R.q.grass;if(!n)return;const g=new THREE.InstancedBufferGeometry();const P=[],UVs=[],I=[];for(let b=0;b<3;b++){const a=b*2.1,c=Math.cos(a),s=Math.sin(a),ox=(hash1(b*3)-0.5)*0.34,oz=(hash1(b*5+1)-0.5)*0.34,w=0.021;const i=P.length/3;for(const [x,y] of[[-w,0],[w,0],[w*0.7,0.55],[-w*0.7,0.55],[0,1]]){P.push(ox+x*c,y,oz+x*s);UVs.push(b,y)}I.push(i,i+1,i+2,i,i+2,i+3,i+3,i+2,i+4)}
@@ -2027,7 +2037,7 @@ class Actor{ // one visible person
 const CROWD=[];
 function drawCrowd(list,cam){ // sorts everyone into instanced meshes by outfit, head and hair
   for(const m of CR.meshes.values())m.n=0;const q=R.q.lod;const put=(key,row)=>{const m=crowdMesh(key);m.row.array[m.n++]=row};
-  for(const a of list){if(a.row<0||!a.vis||a.hidden)continue;const d=hyp(a.x-cam.x,a.z-cam.z)+Math.abs(a.y-cam.y)*.5;const L=a.look;const l=d<7*q?0:d<30*q?1:2;const near0=l===0;const bl=near0&&CR.geos.has('b|'+L.outfit+'|'+L.build+'|0')?0:Math.max(1,l);const b=l===2?(L.build&2):L.build;put('b|'+L.outfit+'|'+b+'|'+bl,a.row);const hl=l;if(!a.noHead){put('h|'+(l===2?(L.sex?4:0):L.head)+'|0|'+hl,a.row);const hk=L.hat||L.hair;if(hk!=='none'){const hh=hl===0&&!CR.geos.has('r|'+hk+'|0|0')?1:hl;put('r|'+hk+'|0|'+hh,a.row);if(L.hat==='cap'&&L.hair==='tail'||L.hat==='cap'&&L.hair==='bun'){}}}}
+  for(const a of list){if(a.row<0||!a.vis||a.hidden||!inCone(a.x,a.z,9))continue;const d=hyp(a.x-cam.x,a.z-cam.z)+Math.abs(a.y-cam.y)*.5;const L=a.look;const l=d<7*q?0:d<30*q?1:2;const near0=l===0;const bl=near0&&CR.geos.has('b|'+L.outfit+'|'+L.build+'|0')?0:Math.max(1,l);const b=l===2?(L.build&2):L.build;put('b|'+L.outfit+'|'+b+'|'+bl,a.row);const hl=l;if(!a.noHead){put('h|'+(l===2?(L.sex?4:0):L.head)+'|0|'+hl,a.row);const hk=L.hat||L.hair;if(hk!=='none'){const hh=hl===0&&!CR.geos.has('r|'+hk+'|0|0')?1:hl;put('r|'+hk+'|0|'+hh,a.row);if(L.hat==='cap'&&L.hair==='tail'||L.hat==='cap'&&L.hair==='bun'){}}}}
   for(const m of CR.meshes.values()){m.geometry.instanceCount=m.n;m.visible=m.n>0;if(m.n)m.row.needsUpdate=true;m.position.copy(CR.org)}CR.bt.needsUpdate=true}
 function setCrowdOrigin(x,z){CR.org.set(Math.round(x/64)*64,0,Math.round(z/64)*64)}
 // ===== VEHICLES =====
@@ -2094,13 +2104,13 @@ function carGeo(k,lod){const C=CARS[k],b=new VB(),L2=C.L/2,hw=C.W/2,box=C.boxy||
     for(const a of[fw,rw]){const dz=Math.abs(z-a);if(dz<ra+.0005){const ay=C.r+Math.sqrt(Math.max(0,ra*ra-dz*dz));if(y<ay&&q>=4)y=Math.min(ay,t-.07)}const fl=smooth(ra+.16,ra,Math.hypot(z-a,y-C.r));if(q>=4&&q<=9)x+=fl*.018}
     return[s*x,y,z,[x/hw*s,(y-gc)/(C.belt-gc),L2-z,z+L2],0,0,cab(z)]};
   b.part=VP.paint;const inCab=C.bus?0:1;
-  for(const s of[1,-1])b.grid(zs.length-1,J,(i,j)=>sec(zs[i],j,s),s<0);
+  for(const s of[1,-1])b.grid(zs.length-1,J,(i,j)=>sec(zs[i],j,s),s>0);
   // nose and tail faces
-  for(const e of[0,1]){const z=e?-L2:L2;for(const s of[1,-1])b.grid(4,lod?2:6,(i,j)=>{const w=plan(z)*.97*i/4,t=topY(z)+(i<3?.012:-.01),bt=botY(z),v=j/(lod?2:6);const bul=Math.sin(v*Math.PI)*.045*(1-(i/4)**2*.6);return[s*w,lerp(t,bt,v),z+(e?-bul:bul),[w/hw*s,(lerp(t,bt,v)-gc)/(C.belt-gc),e?C.L+.001:-.001,e?-.001:C.L+.001],0,0,e?9:-9]},(s<0)!==(e===1))}
+  for(const e of[0,1]){const z=e?-L2:L2;for(const s of[1,-1])b.grid(4,lod?2:6,(i,j)=>{const w=plan(z)*.97*i/4,t=topY(z)+(i<3?.012:-.01),bt=botY(z),v=j/(lod?2:6);const bul=Math.sin(v*Math.PI)*.045*(1-(i/4)**2*.6);return[s*w,lerp(t,bt,v),z+(e?-bul:bul),[w/hw*s,(lerp(t,bt,v)-gc)/(C.belt-gc),e?C.L+.001:-.001,e?-.001:C.L+.001],0,0,e?9:-9]},(s<0)===(e===1))}
   // greenhouse
   b.part=VP.house;const rwd=hw*(box?.86:.745),bwd=hw*(box?.965:.93),N=lod?4:14;const roofY=z=>C.H-(box?.03:.06)*Math.pow(Math.abs((z-(zrf+zrr)/2)/((zrf-zrr)/2)),2.2);const sideP=(c,t)=>{ // c 0..1 from screen base to rear base, t 0 belt..1 roof
       const z=lerp(zw,zrb,c),zt=clamp(z,zrr,zrf);const zr=lerp(z,lerp(zrf,zrr,c),1);const Zt=lerp(z,zr,t);const by=topY(z)-.03,ry=roofY(zr)-.035;const x=lerp(Math.min(bwd,plan(z)*.95),rwd,t)+Math.sin(t*Math.PI)*(box?.008:.022);return[x,lerp(by,ry,t),Zt]};
-  for(const s of[1,-1])b.grid(N,lod?2:6,(i,j)=>{const c=i/N,p=sideP(c,j/(lod?2:6));return[s*p[0],p[1],p[2],[s,.0,L2-p[2],p[2]+L2],c,j/(lod?2:6),1]},s>0);
+  for(const s of[1,-1])b.grid(N,lod?2:6,(i,j)=>{const c=i/N,p=sideP(c,j/(lod?2:6));return[s*p[0],p[1],p[2],[s,.0,L2-p[2],p[2]+L2],c,j/(lod?2:6),1]},s<0);
   const lat=lod?4:12;
   const front=(j,i,rear)=>{const u=i/lat*2-1,p=sideP(rear?1:0,j);const bow=(1-u*u)*(rear?-.05:.10)*(1-j*.5);return[p[0]*u,p[1]+(1-u*u)*lerp(.0,.035,j),p[2]+bow,[u,.0,L2-p[2],p[2]+L2],i/lat,j,rear?3:2]};
   b.grid(lat,lod?2:6,(i,j)=>front(j/(lod?2:6),i,0),false);b.grid(lat,lod?2:6,(i,j)=>front(j/(lod?2:6),i,1),true);
@@ -2110,7 +2120,7 @@ function carGeo(k,lod){const C=CARS[k],b=new VB(),L2=C.L/2,hw=C.W/2,box=C.boxy||
   b.part=VP.belly;b.quad([-hw*.8,gc-.02,-L2+.1],[hw*.8,gc-.02,-L2+.1],[hw*.8,gc-.02,L2-.1],[-hw*.8,gc-.02,L2-.1].map(v=>v));for(const w of[fw,rw])for(const s of[1,-1]){const x0=s*hw*.60,x1=s*hw*.94;b.grid(lod?4:8,1,(i,j)=>{const a=i/(lod?4:8)*Math.PI;return[j?x1:x0,C.r+Math.sin(a)*(ra-.004),w+Math.cos(a)*(ra-.004)]},s>0);b.quad(...(s>0?[[x0,gc-.02,w-ra],[x0,gc-.02,w+ra],[x0,C.r+ra,w+ra],[x0,C.r+ra,w-ra]]:[[x0,gc-.02,w+ra],[x0,gc-.02,w-ra],[x0,C.r+ra,w-ra],[x0,C.r+ra,w+ra]]))}
   // cabin: floor, dash, seats
   if(!lod){b.part=VP.inside;const fy=gc+.10,dz=zw-.12;b.box(-hw*.86,fy,zrb+.05,hw*.86,fy+.02,zw);b.box(-hw*.84,fy+.02,dz-.26,hw*.84,C.belt-.03,dz+.10);b.box(-hw*.86,fy,zrb,hw*.86,C.belt-.05,zrb+.14);for(const s of[1,-1])b.box(s*hw*.86-.03,fy,zrb,s*hw*.86+.03,C.belt-.06,zw);
-    b.part=VP.seat;const sy=fy+(C.H>1.6?.34:.20),rows=C.glassTo||C.doors===2?1:2;for(let r=0;r<rows;r++){const z=dz-.98-r*.88;for(const s of(C.bus?[-1]:[-1,1])){const x=s*hw*.43;b.box(x-.25,sy-.10,z-.24,x+.25,sy+.10,z+.28);b.box(x-.24,sy+.08,z-.36,x+.24,sy+.66,z-.20);b.box(x-.12,sy+.68,z-.35,x+.12,sy+.86,z-.24)}}
+    b.part=VP.seat;const sy=fy+(C.H>1.6?.34:.20),rows=C.glassTo||C.doors===2?1:2;for(let r=0;r<rows;r++){const z=dz-.98-r*.88;for(const s of(C.bus?[-1]:[-1,1])){const x=s*hw*.43;b.box(x-.25,sy-.10,z-.24,x+.25,sy+.10,z+.28);const hd=Math.min(sy+.86,C.H-.15);b.box(x-.24,sy+.08,z-.36,x+.24,hd-.20,z-.20);b.box(x-.12,hd-.18,z-.35,x+.12,hd,z-.24)}}
     b.part=VP.trim;const sx=hw*.43,swy=sy+.42,swz=dz-.42;for(let i=0;i<14;i++){const a=i/14*TAU,c=(i+1)/14*TAU,P=t=>[sx+Math.cos(t)*.185,swy+Math.sin(t)*.17,swz+Math.sin(t)*.07];b.tube(P(a),P(c),.015,5)}b.box(sx-.16,swy-.02,swz-.01,sx+.16,swy+.03,swz+.03);b.tube([sx,swy,swz],[sx,swy-.10,swz+.24],.03,6);b.C=C}
   C.seat=[hw*.43,(gc+.10+(C.H>1.6?.34:.20)),zw-.12-.98];
   // mirrors, handles, plates, wipers
@@ -2193,13 +2203,13 @@ function initVehicles(){const m0=VR.m0=carMaterial({},0),m1=VR.m1=carMaterial({s
 const CARC=['#c9ccce','#2a2d31','#8f959a','#f0f0ec','#5a1c1e','#1e3350','#3b4a42','#7d6a52','#a9341f','#16181b','#47637c','#b8b09c'].map(h=>new THREE.Color(h));
 const _wm=new THREE.Matrix4(),_wm2=new THREE.Matrix4(),_wp=new THREE.Vector3(),_wq=new THREE.Quaternion(),_wq2=new THREE.Quaternion(),_ws=new THREE.Vector3(),_e2=new THREE.Euler(0,0,0,'YXZ');
 function vehColour(v){return v.colour||(v.colour=CARC[Math.floor(hash1((v.id||0)*31+7)*CARC.length)])}
-function putVehicle(v,cam){const C=VSPEC[v.k],e=VR.mesh[v.k];if(!e)return;const d=hyp(v.x-cam.x,v.z-cam.z);let m=e.lo&&(d>28||e.hi.count>=11)?e.lo:e.hi;const n=m.count;if(n>=m.instanceMatrix.count)return;_e2.set(v.pitch||0,v.yaw,v.roll||0);_wq.setFromEuler(_e2);_wm.compose(_wp.set(v.x,v.y+(v.heave||0),v.z),_wq,_ws.set(1,1,1));
+function putVehicle(v,cam){const C=VSPEC[v.k],e=VR.mesh[v.k];if(!e)return;const d=hyp(v.x-cam.x,v.z-cam.z);let m=e.lo&&(d>28*Math.min(1,R.q.lod+.25)&&!v.dyn||VR.hiN>=R.q.hiCars&&v!==R.car||e.hi.count>=11)?e.lo:e.hi;const n=m.count;if(n>=m.instanceMatrix.count)return;_e2.set(v.pitch||0,v.yaw,v.roll||0);_wq.setFromEuler(_e2);_wm.compose(_wp.set(v.x,v.y+(v.heave||0),v.z),_wq,_ws.set(1,1,1));
   const set=(m,n)=>{m.setMatrixAt(n,_wm);const c=vehColour(v),[A,B,D,H]=m.a;const liv=C.liv||0;A.setXYZW(n,c.r,c.g,c.b,liv/10);B.setXYZW(n,v.lights?1:0,v.brk?1:0,v.ind||0,v.siren?1:0);D.setXYZW(n,1-clamp01((v.hp??C.hp)/C.hp),v.dirt??.35,C.glassTo?-C.glassTo:(C.doors||4),v.rev?1:0);const h=v.hit||NOHIT;H.setXYZW(n,h[0],h[1],h[2],v.plate??((v.id||0)%48));m.count=n+1};
-  set(m,n);if(m===e.hi&&e.gl&&e.gl.count<12)set(e.gl,e.gl.count);
+  set(m,n);if(m===e.hi&&e.lo)VR.hiN++;if(m===e.hi&&e.gl&&e.gl.count<12)set(e.gl,e.gl.count);
   if(v.k==='heli'){const r=VR.rotor;_wm2.makeRotationY(v.rot||0);_wm2.premultiply(_wm);r.setMatrixAt(r.count,_wm2);r.a[0].setXYZW(r.count,1,1,1,0);r.count++;return}if(v.k==='boat')return;
-  const near=d<34,W2=v.k==='bike'?VR.wheel[2]:near&&VR.wheel[0].count<116?VR.wheel[0]:VR.wheel[1];if(d>(v.p||v.dyn?130:75))return;const dual=C.r>.44;for(let i=0;i<(C.two?2:4);i++){const f=i<2&&!C.two||C.two&&i===0,s=C.two?1:(i%2?-1:1);const cx=C.two?0:s*C.tw,cz=f?C.fw:C.rw;const sx=v.sus?v.sus[i]:0;_e2.set(v.spin||0,(f?(v.steer||0):0)+(s<0?Math.PI:0),0);if(s<0)_e2.x=-_e2.x;_wq2.setFromEuler(_e2);_wm2.compose(_wp.set(cx,C.r+sx-(v.heave||0)*.8,cz),_wq2,_ws.set(1,C.r,C.r));_wm2.premultiply(_wm);const k=W2.count;if(k>=W2.instanceMatrix.count)break;W2.setMatrixAt(k,_wm2);W2.a[0].setXYZW(k,1,1,1,0);W2.count++}}
+  const near=m===e.hi&&d<34,W2=v.k==='bike'?VR.wheel[2]:near&&VR.wheel[0].count<116?VR.wheel[0]:VR.wheel[1];if(d>(v.p||v.dyn?130:75))return;const dual=C.r>.44;for(let i=0;i<(C.two?2:4);i++){const f=i<2&&!C.two||C.two&&i===0,s=C.two?1:(i%2?-1:1);const cx=C.two?0:s*C.tw,cz=f?C.fw:C.rw;const sx=v.sus?v.sus[i]:0;_e2.set(v.spin||0,(f?(v.steer||0):0)+(s<0?Math.PI:0),0);if(s<0)_e2.x=-_e2.x;_wq2.setFromEuler(_e2);_wm2.compose(_wp.set(cx,C.r+sx-(v.heave||0)*.8,cz),_wq2,_ws.set(1,C.r,C.r));_wm2.premultiply(_wm);const k=W2.count;if(k>=W2.instanceMatrix.count)break;W2.setMatrixAt(k,_wm2);W2.a[0].setXYZW(k,1,1,1,0);W2.count++}}
 const NOHIT=[0,-9,0];
-function drawVehicles(list,cam){for(const k in VR.mesh)for(const q in VR.mesh[k])VR.mesh[k][q].count=0;for(const w of VR.wheel)w.count=0;VR.rotor.count=0;for(const v of list)if(!v.hidden)putVehicle(v,cam);
+function drawVehicles(list,cam){for(const k in VR.mesh)for(const q in VR.mesh[k])VR.mesh[k][q].count=0;VR.hiN=0;for(const w of VR.wheel)w.count=0;VR.rotor.count=0;for(const v of list)if(!v.hidden&&inCone(v.x,v.z,14))putVehicle(v,cam);
   const fin=m=>{m.visible=m.count>0;if(m.count){m.instanceMatrix.needsUpdate=true;for(const a of m.a)a.needsUpdate=true}};for(const k in VR.mesh)for(const q in VR.mesh[k])fin(VR.mesh[k][q]);VR.wheel.forEach(fin);fin(VR.rotor)}
 // ===== PHYSICS =====
 const _c={x:0,z:0,hit:0,nx:0,nz:0};
@@ -3392,12 +3402,15 @@ function update(dt){R.t+=dt;const p=S.pl;const dm=dt/CONFIG.time.realSecPerGameM
   if(R.t-(R.lastSave||0)>CONFIG.save.every&&!S.op?.inside){R.lastSave=R.t;saveGame('auto')}}
 BUS.on('day',d=>{if(R.live&&!R.title){payDay();checkRank()}});
 function view(dt){ // everything that only draws
-  camStep(dt);const cx=R.cam.x,cz=R.cam.z;const st=streamUpdate(cx,cz,CONFIG.sim.streamMs);
+  camStep(dt);const cx=R.cam.x,cz=R.cam.z;R.camera.updateMatrixWorld();aimCone(R.camera,0.5);const turned=Math.abs(wrapPi(VIEWC.yaw-(R.coneYaw??9)))>0.38||VIEWC.all!==R.coneAll||Math.abs(R.camera.fov-(R.coneFov||0))>8;if(turned){R.coneYaw=VIEWC.yaw;R.coneAll=VIEWC.all;R.coneFov=R.camera.fov}
+  if(turned||hyp(cx-(R.blkX??1e9),cz-(R.blkZ??1e9))>70){R.blkX=cx;R.blkZ=cz;if(ST.far){refreshFar();for(const r of ST.regions)if(r.n||hyp(r.x-cx,r.z-cz)<R.q.view+900)refreshRegion(r)}}
+  const st=streamUpdate(cx,cz,CONFIG.sim.streamMs);
+  if(turned&&!R.propsDirty&&hyp(cx-propAt[0],cz-propAt[1])<=13)refreshProps(cx,cz);
   if(R.propsDirty||hyp(cx-propAt[0],cz-propAt[1])>13){propAt=[cx,cz];R.propsDirty=false;refreshProps(cx,cz);parked=[];const c=64,r0=R.q.view>2000?230:R.q.view>1000?150:100;for(let i=Math.floor((cx-r0)/c);i<=Math.floor((cx+r0)/c);i++)for(let j=Math.floor((cz-r0)/c);j<=Math.floor((cz+r0)/c);j++)for(const k of W.cGrid.m.get(W.cGrid.key(i,j))||EMPTY){const q=W.parked[k];if(!q.gone&&dist2(q.x,q.z,cx,cz)<r0*r0)parked.push(q.v||(q.v={k:CIV[q.m],x:q.x,y:q.y,z:q.z,yaw:q.rot,id:q.id,dirt:q.c*0.8,plate:q.id%48}))}}
-  if(hyp(cx-treeAt[0],cz-treeAt[1])>9){treeAt=[cx,cz];refreshTrees(cx,cz)}if(ST.doorsDirty)refreshDoors();
+  if(turned||hyp(cx-treeAt[0],cz-treeAt[1])>9){treeAt=[cx,cz];refreshTrees(cx,cz)}if(ST.doorsDirty)refreshDoors();
   if(hyp(cx-CR.org.x,cz-CR.org.z)>60){setCrowdOrigin(cx,cz);for(const b of LV.bodies)solvePose(b.a.F,b.a.row,b.a.x,b.a.y,b.a.z,b.a.yaw,b.a.sc,b.a.hsc)}
   const A=ME.a;const c=R.car;if(c){const C=c.C,q=C.seat;if(q){_e2.set(c.pitch,c.yaw,c.roll);_wq.setFromEuler(_e2);const k=C.two?0.42:0.02;_v3.set(q[0],q[1]-0.36-k*0,q[2]).applyQuaternion(_wq);A.x=c.x+_v3.x;A.y=c.y+_v3.y-0.12*A.sc;A.z=c.z+_v3.z;A.yaw=c.yaw;A.v=0;A.steer=c.steer*1.6;A.play('drive');A.hidden=!(C.two||C.sea||C.fly||hyp(c.x-cx,c.z-cz)<28)}}else{A.x=ME.x;A.y=ME.y;A.z=ME.z;A.yaw=ME.yaw}A.lookAt=R.dialog||null;A.update(dt,false);
-  const list=[];for(const b of LV.bodies)if(b.a.vis&&!(b.inCar)){b.a.hidden=b.a.hidden&&b.inCar;list.push(b.a)}if(!R.title)list.push(A);driversIn(list,dt);drawCrowd(list,R.cam);drawVehicles(parked.concat(LV.cars,R.fleet),R.cam);if(R.title)UNIT9.g.visible=false;
+  const list=[];for(const b of LV.bodies)if(b.a.vis&&!(b.inCar)){b.a.hidden=b.a.hidden&&b.inCar;list.push(b.a)}if(!R.title)list.push(A);driversIn(list,dt);R.camera.updateMatrixWorld();aimCone(R.camera);drawCrowd(list,R.cam);drawVehicles(parked.concat(LV.cars,R.fleet),R.cam);if(R.title)UNIT9.g.visible=false;
   SKY.sea.position.set(Math.round(cx/4)*4,0,Math.round(cz/4)*4);U.uTime.value=R.t;U.uSnowT.value=0;fxStep(dt);lightStep();updateSky(dt);if(R.grass)R.grass.visible=!R.indoors&&R.cam.y<R.q.grassR+90;
   const o=PIPE.mOut.uniforms;o.uHurt.value=R.hurtF||0;o.uStun.value=S.settings.reduced?Math.min(0.3,R.stunF||0):R.stunF||0;R.fade=damp(R.fade||0,R.fadeTo||0,4.5,dt);o.uFade.value=R.fade}
 // drivers sit in the nearest cars

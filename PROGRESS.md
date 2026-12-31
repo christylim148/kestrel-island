@@ -17,10 +17,12 @@ All ten phases are built and playable. The whole island is one city with 14 dist
 | `screens.mjs w h mouse/touch` | 30 screens per size, overflow and tap size | 0 problems |
 | `soak.mjs`, `bal.mjs`, `drift.mjs` | Island balance | see below |
 | `drive.mjs` | 12 driving routes | pass |
+| `cull.mjs quality '[[x,z],...]'` | Triangles in 8 directions, and that skipped things were never visible | at most 0.9% of pixels differ |
+| `lo.mjs`, `cars.mjs` | Every car panel faces outward; pictures of 16 vehicles | pass |
 | `tris.mjs`, `dist.mjs`, `mem.mjs` | Triangles, pictures, memory | see below |
 
 ## Known misses
-- Triangles in busy streets, shadows included: high 1.4-2.0M (limit 1.6M), medium 0.8-1.1M (limit 600k), low 0.3-0.5M (limit 300k). Draw calls are inside the limits (about 205, 140 and 95).
+- Triangles, worst of 8 directions at 6 busy spots, shadows included: high 1.61M (limit 1.6M), medium 565k (limit 600k), low 309k (limit 300k).
 - Frame rate on a real iPad or graphics card has not been measured.
 - With 65% solved plus help, crime settles at 30.5 a day (target 26-30). At 15% solved it is 49.1 (target 49-65).
 - Left alone for 150 days, crime rises slowly from about 40 to 54 a day, mostly revenge by victims whose case was never solved.
