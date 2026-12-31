@@ -18,7 +18,7 @@ All ten phases are built and playable. The whole island is one city with 14 dist
 | `soak.mjs`, `bal.mjs`, `drift.mjs` | Island balance | see below |
 | `drive.mjs` | 12 driving routes | pass |
 | `cull.mjs quality '[[x,z],...]'` | Triangles in 8 directions, and that skipped things were never visible | at most 0.9% of pixels differ |
-| `lo.mjs`, `cars.mjs` | Every car panel faces outward; pictures of 16 vehicles | pass |
+| `lo.mjs`, `cars.mjs` | Every car panel faces outward; pictures of 16 vehicles | pass, except one small coupe strip that is drawn on both sides, so it does not show |
 | `tris.mjs`, `dist.mjs`, `mem.mjs` | Triangles, pictures, memory | see below |
 
 ## Known misses
