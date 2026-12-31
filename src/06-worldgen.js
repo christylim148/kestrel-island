@@ -19,7 +19,7 @@ function naturalHeight(x,z){
   else{
     h=1.6*smooth(0,34,d)+5.5*smooth(20,300,d)-0.4*(1-smooth(0,10,d));
     const inl=smooth(140,1000,d);
-    h+=inl*Math.max(0,15+30*fbm(x/1150+3,z/1150,4)+9*noise2(x/210,z/210));
+    h+=inl*Math.max(0,11+19*fbm(x/1150+3,z/1150,4)+2.5*noise2(x/260,z/260));
     const mx=(x+1750)/760,mz=(z+2380)/560,m=Math.exp(-(mx*mx+mz*mz));
     const m2=Math.exp(-(((x+650)/620)**2+((z+2250)/420)**2))*0.42, m3=Math.exp(-(((x+2550)/430)**2+((z+1500)/560)**2))*0.36;
     const mm=(m+m2+m3)*smooth(0,520,d);
@@ -55,7 +55,12 @@ function terrainH(x,z){ // matches the 8 m mesh triangulation exactly
   return fx+fz<=1?a+(b-a)*fx+(c-a)*fz:d+(c-d)*(1-fx)+(b-d)*(1-fz)}
 function terrainN(x,z,o){const e=4,l=terrainH(x-e,z),r=terrainH(x+e,z),u=terrainH(x,z-e),d=terrainH(x,z+e);const nx=l-r,nz=u-d,ny=2*e,m=Math.hypot(nx,ny,nz);o.x=nx/m;o.y=ny/m;o.z=nz/m;return o}
 const coastAt=(x,z)=>{const i=clamp(Math.round((x+HALF)/GC),0,GN-1),j=clamp(Math.round((z+HALF)/GC),0,GN-1);return W.CD[j*GN+i]};
-function districtAt(x,z){let b=-1,bd=1e9;for(const D of CONFIG.districts){const q=hyp(x-D.x,z-D.z)-D.r;if(q<bd){bd=q;b=D.id}}return bd<140?b:-1}
+const MARSH={x:1540,z:-1560,r:560},FARM={x:-2380,z:-210,r:600};
+const inWild=(x,z)=>hyp(x-MARSH.x,z-MARSH.z)<MARSH.r||hyp(x-FARM.x,z-FARM.z)<FARM.r;
+// land that belongs to the continuous city: not mountain, shore, farm core or wetland
+const urbanLand=(x,z)=>{const h=terrainH(x,z);return h>1.6&&h<105&&coastAt(x,z)>25&&!inWild(x,z)};
+const parkAt=(x,z)=>noise2(x/360+50,z/360-20)>0.30&&noise2(x/130,z/130)>-0.35;
+function districtAt(x,z){let b=-1,bd=1e9;for(const D of CONFIG.districts){const q=hyp(x-D.x,z-D.z)-D.r;if(q<bd){bd=q;b=D.id}}return bd<140||urbanLand(x,z)?b:-1}
 function nearestDistrict(x,z){let b=0,bd=1e9;for(const D of CONFIG.districts){const q=hyp(x-D.x,z-D.z)-D.r;if(q<bd){bd=q;b=D.id}}return b}
 
 // ---- buildings ----
@@ -70,6 +75,8 @@ const BT={
   warehouse:{w:[18,28],d:[18,24],fl:[2,4],st:4,gf:4.6,wall:'brick',roof:'gable',win:'arch',use:'industry',tint:['#96523f','#a35d47','#8c5342']},
   terrace: {w:[7,10],d:[11,15],fl:[3,4],st:3,gf:4.2,wall:'brick',roof:'gable',win:'sash',use:'shopflat',tint:['#a35b45','#b87a5f','#c9b79c','#8f5140']},
   house:   {w:[8.5,11.5],d:[8.5,10.5],fl:[2,2],st:2.9,gf:3,wall:'brick',roof:'gable',win:'house',use:'home',set:6.2,garden:1,tint:['#b4735b','#c7a88a','#d6cdbd','#a8644e','#cbb79a']},
+  row:     {w:[30,54],d:[9,10.5],fl:[2,3],st:2.8,gf:3,wall:'brick',roof:'gable',win:'house',use:'home',set:4.2,garden:1,tint:['#a8634d','#b87c62','#c9ab8b','#9a5643','#d3c8b4','#b98a6a']},
+  court:   {w:[30,44],d:[12,14],fl:[3,5],st:2.9,gf:3.1,wall:'brick',roof:'flat',win:'wide',use:'flats',balcony:1,set:5,tint:['#b1745c','#c7b193','#a9907a','#cfcabd']},
   bungalow:{w:[11,14],d:[8,10],fl:[1,1],st:2.9,gf:3,wall:'render',roof:'hip',win:'house',use:'home',set:7,garden:1,tint:['#ddd5c4','#d3c8b4','#c9cfcb']},
   villa:   {w:[15,21],d:[12,15],fl:[2,3],st:3.3,gf:3.6,wall:'render',roof:'hip',win:'tall',use:'home',set:15,garden:1,gate:1,tint:['#e6dfd1','#d9cdb7','#cfc9bf','#e2d3bd']},
   hall:    {w:[28,38],d:[15,19],fl:[3,4],st:3.6,gf:4,wall:'brick',roof:'gable',win:'tall',use:'office',set:5,tint:['#a4614a','#b0705a','#c1ab8e']},
@@ -89,6 +96,11 @@ const STYLE={ // building mix by district style, weights
   villas:{villa:1}, suburb:{house:7,bungalow:2,corner:0.7}, campus:{hall:2,mixed:4,flats:3,terrace:2},
   factory:{shed:4,unit:3,corner:1}, port:{unit:1}, resort:{hotel:3,guest:4,mixed:1}, fishing:{cottage:8,guest:1.4,unit:0.5},
   farm:{farmhouse:2,barn:2}, marsh:{shack:4,unit:2}, airport:{motel:3,unit:2,flats:1}, mountain:{chalet:5,guest:1} };
+const OUTER={ // what fills the land between district centres
+  office:{mixed:5,flats:4,stone:1.2,court:3,corner:1}, brick:{row:4,terrace:4,mixed:2,court:2,warehouse:0.6}, towers:{court:4,slab:2,row:4,corner:0.8,flats:2},
+  villas:{villa:3,row:1.4,house:3}, suburb:{row:5,house:3,court:1.4,bungalow:1,corner:0.4}, campus:{row:4,court:3,mixed:1.4,flats:1.6},
+  factory:{shed:3,unit:3,court:1.4,row:1.6}, port:{shed:3,unit:3,warehouse:1,row:1.6,court:0.8}, resort:{row:3,court:2.4,guest:1.6,house:2,hotel:0.3}, fishing:{row:3,cottage:4,house:2,unit:0.4},
+  farm:{row:4,house:3,court:1.2,unit:0.5}, marsh:{unit:2,row:3,court:1.6,shed:0.7}, airport:{shed:1.4,unit:2,court:2.4,row:2.4,motel:0.6}, mountain:{chalet:4,house:2} };
 const LANDMARKS=[ // key, name, district, near x z, template overrides
   {k:'hq',n:'Police Headquarters',d:0,x:40,z:380,w:42,dp:27,fl:6,st:3.7,gf:5,wall:'stone',win:'tall',roof:'flat',tint:'#cfcac0',use:'police'},
   {k:'meridian',n:'Meridian Tower',d:0,x:-40,z:210,w:34,dp:30,fl:33,st:3.8,gf:7,wall:'curtain',win:'curtain',roof:'flat',tint:'#8fa9b4',use:'office'},
@@ -158,14 +170,14 @@ function placeBuildings(rng){
     Object.assign(done,{t:'landmark',k:L.k,name:L.n,dist:L.d,fl:L.fl,st:L.st,gf:L.gf,wall:L.wall,win:L.win,roof:L.roof,tint:L.tint,use:L.use,seed:rng.i(1,1e6)});W.lm[L.k]=add(done)}
   // ordinary plots along every street
   const order=W.edges.filter(E=>E.dist>=0&&E.cls!=='motorway'&&!E.bridge).sort((a,b)=>(a.cls==='main'?0:1)-(b.cls==='main'?0:1)||a.id-b.id);
-  for(const E of order){const D=CONFIG.districts[E.dist],mix=STYLE[D.style],keys=Object.keys(mix),ws=keys.map(k=>mix[k]);const c=CONFIG.roads[E.cls];
+  for(const E of order){const D=CONFIG.districts[E.dist],mx=(W.nx[E.a]+W.nx[E.b])/2,mz=(W.nz[E.a]+W.nz[E.b])/2,out=hyp(mx-D.x,mz-D.z)>D.r*1.05;if(out&&(!urbanLand(mx,mz)||parkAt(mx,mz)&&rng.chance(0.9)))continue;const mix=(out?OUTER:STYLE)[D.style],keys=Object.keys(mix),ws=keys.map(k=>mix[k]);const c=CONFIG.roads[E.cls];
     const cDist=hyp((W.nx[E.a]+W.nx[E.b])/2-D.x,(W.nz[E.a]+W.nz[E.b])/2-D.z)/D.r;
-    if(D.style==='port'&&!rng.chance(0.3))continue;
+    if(D.style==='port'&&!out&&!rng.chance(0.3))continue;
     for(const side of[1,-1]){let s=E.trimA+1+rng.r(0,3);const end=E.len-E.trimB-1;let guard=0;
       while(s<end-6&&guard++<60){
-        if(rng.chance(D.style==='farm'?0.55:D.style==='marsh'?0.45:D.style==='villas'?0.12:0.05)){s+=rng.r(8,22);continue}
+        if(rng.chance(out?0.05:D.style==='farm'?0.55:D.style==='marsh'?0.45:D.style==='villas'?0.12:0.05)){s+=rng.r(8,22);continue}
         let k=keys[rng.weighted(ws)],T=BT[k];
-        if(D.style==='office'&&cDist>0.72&&k==='glass'){k='mixed';T=BT[k]}
+        if(!out&&D.style==='office'&&cDist>0.72&&k==='glass'){k='mixed';T=BT[k]}
         let w=rng.r(...T.w),d=rng.r(...T.d);if(s+w>end){w=end-s;if(w<T.w[0]*0.82){ // try the smallest type that fits
             const alt=keys.filter(q=>BT[q].w[0]<=end-s);if(!alt.length)break;k=rng.pick(alt);T=BT[k];w=Math.min(end-s,rng.r(...T.w));d=rng.r(...T.d)}}
         const set=T.set||0;let ok=null;
@@ -173,7 +185,7 @@ function placeBuildings(rng){
         if(!ok){s+=5;continue}
         let fl=rng.i(...T.fl);if(k==='glass')fl=Math.round(lerp(fl+7,Math.max(7,fl-5),cDist));if(k==='stone'&&cDist<0.4)fl+=2;
         Object.assign(ok,{t:k,dist:E.dist,fl,st:T.st,gf:T.gf,wall:rng.chance(0.25)&&T.wall==='brick'?'render':T.wall,win:T.win,roof:T.roof,tint:rng.pick(T.tint),use:T.use,balcony:T.balcony&&rng.chance(0.8),garden:T.garden,gate:T.gate,yard:T.yard,seed:rng.i(1,1e6)});
-        add(ok);s+=w+(D.style==='suburb'?rng.r(2.2,4.5):D.style==='villas'?rng.r(9,18):D.style==='farm'?rng.r(18,60):D.style==='marsh'?rng.r(10,30):D.style==='factory'?rng.r(5,12):D.style==='resort'?rng.r(1,5):D.style==='towers'?rng.r(3,12):D.style==='mountain'?rng.r(5,14):rng.chance(0.15)?rng.r(3,5):0.12)}}}
+        add(ok);s+=w+(out?(T.garden?rng.r(3,7):T.yard?rng.r(4,10):k==='court'||k==='flats'||k==='slab'?rng.r(4,11):rng.chance(0.2)?rng.r(3,6):0.12):D.style==='suburb'?rng.r(2.2,4.5):D.style==='villas'?rng.r(9,18):D.style==='farm'?rng.r(18,60):D.style==='marsh'?rng.r(10,30):D.style==='factory'?rng.r(5,12):D.style==='resort'?rng.r(1,5):D.style==='towers'?rng.r(3,12):D.style==='mountain'?rng.r(5,14):rng.chance(0.15)?rng.r(3,5):0.12)}}}
   for(const b of B)b.chunk=chunkKey(b.x,b.z);
 }
 function segRectDist(ax,az,bx,bz,b){ // distance from a segment to a rotated rectangle
@@ -242,20 +254,20 @@ function scatter(rng){
   for(const q of W.sites)if(q.k==='jetty'){for(let i=0;i<5;i++){const v=8+i*8,sd=i%2?1:-1,s=Math.sin(q.rot),c=Math.cos(q.rot);prop('boat',q.x+s*v+c*sd*3.6,q.z+c*v-s*sd*3.6,q.rot,-0.05,rng.r(0.8,1.15))}}
   // woodland, orchards, reeds, rocks
   const nm={};
-  for(let i=0;i<330000&&T.length/5<52000;i++){const x=rng.r(-3700,3700),z=rng.r(-3700,3700),cd=coastAt(x,z);if(cd<26)continue;const h=terrainH(x,z);if(h<1.4)continue;
+  for(let i=0;i<560000&&T.length/5<84000;i++){const x=rng.r(-3700,3700),z=rng.r(-3700,3700),cd=coastAt(x,z);if(cd<26)continue;const h=terrainH(x,z);if(h<1.4)continue;
     const d=districtAt(x,z);const f=fbm(x/420+7,z/420,3);let p=smooth(-0.05,0.24,f)*0.95+0.05;
     if(h>330)p*=smooth(470,330,h);else if(h>90)p=Math.max(p,0.5);
     terrainN(x,z,nm);if(nm.y<0.74)continue;
-    if(d>=0){const st=CONFIG.districts[d].style;if(hyp(x-CONFIG.districts[d].x,z-CONFIG.districts[d].z)<CONFIG.districts[d].r)p*=st==='villas'||st==='mountain'?0.8:st==='suburb'||st==='campus'?0.2:st==='marsh'?0.22:st==='farm'?0.04:0.05}
-    if(hyp(x+2300,z+200)<900)p*=0.12;
+    if(d>=0){const st=CONFIG.districts[d].style;if(hyp(x-CONFIG.districts[d].x,z-CONFIG.districts[d].z)<CONFIG.districts[d].r)p*=st==='villas'||st==='mountain'?0.8:st==='suburb'||st==='campus'?0.2:st==='marsh'?0.22:st==='farm'?0.04:0.05;else p=parkAt(x,z)?0.75:st==='factory'||st==='port'?0.05:st==='office'||st==='brick'?0.10:0.2}
+    if(hyp(x-FARM.x,z-FARM.z)<FARM.r)p*=0.12;
     if(!rng.chance(p))continue;if(nearRoad(x,z,2.6)||inB(x,z,3.2)||riverInfo(x,z)<22&&x<-1300)continue;
     if(Math.abs(z-RUNWAY.z)<130&&Math.abs(x-RUNWAY.x)<680)continue;if(W.sites.some(q=>q.r>20&&hyp(q.x-x,q.z-z)<q.r+6))continue;
     if(hyp(x-RESERVOIR.x,z-RESERVOIR.z)<RESERVOIR.r+20)continue;
-    const con=h>85||fbm(x/300-9,z/300+4,2)>0.2;T.push(x,h,z,rng.r(0.75,1.3),con?2:(rng.f()<0.62?0:1))}
+    const con=h>85||fbm(x/300-9,z/300+4,2)>0.2;T.push(x,h,z,rng.r(0.85,1.5),con?2:(rng.f()<0.62?0:1))}
   for(let i=0;i<9000;i++){const x=rng.r(1000,2150),z=rng.r(-2150,-950),h=terrainH(x,z);if(h>-0.7&&h<0.75&&!nearRoad(x,z,1))prop('reed',x,z,rng.r(0,6),Math.max(h,-0.25),rng.r(0.7,1.3))}
   for(let i=0;i<5000;i++){const x=rng.r(-3700,3700),z=rng.r(-3700,3700),h=terrainH(x,z);if(h<-0.6||h>500)continue;terrainN(x,z,nm);const cd=coastAt(x,z);if((nm.y<0.87||(cd<14&&cd>-6&&Math.abs(Math.atan2(z,x)*57.3-105)>16))&&!nearRoad(x,z,2.5)&&!inB(x,z,2))prop('rock',x,z,rng.r(0,6),h-0.25,rng.r(0.5,2.6))}
   // field hedges in farmland
-  W.fields=[];for(let i=-6;i<=6;i++)for(let j=-6;j<=6;j++){const x=-2380+i*165+rng.r(-12,12),z=-200+j*150+rng.r(-12,12);if(coastAt(x,z)<150||x>-1830||terrainH(x,z)<2)continue;W.fields.push({x,z,w:rng.r(118,146),d:rng.r(104,132),a:rng.r(-0.1,0.1),crop:rng.i(0,3)})}
+  W.fields=[];for(let i=-6;i<=6;i++)for(let j=-6;j<=6;j++){const x=-2380+i*165+rng.r(-12,12),z=-200+j*150+rng.r(-12,12);if(coastAt(x,z)<150||x>-1830||terrainH(x,z)<2||hyp(x-FARM.x,z-FARM.z)>FARM.r+10)continue;W.fields.push({x,z,w:rng.r(118,146),d:rng.r(104,132),a:rng.r(-0.1,0.1),crop:rng.i(0,3)})}
   for(const f of W.fields){for(let u=-f.w/2;u<f.w/2;u+=2.05)for(const v of[-f.d/2,f.d/2]){if(rng.chance(0.12))continue;const c=Math.cos(f.a),s=Math.sin(f.a),x=f.x+u*c+v*s,z=f.z-u*s+v*c;if(!nearRoad(x,z,1.4)&&!inB(x,z,2.5)&&terrainH(x,z)>1.5)prop('hedge',x,z,f.a,terrainH(x,z)-0.15,1.15)}
     for(let i=0;i<(f.crop===2?9:0);i++){const x=f.x+rng.r(-f.w/2.4,f.w/2.4),z=f.z+rng.r(-f.d/2.4,f.d/2.4);if(!nearRoad(x,z,3)&&!inB(x,z,3))prop('bale',x,z,rng.r(0,6))}}
   W.trees=new Float32Array(T);W.nTrees=T.length/5;W.props=P;W.parked=PC;

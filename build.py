@@ -11,6 +11,6 @@ if head:
     css=open('src/style.css').read();body=open('src/body.html').read()
     out=head.replace('/*__STYLE__*/',css).replace('<!--__BODY__-->',body).replace('/*__SCRIPT__*/',idx+'\n'+imp+'\n'+js)
     open('index.html','w').write(out)
-ex='CONFIG,W,R,S,GEN_STEPS,terrainH,groundH,route,nearNode,routeLen,RNG,hyp,navInit,coastAt'
+ex='S,BIZ,setupWork,newPopulation,newEconomy,freshState,simInit,runSoak,CONFIG,W,R,GEN_STEPS,terrainH,groundH,route,nearNode,routeLen,RNG,hyp,navInit,coastAt'
 open('test/bundle.mjs','w').write(imp.replace("'three/addons/","'three/examples/jsm/")+'\n'+js+'\nexport {'+ex+'};\nexport const ev=s=>eval(s);\n')
 print(len(js.splitlines()),'lines',len(js)//1024,'KB',len(files),'files')

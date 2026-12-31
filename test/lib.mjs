@@ -1,0 +1,11 @@
+import {createRequire} from 'module';const require=createRequire(import.meta.url);const {chromium}=require('playwright');import fs from 'fs';import http from 'http';import path from 'path';
+export async function open({q='low',w=1280,h=800,touch=false,qx=null,dir=null}={}){const root=path.resolve('.');const srv=http.createServer((r,s)=>{const u=decodeURIComponent(r.url.split('?')[0]);const f=path.join(root,u==='/'?'/index.html':u);fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);s.end();return}s.writeHead(200,{'content-type':f.endsWith('.html')?'text/html':'text/javascript'});s.end(d)})}).listen(0);
+const args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--js-flags=--expose-gc'];const opt={viewport:{width:w,height:h},hasTouch:touch,isMobile:touch};
+const b=await chromium.launch({args});const ctx=await b.newContext(opt);const p=await ctx.newPage();const errs=[];const seen=new Set();
+p.on('console',m=>{const t=m.text();if(['error','warning'].includes(m.type())&&!/GPU stall|swiftshader|GL Driver|AudioContext/i.test(t)&&!seen.has(t)){seen.add(t);errs.push(m.type()+': '+t.slice(0,700));console.log(m.type(),t.slice(0,700))}});p.on('pageerror',e=>{const t=(e.stack||String(e)).slice(0,600);if(!seen.has(t)){seen.add(t);errs.push(t);console.log('PAGEERR',t)}});
+await ctx.route('**/cdn.jsdelivr.net/npm/three@0.160.0/**',r=>r.fulfill({path:'node_modules/three/'+r.request().url().split('three@0.160.0/')[1],contentType:'text/javascript'}));
+await ctx.addInitScript(([q,qx])=>{globalThis.KI_TEST=1;globalThis.KI_Q=qx;try{const s=JSON.parse(localStorage.getItem('kestrel-settings')||'{}');if(!s.quality){s.quality=q;localStorage.setItem('kestrel-settings',JSON.stringify(s))}}catch(e){}},[q,qx]);
+const url='http://localhost:'+srv.address().port+'/';const ready=async()=>{await p.waitForFunction(()=>globalThis.KREADY,null,{timeout:120000})};await p.goto(url);await ready();
+const E=s=>p.evaluate(s=>{const r=KE(s);return r===undefined?null:r},s);const shot=async n=>{await p.screenshot({path:'shots/'+n+'.jpg',type:'jpeg',quality:86})};
+return{p,E,shot,errs,ctx,url,ready,close:async()=>{await b.close();srv.close()}}}
+export const wait=ms=>new Promise(r=>setTimeout(r,ms));

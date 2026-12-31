@@ -62,8 +62,8 @@ function updateSky(dt){ // hour of day and weather to light
   const hr=h;U.uLit.value=hr>17?lerp(0.55,0.72,smooth(17,20,hr))*lerp(1,0.32,smooth(21.8,24,hr)):hr<5?lerp(0.23,0.10,smooth(0,3,hr)):lerp(0.12,0.45,smooth(5,7,hr))*smooth(9,7.5,hr);
   U.uCloud.value=cl;U.uFog.value=wx.fog*(1+0.6*smooth(0.3,0.0,el));U.uHour.value=h;
   const pwl=pw*(1-ov*0.86);if(csm){if(el>-0.05)csm.lightDirection.copy(s).negate();else{s.set(-0.35,0.75,0.45).normalize();csm.lightDirection.copy(s).negate()}for(const l of csm.lights){l.color.copy(U.uSunCol.value);l.intensity=pwl}}
-  {const n=U.uNight.value,z=U.uZen.value,o=U.uHor.value,g=(o.r+o.g+o.b)/3;R.hemi.color.setRGB(lerp(o.r,g,.5),lerp(o.g,g,.5)*0.99,lerp(o.b,g,.5));R.hemi.groundColor.copy(U.uGround.value).multiplyScalar(1.5);R.hemi.groundColor.r*=1.12;R.hemi.intensity=lerp(1.25,1.9,n)*(1+ov*0.25)}
-  U.uExpo.value=(R.expo||1)*lerp(0.80,1.75,smooth(0.12,-0.12,el))*(1+ov*0.22*(1-night));
+  {const n=U.uNight.value,z=U.uZen.value,o=U.uHor.value,g=(o.r+o.g+o.b)/3;R.hemi.color.setRGB(lerp(o.r,g,.5),lerp(o.g,g,.5)*0.99,lerp(o.b,g,.5));R.hemi.groundColor.copy(U.uGround.value).multiplyScalar(1.5);R.hemi.groundColor.r*=1.12;R.hemi.intensity=lerp(1.75,1.9,n)*(1+ov*0.25)}
+  U.uExpo.value=(R.expo||1)*lerp(1.08,1.75,smooth(0.12,-0.12,el))*(1+ov*0.22*(1-night));
   U.uSunCol.value.multiplyScalar(Math.min(1.1,0.25+pwl*0.26));
   SKY.flash=Math.max(0,SKY.flash-dt*3.2);U.uFlash.value=SKY.flash*(0.6+0.4*Math.sin(R.t*70));U.uWind.value.set(wx.wind*0.8,wx.wind*0.5);SKY.rain.visible=wx.rain>0.03&&!R.indoors;SKY.rain.material.uniforms.uK.value=wx.rain;
   if(Math.abs(S.time-SKY.lastEnv)>12||R.t-(SKY.envT||0)>40||SKY.dirty){SKY.lastEnv=S.time;SKY.envT=R.t;SKY.dirty=false;const old=SKY.env;SKY.env=SKY.pm.fromScene(SKY.esc,0,0.1,2000);R.scene.environment=SKY.env.texture;if(old)old.dispose()}

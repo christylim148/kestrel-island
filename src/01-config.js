@@ -10,9 +10,9 @@ const CONFIG = {
     startHour: 14.2,              // first shift starts mid-afternoon
   },
   quality: {                      // section 4 budgets
-    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadow:2048, lights:12, detail:330, texSize:512, trees:52000, treeNear:90, grass:26000, grassR:62, ao:true,  bloom:true, farStep:4 },
-    medium: { fps:60, people:28, mid:70,  cars:18, view:1300, dpr:1.5, cascades:2, shadow:1024, lights:6,  detail:210, texSize:256, trees:16000,  treeNear:34, grass:9000,  grassR:40, ao:false, bloom:true, farStep:8 },
-    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadow:1024, lights:3,  detail:140, texSize:256, trees:6000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8 },
+    high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadow:2048, lights:12, detail:330, texSize:512, trees:84000, treeNear:90, grass:26000, grassR:62, ao:true,  bloom:true, farStep:4 },
+    medium: { fps:60, people:28, mid:70,  cars:18, view:1300, dpr:1.5, cascades:2, shadow:1024, lights:6,  detail:210, texSize:256, trees:26000,  treeNear:34, grass:9000,  grassR:40, ao:false, bloom:true, farStep:8 },
+    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadow:1024, lights:3,  detail:140, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8 },
   },
   render: { near:0.12, dynMin:0.7, dynMax:1.0, slowMs:19, fastMs:14, propR:190, propRShadow:60 },
   sim: {
@@ -44,8 +44,8 @@ const CONFIG = {
     { id:7,  name:'Container Port',     x:2500,  z:2100,  pop:60,  r:300, ang:0.78,  gx:150, gz:120,style:'port',    char:'Cranes and container stacks' },
     { id:8,  name:'Sandpiper Beach',    x:-600,  z:2100,  pop:440, r:350, ang:0.05,  gx:104, gz:70, style:'resort',  char:'Hotels, pier and promenade' },
     { id:9,  name:'Saltwick',           x:-2600, z:1700,  pop:360, r:300, ang:0.5,   gx:74,  gz:62, style:'fishing', char:'Fishing village' },
-    { id:10, name:'Greenmarch',         x:-2300, z:-200,  pop:280, r:400, ang:0.0,   gx:210, gz:180,style:'farm',    char:'Farms and grain stores' },
-    { id:11, name:'Lowmarsh',           x:1500,  z:-1500, pop:200, r:330, ang:-0.3,  gx:150, gz:130,style:'marsh',   char:'Wetland and scrapyards' },
+    { id:10, name:'Greenmarch',         x:-2300, z:-200,  pop:280, r:400, ang:0.0,   gx:112, gz:94, style:'farm',    char:'Farms and grain stores' },
+    { id:11, name:'Lowmarsh',           x:1500,  z:-1500, pop:200, r:330, ang:-0.3,  gx:92,  gz:80, style:'marsh',   char:'Wetland and scrapyards' },
     { id:12, name:'Larkspur',           x:2400,  z:-2200, pop:160, r:330, ang:0.1,   gx:140, gz:110,style:'airport', char:'Airport and motels' },
     { id:13, name:'Highcairn',          x:-1500, z:-2300, pop:120, r:250, ang:0.25,  gx:110, gz:92, style:'mountain',char:'Mountain pass and reservoir' },
   ],
@@ -63,9 +63,11 @@ const CONFIG = {
     wage:120, wageMin:0.75, wageMax:1.35, tax:0.18,
     rent:26, pension:75, dole:50, childSupport:22,
     foodBankMeals:300, foodBankHunger:35,
+    utilities:2,                     // power and fuel per adult per day at normal prices
     billChance:0.012, billMin:150, billMax:900,
     debtCap:1800, debtReset:720,
     spendRate:0.22, spendAbove:300,    // of savings above this, daily
+    spendAboveJobless:40,         // people out of work run their savings down to this
     hireRate:0.35,
     trustMin:0.4, trustMax:0.75, trustHome:0.55, trustDrift:0.02,
     walkSpeed:1.38, driveSpeed:12.5,   // m/s, used for trip lengths
@@ -75,6 +77,7 @@ const CONFIG = {
   food: {
     farms:9000, boats:3000, importMax:14000, importBase:6000, importExp:1.6,
     targetDays:4, maxDays:7, priceExp:0.5, priceLo:0.6, priceHi:3, priceStep:0.35, demand:18000,
+    scarceDays:2, scarceMin:0.26,  // below this much stock some shelves are empty
   },
   goods: { // same stock-and-price idea for other goods: daily use, daily supply, base price
     fuel:     { use:4200, supply:4400, base:1.7, exp:0.45 },
@@ -101,8 +104,12 @@ const CONFIG = {
     { k:'transport',n:'Transport depot',  sites:10, staff:23, wage:0.95, priv:0, open:[5,22] },
     { k:'hotel',   n:'Hotel',             sites:12, staff:15, wage:0.85, priv:1, open:[0,24] },
   ],
-  biz: { cashDays:6, redDays:5, reopenAfter:12, reopenChance:0.12, noise:0.16, margin:1.10 },
+  biz: { cashDays:6, redDays:5, reopenAfter:12, reopenChance:0.12, noise:0.16, margin:1.17 },
   crime: { // section 8.3
+    hungerUrge:2.6,               // hungry people act sooner
+    hungerFirst:2.2,              // hunger outranks other motives when choosing the crime
+    cool:0.5, coolCrew:3.4, coolFood:0.6,   // game days someone lies low after a crime
+    temperPow:8.5,                // higher means calmer people
     base:0.0048, k:14, mid:45,
     hunger:45, hungerAt:35, broke:26, brokeMeals:3, jobless:12, debt:20, debtAt:1500,
     grudgeMax:35, grudgeFade:0.15, crew:42, nerveMax:28, nerveGain:9, nerveFade:0.04,
@@ -148,7 +155,7 @@ const CONFIG = {
     { k:'copperline', n:'Copperline', trade:'Cars and warehouses',     home:[6,2,11], members:30, colour:'#b8763a' },
     { k:'ledger',     n:'The Ledger', trade:'Fraud and corruption',    home:[0,3,8],  members:22, colour:'#8b84b8' },
   ],
-  crewSim: { opChance:0.16, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
+  crewSim: { opChance:0.09, recruitBase:0.13, income:85, upkeep:46, heatFade:0.92, takeover:0.1, territoryStep:0.03 },
   terror: { firstDay:3, stageDays:0.8, startChance:0.10, cooldown:12, members:[7,11], leadChance:0.5, falseLead:0.25, mistakes:3 },
   force: { n:92, duty:30, stress:0.12, budgetDay:26000, patrolCost:7000, trainCost:3200, kitCost:2600, communityCost:3400 },
   weather: { // chance weight, wet grip, witness range, wind m/s, cloud

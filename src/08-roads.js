@@ -1,29 +1,41 @@
 // ===== ROADS + NAV =====
 const RING=[[330,-800],[980,-700],[1330,-330],[1255,120],[1240,560],[1130,735],[620,790],[330,905],[60,1080],[-330,1180],[-760,1170],[-1180,1150],[-1480,960],[-1500,520],[-1480,40],[-1400,-420],[-1330,-820],[-900,-930],[-300,-880]];
-const LINKS=[ // class, from district, to district, via points; a pair marked B is a bridge
-  ['main',0,2,[]],['main',0,1,[]],['main',0,3,[]],['main',0,5,[]],['main',0,4,[]],
-  ['country',1,6,[]],['main',2,6,[]],['country',6,7,[]],['country',8,5,[]],['country',8,1,[[60,1420],[420,1250]]],
-  ['country',5,10,[[-1590,160],'B',[-1712,190],[-1850,130]]],['country',8,9,[[-1100,1900],[-1520,1560],'B',[-1668,1520],[-1850,1540]]],
-  ['country',9,10,[[-2950,1000],[-2900,350]]],['country',10,13,[[-2850,-900],[-2820,-1700],[-2450,-2480]]],['country',13,4,[]],['country',13,3,[]],
-  ['country',4,11,[]],['country',11,12,[]],['country',11,2,[]],['country',12,2,[[2720,-1300],[2560,-500]]],['country',2,6,[[2560,300],[2700,900]]],
-  ['track',11,11,[[1250,-1900],[1700,-1950]]],['track',13,13,[[-1150,-2650],[-1750,-2720]]],['country',4,13,[[-500,-2300],[-950,-2700]]],['country',4,12,[[300,-2350],[1150,-2350]]],
+const LINKS=[ // hill roads: class, from district, to district, via points
+  ['country',10,13,[[-2850,-900],[-2820,-1700],[-2450,-2480]]],['country',13,4,[]],['country',13,3,[]],
+  ['track',13,13,[[-1150,-2650],[-1750,-2720]]],['country',4,13,[[-500,-2300],[-950,-2700]]],
 ];
+const BRIDGES=[[[-1590,160],[-1712,190],5,10],[[-1540,1560],[-1668,1520],8,9]]; // east bank, west bank, districts served
 function buildRoads(rng){
   const nx=[],nz=[],E=[];const node=(x,z)=>{nx.push(x);nz.push(z);return nx.length-1};
   const edge=(a,b,cls,dist,bridge)=>E.push({a,b,cls,dist,bridge:bridge||0});
   const dn=CONFIG.districts.map(()=>[]);const ringPts=catmullLoop(RING,46);
   const ringD=(x,z)=>{let m=1e9;for(let i=0;i<ringPts.length;i++){const p=ringPts[i],q=ringPts[(i+1)%ringPts.length];m=Math.min(m,segDist(x,z,p[0],p[1],q[0],q[1]))}return m};
-  // district grids
-  for(const D of CONFIG.districts){const m=new Map(),c=Math.cos(D.ang),s=Math.sin(D.ang),ni=Math.ceil(D.r/D.gx)+1,nj=Math.ceil(D.r/D.gz)+1;const org=['fishing','mountain','marsh','villas'].includes(D.style)?0.2:D.style==='suburb'?0.12:0.05;
-    const jx=[],jz=[];for(let i=-ni;i<=ni;i++)jx[i+ni]=rng.r(-0.16,0.16)*D.gx;for(let j=-nj;j<=nj;j++)jz[j+nj]=rng.r(-0.14,0.14)*D.gz;
-    for(let i=-ni;i<=ni;i++)for(let j=-nj;j<=nj;j++){let u=i*D.gx+jx[i+ni],v=j*D.gz+jz[j+nj];u+=rng.r(-1,1)*org*D.gx;v+=rng.r(-1,1)*org*D.gz;if(D.style==='suburb')v+=Math.sin(u/130)*16;
-      if((Math.abs(u/D.r)**2.6+Math.abs(v/D.r)**2.6)>1)continue;const x=D.x+u*c+v*s,z=D.z-u*s+v*c;
-      const cd=coastAt(x,z);if(cd<(D.style==='port'||D.style==='brick'?38:46)||terrainH(x,z)<1.6)continue;if(x<-1300&&riverInfo(x,z)<60)continue;if(ringD(x,z)<44)continue;if(Math.abs(z-RUNWAY.z)<110&&Math.abs(x-RUNWAY.x)<680)continue;if(hyp(x-RESERVOIR.x,z-RESERVOIR.z)<RESERVOIR.r+60)continue;
-      const id=node(x,z);m.set(i+','+j,id);dn[D.id].push(id)}
-    const rural=['farm','marsh','mountain'].includes(D.style);const drop=rural?0.24:D.style==='port'?0.2:0.09;
-    for(const [k,a] of m){const [i,j]=k.split(',').map(Number);for(const [di,dj] of[[1,0],[0,1]]){const b=m.get((i+di)+','+(j+dj));if(b===undefined)continue;const main=di?j===0:i===0;if(!main&&rng.chance(drop))continue;
-      let wet=0;for(let t=0.2;t<1;t+=0.2)if(terrainH(lerp(nx[a],nx[b],t),lerp(nz[a],nz[b],t))<0.8)wet=1;if(wet)continue;
-      edge(a,b,rural?(main?'country':'track'):main?'main':'street',D.id)}}}
+  // every district's street grid runs on until it meets its neighbour
+  const own=[],cross=(x1,z1,x2,z2,x3,z3,x4,z4)=>{const d=(x2-x1)*(z4-z3)-(z2-z1)*(x4-x3);if(Math.abs(d)<1e-6)return false;const t=((x3-x1)*(z4-z3)-(z3-z1)*(x4-x3))/d,u=((x3-x1)*(z2-z1)-(z3-z1)*(x2-x1))/d;return t>0.001&&t<0.999&&u>0.001&&u<0.999};
+  const hitsRing=(a,b)=>{for(let i=0;i<ringPts.length;i++){const p=ringPts[i],q=ringPts[(i+1)%ringPts.length];if(Math.abs(p[0]-nx[a])<260&&Math.abs(p[1]-nz[a])<260&&cross(nx[a],nz[a],nx[b],nz[b],p[0],p[1],q[0],q[1]))return true}return false};
+  const dry=(a,b)=>{for(let t=0.1;t<1;t+=0.1){const x=lerp(nx[a],nx[b],t),z=lerp(nz[a],nz[b],t);if(terrainH(x,z)<0.9||(x<-1300&&z>-2050&&riverInfo(x,z)<44))return false}return true};
+  const nm={};
+  for(const D of CONFIG.districts){const m=new Map(),c=Math.cos(D.ang),s=Math.sin(D.ang),ni=Math.ceil(2600/D.gx),nj=Math.ceil(2600/D.gz);const rural=['farm','marsh'].includes(D.style);const org=['fishing','mountain','marsh','villas'].includes(D.style)?0.2:D.style==='suburb'?0.12:0.05;
+    const jx=[],jz=[];for(let i=-ni;i<=ni;i++)jx[i+ni]=rng.r(-0.16,0.16)*D.gx;for(let j=-nj;j<=nj;j++)jz[j+nj]=rng.r(-0.14,0.14)*D.gz;const outStep=D.gx<100?2:1;
+    for(let i=-ni;i<=ni;i++)for(let j=-nj;j<=nj;j++){let u=i*D.gx+jx[i+ni],v=j*D.gz+jz[j+nj];const o1=rng.r(-1,1),o2=rng.r(-1,1);
+      let x=D.x+u*c+v*s,z=D.z-u*s+v*c;const far=smooth(D.r*0.9,D.r+260,hyp(u,v));
+      u+=o1*lerp(org,0.09,far)*D.gx;v+=o2*lerp(org,0.09,far)*D.gz;if(D.style==='suburb')v+=Math.sin(u/130)*16;u+=far*46*noise2(x/420+D.id,z/420);v+=far*46*noise2(x/420,z/420+30);x=D.x+u*c+v*s;z=D.z-u*s+v*c;
+      if(Math.abs(x)>3900||Math.abs(z)>3900)continue;const core=(Math.abs(u/D.r)**2.6+Math.abs(v/D.r)**2.6)<=1;const step=core?(rural?2:1):outStep;if(step===2&&(i%2||j%2))continue;
+      if(nearestDistrict(x,z)!==D.id)continue;
+      if(!core){if(!urbanLand(x,z)||terrainN(x,z,nm).y<0.972)continue;if(D.style==='mountain'&&terrainH(x,z)>90)continue}
+      const cd=coastAt(x,z);if(cd<(D.style==='port'||D.style==='brick'?38:46)||terrainH(x,z)<1.6)continue;if(x<-1300&&riverInfo(x,z)<60)continue;if(ringD(x,z)<44)continue;if(Math.abs(z-RUNWAY.z)<110&&Math.abs(x-RUNWAY.x)<680)continue;if(hyp(x-RESERVOIR.x,z-RESERVOIR.z)<RESERVOIR.r+60)continue;if(hyp(x-1240,z+560)<118)continue;
+      const id=node(x,z);own[id]=D.id;m.set(i+','+j,id);dn[D.id].push(id)}
+    for(const [k,a] of m){const [i,j]=k.split(',').map(Number);const outer=hyp(nx[a]-D.x,nz[a]-D.z)>D.r;
+      for(const [di,dj] of[[1,0],[0,1]]){const main=(di?j:i)%6===0;let b,n=0;for(n=1;n<=(main?3:2);n++){b=m.get((i+di*n)+','+(j+dj*n));if(b!==undefined)break}if(b===undefined)continue;
+        const rur=rural&&!outer;const drop=rur?0.2:D.style==='mountain'?0.24:D.style==='port'?0.16:outer?0.2:0.09;if(!main&&rng.chance(drop))continue;if(!dry(a,b))continue;const ring=hitsRing(a,b);if(ring&&!main)continue;
+        edge(a,b,rur||D.style==='mountain'&&!outer?(main?'country':'track'):main?'main':'street',D.id)}}}
+  // stitch neighbouring districts together
+  { const NG=new Grid(128),EG=new Grid(128),near=[],es=[];for(let n=0;n<nx.length;n++)NG.add(n,nx[n],nz[n],nx[n],nz[n]);const put=i=>{const e=E[i];EG.add(i,Math.min(nx[e.a],nx[e.b]),Math.min(nz[e.a],nz[e.b]),Math.max(nx[e.a],nx[e.b]),Math.max(nz[e.a],nz[e.b]))};E.forEach((_,i)=>put(i));
+    const dg=new Uint8Array(nx.length);for(const e of E){dg[e.a]++;dg[e.b]++}
+    for(let n=0;n<own.length;n++){if(own[n]===undefined||dg[n]>=4)continue;const c=NG.query(nx[n],nz[n],190,near).filter(k=>own[k]!==own[n]&&dg[k]<5).map(k=>[hyp(nx[k]-nx[n],nz[k]-nz[n]),k]).filter(k=>k[0]<190).sort((a,b)=>a[0]-b[0]);let made=0;
+      for(const [,k] of c.slice(0,5)){if(made>=1||!dry(n,k)||hitsRing(n,k))continue;let bad=false;for(const i of EG.query((nx[n]+nx[k])/2,(nz[n]+nz[k])/2,100,es)){const e=E[i];if(e.a===n&&e.b===k||e.a===k&&e.b===n||cross(nx[n],nz[n],nx[k],nz[k],nx[e.a],nz[e.a],nx[e.b],nz[e.b])){bad=true;break}
+          for(const [p,q] of[[n,k],[k,n]])if(e.a===p||e.b===p){const o=e.a===p?e.b:e.a;const d=((nx[q]-nx[p])*(nx[o]-nx[p])+(nz[q]-nz[p])*(nz[o]-nz[p]))/(hyp(nx[q]-nx[p],nz[q]-nz[p])*hyp(nx[o]-nx[p],nz[o]-nz[p]));if(d>0.8)bad=true}}
+        if(bad)continue;edge(n,k,'street',own[n]);put(E.length-1);dg[n]++;dg[k]++;made++}}}
   // ring motorway with a bridge-free course
   { let first=-1,prev=-1;for(const p of ringPts){const n=node(p[0],p[1]);if(prev>=0)edge(prev,n,'motorway',-1);else first=n;prev=n}edge(prev,first,'motorway',-1) }
   // country and main links found by a cost search over the land
@@ -38,6 +50,8 @@ function buildRoads(rng){
       const path=landPath(cx,cz,t[0],t[1],used);const rs=resample(path,cls==='track'?38:46);
       for(let k=1;k<rs.length;k++){const end=k===rs.length-1;const n=end&&last?t[2]:node(rs[k][0],rs[k][1]);edge(cur,n,cls,-1);cur=n}cx=t[0];cz=t[1]}
   }
+  for(const [e,w,de,dw] of BRIDGES){const a=node(e[0],e[1]),b=node(w[0],w[1]);edge(a,b,'main',-1,1);
+    for(const [n,d,xmin,xmax] of[[a,de,-1430,9e9],[b,dw,-9e9,-1740]]){let k=-1,bd=1e9;for(const m of dn[d]){if(nx[m]<xmin||nx[m]>xmax)continue;const q=hyp(nx[m]-nx[n],nz[m]-nz[n]);if(q<bd){bd=q;k=m}}if(k<0)continue;const rs=resample(landPath(nx[n],nz[n],nx[k],nz[k],used),46);let cur=n;for(let i=1;i<rs.length;i++){const q=i===rs.length-1?k:node(rs[i][0],rs[i][1]);edge(cur,q,'main',-1);cur=q}}}
   planarise(nx,nz,E);
   finishGraph(nx,nz,E,rng);
 }
@@ -90,7 +104,7 @@ function finishGraph(nx,nz,E,rng){
   const map=new Map(),X=[],Z=[];for(const e of E)for(const k of['a','b']){if(!map.has(e[k])){map.set(e[k],X.length);X.push(nx[e[k]]);Z.push(nz[e[k]])}e[k]=map.get(e[k])}
   const n=X.length;W.nx=Float32Array.from(X);W.nz=Float32Array.from(Z);W.ny=new Float32Array(n);W.adj=X.map(()=>[]);W.edges=E;
   E.forEach((e,i)=>{e.id=i;e.len=hyp(X[e.b]-X[e.a],Z[e.b]-Z[e.a]);W.adj[e.a].push(i);W.adj[e.b].push(i);if(e.dist<0){const d=districtAt((X[e.a]+X[e.b])/2,(Z[e.a]+Z[e.b])/2);e.dist=d>=0&&e.cls!=='motorway'?d:-1;}
-    if(e.cls==='street'&&e.dist>=0&&['farm','marsh','mountain'].includes(CONFIG.districts[e.dist].style))e.cls='country'});
+    if(e.cls==='street'&&terrainH(X[e.a],Z[e.a])>120)e.cls='country'});
   // heights: follow the land, but smooth
   const fix=new Uint8Array(n);for(let i=0;i<n;i++)W.ny[i]=Math.max(2.2,terrainH(X[i],Z[i]));
   for(const e of E)if(e.bridge){fix[e.a]=fix[e.b]=1;const y=Math.max(8.6,W.ny[e.a],W.ny[e.b]);W.ny[e.a]=W.ny[e.b]=y}
@@ -116,6 +130,10 @@ function carve(){ // press the terrain to the roads
     for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=segDist(i*GC-HALF,j*GC-HALF,ax,az,bx,bz,o);if(d>R)continue;const k=j*GN+i,q=Math.max(0,(d-full)/(R-full));if(q===0){const w=1/(0.5+d);if(best[k]!==0||!W.cw)
           {if(best[k]>0){best[k]=0;by[k]=0;CW[k]=0}}by[k]+=lerp(W.ny[e.a],W.ny[e.b],o.t)*w*w;CW[k]+=w*w}else if(q<best[k]&&best[k]>0){best[k]=q;by[k]=lerp(W.ny[e.a],W.ny[e.b],o.t);CW[k]=1}}}
   for(let k=0;k<best.length;k++)if(best[k]<1){const y=by[k]/CW[k]-0.22;W.H[k]=lerp(y,W.H[k],smooth(0,1,best[k]))}
+  // never let the ground rise through a carriageway or footpath
+  for(const e of W.edges){if(e.bridge)continue;const c=CONFIG.roads[e.cls],R=c.hw+c.walk+7;const ax=W.nx[e.a],az=W.nz[e.a],bx=W.nx[e.b],bz=W.nz[e.b];
+    const i0=Math.floor((Math.min(ax,bx)-R+HALF)/GC),i1=Math.ceil((Math.max(ax,bx)+R+HALF)/GC),j0=Math.floor((Math.min(az,bz)-R+HALF)/GC),j1=Math.ceil((Math.max(az,bz)+R+HALF)/GC);
+    for(let j=j0;j<=j1;j++)for(let i=i0;i<=i1;i++){const d=segDist(i*GC-HALF,j*GC-HALF,ax,az,bx,bz,o);if(d>R)continue;const k=j*GN+i,y=lerp(W.ny[e.a],W.ny[e.b],o.t)-0.16;if(W.H[k]>y)W.H[k]=y}}
 }
 const CW=new Float32Array(GN*GN);
 // ground height including roads, kerbs and bridge decks. y is where the asker stands, so people can pass under bridges

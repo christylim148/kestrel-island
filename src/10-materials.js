@@ -3,7 +3,7 @@
 //   albedo + roughness, and normal + occlusion + height. One shader draws every static thing on the island.
 const LAYERS=['asphalt','paving','concrete','brick','render','stone','metal','rooftile','roofflat','timber','grass','dirt','sand','rock','bark','paint','fabric','planks','tile','field','leaves','plain'];
 const LY={};LAYERS.forEach((k,i)=>LY[k]=i);
-const LSIZE={asphalt:5,paving:2.4,concrete:4.2,brick:1.8,render:3.6,stone:2.6,metal:2.4,rooftile:2.4,roofflat:4,timber:2.2,grass:3.4,dirt:4,sand:4.4,rock:6,bark:1.2,paint:2,fabric:0.5,planks:2.2,tile:1.6,field:4.8,leaves:2.4,plain:2};
+const LSIZE={asphalt:3.2,paving:2.4,concrete:4.2,brick:1.8,render:3.6,stone:2.6,metal:2.4,rooftile:2.4,roofflat:4,timber:2.2,grass:3.4,dirt:4,sand:4.4,rock:6,bark:1.2,paint:2,fabric:0.5,planks:2.2,tile:1.6,field:4.8,leaves:2.4,plain:2};
 const WST={none:0,sash:1,wide:2,tall:3,house:4,arch:5,strip:6,curtain:7}; // window styles
 const WRECT=[[0,0,0],[.44,.28,.82],[.64,.30,.84],[.48,.18,.86],[.42,.31,.80],[.5,.22,.82],[.88,.62,.84],[1,0,1]]; // width share, sill, head
 const WBAY={none:4,sash:2.3,wide:3.1,tall:2.7,house:2.8,arch:3.3,strip:4.4,curtain:1.55};
@@ -23,9 +23,9 @@ function* genTextures(n){
   yield;
   const S=(f,x,y)=>f[((y%n+n)%n)*n+((x%n+n)%n)];
   const defs={ // returns [r,g,b (0..1 linear-ish sRGB), rough, height]
-    asphalt:(x,y,i)=>{const s=f128[i],a=f4[i],crack=smooth(0.028,0.0,w5.e[i]+(f16[i]-0.5)*0.05)*smooth(0.45,0.62,f2[i]);const patch=smooth(0.60,0.615,f2[(i+n*37)%(n*n)]);let v=0.235+(a-0.5)*0.12+(s-0.5)*0.17+(f64[i]-0.5)*0.06-patch*0.055;v-=crack*0.12;const st=s>0.86?0.10:0;return[v+st,v+st,v*1.015+st,0.92-patch*0.06-(1-s)*0.05,0.5+(s-0.5)*0.5-crack*0.9]},
+    asphalt:(x,y,i)=>{const s=f128[i],a=f4[i],crack=smooth(0.028,0.0,w5.e[i]+(f16[i]-0.5)*0.05)*smooth(0.45,0.62,f2[i]);const patch=smooth(0.60,0.615,f2[(i+n*37)%(n*n)]);let v=0.315+(a-0.5)*0.12+(s-0.5)*0.085+(f64[i]-0.5)*0.04-patch*0.045;v-=crack*0.11;const st=s>0.9?0.035:0;return[v+st,v+st,v*1.015+st,0.92-patch*0.06-(1-s)*0.05,0.5+(s-0.5)*0.5-crack*0.9]},
     paving:(x,y,i)=>{const cs=n/4,row=Math.floor(y/cs),ox=(x+(row%2)*cs/2),c=Math.floor(ox/cs)%4,u=(ox%cs)/cs,v=(y%cs)/cs,e=Math.min(u,1-u,v,1-v);const j=smooth(0.0,0.022,e),t=hash1(row*31+c*7+5);let g=0.56+(t-0.5)*0.09+(f8[i]-0.5)*0.12+(f128[i]-0.5)*0.05;g*=0.62+0.38*j;const gum=smooth(0.72,0.78,f16[(i*3)%(n*n)])*0.05;return[g-gum,g*0.985-gum,g*0.95-gum,0.86,j*0.8+(f64[i]-0.5)*0.12+t*0.06]},
-    concrete:(x,y,i)=>{let g=0.62+(f4[i]-0.5)*0.2+(f16[i]-0.5)*0.08;const pit=f128[i]>0.9?0.10:0;const seam=Math.min(1,Math.abs((y/n*2%1)-0.5)*90);g-=pit+(1-Math.min(1,seam))*0.10;const st=smooth(0.55,0.8,str[i])*0.05;return[g-st,g*0.99-st,g*0.96-st,0.87,0.6-pit*2-(1-Math.min(1,seam))*0.4+(f16[i]-0.5)*0.1]},
+    concrete:(x,y,i)=>{let g=0.76+(f4[i]-0.5)*0.2+(f16[i]-0.5)*0.08;const pit=f128[i]>0.9?0.10:0;const seam=Math.min(1,Math.abs((y/n*2%1)-0.5)*90);g-=pit+(1-Math.min(1,seam))*0.10;const st=smooth(0.55,0.8,str[i])*0.05;return[g-st,g*0.99-st,g*0.96-st,0.87,0.6-pit*2-(1-Math.min(1,seam))*0.4+(f16[i]-0.5)*0.1]},
     brick:(x,y,i)=>{const rows=24,cols=8,rh=n/rows,cw=n/cols,r=Math.floor(y/rh),ox=x+(r%2)*cw/2,c=Math.floor(ox/cw)%cols,u=(ox%cw),v=(y%rh);const m=Math.min(u,cw-u,v,rh-v)/(n/512);const j=smooth(0.9,2.4,m+(f64[i]-0.5)*1.1),t=hash1(r*53+c*17),t2=hash1(r*19+c*71+3);const b=0.80+(t-0.5)*0.30+(f16[i]-0.5)*0.20-(t2>0.93?0.22:0);const q=0.74+(f8[i]-0.5)*0.12;return[lerp(q,b,j),lerp(q*0.97,b*(0.98+t2*0.04),j),lerp(q*0.9,b*(0.97+t2*0.05),j),lerp(0.95,0.84,j),j*0.75+t*0.12+(f128[i]-0.5)*0.12]},
     render:(x,y,i)=>{let g=0.88+(f4[i]-0.5)*0.10+(f128[i]-0.5)*0.05;const cr=smooth(0.02,0,w5.e[i]+(f16[i]-0.5)*0.06)*smooth(0.66,0.74,f2[i])*0.2;return[g-cr,g-cr,g*0.985-cr,0.9,0.5+(f128[i]-0.5)*0.35+(f64[i]-0.5)*0.2-cr]},
     stone:(x,y,i)=>{const rows=5,rh=n/rows,r=Math.floor(y/rh),cols=3,cw=n/cols,ox=x+(r%2)*cw/2,c=Math.floor(ox/cw)%cols,u=ox%cw,v=y%rh,m=Math.min(u,cw-u,v,rh-v)/(n/512),j=smooth(1,4,m),t=hash1(r*13+c*29);const g=(0.84+(t-0.5)*0.12+(f8[i]-0.5)*0.16+(f64[i]-0.5)*0.05)*(0.66+0.34*j);return[g,g*0.985,g*0.955,0.8,j*0.8+(f16[i]-0.5)*0.12]},
