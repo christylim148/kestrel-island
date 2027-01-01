@@ -3829,6 +3829,40 @@ function runSoak(days,pol={}){ // headless days with a fixed clear-up rate; retu
     for(let h=0;h<24;h++){S.time+=60;simStep()}
     let ft=0,mc=0,tc=0,cc=0;for(const c of S.crimes)if(c.id>=c0){if(c.cause==='food')ft++;if(c.cause==='money')mc++;if(c.cause==='temper')tc++;if(c.cause==='crew')cc++}let hun=0;for(let i=0;i<P.n;i++)if(P.hunger[i]<20)hun++;rows.push({d:d+1,crimes:S.crimeId-c0,food:ft,money:mc,temper:tc,crew:cc,price:+S.food.price.toFixed(2),stock:+(S.food.stock/S.food.need).toFixed(2),jobless:unemployment(),trust:avgTrust(),hungry:hun,shut:S.biz.filter(b=>!b.open).length})}
   S.soak=null;R.live=wasLive;return rows}
+// ===== LOADING SCREEN =====
+// The bar runs on time. Every step has an expected length: a measured default the first time, then what this device really needed last time.
+// The map is not a picture. Each layer is drawn from the island's own data, right after that part has been built.
+const LSTEPS=[['dl','Fetching the 3D engine',500],['g0','Raising the island from the sea',1050],['g1','Laying the roads',540],['g2','Placing the landmarks',20],['g3','Building fourteen districts',560],['g4','Planting the woods',600],['g5','Painting walls and planting flowers',540],
+  ['tex','Mixing asphalt, brick and glass',900],['art','Painting the murals and shop signs',500],['sky','Lighting the sky',120],['reg','Building the skyline',350],['props','Filling the streets',250],['ppl','Dressing the people',4800],['cars','Filling the garage',300],['pop','Waking six thousand residents',120],['near','Opening the nearest streets',250],['shot','Drawing the first view',1800]];
+const LD={w:{},n:{},t:{},c:{},k:null,at:0,f:0,known:false,total:1};
+const LKEY=()=>VERSION+'|'+(R.qk||'');
+function loadBegin(){let o=null;try{o=JSON.parse(localStorage.getItem('kestrel-load')||'null')}catch(e){}LD.known=!!(o&&o.k===LKEY());for(const[k,,d]of LSTEPS)LD.w[k]=Math.max(20,LD.known&&o.t[k]||d);LD.n=LD.known?o.n||{}:{};LD.w.dl=Math.max(50,nowMs());LD.total=Object.values(LD.w).reduce((a,b)=>a+b,0);
+  LD.k='dl';LD.at=0;$('#load').classList.add('go');loadTip(1);LD.tt=setInterval(loadTip,7000);$('#load').addEventListener('click',()=>{clearInterval(LD.tt);loadTip();LD.tt=setInterval(loadTip,7000)})}
+const ldBase=k=>{let s=0;for(const[q]of LSTEPS){if(q===k)break;s+=LD.w[q]}return s};
+function ldShow(f,to,ms){LD.f=Math.max(LD.f,f);const b=$('#lbar');b.style.transition='none';b.style.transform=`scaleX(${LD.f})`;if(to>LD.f){b.getBoundingClientRect();b.style.transition=`transform ${Math.max(80,ms)|0}ms linear`;b.style.transform=`scaleX(${to})`}
+  $('#lpct').textContent=Math.floor(LD.f*100)+'%';const s=(1-LD.f)*LD.total/1000;$('#lleft').textContent=LD.known&&LD.f<1?s<1.5?'almost there':'about '+Math.ceil(s)+' seconds left':''}
+function loadStep(k){const now=nowMs();if(LD.k)LD.t[LD.k]=now-LD.at;LD.k=k;LD.at=now;const L=LSTEPS.find(q=>q[0]===k);$('#lmsg').textContent=L[1];const b=ldBase(k)/LD.total,w=LD.w[k]/LD.total;
+  // the bar glides through the step at the expected speed and waits just short of its end if the step takes longer
+  ldShow(b,b+w*.94,LD.w[k])}
+function* loadCount(it,k,total){let i=0;const b=ldBase(k)/LD.total,w=LD.w[k]/LD.total,T=LD.n[k]||total;for(const _ of it){i++;const f=Math.min(.98,i/T);ldShow(b+w*f,0,0);loadPaint(k,f);yield}LD.c[k]=i}
+function loadEnd(){LD.t[LD.k]=nowMs()-LD.at;LD.k=null;$('#lmsg').textContent='Ready';ldShow(1,0,0);clearInterval(LD.tt);try{localStorage.setItem('kestrel-load',JSON.stringify({k:LKEY(),t:LD.t,n:LD.c}))}catch(e){}$('#load').classList.add('done');setTimeout(()=>{$('#load')?.remove();LM.b=LM.c=null},900)}
+// ---- something to read ----
+const LTIPS=['Calm words work better than a chase. Most people give up if you let them.','Every crime has a cause. Solve a case and its Thread shows you the whole chain.','Nobody here is just a passer-by. Ask residents about their life, and they will tell you.','Look for brass plates near landmarks. There are 36, and the museum pays for a full set.','A suspect you help today is a crime that does not happen next week.','UNIT-9 can follow a scent. Call for it on the radio when someone slips away.','String lights, murals and banners tell you which district you are in before the map does.','Drive slowly past people. They remember.'];
+function loadTip(first){const P0=$('#ltip');if(!P0)return;const n=LD.ti=LD.ti===undefined?Math.floor(Math.random()*22):(LD.ti+1)%22;const t=n<14?[PLQ[n*5%14][0],PLQ[n*5%14][1]]:['On duty',LTIPS[n-14]];P0.innerHTML=`<b>${esc(t[0])}</b><span>${esc(t[1])}</span>`;P0.classList.remove('in');void P0.offsetWidth;P0.classList.add('in')}
+// ---- the island, drawn as it is made ----
+const LM={n:900,c:null,g:null,b:null,o:null,done:{}};
+const lx=v=>(v+4096)/8192*LM.n;
+function loadPaint(k,f){if(!LM.g){const c=LM.c=$('#lmap');if(!c)return;c.width=c.height=LM.n;LM.g=c.getContext('2d')}if(!LM.c)return;const g=LM.g,n=LM.n,col=(h,a)=>{const[r,G,b]=hx(h);return`rgba(${r},${G},${b},${a})`};
+  const foot=(b,s=0)=>{const c=obbCorners(b);g.beginPath();for(let i=0;i<8;i+=2)g[i?'lineTo':'moveTo'](lx(c[i]),lx(c[i+1]));g.closePath();g.fill()};
+  if(k==='g0'){const m=450,im=g.createImageData(m,m),q=GN/m;for(let j=0,i=0;j<m;j++)for(let a=0;a<m;a++,i+=4){const X=Math.floor(a*q),Y=Math.floor(j*q),h=W.H[Y*GN+X],h2=W.H[Math.min(GN-1,Y+2)*GN+Math.min(GN-1,X+2)];const sh=clamp(1+(h-h2)*.035,.55,1.6);let r,G,b,al=255;if(h<0){const d=clamp(1+h/26,0,1),line=((-h)%7)<.7?.16:0;r=20+30*d;G=70+66*d;b=92+62*d;al=255*clamp(d*d*.8+line*d,0,1)}else{const t=clamp(h/360,0,1);r=lerp(56,140,t)*sh;G=lerp(98,134,t)*sh;b=lerp(74,120,t)*sh;if(h<2.2){r=150;G=134;b=98}}im.data[i]=r;im.data[i+1]=G;im.data[i+2]=b;im.data[i+3]=al}const t=document.createElement('canvas');t.width=t.height=m;t.getContext('2d').putImageData(im,0,0);g.imageSmoothingQuality='high';g.drawImage(t,0,0,n,n)}
+  else if(k==='g1'){g.lineCap='round';for(const[cl,w,c]of[['track',.5,'rgba(190,170,130,.45)'],['country',.7,'rgba(214,200,164,.65)'],['street',.65,'rgba(206,214,220,.55)'],['main',1.3,'rgba(238,240,240,.85)'],['motorway',2.2,'#f0b24a']]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();for(const e of W.edges)if(e.cls===cl){g.moveTo(lx(W.nx[e.a]),lx(W.nz[e.a]));g.lineTo(lx(W.nx[e.b]),lx(W.nz[e.b]))}g.stroke()}}
+  else if(k==='g2'){const q=W.sites.find(s=>s.k==='lighthouse'),b=$('#lbeam');if(q&&b){b.style.left=(q.x+4096)/81.92+'%';b.style.top=(q.z+4096)/81.92+'%';b.classList.add('on')}}
+  else if(k==='g3'){g.fillStyle='rgba(12,18,26,.62)';for(const b of W.buildings)foot(b)}
+  else if(k==='g4'){for(let i=0;i<W.nTrees;i+=7){const t=i*5;g.fillStyle=['rgba(92,150,70,.5)','rgba(120,160,70,.5)','rgba(48,100,66,.6)'][W.trees[t+4]%3];g.fillRect(lx(W.trees[t])-.6,lx(W.trees[t+2])-.6,1.3,1.3)}}
+  else if(k==='tex'){ // the districts take their colours, one building at a time, as the materials are mixed
+    const a=LM.p||0,e=Math.floor(W.buildings.length*f);for(let i=a;i<e;i++){const b=W.buildings[i*7919%W.buildings.length];g.fillStyle=col(b.tint&&b.tint[0]==='#'?b.tint:'#c8b090',.92);foot(b)}LM.p=e}
+  else if(k==='reg'){const a=LM.r||0,e=Math.floor(14*f+.3);for(let i=a;i<e;i++){const D=CONFIG.districts[i];g.font='700 15px "Segoe UI",system-ui,sans-serif';g.textAlign='center';g.lineWidth=4;g.lineJoin='round';g.strokeStyle='rgba(8,13,19,.85)';g.strokeText(D.name,lx(D.x),lx(D.z));g.fillStyle='#fff';g.fillText(D.name,lx(D.x),lx(D.z))}LM.r=Math.max(a,e)}
+  else if(k==='pop'){g.globalCompositeOperation='lighter';for(let i=0;i<P.n;i++){const b=homeB(i),x=lx(b.x+(hash1(i*3)-.5)*b.w),y=lx(b.z+(hash1(i*5)-.5)*b.d);g.fillStyle='rgba(255,196,96,.20)';g.fillRect(x-1.6,y-1.6,3.2,3.2);g.fillStyle='rgba(255,226,160,.75)';g.fillRect(x-.5,y-.5,1,1)}g.globalCompositeOperation='source-over'}}
 // ===== BOOT =====
 R.me=ME;R.speed=1;R.fps=60;R.ms=16;R.dyn=1;R.unlocked=new Set();
 // ---- rooms, doors and the people working in them ----
@@ -3947,18 +3981,23 @@ const countSt=s=>{let n=0;for(let i=0;i<P.n;i++)if(P.st[i]===s)n++;return n};
 Object.assign(UI.act,{new(){UI.hasAuto?show('confirm',panel('Start a new game?','<p>The autosave will be replaced. Saves in slots 1 to 3 stay.</p>',btn('Start new','new2','','p')+btn('Cancel','close'),'sm')):newGame()},new2(){closeScreen();newGame()},cont(){loadSlot('auto')}});
 async function openTitle(){R.title=1;R.playing=true;R.live=true;$('#hud').classList.add('off');const m=await slotMeta('auto');UI.hasAuto=!!m;$('#tmenu').innerHTML=(m?btn(`<span>Continue<br><small style="color:#dcebfb">Day ${m.day}, ${fmtClock(m.time)}, ${m.rank}</small></span>`,'cont','','p'):'')+btn('New game','new','',m?'':'p')+btn('Load a game','open','slots')+btn('Settings','open','settings')+btn('How to play','open','help');$('#title').classList.add('on');
   const V=[[-420,95,820,40,60,230],[720,34,1560,900,18,1130],[60,14,520,0,16,250],[-640,30,2380,-600,14,2060]];let t=0,k=0;R.cine=dt=>{t+=dt;const v=V[k],q=t/26;if(q>1){t=0;k=(k+1)%V.length;ME.x=V[k][0];ME.z=V[k][2];R.warm=3}const a=q*0.35-0.17,dx=v[0]-v[3],dz=v[2]-v[5];const c=Math.cos(a),s=Math.sin(a);const x=v[3]+dx*c-dz*s,z=v[5]+dx*s+dz*c;return{x,y:v[1]+groundH(v[0],v[2])*0.4+q*4,z,tx:v[3],ty:v[4]+8,tz:v[5],fov:46}};ME.x=V[0][0];ME.z=V[0][2]}
-async function boot(){const msg=(t,f)=>{$('#lmsg').textContent=t;$('#lbar').style.transform=`scaleX(${f})`};const tick=()=>new Promise(r=>{let d=0;const f=()=>{if(!d){d=1;r()}};requestAnimationFrame(()=>setTimeout(f,0));setTimeout(f,60)});
+async function boot(){const tick=()=>new Promise(r=>{let d=0;const f=()=>{if(!d){d=1;r()}};requestAnimationFrame(()=>setTimeout(f,0));setTimeout(f,60)});
   loadSettings();initUI();
   try{const t=document.createElement('canvas').getContext('webgl2');if(!t)throw 0}catch(e){$('#lmsg').textContent='This game needs WebGL 2. Try a recent version of Safari, Chrome, Edge or Firefox, with hardware acceleration on.';return}
   let q=S.settings.quality;if(!q||!CONFIG.quality[q]){const co=matchMedia('(pointer:coarse)').matches,mem=navigator.deviceMemory||8;q=co?'medium':mem<4||(navigator.hardwareConcurrency||8)<4?'medium':'high';if(co&&Math.min(screen.width,screen.height)<560)q='low'}R.qk=q;R.q={...CONFIG.quality[q]};if(globalThis.KI_Q)Object.assign(R.q,globalThis.KI_Q);
-  try{let f=0.03;const gen=function*(it,t,a,b,n){let i=0;for(const _ of it){i++;if(i%n===0){msg(t,lerp(a,b,Math.min(1,i/(n*12))));yield}}};const run=async it=>{let t0=nowMs();for(const _ of it)if(nowMs()-t0>40){await tick();t0=nowMs()}};
-    for(const[n,fn]of GEN_STEPS){msg(n,f);await tick();fn();f+=0.055}
-    msg('Mixing asphalt, brick and glass',f);await tick();initRenderer($('#view'));await run(gen(genTextures(R.q.texSize),'Mixing asphalt, brick and glass',0.30,0.44,2));U.uAlb.value=TEX.alb;U.uNrm.value=TEX.nrm;buildSigns();U.uMur.value=buildMurals(R.q.mural);initShadows();initLights();initPipe();buildMaps(q);
-    msg('Lighting the sky',0.46);await tick();freshStateKeep();newEconomy();setupWork();initSky();initStreaming(R.q);await run(gen(buildRegions(),'Building the skyline',0.48,0.58,6));initProps();initTrees();initGrass();initFX();
-    msg('Meeting the people',0.60);await tick();initCrowd();await run(gen(warmCrowd(),'Meeting the people',0.60,0.86,9));msg('Filling the garage',0.87);await tick();initVehicles();initUnit9();buildMap();
-    msg('Waking up six thousand residents',0.91);await tick();newPopulation();simInit();seedDay();navInit();S.pl.x=0;ME.x=60;ME.z=520;ME.y=groundH(60,520);ME.dress();initForce();parkFleet();
-    msg('Opening the streets',0.95);await tick();initInput();warmStream();R.warm=3;scanCrowd();scanCrowd();
-    msg('Ready',1);let res=null;try{res=sessionStorage.getItem('kestrel-resume');sessionStorage.removeItem('kestrel-resume')}catch(e){}if(res){R.title=1;await loadSlot(res);if(R.title)await openTitle()}else await openTitle();requestAnimationFrame(t=>{lastT=t;frame(t+16)});setTimeout(()=>{$('#load').classList.add('done');setTimeout(()=>$('#load').remove(),600)},120);globalThis.KREADY=true}
+  try{loadBegin();const go=async k=>{loadStep(k);await tick()};const run=async it=>{let t0=nowMs();for(const _ of it)if(nowMs()-t0>40){await tick();t0=nowMs()}};
+    for(let i=0;i<GEN_STEPS.length;i++){await go('g'+i);GEN_STEPS[i][1]();loadPaint('g'+i,1)}
+    await go('tex');initRenderer($('#view'));await run(loadCount(genTextures(R.q.texSize),'tex',45));loadPaint('tex',1);U.uAlb.value=TEX.alb;U.uNrm.value=TEX.nrm;
+    await go('art');buildSigns();await tick();U.uMur.value=buildMurals(R.q.mural);await tick();initShadows();initLights();initPipe();buildMaps(R.qk);
+    await go('sky');freshStateKeep();newEconomy();setupWork();initSky();initStreaming(R.q);await go('reg');await run(loadCount(buildRegions(),'reg',64));loadPaint('reg',1);
+    await go('props');initProps();await tick();initTrees();await tick();initGrass();initFX();
+    await go('ppl');initCrowd();await run(loadCount(warmCrowd(),'ppl',90));await go('cars');initVehicles();initUnit9();await tick();buildMap();
+    await go('pop');newPopulation();loadPaint('pop',1);await tick();simInit();seedDay();navInit();S.pl.x=0;ME.x=60;ME.z=520;ME.y=groundH(60,520);ME.dress();initForce();parkFleet();
+    await go('near');initInput();warmStream();R.warm=3;scanCrowd();scanCrowd();
+    let res=null;try{res=sessionStorage.getItem('kestrel-resume');sessionStorage.removeItem('kestrel-resume')}catch(e){}if(res){R.title=1;await loadSlot(res);if(R.title)await openTitle()}else await openTitle();
+    // the curtain only opens once real frames are on the screen behind it
+    await go('shot');requestAnimationFrame(t=>{lastT=t;frame(t+16)});await new Promise(r=>{let n=0;const f=()=>++n>3?r():requestAnimationFrame(f);requestAnimationFrame(f);setTimeout(r,12000)});
+    loadEnd();globalThis.KREADY=true}
   catch(e){console.error(e);$('#lmsg').textContent='Something broke while loading: '+e.message+'. Reload to try again.';globalThis.KREADY='fail'}}
 function freshStateKeep(){const s=S.settings;freshState(CONFIG.seed);S.settings=s}
 BUS.on('contextlost',()=>{R.lost=1;releaseAllInputs();saveGame('auto').finally(()=>show('lost',panel('The picture was lost','<p>Your device took the graphics memory back. Your game is saved.</p>',btn('Reload','reload','','p'),'sm')))});UI.act.reload=()=>{try{sessionStorage.setItem('kestrel-resume','auto')}catch(e){}location.reload()};

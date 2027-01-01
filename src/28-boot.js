@@ -116,18 +116,23 @@ const countSt=s=>{let n=0;for(let i=0;i<P.n;i++)if(P.st[i]===s)n++;return n};
 Object.assign(UI.act,{new(){UI.hasAuto?show('confirm',panel('Start a new game?','<p>The autosave will be replaced. Saves in slots 1 to 3 stay.</p>',btn('Start new','new2','','p')+btn('Cancel','close'),'sm')):newGame()},new2(){closeScreen();newGame()},cont(){loadSlot('auto')}});
 async function openTitle(){R.title=1;R.playing=true;R.live=true;$('#hud').classList.add('off');const m=await slotMeta('auto');UI.hasAuto=!!m;$('#tmenu').innerHTML=(m?btn(`<span>Continue<br><small style="color:#dcebfb">Day ${m.day}, ${fmtClock(m.time)}, ${m.rank}</small></span>`,'cont','','p'):'')+btn('New game','new','',m?'':'p')+btn('Load a game','open','slots')+btn('Settings','open','settings')+btn('How to play','open','help');$('#title').classList.add('on');
   const V=[[-420,95,820,40,60,230],[720,34,1560,900,18,1130],[60,14,520,0,16,250],[-640,30,2380,-600,14,2060]];let t=0,k=0;R.cine=dt=>{t+=dt;const v=V[k],q=t/26;if(q>1){t=0;k=(k+1)%V.length;ME.x=V[k][0];ME.z=V[k][2];R.warm=3}const a=q*0.35-0.17,dx=v[0]-v[3],dz=v[2]-v[5];const c=Math.cos(a),s=Math.sin(a);const x=v[3]+dx*c-dz*s,z=v[5]+dx*s+dz*c;return{x,y:v[1]+groundH(v[0],v[2])*0.4+q*4,z,tx:v[3],ty:v[4]+8,tz:v[5],fov:46}};ME.x=V[0][0];ME.z=V[0][2]}
-async function boot(){const msg=(t,f)=>{$('#lmsg').textContent=t;$('#lbar').style.transform=`scaleX(${f})`};const tick=()=>new Promise(r=>{let d=0;const f=()=>{if(!d){d=1;r()}};requestAnimationFrame(()=>setTimeout(f,0));setTimeout(f,60)});
+async function boot(){const tick=()=>new Promise(r=>{let d=0;const f=()=>{if(!d){d=1;r()}};requestAnimationFrame(()=>setTimeout(f,0));setTimeout(f,60)});
   loadSettings();initUI();
   try{const t=document.createElement('canvas').getContext('webgl2');if(!t)throw 0}catch(e){$('#lmsg').textContent='This game needs WebGL 2. Try a recent version of Safari, Chrome, Edge or Firefox, with hardware acceleration on.';return}
   let q=S.settings.quality;if(!q||!CONFIG.quality[q]){const co=matchMedia('(pointer:coarse)').matches,mem=navigator.deviceMemory||8;q=co?'medium':mem<4||(navigator.hardwareConcurrency||8)<4?'medium':'high';if(co&&Math.min(screen.width,screen.height)<560)q='low'}R.qk=q;R.q={...CONFIG.quality[q]};if(globalThis.KI_Q)Object.assign(R.q,globalThis.KI_Q);
-  try{let f=0.03;const gen=function*(it,t,a,b,n){let i=0;for(const _ of it){i++;if(i%n===0){msg(t,lerp(a,b,Math.min(1,i/(n*12))));yield}}};const run=async it=>{let t0=nowMs();for(const _ of it)if(nowMs()-t0>40){await tick();t0=nowMs()}};
-    for(const[n,fn]of GEN_STEPS){msg(n,f);await tick();fn();f+=0.055}
-    msg('Mixing asphalt, brick and glass',f);await tick();initRenderer($('#view'));await run(gen(genTextures(R.q.texSize),'Mixing asphalt, brick and glass',0.30,0.44,2));U.uAlb.value=TEX.alb;U.uNrm.value=TEX.nrm;buildSigns();U.uMur.value=buildMurals(R.q.mural);initShadows();initLights();initPipe();buildMaps(q);
-    msg('Lighting the sky',0.46);await tick();freshStateKeep();newEconomy();setupWork();initSky();initStreaming(R.q);await run(gen(buildRegions(),'Building the skyline',0.48,0.58,6));initProps();initTrees();initGrass();initFX();
-    msg('Meeting the people',0.60);await tick();initCrowd();await run(gen(warmCrowd(),'Meeting the people',0.60,0.86,9));msg('Filling the garage',0.87);await tick();initVehicles();initUnit9();buildMap();
-    msg('Waking up six thousand residents',0.91);await tick();newPopulation();simInit();seedDay();navInit();S.pl.x=0;ME.x=60;ME.z=520;ME.y=groundH(60,520);ME.dress();initForce();parkFleet();
-    msg('Opening the streets',0.95);await tick();initInput();warmStream();R.warm=3;scanCrowd();scanCrowd();
-    msg('Ready',1);let res=null;try{res=sessionStorage.getItem('kestrel-resume');sessionStorage.removeItem('kestrel-resume')}catch(e){}if(res){R.title=1;await loadSlot(res);if(R.title)await openTitle()}else await openTitle();requestAnimationFrame(t=>{lastT=t;frame(t+16)});setTimeout(()=>{$('#load').classList.add('done');setTimeout(()=>$('#load').remove(),600)},120);globalThis.KREADY=true}
+  try{loadBegin();const go=async k=>{loadStep(k);await tick()};const run=async it=>{let t0=nowMs();for(const _ of it)if(nowMs()-t0>40){await tick();t0=nowMs()}};
+    for(let i=0;i<GEN_STEPS.length;i++){await go('g'+i);GEN_STEPS[i][1]();loadPaint('g'+i,1)}
+    await go('tex');initRenderer($('#view'));await run(loadCount(genTextures(R.q.texSize),'tex',45));loadPaint('tex',1);U.uAlb.value=TEX.alb;U.uNrm.value=TEX.nrm;
+    await go('art');buildSigns();await tick();U.uMur.value=buildMurals(R.q.mural);await tick();initShadows();initLights();initPipe();buildMaps(R.qk);
+    await go('sky');freshStateKeep();newEconomy();setupWork();initSky();initStreaming(R.q);await go('reg');await run(loadCount(buildRegions(),'reg',64));loadPaint('reg',1);
+    await go('props');initProps();await tick();initTrees();await tick();initGrass();initFX();
+    await go('ppl');initCrowd();await run(loadCount(warmCrowd(),'ppl',90));await go('cars');initVehicles();initUnit9();await tick();buildMap();
+    await go('pop');newPopulation();loadPaint('pop',1);await tick();simInit();seedDay();navInit();S.pl.x=0;ME.x=60;ME.z=520;ME.y=groundH(60,520);ME.dress();initForce();parkFleet();
+    await go('near');initInput();warmStream();R.warm=3;scanCrowd();scanCrowd();
+    let res=null;try{res=sessionStorage.getItem('kestrel-resume');sessionStorage.removeItem('kestrel-resume')}catch(e){}if(res){R.title=1;await loadSlot(res);if(R.title)await openTitle()}else await openTitle();
+    // the curtain only opens once real frames are on the screen behind it
+    await go('shot');requestAnimationFrame(t=>{lastT=t;frame(t+16)});await new Promise(r=>{let n=0;const f=()=>++n>3?r():requestAnimationFrame(f);requestAnimationFrame(f);setTimeout(r,12000)});
+    loadEnd();globalThis.KREADY=true}
   catch(e){console.error(e);$('#lmsg').textContent='Something broke while loading: '+e.message+'. Reload to try again.';globalThis.KREADY='fail'}}
 function freshStateKeep(){const s=S.settings;freshState(CONFIG.seed);S.settings=s}
 BUS.on('contextlost',()=>{R.lost=1;releaseAllInputs();saveGame('auto').finally(()=>show('lost',panel('The picture was lost','<p>Your device took the graphics memory back. Your game is saved.</p>',btn('Reload','reload','','p'),'sm')))});UI.act.reload=()=>{try{sessionStorage.setItem('kestrel-resume','auto')}catch(e){}location.reload()};
