@@ -78,7 +78,7 @@ vec4 lampAt(vec3 wp){return texture2D(uLampMap,(wp.xz+4096.)/8192.);}
 `;
 const GL_WORLD=/*glsl*/`
 varying vec2 vUvM;varying vec3 vWP,vWN;flat varying vec4 vM,vW;
-uniform float uLS[22];
+uniform float uLS[22];uniform sampler2D uMur;
 vec3 gAlb;float gRough,gMetal,gAO;vec3 gEm;vec3 gNt;
 void layerAt(float l,vec2 uv,out vec4 a,out vec4 n){a=texture(uAlb,vec3(uv,l));n=texture(uNrm,vec3(uv,l));a.rgb=toLin(a.rgb);}
 // breaks up repetition with a second, larger, rotated copy
@@ -107,11 +107,21 @@ Win windowAt(vec2 q,vec2 dim,float seed,vec3 V,float style,float shop,float dist
   if(style==1.||style==4.||style==5.)fr=max(fr,step(abs(q.y-.52)*dim.y,.028));
   if(shop>.5)fr=max(fr,step(abs(q.y-.80)*dim.y,.03));
   float r1=h11(seed*1.7+.3),r2=h11(seed*2.9+.7);
-  float evening=uLit*(shop>.5?1.25:1.);float lit=step(r1,evening)*power*uNight+ (shop>.5?.32*power*(1.-uNight)*step(.02,evening+.3):0.);
+  float evening=uLit*(shop>.5?1.25:1.);float lit=step(r1,evening)*power*uNight+ (shop>.5?.62*power*(1.-uNight):0.);
   vec3 em;vec3 room=roomRay(q,dim+vec2(shop>.5?0.:.9,.7),shop>.5?6.5:4.2,V,seed,shop,lit,em);
+  if(shop>.5){ // a display just behind the glass: shelves of goods, clothes, plants or boxes, different in every shop
+    vec3 dv=V/max(V.z,.12);vec2 dq=q*dim+dv.xy*.55;float th=floor(h11(seed*8.3)*5.);float base=dim.y*.10;vec3 dc=vec3(0.);float on=0.;
+    if(dq.y<base&&dq.x>0.&&dq.x<dim.x){dc=mix(vec3(.42,.28,.16),vec3(.75,.72,.66),h11(seed*2.2));on=1.;}
+    else if(dq.x>.05&&dq.x<dim.x-.05){float cw=th==1.?.62:th==3.?.5:.34;float ci=floor(dq.x/cw),cx=fract(dq.x/cw)-.5;float h1=h11(ci*7.1+seed),h2=h11(ci*3.7+seed*2.);vec3 ic=.58+.27*cos(6.28*(h1*.8+h11(seed*4.)+vec3(0.,.33,.67)));float yy=dq.y-base;
+      if(th==1.){float ax=abs(cx)*cw;vec3 i2=.5+.42*cos(6.28*(h2+vec3(0.,.33,.67)));bool in1=false;if(yy<.05)in1=ax<.13;else if(yy<.62){in1=h1>.45?(yy>.22?ax<mix(.25,.11,smoothstep(.22,.64,yy)):ax<.014):(yy>.40?ax<mix(.165,.12,smoothstep(.40,.64,yy)):ax<.014);}else if(yy<1.18){float sx=mix(.105,.165,smoothstep(.72,1.12,yy));in1=ax<sx;}else if(yy<1.27)in1=ax<.045+.10*smoothstep(1.22,1.18,yy);else in1=yy<1.31&&ax<.035;if(in1){dc=yy>1.2?vec3(.80,.74,.68):yy<.22?vec3(.30,.20,.12):yy<.62?(h1>.45?i2*.75:ic*.8):ic*.85;dc*=.72+.28*smoothstep(.24,.0,ax)+.12*sin(dq.x*60.);on=1.;}}
+      else if(th==2.){float r0=length(vec2(cx*cw,yy-.34-h2*.3))-(.13+.06*sin(atan(yy-.34-h2*.3,cx)*7.+h1*9.));if(r0<0.){dc=mix(vec3(.14,.34,.10),ic,step(.55,h21(floor(dq*19.))));on=1.;}if(yy<.24&&abs(cx)*cw<.09+yy*.12){dc=vec3(.72,.34,.18);on=1.;}}
+      else if(th==3.){float hh=.25+.55*h2;if(yy<hh&&abs(cx)*cw<.21){dc=ic;if(abs(cx)*cw<.02||abs(yy-hh*.5)<.02)dc=vec3(.95,.9,.75);on=1.;}}
+      else{float sy=fract(yy/.42),si=floor(yy/.42);float h3=h11(ci*5.3+si*11.+seed);vec3 jc=.56+.28*cos(6.28*(h3+h11(seed*6.)+vec3(0.,.3,.6)));if(yy<1.5){if(sy<.05){dc=vec3(.62,.50,.36);on=1.;}else if(sy<.25+.55*h3&&abs(cx)*cw<.13){dc=jc*(.8+.3*step(.5,fract(sy*6.)));on=1.;}}}
+      dc*=.75+.35*smoothstep(.5,-.1,abs(cx));}
+    if(on>.5){float dl=.16*(1.-uNight);dc*=dc;room=dc*dl;em=dc*vec3(1.,.86,.68)*lit*.36;}}
   // curtains and blinds
   if(shop<.5){float cw=r2<.55?.10+.32*h11(seed*9.1):0.;float cu=step(q.x,cw)+step(1.-cw,q.x);if(r2>.80&&r2<.93)cu=step(1.-.25-.65*h11(seed*4.4),q.y);if(cu>.5){float fold=.78+.22*sin(q.x*dim.x*46.);vec3 cc=mix(vec3(.75,.71,.64),.45+.3*cos(6.28*(h11(seed*6.6)+vec3(0.,.25,.5))),.35)*fold;room=cc*.20*(1.-uNight*.9);em=cc*vec3(1.,.72,.44)*lit*.34;}}
-  w.col=vec3(.17,.19,.20);w.rough=.05;w.metal=.88;w.em=em+room*(1.-uNight*.94)*uSunCol*1.25;
+  float fz=pow(1.-clamp(V.z,0.,1.),3.);w.col=mix(vec3(.045,.055,.06),vec3(.34,.38,.40),fz)*(shop>.5?.75:1.);w.rough=.05;w.metal=.92;w.em=em+room*(1.-uNight*.94)*(uSunCol*1.5+.5)*(shop>.5?1.75:1.9)*(1.-fz*.8);
   vec3 frc=h11(floor(seed/7.)*3.3)>.45?vec3(.80,.79,.76):vec3(.10,.11,.12);
   if(style==7.)frc=vec3(.16,.17,.18);
   w.col=mix(w.col,frc,fr);w.metal*=1.-fr;w.rough=mix(w.rough,.5,fr);w.em*=1.-fr;
@@ -160,6 +170,8 @@ void surface(inout vec4 diffuse){
   }else if(kind==3.){ // lamps and lit things. vW.x: 0 night only, 1 always
     float pw=uPower[int(clamp(dist,0.,15.))];gAlb=tint*.6;gRough=.4;gEm=tint*(vW.x>.5?1.:uNight)*pw*(vW.y*.1);
   }else if(kind==6.){vec4 s=texture2D(uSigns,vUvM);if(s.a<.4)discard;gAlb=toLin(s.rgb);gRough=.45;gEm=gAlb*vW.x*.1*uNight*uPower[int(clamp(dist,0.,15.))];gAlb*=tint;}
+  else if(kind==7.){vec4 s=texture2D(uMur,vUvM);if(s.a<.35)discard;vec3 pc=toLin(s.rgb);if(vW.z>.5){gAlb=pc;gRough=.72;}else{ // paint on a real wall: the bricks show through and it flakes at the edges
+      vec3 N=normalize(vWN);vec2 mm=vec2(dot(vWP,normalize(cross(vec3(0,1,0),N))),vWP.y);layerMix(layer,mm,a,n);float lum=dot(a.rgb,vec3(.3,.55,.15));float wear=fb(mm*1.7)+.35*fb(mm*7.);gAlb=pc*mix(.72,1.25,clamp(lum*1.35,0.,1.))*(.92+.16*fb(mm*.6));gAlb=mix(gAlb,a.rgb*vec3(.62,.58,.54),smoothstep(.93,1.02,wear)*.8);gRough=.82;gNt=n.xyz*2.-1.;gNt.z=sqrt(max(.05,1.-dot(gNt.xy,gNt.xy)));gNt.xy*=.8;gAO=n.z;}gAlb*=tint;}
   else{gAlb=tint;gRough=.6;}
   if(kind!=10.){
     vec3 lampc=vec3(1.,.73,.46);float hf=smoothstep(9.,0.,hg)*(up<.4?.75:1.);gEm+=gAlb*lampc*lm.r*uNight*hf*3.1;
@@ -189,10 +201,10 @@ const GL_TONE=/*glsl*/`
 uniform float uExpo;
 vec3 rrt(vec3 v){vec3 a=v*(v+.0245786)-.000090537;vec3 b=v*(.983729*v+.4329510)+.238081;return a/b;}
 vec3 toneAll(vec3 c){c*=uExpo/.6;c=mat3(.59719,.07600,.02840,.35458,.90834,.13383,.04823,.01566,.83777)*c;c=rrt(c);c=mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602)*c;c=clamp(c,0.,1.);
- float l=dot(c,vec3(.2126,.7152,.0722));c=mix(vec3(l),c,1.06);c=mix(c,c*vec3(1.02,1.0,.97),smoothstep(.4,1.,l));c+=vec3(-.002,.0,.004)*(1.-l);
+ float l=dot(c,vec3(.2126,.7152,.0722));c=mix(vec3(l),c,1.09);c=mix(c,c*vec3(1.02,1.0,.97),smoothstep(.4,1.,l));c+=vec3(-.002,.0,.004)*(1.-l);
  return mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));}
 `;
-U.uExpo={value:1};U.uSigns={value:null};U.uLS={value:LAYERS.map(k=>LSIZE[k])};
+U.uExpo={value:1};U.uSigns={value:null};U.uMur={value:null};U.uLS={value:LAYERS.map(k=>LSIZE[k])};
 let MAT={};
 const WORLD_OPTS={key:'world',
   vertHead:'attribute vec4 aM,aW;varying vec2 vUvM;varying vec3 vWP,vWN;flat varying vec4 vM,vW;',
@@ -233,7 +245,7 @@ class GB{
   reset(){this.n=this.ni=0;this.at(0,0,0,0);return this}
 }
 function autoUV(a,b,c,d,n){if(Math.abs(n[1])>0.7)return[a[0],a[2],b[0],b[2],c[0],c[2],d[0],d[2]];const l=Math.hypot(n[0],n[2])||1,tx=n[2]/l,tz=-n[0]/l;const f=p=>p[0]*tx+p[2]*tz;const s=1/Math.max(0.35,Math.sqrt(1-n[1]*n[1]));return[f(a),a[1]*s,f(b),b[1]*s,f(c),c[1]*s,f(d),d[1]*s]}
-const _hex=new Map();function hexRgb(h){let c=_hex.get(h);if(!c){const v=parseInt(h.slice(1),16);const L=x=>{x/=255;return Math.round(255*Math.pow(x,2.2)**(1/1))};c=[v>>16&255,v>>8&255,v&255];const gy=c[0]*0.3+c[1]*0.55+c[2]*0.15,sat=Math.max(...c)-Math.min(...c),ds=sat>45?0.26:0.06;c=c.map(q=>L(lerp(q,gy,ds)));_hex.set(h,c)}return c}
+const _hex=new Map();function hexRgb(h){let c=_hex.get(h);if(!c){const v=parseInt(h.slice(1),16);const L=x=>{x/=255;return Math.round(255*Math.pow(x,2.2)**(1/1))};c=[v>>16&255,v>>8&255,v&255];const gy=c[0]*0.3+c[1]*0.55+c[2]*0.15,sat=Math.max(...c)-Math.min(...c),ds=sat>45?0.07:0.0;c=c.map(q=>L(clamp(lerp(q,gy,ds),0,255)));_hex.set(h,c)}return c}
 
 // ---- sign and decal atlas, drawn on a canvas ----
 const SIGNS={};let signPlates=[];

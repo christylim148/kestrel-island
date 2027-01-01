@@ -19,8 +19,8 @@ void main(){vec3 d=normalize(vD);
   // stars and moon
   if(uStars>.01){vec3 q=d*170.;vec3 i=floor(q);float h=fract(sin(dot(i,vec3(12.98,78.23,37.7)))*43758.5);float st=step(.9965,h)*smoothstep(.55,.0,length(fract(q)-.5));c+=st*uStars*vec3(.75,.82,1.)*(.35+.65*fract(h*91.))*smoothstep(.02,.25,y)*.9;}
   // clouds on a high plane
-  float cov=uCloud;if(y>.012){vec2 p=d.xz/(y+.085)*1.15+uWind*uTime*.0016;float n=fb(p*.9)*.62+fb(p*2.7+5.)*.27+fb(p*7.9)*.11;float th=mix(.70,.27,cov);float den=smoothstep(th,th+.20,n);
-    vec2 sd=normalize(uSun.xz+1e-4)*.16;float n2=fb((p+sd)*.9)*.62+fb((p+sd)*2.7+5.)*.27;float shade=clamp(.5+(n-n2)*2.6,0.,1.);float thick=smoothstep(th,th+.42,n);
+  float cov=uCloud;if(y>.012){vec2 p=d.xz/(y+.085)*1.15+uWind*uTime*.0016;vec2 pw=p+.35*vec2(fb(p*1.7+2.),fb(p*1.7+9.));float n=fb(pw*.9)*.60+fb(pw*2.7+5.)*.25+fb(pw*7.9)*.10+fb(pw*19.)*.05;float th=mix(.60,.27,cov);float den=smoothstep(th,th+.13,n);
+    vec2 sd=normalize(uSun.xz+1e-4)*.16;float n2=fb((pw+sd)*.9)*.60+fb((pw+sd)*2.7+5.)*.25+.075;float shade=clamp(.55+(n-n2)*4.2,0.,1.);float thick=smoothstep(th,th+.42,n);
     vec3 sunl=uSunCol*(.36+.30*shade)*(1.-cov*.55);vec3 amb=mix(uHor,uZen,.35)*(.95-.45*cov);vec3 cc=amb+sunl*(1.-.55*thick)+uGlow*pow(s,6.)*.5*(1.-thick*.6);cc*=mix(1.,.55,smoothstep(.75,1.,cov)*thick);cc=mix(cc,cc*.12+vec3(.014,.013,.014),uStars*.9);cc+=uFlash*vec3(.8,.85,1.)*thick;
     float fadeh=smoothstep(.012,.15,y);c=mix(c,cc,den*fadeh*.96);}
   // sun disc

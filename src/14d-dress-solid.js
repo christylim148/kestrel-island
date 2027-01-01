@@ -1,0 +1,3 @@
+// solid parts of the street life
+for(const [k,v] of Object.entries({flowerA:.5,bush:.35,topiary:.26,column:.6,postbox:.25,cafe:.45,gear:.5,hive:.6,scope:.15,lantern:.07,cairn:.4,anchor:.7,flag:.12,monbase:3.2,sun:.2,churn:.35}))PSOLID[PROP[k]]=v;
+for(const [k,v] of Object.entries({flowerB:[.75,.3],flowerC:[.45,.35],stall:[1.35,.68],kiosk:[1.15,.85],phonebox:[.5,.5],bikes:[.9,.8],aboard:[.33,.26],crates:[1.05,.3],lobster:[.8,.4],buoys:[.75,.12],nets:[1.1,.16],surf:[1,.25],deck:[.85,.6],icecart:[.8,.5],vend:[.5,.42],spool:[.4,.6],logs:[.55,.85],sled:[.3,.6],boatup:[.8,2],books:[.9,.36],plaque:[.36,.24]})){PSOLID[PROP[k]]=-1;PBOX[PROP[k]]=v}
