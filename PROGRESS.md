@@ -5,6 +5,11 @@ Build: `python3 build.py` joins `src/*` into `index.html`. Open `index.html` thr
 ## State
 All ten phases are built and playable. The whole island is one city with 14 districts (player request).
 
+## Sound
+
+All sound is recorded or composed: 149 short clips, 23 loops and 8 music tracks in `audio/`. `test/audio.mjs shots|loops` plays every one through the game; `python3 test/files.py` checks each file.
+The robot voice that read subtitles aloud was removed, so spoken lines are text only.
+
 ## Tests (all in `test/`, run with node)
 | Test | Checks | Last result |
 |---|---|---|
