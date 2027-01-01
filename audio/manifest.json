@@ -1,0 +1,305 @@
+{
+"one": {
+"step_grass_walk1": 0.419,
+"step_grass_walk2": 0.44,
+"step_grass_walk3": 0.464,
+"step_grass_walk4": 0.556,
+"step_grass_walk5": 0.692,
+"step_grass_run1": 0.366,
+"step_grass_run2": 0.363,
+"step_grass_run3": 0.391,
+"step_grass_run4": 0.208,
+"step_grass_run5": 0.382,
+"land_grass1": 0.747,
+"land_grass2": 0.684,
+"step_stone_walk1": 0.167,
+"step_stone_walk2": 0.173,
+"step_stone_walk3": 0.255,
+"step_stone_walk4": 0.209,
+"step_stone_walk5": 0.133,
+"step_stone_run1": 0.188,
+"step_stone_run2": 0.148,
+"step_stone_run3": 0.183,
+"step_stone_run4": 0.152,
+"step_stone_run5": 0.15,
+"land_stone1": 0.188,
+"land_stone2": 0.219,
+"step_dirt_walk1": 0.432,
+"step_dirt_walk2": 0.511,
+"step_dirt_walk3": 0.448,
+"step_dirt_walk4": 0.479,
+"step_dirt_walk5": 0.464,
+"step_dirt_run1": 0.281,
+"step_dirt_run2": 0.325,
+"step_dirt_run3": 0.305,
+"step_dirt_run4": 0.287,
+"step_dirt_run5": 0.272,
+"land_dirt1": 0.88,
+"land_dirt2": 0.875,
+"step_wood_walk1": 0.168,
+"step_wood_walk2": 0.184,
+"step_wood_walk3": 0.174,
+"step_wood_walk4": 0.193,
+"step_wood_walk5": 0.245,
+"step_wood_run1": 0.129,
+"step_wood_run2": 0.127,
+"step_wood_run3": 0.133,
+"step_wood_run4": 0.136,
+"step_wood_run5": 0.095,
+"land_wood1": 0.253,
+"land_wood2": 0.244,
+"step_metal_walk1": 0.335,
+"step_metal_walk2": 0.283,
+"step_metal_walk3": 0.277,
+"step_metal_walk4": 0.316,
+"step_metal_walk5": 0.278,
+"step_metal_run1": 0.19,
+"step_metal_run2": 0.215,
+"step_metal_run3": 0.203,
+"step_metal_run4": 0.224,
+"step_metal_run5": 0.198,
+"land_metal1": 0.264,
+"land_metal2": 0.246,
+"punch1": 0.322,
+"punch2": 0.337,
+"punch3": 0.228,
+"punch4": 0.326,
+"swing1": 0.216,
+"swing2": 0.229,
+"swing3": 0.254,
+"door1": 0.695,
+"door2": 0.536,
+"knock": 1.062,
+"car_open": 0.476,
+"car_close": 0.247,
+"click1": 0.172,
+"click2": 0.274,
+"ui": 0.08,
+"ok": 0.646,
+"no": 0.297,
+"pay": 0.312,
+"win": 2.266,
+"lose": 3.229,
+"search": 0.837,
+"page": 3.392,
+"type": 1.45,
+"cuff1": 0.62,
+"cuff2": 0.178,
+"gun1": 3.959,
+"gun2": 3.95,
+"gun_in1": 0.469,
+"gun_in2": 0.477,
+"shell1": 0.691,
+"shell2": 0.62,
+"shell3": 0.444,
+"beanbag": 1.01,
+"taser": 1.058,
+"spray": 1.1,
+"blast": 1.418,
+"whistle": 1.6,
+"ring": 3.321,
+"pickup": 0.359,
+"hangup": 0.196,
+"radio_on": 0.251,
+"radio_off": 0.197,
+"radio_hiss": 0.55,
+"hurt_m1": 0.49,
+"hurt_f1": 0.543,
+"hurt_n1": 0.345,
+"hurt_m2": 0.745,
+"hurt_f2": 0.93,
+"hurt_n2": 0.299,
+"hurt_m3": 0.261,
+"hurt_f3": 0.532,
+"hurt_n3": 0.399,
+"scream_f": 1.845,
+"scream_m": 0.966,
+"crash1": 2.804,
+"crash2": 2.707,
+"bump1": 0.516,
+"bump2": 0.883,
+"glass1": 1.606,
+"glass2": 1.628,
+"glass3": 1.878,
+"splash1": 1.289,
+"splash2": 0.492,
+"thunder1": 12.433,
+"thunder2": 10.7,
+"thunder3": 11.0,
+"bird1": 1.707,
+"bird2": 1.922,
+"bird3": 1.579,
+"bird4": 2.106,
+"bird5": 1.938,
+"bird6": 5.078,
+"bird7": 2.95,
+"gull1": 2.1,
+"gull2": 3.2,
+"gull3": 3.1,
+"dog1": 0.301,
+"dog2": 0.351,
+"foghorn": 5.384,
+"horn1": 0.849,
+"horn2": 0.494,
+"horn3": 0.952,
+"car_start": 2.441,
+"skid1": 2.15,
+"skid2": 2.75,
+"trunk": 0.284,
+"pass1": 7.8,
+"pass2": 7.4,
+"pass3": 18.0
+},
+"loop": {
+"eng_idle": [
+0.12,
+3.9071
+],
+"eng_mid": [
+0.12,
+2.1
+],
+"eng_high": [
+0.12,
+3.6959
+],
+"eng_bike": [
+0.12,
+9.6
+],
+"eng_boat": [
+0.12,
+9.0
+],
+"heli": [
+0.12,
+19.7
+],
+"tyres": [
+0.12,
+10.8
+],
+"skid": [
+0.12,
+8.4
+],
+"siren_wail": [
+0.12,
+9.1844
+],
+"siren_yelp": [
+0.12,
+4.5247
+],
+"siren_amb": [
+0.12,
+5.5937
+],
+"city": [
+0.12,
+41.4
+],
+"night": [
+0.12,
+29.4
+],
+"country": [
+0.12,
+33.4
+],
+"wind": [
+0.12,
+33.4
+],
+"gale": [
+0.12,
+7.7
+],
+"sea": [
+0.12,
+33.4
+],
+"rain": [
+0.12,
+29.4
+],
+"rain_in": [
+0.12,
+29.4
+],
+"room": [
+0.12,
+19.4
+],
+"people": [
+0.12,
+33.4
+],
+"works": [
+0.12,
+19.4
+],
+"swim": [
+0.12,
+19.4
+]
+},
+"music": {
+"calm": [
+"music_Clean_Soul",
+"music_Almost_New"
+],
+"chase": [
+"music_Hot_Pursuit",
+"music_Rynos_Theme"
+],
+"case": [
+"music_Spy_Glass",
+"music_Deadly_Roulette"
+],
+"siege": [
+"music_Drums_of_the_Deep",
+"music_Crypto"
+]
+},
+"credits": {
+"music": [
+"Clean Soul",
+"Almost New",
+"Hot Pursuit",
+"Rynos Theme",
+"Spy Glass",
+"Deadly Roulette",
+"Drums of the Deep",
+"Crypto"
+],
+"people": [
+"Adam_N",
+"audible-edge",
+"CGEffex",
+"conleec",
+"dwareing",
+"GiocoSound",
+"GirlWithSoundRecorder",
+"Heigh-hoo",
+"jmpeeples",
+"JohnsonBrandEditing",
+"kyles",
+"ldezem",
+"LouisDirector",
+"misosound",
+"mrmccormack",
+"NoiseCollector",
+"PauliusI",
+"richwise",
+"SamuelGremaud",
+"Soundholder",
+"swordofkings128",
+"theneedle.tv",
+"vabadus",
+"weaveofkev",
+"xyzr_kx",
+"YleArkisto"
+]
+}
+}
