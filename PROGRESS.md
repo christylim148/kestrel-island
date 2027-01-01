@@ -18,7 +18,16 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 
 `src/06b-dress.js` gives each district its palette, pavement, trees, wall paintings, centrepiece and street furniture after the city is laid out, so old saves keep their streets. `07c-dressing.js` holds the models and `10b-murals.js` the painted atlas.
 
-## Tests (all in `test/`, run with node)
+## Inside buildings
+`src/07b-interiors.js` works out a real plan for every building and every floor: corridors, lifts, stairs, numbered flats and rooms that suit the use. Only the floor you stand on is built. `07b2-rooms.js` holds the furniture and about 50 kinds of room. Each lobby has a map board; the lift, stairs and board open the same floor map.
+
+## Quick drive
+`src/14f-autodrive.js`: tap a place on the map and the car drives there. It finds the fastest legal route (limits, turns, lights), works out its own way out of a parking space, keeps its lane, stops at red, gives way, passes stopped cars and parks at the kerb. K or Skip ahead jumps to the end.
+
+## Streets
+`fillStreets` in `15b-live.js` keeps people and traffic close to the player. Everyone it places is a real resident who is free at that moment.
+
+## Tests (all in `test/`, run with node; `test/queue.sh` runs a list three at a time)
 | Test | Checks | Last result |
 |---|---|---|
 | `loop.mjs keys` / `touch` | A bot plays the whole first shift | both finish, 0 errors |
@@ -30,6 +39,8 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 | `story.mjs` | All chapters, 3 endings, 16 personal stories, 36 plaques, saves, 6,000 different lives | pass |
 | `voices.mjs`, `tools/check_voices.py` | Speech plays in the game; a speech recogniser compared all 796 lines with the script | pass; 4 unclear at first, 3 radio words re-recorded |
 | `screens.mjs w h mouse/touch` | 30 screens per size, overflow and tap size | 0 problems |
+| `floors.mjs all 0-3`, `plan.mjs` | Every kind of building, several floors each: every room can be walked to | 266 of 267 floors |
+| `auto.mjs part trips`, `autoui.mjs w h` | Quick drive on random trips in traffic; the map button, skip and take over | see below |
 | `soak.mjs`, `bal.mjs`, `drift.mjs` | Island balance | see below |
 | `drive.mjs` | 12 driving routes | pass |
 | `cull.mjs quality '[[x,z],...]'` | Triangles in 8 directions, and that skipped things were never visible | at most 0.9% of pixels differ |
@@ -37,7 +48,7 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 | `tris.mjs`, `dist.mjs`, `mem.mjs` | Triangles, pictures, memory | see below |
 
 ## Known misses
-- Triangles, worst of 8 directions at busy spots, shadows included: high about 2.5M, medium 678k, low 377k. The spec's limits (1.6M, 600k, 300k) were passed on purpose for the richer streets.
+- Triangles, worst of 8 directions at busy spots, shadows included: high about 2.5M before the new grass, medium about 890k, low about 450k. The spec's limits (1.6M, 600k, 300k) were passed on purpose for the richer streets.
 - Frame rate on a real iPad or graphics card has not been measured.
 - With 65% solved plus help, crime settles at 30.5 a day (target 26-30). At 15% solved it is 49.1 (target 49-65).
 - Left alone for 150 days, crime rises slowly from about 40 to 54 a day, mostly revenge by victims whose case was never solved.

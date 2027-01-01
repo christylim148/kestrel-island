@@ -1,9 +1,9 @@
 // ===== MATERIALS =====
 // All surfaces are generated at load into two texture arrays:
 //   albedo + roughness, and normal + occlusion + height. One shader draws every static thing on the island.
-const LAYERS=['asphalt','paving','concrete','brick','render','stone','metal','rooftile','roofflat','timber','grass','dirt','sand','rock','bark','paint','fabric','planks','tile','field','leaves','plain'];
+const LAYERS=['asphalt','paving','concrete','brick','render','stone','metal','rooftile','roofflat','timber','grass','dirt','sand','rock','bark','paint','fabric','planks','tile','field','leaves','plain','wood'];
 const LY={};LAYERS.forEach((k,i)=>LY[k]=i);
-const LSIZE={asphalt:3.2,paving:2.4,concrete:4.2,brick:1.8,render:3.6,stone:2.6,metal:2.4,rooftile:2.4,roofflat:4,timber:2.2,grass:3.4,dirt:4,sand:4.4,rock:6,bark:1.2,paint:2,fabric:0.5,planks:2.2,tile:1.6,field:4.8,leaves:2.4,plain:2};
+const LSIZE={asphalt:3.2,paving:2.4,concrete:4.2,brick:1.8,render:3.6,stone:2.6,metal:2.4,rooftile:2.4,roofflat:4,timber:2.2,grass:3.4,dirt:4,sand:4.4,rock:6,bark:1.2,paint:2,fabric:0.5,planks:2.2,tile:1.6,field:4.8,leaves:2.4,plain:2,wood:1.1};
 const WST={none:0,sash:1,wide:2,tall:3,house:4,arch:5,strip:6,curtain:7}; // window styles
 const WRECT=[[0,0,0],[.44,.28,.82],[.64,.30,.84],[.48,.18,.86],[.42,.31,.80],[.5,.22,.82],[.88,.62,.84],[1,0,1]]; // width share, sill, head
 const WBAY={none:4,sash:2.3,wide:3.1,tall:2.7,house:2.8,arch:3.3,strip:4.4,curtain:1.55};
@@ -22,6 +22,8 @@ function* genTextures(n){
   for(let y=0;y<n;y++)for(let x=0;x<n;x++)str[y*n+x]=f64[((y>>4)%n)*n+x];
   yield;
   const S=(f,x,y)=>f[((y%n+n)%n)*n+((x%n+n)%n)];
+  // a lawn is thousands of separate blades lying over each other
+  const gv=new Float32Array(n*n).fill(.34),gh=new Float32Array(n*n),gt=new Float32Array(n*n);{const q=new RNG(4401),L=n/24,N2=Math.round(n*n/(n>=512?13:4));for(let b=0;b<N2;b++){const a=q.f()*TAU,l=L*q.r(.55,1.25),z=b/N2,v=q.r(.66,1.0)*(.58+.42*z),t=q.f(),bend=q.r(-.5,.5);let x=q.f()*n,y=q.f()*n,d=a;const w=n>=512?1:0;for(let k=0;k<l;k++){const u=k/l;d=a+bend*u;x+=Math.cos(d);y+=Math.sin(d);const e=v*(.62+.5*u);for(let j=0;j<=(u<.7?w:0);j++){const i=(((y+j*Math.cos(d))|0)%n+n)%n*n+(((x-j*Math.sin(d))|0)%n+n)%n;gv[i]=e*(j?.86:1);gh[i]=z*.6+u*.4;gt[i]=t}}}}
   const defs={ // returns [r,g,b (0..1 linear-ish sRGB), rough, height]
     asphalt:(x,y,i)=>{const s=f128[i],a=f4[i],crack=smooth(0.028,0.0,w5.e[i]+(f16[i]-0.5)*0.05)*smooth(0.45,0.62,f2[i]);const patch=smooth(0.60,0.615,f2[(i+n*37)%(n*n)]);let v=0.315+(a-0.5)*0.12+(s-0.5)*0.085+(f64[i]-0.5)*0.04-patch*0.045;v-=crack*0.11;const st=s>0.9?0.035:0;return[v+st,v+st,v*1.015+st,0.92-patch*0.06-(1-s)*0.05,0.5+(s-0.5)*0.5-crack*0.9]},
     paving:(x,y,i)=>{const cs=n/4,row=Math.floor(y/cs),ox=(x+(row%2)*cs/2),c=Math.floor(ox/cs)%4,u=(ox%cs)/cs,v=(y%cs)/cs,e=Math.min(u,1-u,v,1-v);const j=smooth(0.0,0.022,e),t=hash1(row*31+c*7+5);let g=0.56+(t-0.5)*0.09+(f8[i]-0.5)*0.12+(f128[i]-0.5)*0.05;g*=0.62+0.38*j;const gum=smooth(0.72,0.78,f16[(i*3)%(n*n)])*0.05;return[g-gum,g*0.985-gum,g*0.95-gum,0.86,j*0.8+(f64[i]-0.5)*0.12+t*0.06]},
@@ -33,7 +35,7 @@ function* genTextures(n){
     rooftile:(x,y,i)=>{const rows=10,cols=8,rh=n/rows,r=Math.floor(y/rh),v=(y%rh)/rh,cw=n/cols,ox=x+(r%2)*cw/2,c=Math.floor(ox/cw)%cols,u=(ox%cw)/cw,t=hash1(r*37+c*11);const e=Math.min(u,1-u);const h=(1-v)*0.75*smooth(0,0.05,e);let g=0.70+(t-0.5)*0.24+(f16[i]-0.5)*0.16;g*=0.6+0.4*smooth(0,0.12,1-v)*smooth(0,0.04,e);const mo=smooth(0.62,0.75,f8[i])*0.25;return[lerp(g,0.36,mo),lerp(g,0.40,mo),lerp(g,0.27,mo),0.88,h]},
     roofflat:(x,y,i)=>{const g=0.45+(f4[i]-0.5)*0.18+(f128[i]-0.5)*0.12;const s=Math.min(1,Math.abs((x/n*3%1)-0.5)*70);return[g*(0.8+0.2*s),g*(0.8+0.2*s),g*0.98*(0.8+0.2*s),0.94,0.5+(f128[i]-0.5)*0.4+(1-s)*0.3]},
     timber:(x,y,i)=>{const b=12,bh=n/b,r=Math.floor(y/bh),v=(y%bh)/bh,t=hash1(r*7+2);const gr=S(f64,(x>>4)+r*31,y*2);const g=(0.74+(t-0.5)*0.2+(gr-0.5)*0.30+(f8[i]-0.5)*0.1)*(0.55+0.45*smooth(0,0.09,v));return[g,g*0.96,g*0.9,0.86,smooth(0,0.09,v)*0.5+v*0.3+(gr-0.5)*0.2]},
-    grass:(x,y,i)=>{const b=S(f128,x,(y>>1)),a=f4[i],c=f16[i];const g=0.30+(a-0.5)*0.14+(b-0.5)*0.22+(c-0.5)*0.08;const dry=smooth(0.52,0.78,f8[i]);return[lerp(g*0.82,g*1.12,dry),lerp(g*1.02,g*1.04,dry),lerp(g*0.42,g*0.62,dry),0.97,b*0.7+c*0.3]},
+    grass:(x,y,i)=>{const g=.58*gv[i]*(.86+.28*f4[i]),dry=gt[i]>.88?.8:smooth(.56,.80,f8[i])*.55,y2=gt[i]*.16;return[lerp(g*(.74+y2),g*1.18,dry),lerp(g*(1.04+y2*.3),g*1.02,dry),lerp(g*.36,g*.58,dry),.95,gh[i]]},
     dirt:(x,y,i)=>{const g=0.42+(f4[i]-0.5)*0.22+(f64[i]-0.5)*0.12;const p=w40.e[i]>0.5&&w40.id[i]>0.7?0.10:0;return[g*1.05+p,g*0.90+p,g*0.70+p,0.96,0.45+(f16[i]-0.5)*0.6+p*3]},
     sand:(x,y,i)=>{const rp=Math.sin((y/n*TAU*10)+(f4[i]-0.5)*9)*0.5+0.5;const g=0.76+(f8[i]-0.5)*0.08+(f128[i]-0.5)*0.07+rp*0.02;return[g,g*0.895,g*0.72,0.95,0.4+rp*0.25+(f128[i]-0.5)*0.1]},
     rock:(x,y,i)=>{const r=1-Math.abs(f4[i]-0.5)*2,c=smooth(0,0.09,w5.e[i]+(f16[i]-0.5)*0.12);const g=(0.36+r*0.16+(f16[i]-0.5)*0.22+(f64[i]-0.5)*0.08)*(0.7+0.3*c);const l=smooth(0.62,0.72,f8[i])*0.05;return[g*1.02+l,g*0.99+l,g*0.93,0.92,(f4[i]*0.7+f16[i]*0.5)*(0.6+0.4*c)]},
@@ -44,9 +46,10 @@ function* genTextures(n){
     tile:(x,y,i)=>{const c=n/4,u=x%c,v=y%c,e=Math.min(u,c-u,v,c-v)/(n/512),j=smooth(1,2.6,e),t=hash1((x/c|0)*7+(y/c|0)*13);const g=lerp(0.6,0.88+(t-0.5)*0.05+(f4[i]-0.5)*0.05,j);return[g,g,g*0.98,lerp(0.9,0.28,j),j]},
     field:(x,y,i)=>{const p=Math.sin(x/n*TAU*7+(f16[i]-0.5)*1.2)*0.5+0.5;const g=0.5+(f64[i]-0.5)*0.25+(p-0.5)*0.22;return[g,g,g,0.97,p*0.8+f64[i]*0.2]},
     leaves:(x,y,i)=>{const c=w40.id[i],e=smooth(0.02,0.3,w40.e[i]);const g=0.34+c*0.2+(f16[i]-0.5)*0.14;return[g*(0.72+e*0.3),g*(0.92+e*0.2),g*0.44,0.85,e*0.7+c*0.3]},
+    wood:(x,y,i)=>{const w=S(f4,x>>2,y),gr=S(f128,x>>5,y),g2=S(f64,(x>>3)+91,y),ring=Math.sin((w*9+f8[i]*.9)*TAU)*.5+.5;const g=.80+(ring-.5)*.15+(gr-.5)*.16+(g2-.5)*.10+(f4[i]-.5)*.10,po=gr>.80?.10:0;return[g-po,(g-po)*.965,(g-po)*.90,.46+gr*.16,.5+(gr-.5)*.25-po]},
     plain:(x,y,i)=>{const g=0.95+(f4[i]-0.5)*0.04;return[g,g,g,0.6,0.5+(f64[i]-0.5)*0.04]},
   };
-  const NS={asphalt:1.3,paving:2.2,concrete:1.2,brick:2.6,render:1.0,stone:2.2,metal:5,rooftile:4,roofflat:1.2,timber:2.4,grass:2.2,dirt:2.4,sand:1.5,rock:5,bark:3.5,paint:0.5,fabric:0.9,planks:1.0,tile:1.3,field:4.5,leaves:3.6,plain:0.2};
+  const NS={asphalt:1.3,paving:2.2,concrete:1.2,brick:2.6,render:1.0,stone:2.2,metal:5,rooftile:4,roofflat:1.2,timber:2.4,grass:1.5,dirt:2.4,sand:1.5,rock:5,bark:3.5,paint:0.5,fabric:0.9,planks:1.0,tile:1.3,field:4.5,leaves:3.6,plain:0.2,wood:0.45};
   const H=new Float32Array(n*n);
   for(let l=0;l<N;l++){const k=LAYERS[l],f=defs[k],o=l*n*n*4;for(let y=0,i=0;y<n;y++)for(let x=0;x<n;x++,i++){const c=f(x,y,i),p=o+i*4;A[p]=clamp01(c[0])*255;A[p+1]=clamp01(c[1])*255;A[p+2]=clamp01(c[2])*255;A[p+3]=clamp01(c[3])*255;H[i]=c[4]}
     const q=NS[k]*n/512;for(let y=0,i=0;y<n;y++)for(let x=0;x<n;x++,i++){const p=o+i*4;const dx=(H[y*n+(x+1)%n]-H[y*n+(x+n-1)%n])*q,dy=(H[((y+1)%n)*n+x]-H[((y+n-1)%n)*n+x])*q,m=1/Math.sqrt(dx*dx+dy*dy+1);M[p]=(-dx*m*0.5+0.5)*255;M[p+1]=(-dy*m*0.5+0.5)*255;M[p+2]=clamp01(0.62+H[i]*0.5)*255;M[p+3]=clamp01(H[i])*255}
@@ -78,8 +81,8 @@ vec4 lampAt(vec3 wp){return texture2D(uLampMap,(wp.xz+4096.)/8192.);}
 `;
 const GL_WORLD=/*glsl*/`
 varying vec2 vUvM;varying vec3 vWP,vWN;flat varying vec4 vM,vW;
-uniform float uLS[22];uniform sampler2D uMur;
-vec3 gAlb;float gRough,gMetal,gAO;vec3 gEm;vec3 gNt;
+uniform float uLS[23];uniform sampler2D uMur;
+vec3 gAlb;float gRough,gMetal,gAO,gSunK=1.;vec3 gEm;vec3 gNt;
 void layerAt(float l,vec2 uv,out vec4 a,out vec4 n){a=texture(uAlb,vec3(uv,l));n=texture(uNrm,vec3(uv,l));a.rgb=toLin(a.rgb);}
 // breaks up repetition with a second, larger, rotated copy
 void layerMix(float l,vec2 m,out vec4 a,out vec4 n){vec2 uv=m/uLS[int(l)];layerAt(l,uv,a,n);}
@@ -132,7 +135,7 @@ void surface(inout vec4 diffuse){
   float up=vWN.y;vec4 lm=lampAt(vWP);float hg=vWP.y-lm.g;float fw=length(fwidth(vUvM));
   if(kind<.5||kind==8.||kind==10.||kind==9.){
     layerMix(layer,vUvM,a,n);gAlb=a.rgb*tint;gRough=a.a;gNt=n.xyz*2.-1.;gNt.z=sqrt(max(.05,1.-dot(gNt.xy,gNt.xy)));gAO=n.z;
-    float big=fb(vWP.xz*.045+vWP.y*.06)*.55+fb(vWP.zx*.31)*.45;gAlb*=.80+.40*big;
+    float big=fb(vWP.xz*.045+vWP.y*.06)*.55+fb(vWP.zx*.31)*.45;if(kind!=10.)gAlb*=.80+.40*big;
     if(layer==15.||layer==6.)gMetal=layer==6.?.35:.12;
     if(kind==8.){ // road markings, uv = metres across from the centre, metres along
       float x=vUvM.x,y=vUvM.y,hw=vW.x*.1,t=vW.y,ax=abs(x);float aa=max(fwidth(x),.004);float wear=smoothstep(.22,.55,fb(vUvM*2.6))*.75+.25;float ln=0.;
@@ -148,7 +151,7 @@ void surface(inout vec4 diffuse){
       float oil=smoothstep(.62,.8,fb(vUvM*vec2(.9,.22)+3.))*exp(-pow(ax-(t==2.?1.9:3.4),2.)*1.4);gAlb*=1.-.35*oil;
       if(t==4.){float gr=exp(-pow((ax-.95)*2.2,2.));gAlb=mix(gAlb,gAlb*vec3(.7,.95,.55),(1.-gr)*.35);}
     }else if(up<.5&&kind<.5){float dirt=smoothstep(1.4,0.,hg+(fb(vUvM*1.3)-.5)*1.4);gAlb*=mix(vec3(1.),vec3(.58,.54,.48),dirt*.65);float st=smoothstep(.52,.85,vn(vec2(vUvM.x*3.1,vUvM.y*.16)));gAlb*=1.-.16*st;gAO*=mix(.62,1.,smoothstep(0.,1.7,hg));}
-    if(kind==10.){gAO*=.10;}
+    if(kind==10.){gAO*=.10;if(abs(vWN.y)<.6)gSunK=smoothstep(.16,.42,dot(normalize(vWN),uSun));}
   }else if(kind==4.||kind==5.){ // whole wall with a window grid. uv counts bays and storeys
     vec2 dim=vec2(vW.x,vW.y)*.05;float st=vW.z;vec2 cell=floor(vUvM),f=fract(vUvM);vec3 V=wallSpaceV();
     vec2 m=vUvM*dim;layerMix(layer,m,a,n);vec3 wall=a.rgb*tint;float wr=a.a;vec3 nt=n.xyz*2.-1.;nt.z=sqrt(max(.05,1.-dot(nt.xy,nt.xy)));
@@ -192,7 +195,7 @@ function lit(mat,o={}){
     if(o.vert)s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n'+o.vert);
     if(o.vertNormal)s.vertexShader=s.vertexShader.replace('#include <beginnormal_vertex>','#include <beginnormal_vertex>\n'+o.vertNormal);
     if(!o.ownWP)s.vertexShader=s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nvec4 wpq=vec4(transformed,1.);\n#ifdef USE_INSTANCING\nwpq=instanceMatrix*wpq;\n#endif\nvWP=(modelMatrix*wpq).xyz;');
-    for(const [k,v] of Object.entries(o.replace||{}))s.fragmentShader=s.fragmentShader.replace(k,v);
+    if(o.sunK)s.fragmentShader=s.fragmentShader.replace('#include <lights_fragment_begin>',sunLights);for(const [k,v] of Object.entries(o.replace||{}))s.fragmentShader=s.fragmentShader.replace(k,v);
     for(const [k,v] of Object.entries(o.replaceV||{}))s.vertexShader=s.vertexShader.replace(k,v);
     if(o.tone===undefined&&R.directTone)s.fragmentShader=s.fragmentShader.replace('#include <colorspace_fragment>','gl_FragColor.rgb=toneAll(gl_FragColor.rgb);\n').replace('#include <common>','#include <common>\n'+GL_TONE);
   };
@@ -206,7 +209,8 @@ vec3 toneAll(vec3 c){c*=uExpo/.6;c=mat3(.59719,.07600,.02840,.35458,.90834,.1338
 `;
 U.uExpo={value:1};U.uSigns={value:null};U.uMur={value:null};U.uLS={value:LAYERS.map(k=>LSIZE[k])};
 let MAT={};
-const WORLD_OPTS={key:'world',
+const sunLights=()=>THREE.ShaderChunk.lights_fragment_begin.replace(/getShadow\( directionalShadowMap\[ i \]/g,'gSunK*getShadow( directionalShadowMap[ i ]');
+const WORLD_OPTS={key:'world',sunK:1,
   vertHead:'attribute vec4 aM,aW;varying vec2 vUvM;varying vec3 vWP,vWN;flat varying vec4 vM,vW;',
   vert:'vUvM=uv;vM=aM;vW=aW;vec3 wnq=normal;\n#ifdef USE_INSTANCING\nwnq=mat3(instanceMatrix)*wnq;\n#endif\nvWN=normalize(mat3(modelMatrix)*wnq);',
   fragHead:'uniform sampler2D uSigns;\n'+GL_WORLD,

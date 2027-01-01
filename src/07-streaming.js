@@ -229,13 +229,13 @@ function buildMaps(q){
 }
 function makeTerrainMaterial(){return lit(new THREE.MeshStandardMaterial({color:'#ffffff'}),{key:'terr',
   vertHead:'varying vec3 vWP,vWN;',vert:'vWN=normal;',
-  fragHead:'uniform sampler2D uSplat,uIsland;uniform float uLS[22];varying vec3 vWP,vWN;vec3 gN2;float gR2,gA2;vec3 gE2;\n'+/*glsl*/`
+  fragHead:'uniform sampler2D uSplat,uIsland;uniform float uLS[23];varying vec3 vWP,vWN;vec3 gN2;float gR2,gA2;vec3 gE2;\n'+/*glsl*/`
   void lay(float l,vec2 m,float s,out vec3 c,out vec4 n,out float r){vec4 a=texture(uAlb,vec3(m/uLS[int(l)]*s,l));n=texture(uNrm,vec3(m/uLS[int(l)]*s,l));c=toLin(a.rgb);r=a.a;}
   vec3 ground(){vec2 p=vWP.xz;vec4 s=texture2D(uSplat,(p+4096.)/8192.);float dist=length(vWP-cameraPosition);float slope=1.-normalize(vWN).y;
     float n1=fb(p*.021),n2=fb(p*.13+4.),far=smoothstep(40.,260.,dist);vec3 c,c2;vec4 n,m;float r,r2;
-    lay(10.,p,1.,c,n,r);vec3 cb;vec4 nb;float rb;lay(10.,p.yx*.23+9.,1.,cb,nb,rb);c=mix(c*(cb/.09)*.8+c*.2,cb*1.05,far*.7)*vec3(1.42,1.18,1.5);c=mix(c,c*vec3(1.22,1.10,.86),smoothstep(.45,.72,n1)*.8);c=mix(c,c*vec3(.72,.86,.66),smoothstep(.5,.3,n1)*.7);c*=.82+.4*n2;
+    lay(10.,p,1.,c,n,r);vec3 cb;vec4 nb;float rb;lay(10.,mat2(.799,.602,-.602,.799)*p*.63+9.,1.,cb,nb,rb);{float kb=smoothstep(.42,.58,fb(p*.31+20.));c=mix(c,cb,kb);n=mix(n,nb,kb);c=mix(c,vec3(.066,.110,.0150),far*.75);}c*=vec3(1.42,1.18,1.5);c=mix(c,c*vec3(1.22,1.10,.86),smoothstep(.45,.72,n1)*.8);c=mix(c,c*vec3(.72,.86,.66),smoothstep(.5,.3,n1)*.7);c*=.82+.4*n2;
     // meadow flowers seen from further off, in the same drifts as the real ones
-    {float pt=fb(p*.027+3.);float mk=smoothstep(.44,.62,pt+(n2-.5)*.3)*(1.-smoothstep(.2,.5,s.r))*(1.-step(.1,s.g))*smoothstep(.10,.03,slope)*smoothstep(1.2,2.5,vWP.y)*smoothstep(330.,260.,vWP.y);vec2 q=mat2(.8,-.6,.6,.8)*p*4.3+fb(p*1.9)*2.5;vec2 iq=floor(q);float hq=h21(iq);float dot1=smoothstep(.20,.10,length((fract(q)-.5)*vec2(1.,.8+hq*.5)-.55*(vec2(fract(hq*13.1),fract(hq*7.3))-.5)))*step(.6,hq)*smoothstep(9.,20.,dist);float hu=fb(p*.011+40.)*3.+fract(hq*31.)*1.2;vec3 fc=hu<1.1?vec3(.80,.06,.04):hu<1.7?vec3(.90,.58,.05):hu<2.3?vec3(.82,.80,.72):hu<3.?vec3(.30,.18,.66):vec3(.84,.26,.48);c=mix(c,fc,mk*mix(dot1*.8,.16,smoothstep(22.,80.,dist)));}
+    {float pt=fb(p*.027+3.);float mk=smoothstep(.44,.62,pt+(n2-.5)*.3)*(1.-smoothstep(.3,.5,s.r))*(1.-step(.1,s.g))*smoothstep(.10,.03,slope)*smoothstep(1.2,2.5,vWP.y)*smoothstep(330.,260.,vWP.y);vec2 q=mat2(.8,-.6,.6,.8)*p*4.3+fb(p*1.9)*2.5;vec2 iq=floor(q);float hq=h21(iq);float dot1=smoothstep(.20,.10,length((fract(q)-.5)*vec2(1.,.8+hq*.5)-.55*(vec2(fract(hq*13.1),fract(hq*7.3))-.5)))*step(.6,hq)*smoothstep(9.,20.,dist);float hu=fb(p*.011+40.)*3.+fract(hq*31.)*1.2;vec3 fc=hu<1.1?vec3(.80,.06,.04):hu<1.7?vec3(.90,.58,.05):hu<2.3?vec3(.82,.80,.72):hu<3.?vec3(.30,.18,.66):vec3(.84,.26,.48);c=mix(c,fc,mk*mix(dot1*.8,.16,smoothstep(22.,80.,dist)));}
     // woodland floor
     lay(11.,p,1.,c2,m,r2);float w=clamp((s.b*1.5-.55+(n2-.5)*1.2),0.,1.)*.8;c=mix(c,mix(c2*vec3(.55,.5,.4),c*.7,.35),w);n=mix(n,m,w);
     float bare=smoothstep(.66,.74,n2+.06*(n1-.5))*.65;c=mix(c,c2*.85,bare);n=mix(n,m,bare);
@@ -246,7 +246,7 @@ function makeTerrainMaterial(){return lit(new THREE.MeshStandardMaterial({color:
     // rock on steep and high ground
     float rk=smoothstep(.17,.30,slope+(n2-.5)*.13)+smoothstep(360.,440.,vWP.y+(n1-.5)*120.)*.85;rk=clamp(rk,0.,1.);if(rk>.01){vec3 an=abs(vWN);vec2 q=an.y>.72?p:an.x>an.z?vWP.zy:vWP.xy;lay(13.,q,1.,c2,m,r2);vec3 c3;vec4 m3;float r3;lay(13.,q*.17,1.,c3,m3,r3);c=mix(c,mix(c2,c3,.5+.3*far)*(.8+.4*n1),rk);n=mix(n,mix(m,m3,.4),rk);r=mix(r,r2,rk);}
     // paving in towns
-    if(s.r>.02){lay(1.,p,1.,c2,m,r2);float k=smoothstep(.25,.6,s.r+(n2-.5)*.7);c2=c2*vec3(.98,.90,.78)*(.78+.45*n1);c=mix(c,c2,k);n=mix(n,m,k);r=mix(r,r2,k);}
+    if(s.r>.2){vec2 sl=vec2(uLS[1]*.25);float rw=floor(p.y/sl.y);vec2 q=vec2((floor(p.x/sl.x+mod(rw,2.)*.5)+.5-mod(rw,2.)*.5)*sl.x,(rw+.5)*sl.y);float sq=texture2D(uSplat,(q+4096.)/8192.).r;float k=mix(step(.5,sq+(h21(floor(q/sl+.5))-.5)*.10),smoothstep(.4,.6,s.r),smoothstep(30.,90.,dist));lay(1.,p,1.,c2,m,r2);c2=c2*vec3(.98,.90,.78)*(.78+.45*n1);c=mix(c,c2,k);n=mix(n,m,k);r=mix(r,r2,k);}
     // road network when far away
     vec4 rd=texture2D(uIsland,(p+4096.)/8192.);float fk=smoothstep(110.,240.,dist);c=mix(c,vec3(.30,.29,.27),rd.g*fk*.9);c=mix(c,vec3(.085,.085,.088),rd.r*fk);c=mix(c,vec3(.27,.22,.15),rd.b*fk);
     vec4 lm=lampAt(vWP);gE2=c*vec3(1.,.73,.46)*lm.r*uNight*3.1;

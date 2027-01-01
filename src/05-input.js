@@ -1,7 +1,7 @@
 // ===== INPUT =====
 // One place for keys, mouse, touch. IN holds the live state; actions arrive through press(name) and hold flags.
 const IN={keys:new Set(),mx:0,my:0,lx:0,ly:0,sprint:false,fire:false,aim:false,gas:0,brake:0,hb:false,touch:false,hybrid:false,locked:false,stick:null,look:null,pads:new Map(),held:{}};
-const KEYMAP={KeyE:'use',KeyQ:'talk',KeyR:'radio',KeyT:'phone',KeyM:'map',KeyJ:'cases',KeyC:'crouch',KeyV:'camera',KeyF:'siren',KeyG:'lights',Tab:'wheel',Escape:'pause',Space:'jump',KeyH:'horn',KeyN:'speed',F3:'debug',KeyX:'putaway',KeyL:'torch',KeyZ:'geardown'};
+const KEYMAP={KeyE:'use',KeyQ:'talk',KeyR:'radio',KeyT:'phone',KeyM:'map',KeyJ:'cases',KeyC:'crouch',KeyV:'camera',KeyF:'siren',KeyG:'lights',Tab:'wheel',Escape:'pause',Space:'jump',KeyH:'horn',KeyN:'speed',F3:'debug',KeyX:'putaway',KeyL:'torch',KeyZ:'geardown',KeyK:'skipdrive'};
 function releaseAllInputs(){ // the only way input state is ever cleared, called on every interruption
   IN.keys.clear();IN.mx=IN.my=IN.lx=IN.ly=0;IN.sprint=IN.fire=IN.hb=false;if(!S.settings||!S.settings.aimToggle||!IN.touch)IN.aim=false;IN.gas=IN.brake=0;IN.px=IN.py=IN.pg=IN.pb=0;IN.phb=IN.psp=false;IN.held={};
   if(IN.stick){const el=IN.stick.el;try{el.releasePointerCapture(IN.stick.id)}catch(e){}IN.stick=null}if(IN.look){IN.look=null}

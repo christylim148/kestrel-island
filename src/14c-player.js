@@ -22,7 +22,8 @@ function meStep(dt){const p=S.pl,C=CONFIG.player;readMove(mv);if(!(mv.x===mv.x&&
   if(ME.crouch)p.quiet=1;else p.quiet=0}
 function driveStep(dt){const c=R.car,p=S.pl;readMove(mv);let gas=Math.max(IN.gas,mv.y>0?mv.y:0),brake=Math.max(IN.brake,mv.y<0?-mv.y:0),st=-mv.x;gas=Math.max(gas,IN.pg||0);brake=Math.max(brake,IN.pb||0);const hb=IN.hb||IN.phb||IN.keys.has('Space');if(R.dialog||p.seat)gas=brake=st=0;c.manual=S.settings.gearbox==='manual';
   if(IN.touch&&!IN.hybrid&&!c.C.fly){gas=Math.max(IN.gas,IN.pg||0);brake=Math.max(IN.brake,IN.pb||0)}
-  if(c.C.fly){c.on=true;c.ctl={x:0,y:IN.touch?mv.y:(IN.keys.has('KeyW')?1:0)-(IN.keys.has('KeyS')?1:0)};const up=(IN.keys.has('Space')||IN.gas?1:0),dn=IN.keys.has('ShiftLeft')||IN.keys.has('KeyC')||IN.brake?1:0;c.step(dt,up,dn,st,false)}else c.step(dt,gas,brake,st,hb,S.settings.handling!=='real');
+  if(autoOn()){if(R.dialog)brake=0;if(gas>.3||brake>.3||hb||Math.abs(st)>.45&&!R.dialog)stopAuto('You have the wheel.');else{const a=autoStep(dt,c);if(R.car===c){gas=a.gas;brake=a.brake;st=a.st;c.manual=false;c.step(dt,gas,brake,st,a.hb,true)}}if(R.car!==c)return}
+  else if(c.C.fly){c.on=true;c.ctl={x:0,y:IN.touch?mv.y:(IN.keys.has('KeyW')?1:0)-(IN.keys.has('KeyS')?1:0)};const up=(IN.keys.has('Space')||IN.gas?1:0),dn=IN.keys.has('ShiftLeft')||IN.keys.has('KeyC')||IN.brake?1:0;c.step(dt,up,dn,st,false)}else c.step(dt,gas,brake,st,hb,S.settings.handling!=='real');autoHudStep(dt);
   c.lights=c.lights===2?2:(U.uNight.value>0.3||S.wx.fog>0.001||S.wx.rain>0.4?1:c.lamp?1:0);ME.x=c.x;ME.y=c.y;ME.z=c.z;ME.v=c.speed;ME.yaw=c.yaw;S.pl.stats.dist+=c.speed*dt;if(c.speed>1.5)ME.lookOff=damp(ME.lookOff||0,0,IN.look||Math.abs(IN.lx)>0.5?0:1.6,dt);
   carFx(c,dt);
   // people are never simply driven over
