@@ -1,0 +1,14 @@
+// lists every line that gets a recorded voice. node tools/voice_lines.mjs > lines.json
+import fs from 'fs';import * as m from '../test/bundle.mjs';const ev=m.ev;const out=new Map();const add=(who,t)=>{t=String(t).trim();if(!t)return;const id=ev('vId')(who,t);if(out.has(id)&&out.get(id).t!==t)throw Error('clash '+t);out.set(id,{id,who,t})};
+const C=ev('CAST'),sc=(k,s)=>{for(const l of s[0])add(k,l);for(const c of s.slice(1))for(const l of c[1])add(k,l)};
+for(const c of ev('STORY'))for(const q of c.steps){if(q.k==='talk'&&Array.isArray(q.s))sc(q.w,q.s);if(q.v&&q.v[1])for(const l of q.v[1].split(/(?<=[.?!]) (?=They turned off)/))add(q.v[0],l)}
+for(const e of Object.values(ev('ENDINGS')))for(const l of e.l)add('ada',l);for(const[k,L]of Object.entries(ev('LIVES')))for(const s of L)sc(k,s);for(const[k,t]of Object.entries(ev('IDLE')))add(k,t);
+for(const p of [...ev('PLQ'),...Object.values(ev('PLQL'))])add('plq',p[1]);
+const both=t=>{add('m',t);add('f',t)};const LF=ev('LF'),fp=ev('firstP');for(const L of [...Object.values(LF.born),LF.young,LF.mid,LF.old,LF.secret])for(const t of L)both(fp(t)+'.');for(const t of LF.want)both(fp('wants '+t)+'.');for(const t of ev('ISLE'))both(t);for(const p of ev('PLQ'))both(p[1]);for(const[,t]of ev('QS'))both(t);
+// fixed things people say, read straight from the code
+const src=fs.readFileSync(new URL('../test/bundle.mjs',import.meta.url),'utf8');const grab=(a,z)=>{const i=src.indexOf(a),j=src.indexOf(z,i+10);if(i<0||j<0)throw Error(a);return src.slice(i,j)};
+const strs=s=>[...s.matchAll(/'((?:[^'\\\n]|\\.)*)'/g)].map(x=>x[1].replace(/\\'/g,"'").replace(/\\u2019/g,'\u2019')).filter(t=>/^(\.\.\.|\()?[A-Z"]/.test(t)&&/[.?!]$/.test(t)&&t.includes(' ')||/^(What|Yes|No|\.\.\.|Fine|Officer)[.?!]$/.test(t));
+const skip=/They look at you|Walk them back|Case opened|See Cases|marked on/;for(const s of[grab('function greet(b)','function dialogScreen'),grab('function talkDo(b,k)','function buyMeal'),grab('function makeCall(I)','const QS=')])for(const t of strs(s))if(!skip.test(t))both(t);
+for(const x of src.matchAll(/\bsay\([^()]*?,('(?:[^'\\\n]|\\.)*'(?:[^()\n]*)|\[[^\]]*\]|[^()\n]*\?[^()\n]*)\)/g))for(const t of strs(x[1]))both(t);
+for(const x of src.matchAll(/\bradio\(([^`]*?)\)/g))for(const t of strs(x[1]))add('rd',t);add('rd','All units.');for(const I of Object.values(ev('INC')))add('rd',ev('cap')(I.n.toLowerCase())+'.');for(const D of ev('CONFIG').districts)add('rd','In '+D.name+'.');
+const v={};for(const k in C)v[k]=C[k].v;fs.writeFileSync(process.argv[2],JSON.stringify({v:{...v,m:'am_michael',f:'af_heart',rd:'bf_emma',plq:'bm_george'},L:[...out.values()]}));const A=[...out.values()];console.log(A.length,'lines',A.reduce((a,x)=>a+x.t.length,0),'letters');const n={};for(const x of A)n[x.who]=(n[x.who]||0)+1;console.log(JSON.stringify(n));if(process.argv[3])console.log(A.filter(x=>x.who===process.argv[3]).map(x=>x.t).join('\n'));

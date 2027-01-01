@@ -3,7 +3,7 @@
 // AU.ctx exists only after the first tap or key, as browsers require.
 const AU={ctx:null,on:false,man:null,buf:new Map(),get:new Map(),last:{},live:0,missing:new Set()};
 const AUDIO_DIR='audio/';
-function initAudio(){if(AU.ctx)return;const C=globalThis.AudioContext||globalThis.webkitAudioContext;if(!C)return;let x;try{x=new C()}catch(e){return}AU.ctx=x;
+function initAudio(){if(AU.ctx)return;const C=globalThis.AudioContext||globalThis.webkitAudioContext;if(!C)return;let x;try{x=new C()}catch(e){return}AU.ctx=x;voiceInit();
   const g=(v,to)=>{const n=x.createGain();n.gain.value=v;n.connect(to);return n};const lim=x.createDynamicsCompressor();lim.threshold.value=-8;lim.ratio.value=8;lim.attack.value=0.004;lim.release.value=0.18;lim.connect(x.destination);
   AU.master=g(0.8,lim);AU.sfx=g(1,AU.master);AU.music=g(0.4,AU.master);AU.voice=g(0.9,AU.master);AU.amb=g(0.7,AU.master);
   AU.on=true;applyVolumes();initLoops();musicInit();x.resume&&x.resume().catch(()=>{});

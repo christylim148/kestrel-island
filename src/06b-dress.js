@@ -55,6 +55,7 @@ function dressIsland(rng){
   W.plaques=[];W.centres=[];
   // one centrepiece per district, in the open and close to a footpath
   for(const D of CONFIG.districts){let best=null;for(let i=0;i<2600&&!best;i++){const q=12+i*.1*Math.min(1,D.r/340),a=i*2.4,x=D.x+Math.cos(a)*q,z=D.z+Math.sin(a)*q;if(terrainH(x,z)<(i<1900?1.4:.9)||nearRoad(x,z,5.4)||inB(x,z,i<1900?5.6:4.6)||!nearRoad(x,z,i<1300?17:34))continue;terrainN(x,z,_dn);if(_dn.y<(i<1600?.985:.95))continue;best={x,z}}
+    for(let i=0;i<6000&&!best;i++){const q=i*.12,a=i*2.4,x=D.x+Math.cos(a)*q,z=D.z+Math.sin(a)*q;if(terrainH(x,z)<.75||nearRoad(x,z,5)||inB(x,z,4.4)||!nearRoad(x,z,60))continue;terrainN(x,z,_dn);if(_dn.y>.93)best={x,z}}
     if(!best){W.genNotes.push('no centre for '+D.name);continue}
     for(let i=W.props.length-1;i>=0;i--){const p=W.props[i];if(hyp(p.x-best.x,p.z-best.z)<5.6)p.gone=1}for(let i=0;i<W.nTrees;i++)if(hyp(W.trees[i*5]-best.x,W.trees[i*5+2]-best.z)<6.2)W.trees[i*5+1]=-90;W.parked.forEach(p=>{if(hyp(p.x-best.x,p.z-best.z)<7.5)p.gone=1});
     const y=terrainH(best.x,best.z);W.sites.push({k:'mon',n:MONN[D.id],x:best.x,z:best.z,y,rot:D.ang,r:5.2,i:D.id});used.add({x:best.x,z:best.z,r:5},best.x,best.z,best.x,best.z);add('monbase',best.x,best.z,0,y,1,0);W.centres[D.id]=best;

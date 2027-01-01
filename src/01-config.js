@@ -11,8 +11,8 @@ const CONFIG = {
   },
   quality: {                      // section 4 budgets
     high:   { fps:60, people:60, mid:170, cars:40, view:2500, dpr:2,   cascades:3, shadowFar:380, msaa:4, stars:7000, hiCars:11, dress:1.6, mural:4096, lod:0.85, shadow:2048, lights:12, detail:190, floors:3, sh:2, texSize:512, trees:84000, treeNear:52, grass:6000, grassR:44, ao:true,  bloom:true, farStep:4 },
-    medium: { fps:60, people:28, mid:70,  cars:18, view:1100, dpr:1.5, cascades:2, shadowFar:190, msaa:4, stars:2600, hiCars:3, dress:0.4, mural:2048, lod:0.45, shadow:1024, lights:6,  detail:64,  floors:1, sh:1, texSize:256, trees:26000,  treeNear:24, grass:1800,  grassR:30, ao:false, bloom:true, farStep:8 },
-    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadowFar:110, msaa:0, stars:2600, hiCars:2, dress:0.2, mural:2048, lod:0.45, shadow:1024, lights:3,  detail:40,  floors:0, sh:0, texSize:256, trees:9000,  treeNear:12, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8  },
+    medium: { fps:60, people:28, mid:70,  cars:18, view:1100, dpr:1.5, cascades:2, shadowFar:190, msaa:4, stars:2600, hiCars:3, dress:0.32, mural:2048, lod:0.45, shadow:1024, lights:6,  detail:54,  floors:1, sh:1, texSize:256, trees:26000,  treeNear:17, grass:1800,  grassR:30, ao:false, bloom:true, farStep:8 },
+    low:    { fps:30, people:16, mid:30,  cars:10, view:700,  dpr:1,   cascades:1, shadowFar:110, msaa:0, stars:2600, hiCars:2, dress:0.14, mural:2048, lod:0.45, shadow:1024, lights:3,  detail:32,  floors:0, sh:0, texSize:256, trees:9000,  treeNear:7, grass:0,     grassR:0,  ao:false, bloom:false, farStep:8  },
   },
   render: { near:0.12, dynMin:0.7, dynMax:1.0, slowMs:19, fastMs:14, propR:190, propRShadow:60 },
   sim: {
