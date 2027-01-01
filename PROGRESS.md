@@ -24,6 +24,9 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 ## The control desk
 `src/25d-console.js`: the phone on the desk rings, shakes and blinks; you lift the handset and hang it back up. The computer is a working web page laid exactly onto the monitor in the room, with a full screen button in its top right corner. The wall map shows every unit and call live. `desk.mjs w h [touch]` tests all of it.
 
+## Racing cars
+`src/13b-racers.js`: ten models supplied by the owner. `tools/bake_cars.py <folder of .glb>` turns each into `cars/<id>.bin` (body, light twin, wheel), a paint sheet and a picture, about 470 kB a car, fetched only when one is near. Phone or Garage, Racing cars. They also turn up in traffic now and then, and as some getaway cars. `racers.mjs`, `racerui.mjs` and `racestab.mjs` test them.
+
 ## Quick drive
 `src/14f-autodrive.js`: tap a place on the map and the car drives there. It finds the fastest legal route (limits, turns, lights), works out its own way out of a parking space, keeps its lane, stops at red, gives way, passes stopped cars and parks at the kerb. K or Skip ahead jumps to the end.
 

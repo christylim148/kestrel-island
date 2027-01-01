@@ -1,0 +1,5 @@
+// do the racing cars run straight and corner without spinning? node test/racestab.mjs
+import {GEN_STEPS,CONFIG,S,setupWork,freshState,ev} from './bundle.mjs';for(const [,f] of GEN_STEPS)f();setupWork();freshState(CONFIG.seed);S.settings={};const X=ev('({CarBody,EXOK,EXO,groundH})');
+for(const k of X.EXOK){const c=new X.CarBody(k,1570,-2660,Math.PI/2);let t=0,dev=0,yaw=0,off=0,v200=0,hit=0;while(t<30&&c.x<2270){c.step(1/60,1,0,0,false,true);t+=1/60;dev=Math.max(dev,Math.abs(c.z+2660));yaw=Math.max(yaw,Math.abs(c.yaw-Math.PI/2));if(!c.onRoad)off++;if(!v200&&c.fwd>55.5)v200=t}const vm=c.fwd*3.6;
+ const d=new X.CarBody(k,1600,-2660,Math.PI/2);for(let i=0;i<400&&d.fwd<24;i++)d.step(1/60,1,0,0,false,true);let sl=0,g=0;for(let i=0;i<100;i++){d.step(1/60,.35,0,.6,false,true);const u=d.fwd,v=d.vx*Math.cos(d.yaw)-d.vz*Math.sin(d.yaw);sl=Math.max(sl,Math.abs(Math.atan2(v,Math.max(1,u))));g=Math.max(g,Math.abs(d.ay)/9.81)}
+ console.log(k.padEnd(11),'end',vm|0,'km/h 0-200',v200.toFixed(1),'drift',dev.toFixed(1),'m yaw',(yaw*57.3).toFixed(1),'deg offroad frames',off,'x',c.x|0,'| corner slide',(sl*57.3).toFixed(0),'deg, grip',g.toFixed(2),'g')}process.exit(0)

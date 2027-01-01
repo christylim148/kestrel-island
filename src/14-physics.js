@@ -21,6 +21,7 @@ const CHAS={hatch:{dr:'f',mu:1.02,fq:1.55,wf:.61,gr:5},sedan:{dr:'f',mu:1.03,fq:
 const TQ=r=>Math.max(0,1-Math.pow((r-.58)/.74,2)),TQP=(()=>{let m=0;for(let r=0;r<1;r+=.01)m=Math.max(m,r*TQ(r));return m})();
 const tyreF=s=>s<1?2*s/(1+s*s):.76+.24*2*s/(1+s*s); // grip against slip: climbs, peaks at 1, then falls away as the tyre lets go
 const KP=.095;const DYNS={};
+Object.assign(CHAS,{'apex-zero':{dr:'r',mu:1.66,fq:2.5,wf:0.40,gr:7,df:1.9},'brick-84':{dr:'r',mu:1.38,fq:2.0,wf:0.38,gr:6,df:.7},'helios-r':{dr:'r',mu:1.59,fq:2.4,wf:0.40,gr:7,df:1.7},'hornet-07':{dr:'r',mu:1.50,fq:2.2,wf:0.39,gr:7,df:1.1},'iron-mule':{dr:'r',mu:1.33,fq:1.8,wf:0.46,gr:6,df:.5},'kestrel-lt':{dr:'r',mu:1.57,fq:2.3,wf:0.38,gr:7,df:1.3},'nova-x':{dr:'a',mu:1.30,fq:2.1,wf:.49,gr:5,df:.9},'obsidian':{dr:'r',mu:1.52,fq:2.2,wf:0.39,gr:7,df:1.1},'sleet-rs':{dr:'a',mu:1.28,fq:1.9,wf:.50,gr:6,df:.8},'vanta':{dr:'r',mu:1.57,fq:2.3,wf:0.38,gr:7,df:1.2}});
 function chassis(k){let D=DYNS[k];if(D)return D;const C=VSPEC[k],H=CHAS[k]||CHAS.sedan,g=9.81,m=C.kg;D=DYNS[k]={...H,m};D.top=C.top/3.6;D.lr=C.wb*H.wf;D.lf=C.wb-D.lr;D.h=C.two?.52:C.H*(C.H>1.6?.33:.355)+.02;D.tr=C.two?0:(C.W-.25)*.5;D.Iz=m*(C.L*C.L+C.W*C.W)/12*1.04;D.Iy=m*Math.pow(C.L*.27,2);D.Ix=m*Math.pow(C.W*.40,2);
   D.k=Math.pow(TAU*H.fq,2)*m/4;D.c=2*.50*Math.sqrt(D.k*m/4);D.arb=D.k*(C.H>1.9?.9:.55);D.Nf=m*g*H.wf/2;D.Nr=m*g*(1-H.wf)/2;D.ap=C.two?.14:C.H>1.6?.135:.115;
   D.q=D.gr>6?.765:D.gr>4?.735:.66;D.vg=[0];for(let i=1;i<=D.gr;i++)D.vg[i]=D.top*1.05*Math.pow(D.q,D.gr-i);
