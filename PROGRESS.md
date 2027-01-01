@@ -28,6 +28,7 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 | `systems.mjs life craft events rooms` | Home, sleep, boat, helicopter, 10 events, 16 rooms | pass |
 | `input.mjs` | 15 input release cases, save, export, import, old saves | pass |
 | `story.mjs` | All chapters, 3 endings, 16 personal stories, 36 plaques, saves, 6,000 different lives | pass |
+| `voices.mjs`, `tools/check_voices.py` | Speech plays in the game; a speech recogniser compared all 796 lines with the script | pass; 4 unclear at first, 3 radio words re-recorded |
 | `screens.mjs w h mouse/touch` | 30 screens per size, overflow and tap size | 0 problems |
 | `soak.mjs`, `bal.mjs`, `drift.mjs` | Island balance | see below |
 | `drive.mjs` | 12 driving routes | pass |
