@@ -18,7 +18,7 @@ function initInput(){
     if(uiOpen()){if(e.code==='Escape'||a&&(a==='map'||a==='phone'||a==='cases'||a==='radio')&&R.screen!=='title')BUS.emit('uikey',a);return}
     if(!R.playing)return;IN.keys.add(e.code);if(a){IN.held[a]=nowMs();press(a)}if(/^Digit[1-9]$/.test(e.code))press('num'+e.code.slice(5))});
   addEventListener('keyup',e=>{IN.keys.delete(e.code);const a=KEYMAP[e.code];if(a&&IN.held[a]){const t=nowMs()-IN.held[a];delete IN.held[a];BUS.emit('lift',{a,t})}});
-  cv.addEventListener('pointerdown',e=>{if(!R.playing||uiOpen())return;cv.focus();if(e.pointerType==='mouse'){setTouchMode(false);if(!IN.locked){lockPointer();return}if(e.button===0){IN.fire=true;press('fire')}if(e.button===2){IN.aim=true}return}
+  cv.addEventListener('pointerdown',e=>{if(!R.playing||uiOpen())return;cv.focus();if(e.pointerType==='mouse'){setTouchMode(false);if(CON.on)return;if(!IN.locked){lockPointer();return}if(e.button===0){IN.fire=true;press('fire')}if(e.button===2){IN.aim=true}return}
     setTouchMode(true);if(!IN.look){IN.look={id:e.pointerId,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,t:nowMs()};try{cv.setPointerCapture(e.pointerId)}catch(q){}}});
   cv.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){if(IN.locked){IN.lx+=e.movementX||0;IN.ly+=e.movementY||0}else if(e.buttons&1&&R.playing&&!uiOpen()&&IN.nolock){IN.lx+=e.movementX||0;IN.ly+=e.movementY||0}return}
     const L=IN.look;if(L&&L.id===e.pointerId){IN.lx+=(e.clientX-L.x)*1.7;IN.ly+=(e.clientY-L.y)*1.7;L.x=e.clientX;L.y=e.clientY}});
@@ -39,7 +39,7 @@ function initInput(){
   // every way the page can take a finger or key away from us
   for(const t of['blur','pagehide','resize','orientationchange'])addEventListener(t,()=>{releaseAllInputs();if(t==='blur'||t==='pagehide')BUS.emit('away',t)});
   document.addEventListener('visibilitychange',()=>{releaseAllInputs();if(document.hidden)BUS.emit('away','hidden')});
-  document.addEventListener('pointerlockchange',()=>{const was=IN.locked;IN.locked=document.pointerLockElement===cv;if(was&&!IN.locked){releaseAllInputs();if(R.playing&&!uiOpen()&&!R.expectUnlock)press('pause')}R.expectUnlock=false});
+  document.addEventListener('pointerlockchange',()=>{const was=IN.locked;IN.locked=document.pointerLockElement===cv;if(IN.locked&&(uiOpen()||CON.on)){unlockPointer();return}if(was&&!IN.locked){releaseAllInputs();if(R.playing&&!uiOpen()&&!R.expectUnlock)press('pause')}R.expectUnlock=false});
   document.addEventListener('pointerlockerror',()=>{IN.nolock=true});
   addEventListener('contextmenu',e=>e.preventDefault());addEventListener('wheel',e=>{if(R.playing&&!uiOpen())BUS.emit('scroll',Math.sign(e.deltaY))},{passive:true});
   for(const t of['gesturestart','gesturechange','dblclick'])document.addEventListener(t,e=>e.preventDefault());

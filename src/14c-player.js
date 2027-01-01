@@ -36,6 +36,7 @@ function camStep(dt){const set=S.settings,sens=(set.sens??1)*(IN.touch?0.0034:0.
   const car=R.car;if(car){ME.lookOff=clamp((ME.lookOff||0)-dx,-3.1,3.1);ME.pitch=clamp(ME.pitch-dy,-0.7,0.55)}else{ME.look=wrapPi(ME.look-dx);ME.pitch=clamp(ME.pitch-dy,-1.25,1.15)}
   const cam=R.camera,fp=S.pl.view===1;let ex,ey,ez,yaw,pit=ME.pitch,fov=(set.fov??CONFIG.player.fov);
   if(R.cine){const q=R.cine(dt);cam.position.set(q.x,q.y,q.z);cam.lookAt(q.tx,q.ty,q.tz);CAM.init=false;finishCam(cam,q.fov||50,dt);return}
+  if(S.pl.seat&&CON.on){ME.deskYaw=(ME.deskYaw||0)-dx;if(seatCam(cam,dt))return}
   if(S.pl.seat){const q=S.pl.seatAt;const yw=q.wr+(ME.deskYaw=clamp((ME.deskYaw||0)-dx,-0.7,0.7));ex=q.wx+Math.sin(q.wr)*0.05;ez=q.wz+Math.cos(q.wr)*0.05;ey=q.y+1.22;yaw=yw;pit=clamp(ME.pitch,-0.4,0.3);cam.position.set(damp(CAM.x,ex,6,dt),damp(CAM.y,ey,6,dt),damp(CAM.z,ez,6,dt));CAM.x=cam.position.x;CAM.y=cam.position.y;CAM.z=cam.position.z;cam.rotation.set(pit,yaw+Math.PI,0,'YXZ');finishCam(cam,58,dt);ME.a.hidden=true;return}
   ME.a.hidden=false;ME.a.noHead=false;
   if(car&&!car.C.fly&&!car.C.sea){carCam(car,car.yaw+(ME.lookOff||0),pit,fov,dt);return}
@@ -112,6 +113,7 @@ function fxStep(dt){const n=U.uNight.value;for(const f of FX.fire){if(dist2(f.x,
   c=0;m=FX.marks;for(const I of DSP.list)if(I.on&&I.marks)for(const q of I.marks)if(q.on&&c<24){const s=1+Math.sin(R.t*3+c)*0.08;_m4.compose(_v3.set(q.x,q.y+0.05,q.z),_qt.identity(),_s3.set(s,s,s));m.setMatrixAt(c++,_m4)}m.count=c;m.visible=c>0;m.instanceMatrix.needsUpdate=true;m=FX.strips;m.count=Math.min(6,R.strips.length);m.visible=m.count>0;R.strips.slice(0,6).forEach((q,i)=>{_qt.setFromAxisAngle(YAX,q.yaw);_m4.compose(_v3.set(q.x,q.y+.03,q.z),_qt,_s3.set(1,1,1));m.setMatrixAt(i,_m4)});m.instanceMatrix.needsUpdate=true}
 // ---- lights that move: headlights, sirens, lamps, torch ----
 function lightStep(){const n=U.uNight.value,dark=Math.max(n,S.wx.cloud>0.9?0.25:0);const px=R.cam.x,pz=R.cam.z;if(n>0.05){const P0=W.lampPts;for(const l of ST.nearLamps||EMPTY){const i=l*4;if(S.power[Math.max(0,P0[i+3])]>0)wantLight(P0[i],P0[i+1],P0[i+2],1,.70,.40,62*n,26)}}
+  if(CON.on&&CON.g){_v3.set(.30,DESK.h+.75,.50).applyMatrix4(CON.g.matrixWorld);wantLight(_v3.x,_v3.y,_v3.z,1,.90,.76,1.6,2.6)}
   if(R.indoors){const I=interiorAt(ME.x,ME.z);if(I&&S.power[I.b.dist]>0)for(const l of I.lights)wantLight(l.x,l.y,l.z,1,.86,.68,9,9)}
   for(const c of R.fleet.concat(LV.cars)){if(dist2(c.x,c.z,px,pz)>90*90)continue;const V=c.C||VSPEC[c.k];if(c.siren&&!(c===R.car&&carView()===1)){const a=Math.floor(R.t*5.2)%2;const q=Math.cos(c.yaw),s=Math.sin(c.yaw);const fl=S.settings.lessFlash?0.6:Math.sin(R.t*32)>-0.3?1:0;wantLight(c.x+q*(a?.6:-.6),c.y+V.H+.7,c.z-s*(a?.6:-.6),.12,.32,1,(26+90*n)*fl,24)}if(n>0.2&&c.lights&&c!==R.car&&hyp(c.x-px,c.z-pz)<45)wantLight(c.x+Math.sin(c.yaw)*(V.L/2+2.2),c.y+.7,c.z+Math.cos(c.yaw)*(V.L/2+2.2),1,.93,.80,16*n,13)}
   if(R.muzzle){R.muzzle.t-=0.016;wantLight(R.muzzle.x,R.muzzle.y,R.muzzle.z,1,.7,.35,70,14);if(R.muzzle.t<=0)R.muzzle=null}

@@ -21,6 +21,9 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 ## Inside buildings
 `src/07b-interiors.js` works out a real plan for every building and every floor: corridors, lifts, stairs, numbered flats and rooms that suit the use. Only the floor you stand on is built. `07b2-rooms.js` holds the furniture and about 50 kinds of room. Each lobby has a map board; the lift, stairs and board open the same floor map.
 
+## The control desk
+`src/25d-console.js`: the phone on the desk rings, shakes and blinks; you lift the handset and hang it back up. The computer is a working web page laid exactly onto the monitor in the room, with a full screen button in its top right corner. The wall map shows every unit and call live. `desk.mjs w h [touch]` tests all of it.
+
 ## Quick drive
 `src/14f-autodrive.js`: tap a place on the map and the car drives there. It finds the fastest legal route (limits, turns, lights), works out its own way out of a parking space, keeps its lane, stops at red, gives way, passes stopped cars and parks at the kerb. K or Skip ahead jumps to the end.
 
