@@ -1,0 +1,15 @@
+Paste this to each agent. Change the block number so no two agents share one (00 to 59).
+
+---
+Repository: https://github.com/christylim148/kestrel-island   Branch: stories
+
+Read stories/README.md from start to finish. It is your full brief. Then write block 00.
+
+1. Read stories/people/00.json. Those facts are fixed.
+2. Write stories/done/00.json with one entry for every person in it, in order, about 10 people at a time. Plan each household together first.
+3. Run: node tools/check_stories.mjs 00   Fix everything until it says "everything passes".
+4. Read it again as a player. Rewrite the ten weakest people, and check again.
+5. Commit only that file as "Stories: block 00", run git pull --rebase, and push to the branch stories. Never push to main and never change any other file.
+
+Write every person yourself. Do not use a script or template to generate the text. Quality matters more than speed: one exact, surprising, human detail for each person, and no two people alike.
+---

@@ -9,3 +9,6 @@ package.json
 package-lock.json
 SPEC.md
 PROGRESS.md
+stories/people
+stories/README.md
+stories/START-HERE.txt
