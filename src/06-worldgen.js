@@ -6,7 +6,7 @@ const GN=CONFIG.island.size/CONFIG.island.grid+1, GC=CONFIG.island.grid, HALF=CO
 const COAST=[[-180,3420],[-150,3400],[-123,3440],[-95,3150],[-70,3300],[-43,3560],[-20,3330],[0,2950],[20,3000],[31,3060],[37,3160],[43,3170],[47,2950],[52,2080],[58,1590],[64,1555],[72,1640],[80,1960],[92,2180],[106,2250],[120,2480],[135,2900],[147,3040],[160,3240],[180,3420]];
 const RIVER=[[-1960,-1960,158],[-1840,-1620,78],[-1770,-1250,24],[-1725,-850,7],[-1690,-450,-1.6],[-1650,200,-2.6],[-1690,800,-2.8],[-1640,1300,-3],[-1530,1900,-3.2],[-1480,2850,-4]];
 const RESERVOIR={x:-2090,z:-2130,r:185,y:171};
-const RUNWAY={x:1960,z:-2660,len:1080,w:46,ang:0};
+const RUNWAY={x:1960,z:-2660,len:1080,w:46,ang:0,rx:1918,rl:730}; // rx and rl: the paved part, between the two roads that pass its ends
 function coastR(a){const d=a*180/Math.PI;let i=0;while(i<COAST.length-2&&COAST[i+1][0]<d)i++;const [a0,r0]=COAST[i],[a1,r1]=COAST[i+1];const t=clamp01((d-a0)/(a1-a0));return lerp(r0,r1,t*t*(3-2*t))}
 function coastDist(x,z){const r=hyp(x,z)||1,a=Math.atan2(z,x);const s=CONFIG.island.scale;
   return coastR(a)*(0.42+0.58*s)+fbm(x/820,z/820,3)*150+noise2(x/170+9,z/170)*26-r}

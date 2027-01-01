@@ -1,9 +1,9 @@
 // ===== INPUT =====
 // One place for keys, mouse, touch. IN holds the live state; actions arrive through press(name) and hold flags.
 const IN={keys:new Set(),mx:0,my:0,lx:0,ly:0,sprint:false,fire:false,aim:false,gas:0,brake:0,hb:false,touch:false,hybrid:false,locked:false,stick:null,look:null,pads:new Map(),held:{}};
-const KEYMAP={KeyE:'use',KeyQ:'talk',KeyR:'radio',KeyT:'phone',KeyM:'map',KeyJ:'cases',KeyC:'crouch',KeyV:'camera',KeyF:'siren',KeyG:'lights',Tab:'wheel',Escape:'pause',Space:'jump',KeyH:'horn',KeyN:'speed',F3:'debug',KeyX:'putaway',KeyL:'torch'};
+const KEYMAP={KeyE:'use',KeyQ:'talk',KeyR:'radio',KeyT:'phone',KeyM:'map',KeyJ:'cases',KeyC:'crouch',KeyV:'camera',KeyF:'siren',KeyG:'lights',Tab:'wheel',Escape:'pause',Space:'jump',KeyH:'horn',KeyN:'speed',F3:'debug',KeyX:'putaway',KeyL:'torch',KeyZ:'geardown'};
 function releaseAllInputs(){ // the only way input state is ever cleared, called on every interruption
-  IN.keys.clear();IN.mx=IN.my=IN.lx=IN.ly=0;IN.sprint=IN.fire=IN.hb=false;if(!S.settings||!S.settings.aimToggle||!IN.touch)IN.aim=false;IN.gas=IN.brake=0;IN.held={};
+  IN.keys.clear();IN.mx=IN.my=IN.lx=IN.ly=0;IN.sprint=IN.fire=IN.hb=false;if(!S.settings||!S.settings.aimToggle||!IN.touch)IN.aim=false;IN.gas=IN.brake=0;IN.px=IN.py=IN.pg=IN.pb=0;IN.phb=IN.psp=false;IN.held={};
   if(IN.stick){const el=IN.stick.el;try{el.releasePointerCapture(IN.stick.id)}catch(e){}IN.stick=null}if(IN.look){IN.look=null}
   for(const [id,p] of IN.pads){try{p.el.releasePointerCapture(id)}catch(e){}p.el.classList.remove('on')}IN.pads.clear();
   if(typeof document!=='undefined'){const k=document.getElementById('knob');if(k)k.style.transform='translate(-50%,-50%)';for(const e of document.querySelectorAll('.pad.on'))e.classList.remove('on')}
@@ -47,4 +47,4 @@ function initInput(){
 function lockPointer(){if(IN.touch||IN.nolock)return;const cv=document.getElementById('view');try{const p=cv.requestPointerLock();if(p&&p.catch)p.catch(()=>{IN.nolock=true})}catch(e){IN.nolock=true}}
 function unlockPointer(){if(document.pointerLockElement){R.expectUnlock=true;document.exitPointerLock()}}
 function readMove(o){ // merged keyboard and stick
-  const K=IN.keys;let x=IN.mx,y=IN.my;if(K.has('KeyD')||K.has('ArrowRight'))x+=1;if(K.has('KeyA')||K.has('ArrowLeft'))x-=1;if(K.has('KeyW')||K.has('ArrowUp'))y+=1;if(K.has('KeyS')||K.has('ArrowDown'))y-=1;const l=hyp(x,y);if(l>1){x/=l;y/=l}o.x=x;o.y=y;o.run=IN.sprint||K.has('ShiftLeft')||K.has('ShiftRight');return o}
+  const K=IN.keys;let x=IN.mx,y=IN.my;if(K.has('KeyD')||K.has('ArrowRight'))x+=1;if(K.has('KeyA')||K.has('ArrowLeft'))x-=1;if(K.has('KeyW')||K.has('ArrowUp'))y+=1;if(K.has('KeyS')||K.has('ArrowDown'))y-=1;x+=IN.px||0;y+=IN.py||0;const l=hyp(x,y);if(l>1){x/=l;y/=l}o.x=x;o.y=y;o.run=IN.sprint||IN.psp||K.has('ShiftLeft')||K.has('ShiftRight');return o}

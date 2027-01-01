@@ -3,7 +3,7 @@
 // AU.ctx exists only after the first tap or key, as browsers require.
 const AU={ctx:null,on:false,man:null,buf:new Map(),get:new Map(),last:{},live:0,missing:new Set()};
 const AUDIO_DIR='audio/';
-function initAudio(){if(AU.ctx)return;const C=globalThis.AudioContext||globalThis.webkitAudioContext;if(!C)return;let x;try{x=new C()}catch(e){return}AU.ctx=x;voiceInit();
+function initAudio(){if(AU.ctx)return;const C=globalThis.AudioContext||globalThis.webkitAudioContext;if(!C)return;let x;try{x=new C()}catch(e){return}AU.ctx=x;voiceInit();taleInit();
   const g=(v,to)=>{const n=x.createGain();n.gain.value=v;n.connect(to);return n};const lim=x.createDynamicsCompressor();lim.threshold.value=-8;lim.ratio.value=8;lim.attack.value=0.004;lim.release.value=0.18;lim.connect(x.destination);
   AU.master=g(0.8,lim);AU.sfx=g(1,AU.master);AU.music=g(0.4,AU.master);AU.voice=g(0.9,AU.master);AU.amb=g(0.7,AU.master);
   AU.on=true;applyVolumes();initLoops();musicInit();x.resume&&x.resume().catch(()=>{});
@@ -55,7 +55,7 @@ globalThis.addEventListener?.('pointerdown',()=>{if(AU.ctx&&AU.ctx.state!=='runn
 let auT=0,ambT=0;
 function audioStep(dt){if(!AU.on)return;const L=AU.L,c=R.car,inn=!!R.indoors,w=S.wx;musicStep(dt);for(const l of AU.loops)l.tick(dt);
   // the car: three recordings of an engine at rising speed, blended by revs and load
-  const off=n=>L[n].set(0,0.12);if(c&&!c.C.fly&&c.hp>0){const r=clamp01(c.rpm),load=clamp01(Math.max(IN.gas,mv.y>0?mv.y:0)),fp=S.pl.view===1,tone=lerp(fp?1100:2600,fp?5200:15000,0.25+0.75*load*(0.4+r*0.6)),vol=(0.34+0.30*r)*(0.62+0.38*load)*(fp?0.8:1),big=c.C.kg>4000?0.72:c.C.kg>1900?0.88:1;
+  const off=n=>L[n].set(0,0.12);if(c&&!c.C.fly&&c.hp>0){const r=clamp01(c.rpm),load=(c.cut>0?.15:1)*clamp01(c.th??Math.max(IN.gas,mv.y>0?mv.y:0)),fp=carView()===1,tone=lerp(fp?1100:2600,fp?5200:15000,0.25+0.75*load*(0.4+r*0.6)),vol=(0.34+0.30*r)*(0.62+0.38*load)*(fp?0.8:1),big=c.C.kg>4000?0.72:c.C.kg>1900?0.88:1;
     if(c.C.two){L.eng_bike.set(vol*1.1,0.06,0.9+r*2.1,tone);['eng_idle','eng_mid','eng_high','eng_boat'].forEach(off)}else if(c.C.sea){L.eng_boat.set(vol*1.1,0.1,0.7+r*0.8,tone);['eng_idle','eng_mid','eng_high','eng_bike'].forEach(off)}
     else{const a=clamp01(1-(r-0.12)/0.28),h=clamp01((r-0.55)/0.3),m=Math.max(0,1-a-h);L.eng_idle.set(vol*Math.sqrt(a),0.06,(0.92+r*1.3)*big,tone);L.eng_mid.set(vol*Math.sqrt(m),0.06,(0.72+r*0.85)*big,tone);L.eng_high.set(vol*Math.sqrt(h),0.06,(0.62+r*0.55)*big,tone);off('eng_bike');off('eng_boat')}
     L.tyres.set(c.C.sea?0:clamp01(c.speed/42)*(c.onRoad?0.5:0.75),0.15,0.75+clamp01(c.speed/55)*0.5,c.onRoad?9000:1400);L.skid.set(c.onRoad&&!c.C.sea&&c.slip>0.12?clamp01(c.slip*1.1)*0.75:0,0.05,0.92+clamp01(c.speed/40)*0.16)}else for(const n of['eng_idle','eng_mid','eng_high','eng_bike','eng_boat','tyres','skid'])off(n);
