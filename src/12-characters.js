@@ -214,11 +214,11 @@ function makeLook(seed,sex,age,role){const r=new RNG(seed*7919+13);const L={skin
   else if(role==='office')Object.assign(L,{outfit:sex&&r.chance(.4)?'skirt':r.chance(.5)?'jacket':'shirt',top:r.pick(['#2c3440','#4a4a4c','#e9e6dd','#b9c6d3','#1f2226']),bot:r.pick(['#23262b','#1b1c20','#4d4a45']),shoe:'#1c1a18',pat:0});
   else if(role==='medic')Object.assign(L,{outfit:'shirt',top:'#3c7f86',bot:'#2d5f66',shoe:'#e8e5de',pat:0});
   else if(role==='fire')Object.assign(L,{outfit:'worker',top:'#7c5a2e',bot:'#5b4526',shoe:'#1c1a18',hat:'hard',pat:0});
-  return L}
-function writeLook(row,L){const d=CR.ld,o=row*32,s=(i,c,a)=>{d[o+i*4]=c[0];d[o+i*4+1]=c[1];d[o+i*4+2]=c[2];d[o+i*4+3]=a};const L8=c=>c.map(v=>Math.round(Math.pow(v/255,1.1)*255));
+  return castLookTo(L,seed,role)}
+function writeLook(row,L){if(L.av&&!AV.off)return writeAvLook(row,L);const d=CR.ld,o=row*32,s=(i,c,a)=>{d[o+i*4]=c[0];d[o+i*4+1]=c[1];d[o+i*4+2]=c[2];d[o+i*4+3]=a};const L8=c=>c.map(v=>Math.round(Math.pow(v/255,1.1)*255));
   s(0,L8(hx(SKINS[L.skin]).map(v=>clamp(v*L.sj,0,255))),L.age>=60?230:L.age>40?110:10);s(1,L8(hx(L.top)),L.pat);s(2,L8(hx(L.bot)),L.stub*255);s(3,L8(hx(HAIRC[L.hairc])),L.sex*255);s(4,L8(hx(L.shoe)),OUTFITS.indexOf(L.outfit));s(5,[L.lip*255,L.scalp*255,L.eye*255],L.uni*255);CR.lt.needsUpdate=true}
 // ---- skeleton evaluation ----
-const REL=BPOS.map((p,i)=>BPAR[i]<0?p:[p[0]-BPOS[BPAR[i]][0],p[1]-BPOS[BPAR[i]][1],p[2]-BPOS[BPAR[i]][2]]);
+const BPOSE=BPOS,REL=BPOS.map((p,i)=>BPAR[i]<0?p:[p[0]-BPOS[BPAR[i]][0],p[1]-BPOS[BPAR[i]][1],p[2]-BPOS[BPAR[i]][2]]);const RELE=REL;
 const P3=NB*3; // pose: euler xyz per bone, then root x,y,z offset, root pitch, root roll
 const PN=P3+5;
 const newPose=()=>new Float32Array(PN);
@@ -226,7 +226,7 @@ const _q=new Float32Array(NB*4),_mq=new Float32Array(NB*4),_mp=new Float32Array(
 function eq(o,k,x,y,z){const a=x*.5,b=y*.5,c=z*.5,cx=Math.cos(a),sx=Math.sin(a),cy=Math.cos(b),sy=Math.sin(b),cz=Math.cos(c),sz=Math.sin(c);o[k]=sx*cy*cz+cx*sy*sz;o[k+1]=cx*sy*cz-sx*cy*sz;o[k+2]=cx*cy*sz+sx*sy*cz;o[k+3]=cx*cy*cz-sx*sy*sz} // y * x * z order
 function qm(o,k,a,i,b,j){const ax=a[i],ay=a[i+1],az=a[i+2],aw=a[i+3],bx=b[j],by=b[j+1],bz=b[j+2],bw=b[j+3];o[k]=aw*bx+ax*bw+ay*bz-az*by;o[k+1]=aw*by-ax*bz+ay*bw+az*bx;o[k+2]=aw*bz+ax*by-ay*bx+az*bw;o[k+3]=aw*bw-ax*bx-ay*by-az*bz}
 const HANG=ARMA-0.10,_zl=new Float32Array(4),_zr=new Float32Array(4),_t4=new Float32Array(4),_t5=new Float32Array(4);eq(_zl,0,0,0,-HANG);eq(_zr,0,0,0,HANG);const _zlc=Float32Array.of(-_zl[0],-_zl[1],-_zl[2],_zl[3]),_zrc=Float32Array.of(-_zr[0],-_zr[1],-_zr[2],_zr[3]);
-function solvePose(P,row,x,y,z,yaw,sc,headSc){ // writes 3x4 matrices relative to CR.org
+function solvePose(P,row,x,y,z,yaw,sc,headSc,sk){const BPOS=sk?sk.P:BPOSE,REL=sk?sk.R:RELE; // writes 3x4 matrices relative to CR.org
   for(let b=0;b<NB;b++){eq(_q,b*4,P[b*3],P[b*3+1],P[b*3+2]);if(b>=10&&b<=13||b>=15&&b<=18){const l=b<14,n=l?_zl:_zr,c=l?_zlc:_zrc;if(b===10||b===15){qm(_t4,0,_q,b*4,n,0)}else{qm(_t5,0,c,0,_q,b*4);qm(_t4,0,_t5,0,n,0)}_q.set(_t4,b*4)}}
   const D=CR.bd,o0=row*NB*12;const rx=P[P3+3],rz=P[P3+4];
   eq(_t4,0,rx,0,rz);eq(_t5,0,0,yaw,0);const rq=_rq;qm(rq,0,_t5,0,_t4,0);const ox=x-CR.org.x,oy=y-CR.org.y,oz=z-CR.org.z;
@@ -235,7 +235,7 @@ function solvePose(P,row,x,y,z,yaw,sc,headSc){ // writes 3x4 matrices relative t
     D[o]=m0;D[o+1]=m1;D[o+2]=m2;D[o+3]=px*sc+ox-(m0*B[0]+m1*B[1]+m2*B[2]);D[o+4]=m4;D[o+5]=m5;D[o+6]=m6;D[o+7]=py*sc+oy-(m4*B[0]+m5*B[1]+m6*B[2]);D[o+8]=m8;D[o+9]=m9;D[o+10]=m10;D[o+11]=pz*sc+oz-(m8*B[0]+m9*B[1]+m10*B[2])}}
 const _rq=new Float32Array(4),_r=[0,0,0];
 function rot(q,i,x,y,z){const qx=q[i],qy=q[i+1],qz=q[i+2],qw=q[i+3];const tx=2*(qy*z-qz*y),ty=2*(qz*x-qx*z),tz=2*(qx*y-qy*x);_r[0]=x+qw*tx+qy*tz-qz*ty;_r[1]=y+qw*ty+qz*tx-qx*tz;_r[2]=z+qw*tz+qx*ty-qy*tx}
-function boneWorld(a,b,o,lx=0,ly=0,lz=0){const D=CR.bd,k=a.row*NB*12+b*12,B=BPOS[b];const x=B[0]+lx,y=B[1]+ly,z=B[2]+lz;return o.set(D[k]*x+D[k+1]*y+D[k+2]*z+D[k+3]+CR.org.x,D[k+4]*x+D[k+5]*y+D[k+6]*z+D[k+7]+CR.org.y,D[k+8]*x+D[k+9]*y+D[k+10]*z+D[k+11]+CR.org.z)}
+function boneWorld(a,b,o,lx=0,ly=0,lz=0){const D=CR.bd,k=a.row*NB*12+b*12,B=(a.sk?a.sk.P:BPOS)[b];const x=B[0]+lx,y=B[1]+ly,z=B[2]+lz;return o.set(D[k]*x+D[k+1]*y+D[k+2]*z+D[k+3]+CR.org.x,D[k+4]*x+D[k+5]*y+D[k+6]*z+D[k+7]+CR.org.y,D[k+8]*x+D[k+9]*y+D[k+10]*z+D[k+11]+CR.org.z)}
 // ---- animation. every clip is a function of time; legs are solved so planted feet do not slide ----
 const L1=.415,L2=.415,HIPY=.915;
 function legIK(P,side,fy,fz,footPitch,hipDrop,out=0){const t=side?23:19;let y=-(HIPY-hipDrop-(fy+.086)),z=fz;let d=Math.hypot(y,z);const m=L1+L2-.004;if(d>m){d=m}const c=clamp((L1*L1+L2*L2-d*d)/(2*L1*L2),-1,1),kn=Math.PI-Math.acos(c);const a=Math.acos(clamp((L1*L1+d*d-L2*L2)/(2*L1*d),-1,1));const th=-(Math.atan2(z,-y)+a);P[t*3]=th;P[t*3+2]=(side?-1:1)*out;P[(t+1)*3]=kn;P[(t+2)*3]=-(th+kn)+footPitch}
@@ -283,7 +283,7 @@ const CLIP={
 };
 const _pa=newPose(),_pb=newPose();let uidN=1;
 class Actor{ // one visible person
-  constructor(look){this.look=look;this.row=CR.free.pop();this.id=uidN++;this.x=this.y=this.z=0;this.yaw=0;this.v=0;this.ph=Math.random();this.clip='idle';this.prev=null;this.bt=1;this.at=0;this.t=Math.random()*50;this.sd=look.sd||Math.random()*6;this.P=newPose();this.F=newPose();this.sc=look.height/1.775;this.hsc=look.kid?lerp(1.32,1.06,clamp01((look.height-1.02)/.6)):1;this.lookAt=null;this.hy=0;this.hp=0;this.blink=Math.random()*4;this.lod=1;this.up=null;this.talk=0;this.vis=true;if(this.row===undefined){this.row=-1;this.vis=false}else writeLook(this.row,look)}
+  constructor(look){this.look=look;this.row=CR.free.pop();this.id=uidN++;this.x=this.y=this.z=0;this.yaw=0;this.v=0;this.ph=Math.random();this.clip='idle';this.prev=null;this.bt=1;this.at=0;this.t=Math.random()*50;this.sd=look.sd||Math.random()*6;this.P=newPose();this.F=newPose();this.sk=look.av&&!AV.off?skOf(look.av):null;this.sc=look.height/(this.sk?this.sk.h:1.775);this.fy=this.sk?CASTD[look.av][6]*this.sc:0;this.hsc=look.kid&&!this.sk?lerp(1.32,1.06,clamp01((look.height-1.02)/.6)):1;this.lookAt=null;this.hy=0;this.hp=0;this.blink=Math.random()*4;this.lod=1;this.up=null;this.talk=0;this.vis=true;if(this.row===undefined){this.row=-1;this.vis=false}else writeLook(this.row,look)}
   dispose(){if(this.row>=0){CR.free.push(this.row);this.row=-1}}
   relook(){if(this.row>=0)writeLook(this.row,this.look)}
   play(c,hold){if(this.clip===c)return;this.from=(this.from||newPose());this.from.set(this.F);this.bt=0;this.clip=c;this.at=0}
@@ -295,13 +295,14 @@ class Actor{ // one visible person
     if(!far){ // eyes, blink, head turn, speech
       let ty=0,tp=0;if(this.lookAt&&this.clip!=='down'&&this.clip!=='prone'){const l=this.lookAt;const dx=l.x-this.x,dz=l.z-this.z,d=hyp(dx,dz)||1;ty=clamp(wrapPi(Math.atan2(dx,dz)-this.yaw),-1.25,1.25);if(Math.abs(wrapPi(Math.atan2(dx,dz)-this.yaw))>2.2)ty=0;tp=clamp(-Math.atan2((l.y??this.y)+(l.h??1.6)-(this.y+1.63*this.sc),d),-.5,.6)}
       this.hy=damp(this.hy,ty,7,dt);this.hp=damp(this.hp,tp,7,dt);if(this.lookAt){P[13]=P[13]*.15+this.hy*.62;P[10]+=this.hy*.22;P[12]=P[12]*.3+this.hp*.7}
-      P[19]=P[22]=clamp(ty-this.hy,-.5,.5)*.7+(this.lookAt?0:Math.sin(this.t*.7+this.sd)*.12);P[18]=P[21]=clamp(tp-this.hp,-.3,.3)*.5;this.blink-=dt;if(this.blink<-.13)this.blink=1.6+Math.random()*4;const sleepy=this.clip==='down'?1:0;P[24]=lerp(-.95,.62,Math.max(sleepy,this.blink<0?Math.sin(clamp01(-this.blink/.13)*Math.PI):0));if(this.talk>0){this.talk-=dt;P[15]=(Math.sin(this.t*14)*.5+.5)*(.4+.6*Math.abs(Math.sin(this.t*3.7)))*.16}}
+      P[19]=P[22]=clamp(ty-this.hy,-.5,.5)*.7+(this.lookAt?0:Math.sin(this.t*.7+this.sd)*.12);P[18]=P[21]=clamp(tp-this.hp,-.3,.3)*.5;this.blink-=dt;if(this.blink<-.13)this.blink=1.6+Math.random()*4;const sleepy=this.clip==='down'?1:0;P[24]=lerp(this.sk?0:-.95,this.sk?.50:.62,Math.max(sleepy,this.blink<0?Math.sin(clamp01(-this.blink/.13)*Math.PI):0));if(this.talk>0){this.talk-=dt;P[15]=(Math.sin(this.t*14)*.5+.5)*(.4+.6*Math.abs(Math.sin(this.t*3.7)))*.16}}
     const F=this.F;if(this.bt<1&&this.from){const k=this.bt*this.bt*(3-2*this.bt);for(let i=0;i<PN;i++)F[i]=this.from[i]+(P[i]-this.from[i])*k}else F.set(P);
-    if(this.lean)F[P3+4]+=this.lean;solvePose(F,this.row,this.x,this.y,this.z,this.yaw,this.sc,this.hsc)}
+    if(this.lean)F[P3+4]+=this.lean;if(this.sk){F[41]+=F[39];F[39]=0;F[56]-=F[54];F[54]=0} // real hands close towards the palm
+    solvePose(F,this.row,this.x,this.y-this.fy,this.z,this.yaw,this.sc,this.hsc,this.sk);if(this.grip&&this.clip==='drive')gripWheel(this)}
 }
 const CROWD=[];
 function drawCrowd(list,cam){ // sorts everyone into instanced meshes by outfit, head and hair
-  for(const m of CR.meshes.values())m.n=0;const q=R.q.lod;const put=(key,row)=>{const m=crowdMesh(key);m.row.array[m.n++]=row};
-  for(const a of list){if(a.row<0||!a.vis||a.hidden||!inCone(a.x,a.z,9))continue;const d=hyp(a.x-cam.x,a.z-cam.z)+Math.abs(a.y-cam.y)*.5;const L=a.look;const l=d<7*q?0:d<30*q?1:2;const near0=l===0;const bl=near0&&CR.geos.has('b|'+L.outfit+'|'+L.build+'|0')?0:Math.max(1,l);const b=l===2?(L.build&2):L.build;put('b|'+L.outfit+'|'+b+'|'+bl,a.row);const hl=l;if(!a.noHead){put('h|'+(l===2?(L.sex?4:0):L.head)+'|0|'+hl,a.row);const hk=L.hat||L.hair;if(hk!=='none'){const hh=hl===0&&!CR.geos.has('r|'+hk+'|0|0')?1:hl;put('r|'+hk+'|0|'+hh,a.row);if(L.hat==='cap'&&L.hair==='tail'||L.hat==='cap'&&L.hair==='bun'){}}}}
+  for(const m of CR.meshes.values())m.n=0;const q=R.q.lod;avTick();const put=(key,row)=>{const m=typeof key==='string'?crowdMesh(key):key;m.row.array[m.n++]=row};
+  for(const a of list){if(a.row<0||!a.vis||a.hidden||!inCone(a.x,a.z,9))continue;const d=hyp(a.x-cam.x,a.z-cam.z)+Math.abs(a.y-cam.y)*.5;const L=a.look;if(drawAvatar(a,d,q,put))continue;const l=d<7*q?0:d<30*q?1:2;const near0=l===0;const bl=near0&&CR.geos.has('b|'+L.outfit+'|'+L.build+'|0')?0:Math.max(1,l);const b=l===2?(L.build&2):L.build;put('b|'+L.outfit+'|'+b+'|'+bl,a.row);const hl=l;if(!a.noHead){put('h|'+(l===2?(L.sex?4:0):L.head)+'|0|'+hl,a.row);const hk=L.hat||L.hair;if(hk!=='none'){const hh=hl===0&&!CR.geos.has('r|'+hk+'|0|0')?1:hl;put('r|'+hk+'|0|'+hh,a.row);if(L.hat==='cap'&&L.hair==='tail'||L.hat==='cap'&&L.hair==='bun'){}}}}
   for(const m of CR.meshes.values()){m.geometry.instanceCount=m.n;m.visible=m.n>0;if(m.n)m.row.needsUpdate=true;m.position.copy(CR.org)}CR.bt.needsUpdate=true}
 function setCrowdOrigin(x,z){CR.org.set(Math.round(x/64)*64,0,Math.round(z/64)*64)}

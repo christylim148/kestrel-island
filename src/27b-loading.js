@@ -2,7 +2,7 @@
 // The bar runs on time. Every step has an expected length: a measured default the first time, then what this device really needed last time.
 // The map is not a picture. Each layer is drawn from the island's own data, right after that part has been built.
 const LSTEPS=[['dl','Fetching the 3D engine',500],['g0','Raising the island from the sea',1050],['g1','Laying the roads',540],['g2','Placing the landmarks',20],['g3','Building fourteen districts',560],['g4','Planting the woods',600],['g5','Painting walls and planting flowers',540],
-  ['tex','Mixing asphalt, brick and glass',900],['art','Painting the murals and shop signs',500],['sky','Lighting the sky',120],['reg','Building the skyline',350],['props','Filling the streets',250],['ppl','Dressing the people',4800],['cars','Filling the garage',300],['pop','Waking six thousand residents',120],['near','Opening the nearest streets',250],['shot','Drawing the first view',1800]];
+  ['tex','Mixing asphalt, brick and glass',900],['art','Painting the murals and shop signs',500],['sky','Lighting the sky',120],['reg','Building the skyline',350],['props','Filling the streets',250],['ppl','Bringing the residents out',1500],['cars','Filling the garage',300],['pop','Waking six thousand residents',120],['near','Opening the nearest streets',250],['shot','Drawing the first view',1800]];
 const LD={w:{},n:{},t:{},c:{},k:null,at:0,f:0,known:false,total:1};
 const LKEY=()=>VERSION+'|'+(R.qk||'');
 function loadBegin(){let o=null;try{o=JSON.parse(localStorage.getItem('kestrel-load')||'null')}catch(e){}LD.known=!!(o&&o.k===LKEY());for(const[k,,d]of LSTEPS)LD.w[k]=Math.max(20,LD.known&&o.t[k]||d);LD.n=LD.known?o.n||{}:{};LD.w.dl=Math.max(50,nowMs());LD.total=Object.values(LD.w).reduce((a,b)=>a+b,0);

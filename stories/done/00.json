@@ -1,0 +1,981 @@
+[
+{
+"id": 0,
+"bio": "Keiko runs the quieter end of the Blue Door Bar and remembers every regular by their coat pocket, not their face. She keeps a shelf of single gloves and is certain each one will be claimed.",
+"life": ["I can tell a regular wants tea before he sits down. The coat gives him away.", "I polish glasses with my left hand so the right one can keep a towel ready.", "My daughters argue about whose turn it is to hang the gloves. Nobody ever wins."],
+"island": ["The tower clock is slow, so our happy hour starts when I say it does.", "People leave one glove on the pier rail in winter. I still do not know why."],
+"friend": ["I once kept a man's wedding ring in the till for a week. He came back for it smiling.", "I taught Anya to fold a napkin into a boat. She uses it as a hat now."],
+"secret": "I write each girl's name inside her school coat. Twice this year I have sewn the wrong sister into a coat.",
+"ties": [{"id": 1, "line": "Luca fixes our torch at home with the urgency of a man defusing something."}, {"id": 2, "line": "Anya counts my glasses out loud and corrects me when I dry one twice."}, {"id": 3, "line": "Dara asked to see where the police keep their notebooks. She was very polite about it."}, {"id": 4, "line": "Kaya runs a sweet ledger. I have seen my own name in it in red ink."}]
+},
+{
+"id": 1,
+"bio": "Luca works at Police Headquarters and is the man colleagues bring broken torches to. He has repaired eleven and kept the worst one as a warning to the others.",
+"life": ["A torch should switch on first time, every time, in the rain and in a riot.", "I learned to drive in my father's car. He still parks better than me.", "Keiko says I apologise to furniture when I bump it. That is not true often."],
+"island": ["Third Page? Headquarters is on Second Page ground and the lift sticks by the clock floor.", "The blackout bell still rings here too, even when nobody is on duty at six."],
+"friend": ["I keep a spare battery in my sock drawer and a second spare in the car door.", "Our girls hide my good screwdriver. I find it in flowerpots now."],
+"secret": "I practised parking behind the station at midnight for a month so Kaya would stop noticing my reverse.",
+"ties": [{"id": 0, "line": "Keiko can settle a whole bar by putting a glass down harder than anyone argues."}, {"id": 3, "line": "Dara writes down car colours. She has offered to help me with reports for pocket money."}, {"id": 4, "line": "Kaya has lent me a pencil at a rate that would shame a bank."}]
+},
+{
+"id": 2,
+"bio": "Anya is seven and collects bottle tops by colour, not by drink. Her bedroom floor has a red corner, a blue corner and a corner she calls the mistake corner.",
+"life": ["Red tops are best. Blue ones hide under the bed.", "I counted the stairs to school. There are too many to say.", "Mum says the clock is slow but I think it is just tired."],
+"island": ["The clock man is slow because the pigeons sit on him.", "I saw a boat on a road once. Dad said it was lost too."],
+"friend": ["Kaya trades me a blue top if I do her reading. That is fair trading.", "Dara says my mistake corner is just red. She is wrong on purpose."],
+"secret": "I hid a green top in my shoe for luck. It is still there and it squeaks.",
+"ties": [{"id": 0, "line": "Mum's glove shelf is for gloves that lost their person. I lose mine on purpose sometimes."}, {"id": 1, "line": "Dad's torch has a nose if you squint. It still does not work in the day."}, {"id": 3, "line": "Dara reads my counting book and pretends the numbers are a story."}, {"id": 4, "line": "Kaya knows which shop swaps tops. She is the boss of tops for a minute."}]
+},
+{
+"id": 3,
+"bio": "Dara is nine, likes the police, and keeps a school notebook headed things noticed properly. Cars, uniforms and which neighbours wave from windows all go in it.",
+"life": ["I note a car by colour first, then by dent. Dents are more important.", "Officer Luca fixed my torch. I wrote his name down twice.", "Anya counts stairs. I count the people who open curtains."],
+"island": ["I know the clock is four minutes slow and I tell visitors so they are not late wrongly.", "The tower looks smaller when I stand by the pier. That is a fact I checked."],
+"friend": ["I gave Yara a list of things I had noticed on her street. She said thank you for ages.", "My best page is about Bea in our building, but I will not show just anyone that."],
+"secret": "I got one car colour wrong all week and crossed the page out so hard the paper tore.",
+"ties": [{"id": 0, "line": "Mum remembers drinks by coats. I remember people by what they carry in their left hand."}, {"id": 1, "line": "Dad brings home pencils from work and says they are for reports. They are for me."}, {"id": 2, "line": "Anya hides tops in her shoe. I found that out by listening, which is noticing."}]
+},
+{
+"id": 4,
+"bio": "Kaya is eleven and keeps a notebook of small debts in sweets and pencils, kept very fairly. She is saving for better pencils from the shop by the tower.",
+"life": ["A debt is a debt even if it is only one sweet. Especially then.", "I lend a pencil for one reading page back. That is my rate.", "People say I am bossy. I say somebody has to keep the list straight."],
+"island": ["The tower clock being slow helps nobody who owes me at four.", "I have seen the man who winds the clock. He has a very long key."],
+"friend": ["Luca Fontane once paid me back with a new eraser. I forgave the rest.", "Bea from upstairs trades me hairpins for help carrying names off the post boxes."],
+"secret": "I owe Anya two blue bottle tops and I have been avoiding paying because I lost the good ones.",
+"ties": [{"id": 0, "line": "Mum's lost glove shelf has a glove I swear is mine. She will not admit it."}, {"id": 2, "line": "Anya pays in bottle tops and sometimes in loud counting. I accept both, mostly."}, {"id": 3, "line": "Dara's notebook is bigger than mine. One day I will out-note her."}]
+},
+{
+"id": 5,
+"bio": "Cyrus works in an office at Tern Partners and eats lunch at his desk so the canteen queue cannot catch him. He drives everywhere, even two streets, and keeps receipts folded into tiny squares.",
+"life": ["I park facing the way out. Always. It saves a whole minute of shame.", "Receipts go in my jacket pocket, folded small enough for very small hands.", "Jamal thinks my car is a bus because I stop for him at the same corner."],
+"island": ["Midtown offices all have the same carpet smell. I checked six buildings for research.", "The tower clock runs slow, which is lucky when the car park barrier asks questions."],
+"friend": ["A man at the office lent me his lunch when the machines failed. I owe him thanks more than lunch.", "I lend my umbrella to anyone on Yew Street and then walk home wet whistling."],
+"secret": "I have been skipping the office lunch club and bringing the same sandwich for months. People have noticed.",
+"ties": [{"id": 6, "line": "Leif carries his spoon to the table like a sword he has already won with."}, {"id": 7, "line": "Jamal can name every bus colour on Yew Street and corrects the drivers."}, {"id": 0, "line": "Keiko once poured me tea without asking. I think she pitied my sandwich."}]
+},
+{
+"id": 6,
+"bio": "Leif is four and goes almost everywhere with one spoon, one sock of each colour and a firm opinion about doors. He shows people things more than he tells them.",
+"life": ["Look. Spoon. Mine spoon, all mine.", "Red sock. Blue sock. Good day today.", "Open door. Now door open, go go."],
+"island": ["Down there. Boat noises. Big splash.", "Clock up there. Pigeons own it."],
+"friend": ["Jamal. Bro. My big bro Jamal.", "Spoon soup. Spoon gone. More soup please."],
+"secret": "I hid the spoon in Dad's coat. It was a very good hiding place.",
+"ties": [{"id": 5, "line": "Dad. Car go beep beep. I sit front? No. Back seat king."}, {"id": 7, "line": "Jamal bro. He gives me bus. Bus goes vroom in my hand."}, {"id": 0, "line": "Keiko lady. She gives warm cup. I hold with both hands."}]
+},
+{
+"id": 7,
+"bio": "Jamal is eight and knows the colours of every bus that passes Yew Street, including one that stopped coming years ago. He corrects adults gently and without mercy.",
+"life": ["The green bus is not late, it is just slow like the clock.", "Leif thinks his spoon is a bus stop. I have told him three times.", "Dad parks facing out. I counted. He does it every single time."],
+"island": ["The tower clock is four minutes slow. Everyone who waits knows that.", "Yew Street buses turn left by the bar. The driver always waves at Mum."],
+"friend": ["I kept a seat on the green bus for Keiko once. She brought me a biscuit for it.", "Hugo Orme got a bus colour wrong and I let him off because he laughed."],
+"secret": "I still look for the old yellow bus. Dad says it retired. I think it is hiding.",
+"ties": [{"id": 5, "line": "Dad reads receipts like stories and folds them into squares for Leif to find."}, {"id": 6, "line": "Leif says spoon soup. I translate. It means he wants more soup."}, {"id": 41, "line": "Wes waves from his window when the green bus is late. I wave the exact number back."}]
+},
+{
+"id": 8,
+"bio": "Luca Kell is eighty-one, retired, and insists these are the best years of his life because nobody can timetable him any more. He feeds pigeons only cracked corn, for reasons he will explain at length.",
+"life": ["Retired at last. I rise when I fancy and sit where the sun is.", "Cracked corn only. Whole corn makes pigeons lazy and opinions loud.", "I like the police. They walk their beats here and know which bench is mine."],
+"island": ["The tower clock was slow when I was a boy and it suits me now.", "Every evening that bell rings and I take my hat off, even indoors once."],
+"friend": ["Farah Zeller brings me the newspaper crossword clues she cannot get. I get most.", "I taught a pigeon to land on the wrong bench. She was very put out."],
+"secret": "I learn one new word from the crossword every week and use it loudly at the bar.",
+"ties": [{"id": 0, "line": "Keiko leaves my tea where the sun hits the table. She understands benches."}, {"id": 27, "line": "Farah is the only neighbour who lets me finish a story about corn."}, {"id": 33, "line": "Bram argues about pigeons like other men argue about football. I respect that."}]
+},
+{
+"id": 9,
+"bio": "Nikhil has worked at Marram Partners for six years and still takes the stairs to look busy. He loves his daughter's terrible singing and pretends the nursery form is not on his desk.",
+"life": ["I carry Joy's bag and my own bag and a third bag nobody claims.", "Idris says I read parking signs like weather forecasts. I do. Rain means move quickly.", "I started at Marram the year Joy was born. My desk drawer knows both dates."],
+"island": ["Union Street office workers all run for the slow clock rather than the bus.", "The seawall posters are up by the office. Idris reads every word aloud at me."],
+"friend": ["I once took Joy to work in a cardboard taxi. The office applauded my parking.", "Oona from the office sends me forms with the hard boxes already ticked in pencil."],
+"secret": "The nursery form has been under my keyboard for a week because I keep meaning to sign it at home.",
+"ties": [{"id": 10, "line": "Idris moves Joy's shoes to the door before I have finished my tea. Every time."}, {"id": 11, "line": "Joy sings to her boots. She has better pitch than the tower clock bell."}],
+"arc": [
+{"lines": ["I have a form and a bill and they have met in my head and formed a committee.", "Joy needs a new nursery place signed by Friday. I have signed nothing."]},
+{"lines": ["The office says bring the form sealed. Idris says bring your own courage too."], "choices": [
+{"say": "I can walk you over with the form now.", "reply": ["You would? Keiko at the bar says you lot notice everything. That helps and terrifies me.", "Let us go before I invent another errand. The stairs can wait, just this once."], "fx": {"trust": 0.03}},
+{"say": "Sit down. We will go through the form together.", "reply": ["Boxes first, panic second. That is a system Idris would approve of.", "Thank you. I keep reading the same line and it keeps being about shoes."]}]},
+{"lines": ["A week on, the form is signed and Joy has new boots she sings to in the hall.", "Idris says I still take the stairs at work. Some habits are load-bearing."]}
+]
+},
+{
+"id": 10,
+"bio": "Idris works at Birch Partners and runs the Hask household from a list kept on the fridge in pencil. He can find any shoe in the flat in under ten seconds, including Joy's singing boots.",
+"life": ["I write the list, then Nikhil loses the list, then I write it on his hand.", "Joy's shoes live by the door. Hers sing, so they agree with the address.", "I learned invoices at Birch Partners. I apply the same patience to nursery boots."],
+"island": ["Union Street has three men who read the tower clock aloud at six in the morning.", "The seawall posters say safe for a hundred years. I read them to Joy like a bedtime story now."],
+"friend": ["Zane Marsh owes me a coffee from March. I have written it down and underlined March.", "I once reheated Nikhil's lunch three times because he kept answering emails."],
+"secret": "I keep a spare pencil in Joy's shoe by the door, in case the list needs writing in a hurry.",
+"ties": [{"id": 9, "line": "Nikhil signs forms with great ceremony once he finally signs them. It takes a parade."}, {"id": 11, "line": "Joy hums to her boots before putting them on. She says they need waking up."}]
+},
+{
+"id": 11,
+"bio": "Joy is three and sings to her boots every morning so they will help her walk. She also sings to cups, stairs and one very patient cat she has identified.",
+"life": ["Boots awake. Boots sing too. Walk walk walk.", "Daddy stairs. Big stairs. I win stairs.", "Milk in the bee cup. Not the boring cup."],
+"island": ["Big clock tick tick. Noisy bird up there.", "Down street. Shoes go tap tap tap."],
+"friend": ["Papa hat. I hide hat in boots. Funny.", "Sing sing boots. Now we go out out out."],
+"secret": "I put my spoon in my boot. Bee cup stays on my head for rain.",
+"ties": [{"id": 9, "line": "Daddy carries bags. I carry song. Bag song bag song."}, {"id": 10, "line": "Papa finds shoes fast. Boots wake up in my hands. All mine."}]
+},
+{
+"id": 12,
+"bio": "Pavel is fifty-six, quick-tempered with printers and fond of the police for reasons he states loudly. He drives the same car he has argued with for a decade and calls it by name.",
+"life": ["The printer at Marram hates me. I have reported it formally, to the printer.", "My car is called Beryl. She starts when she feels like it, which is manners, really.", "I like seeing officers on Union Road. It makes the street behave politely."],
+"island": ["Kiln Street men struck in the old days and my grandfather never let anyone forget.", "The tower clock is slow and I have told the clock man so to his face."],
+"friend": ["Mira says I shout at machines because I cannot shout at people at work. She may be right.", "Bilal in our building lent me his jump leads at dawn. I owe him a public thank you."],
+"secret": "I apologised to Beryl after a shouting match about a parking ticket. In the car park. Out loud.",
+"ties": [{"id": 13, "line": "Mira can silence a works canteen by standing up with a tea towel. I admire that daily."}]
+},
+{
+"id": 13,
+"bio": "Mira has worked at Copper Row Works since she was twenty and knows every machine by its cough. She drives to the early shift in quiet and comes home telling Pavel the factory news in order.",
+"life": ["Machines cough before they break. You learn to listen or you learn the hard way.", "I started at the Works young enough to think the foreman was ancient. He was thirty.", "Pavel shouts at printers. I shout at a press that eats gloves and I win."],
+"island": ["Copper Row still smells of hot metal on wet mornings, whatever they build there now.", "The last copper was poured before Mira was at the Works. My father watched it anyway."],
+"friend": ["Keiko Marsh in the shop queue once fixed my rota confusion with one sentence. I owe her tea.", "Leila Usman asks the right questions at the gate. I answer more than I mean to."],
+"secret": "I keep the first name tag I ever wore, from the year the smelter closed, in my glove drawer.",
+"ties": [{"id": 12, "line": "Pavel argues with Beryl the car and then buys her petrol like an apology bouquet."}],
+"arc": [
+{"lines": ["My shift tag came back today with a stranger's name on it. Not wrong. A stranger's.", "The office says it is a mix up. The machines say nothing, which is their habit."]},
+{"lines": ["They want me to work under the wrong tag until the new ones arrive."], "choices": [
+{"say": "That tag needs fixing today, not eventually.", "reply": ["That is what I told the office, only with factory words attached.", "I will go with you. A name is not a spare part. Thank you for saying so."], "fx": {"trust": 0.03}},
+{"say": "Show me the tag and we will sort the paperwork.", "reply": ["Paperwork. At the Works that is a second shift all by itself.", "Come then. I have kept every tag but this one. It feels like losing a glove."]}]},
+{"lines": ["My proper tag came back on Friday, scratched where the stranger held it.", "Pavel put it in the drawer with the first one and said, two gloves now. He means well."]}
+]
+},
+{
+"id": 14,
+"bio": "Devi Halloran works at Greyline Partners and writes notes in the margins of other people's reports. At home on Second Page she argues happily that a margin is where the real book lives.",
+"life": ["I annotate reports in pencil so the truth has somewhere to sit.", "Petra reads the funnies aloud while I cook. That is our whole division of labour.", "Idris at the office once sent me a report with his margins already argued. Respect."],
+"island": ["Second Page is a bookshop name and an address and somehow both suit us.", "Midtown clerks all pretend the tower clock is right until their train is late."],
+"friend": ["Emeka Ivers and I have a standing argument about commas. We settle it by letter.", "I lent Greta my margin pencil. She returned it with a tiny accurate drawing of the pencil itself."],
+"secret": "I wrote a whole report summary in a margin once and the boss read only the margin. It worked.",
+"ties": [{"id": 15, "line": "Petra marks my spelling on the shopping list and I mark her tray arrangements. Fair trade."}, {"id": 16, "line": "Greta draws in margins too. I pretend not to notice. I notice everything."}]
+},
+{
+"id": 15,
+"bio": "Petra works at Oxbow Partners, drives with both hands at ten and two, and keeps an atlas of the island in the car for journeys she insists are short.",
+"life": ["I do not get lost. The island rearranges itself out of spite on Mercer Way.", "Devi annotates. I drive. Greta navigates badly and with confidence.", "I like the police on our road. They wave at the atlas, which is polite."],
+"island": ["The old copper strike men marched past our atlas years before it had pages.", "From the car I can see the tower clock being four minutes wrong from six streets."],
+"friend": ["Keiko Marsh once gave me a shortcut through the lanes that saved my whole morning.", "I keep spare maps for Nadia in our building. She collects streets like stamps."],
+"secret": "I learn one new road a month on purpose, then test Greta on it after tea.",
+"ties": [{"id": 14, "line": "Devi argues in margins. I argue in full sentences, then she wins in pencil."}, {"id": 16, "line": "Greta says the atlas is showing off. She uses it first every Sunday drive."}, {"id": 76, "line": "Old Dov Yoon waved me through his yard shortcut once. I still owe him a thank you visit."}]
+},
+{
+"id": 16,
+"bio": "Greta is seventeen, careful not to care about her exams, and fills every margin of every notebook with tiny accurate drawings. Her school bag weighs more than her timetable.",
+"life": ["I care about the drawings. The exams can care about themselves.", "Mum Petra trusts the atlas. Mum Devi trusts pencil. I trust neither completely.", "Mateo Moreau and I race to finish margin drawings before the bell."],
+"island": ["Second Page street smells of paper. That is our whole weather system.", "The tower clock slow thing is the only local fact everyone agrees on, which is odd."],
+"friend": ["Nadia from our building lends me books with the margins already alive. I love that.", "I drew Adan Dhillon's shoe once and he noticed. That was worth a whole week."],
+"secret": "One margin drawing is a map of school I made from memory. Every corridor is right except the good one.",
+"ties": [{"id": 14, "line": "Devi pretends not to see my margin art. She buys me better pencils every term."}, {"id": 15, "line": "Petra's atlas has a page for roads she invents to be right. I check it with a ruler."}]
+},
+{
+"id": 17,
+"bio": "Soren Quist is fifty-nine, works in offices that keep changing their names, and grows three tomatoes on a Vicar Road windowsill. He talks to them as colleagues and gives them reports.",
+"life": ["The tomatoes are called Minutes, Apologies and Agenda. Agenda is behind.", "I have worked for partnerships with birds, rivers and trees in the title. Same carpet.", "I wave at officers because my grandfather did. Some habits are good storage."],
+"island": ["Vicar Road windowsills all compete in tomatoes. Mine lags officially.", "The smelter closed in 1978 and Quarry Street still sounds like it remembers."],
+"friend": ["Chloe Thorne once brought me a watering can shaped like a duck. The tomatoes improved.", "Tomas Zeller fixed my bike chain and refused payment in tomatoes. I paid in cake."],
+"secret": "Agenda the tomato has been green for a month and I have stopped filing reports about it.",
+"ties": [{"id": 30, "line": "Tomas mended my chain by holding a torch in his teeth. A man after my own windowsill."}, {"id": 48, "line": "Chloe Thorne brought me a duck watering can. The tomatoes approved before I did."}, {"id": 0, "line": "Keiko waters my plants when I travel. She waters them with opinions and water."}]
+},
+{
+"id": 18,
+"bio": "Goran works at Longshore Partners and rehearses presentations to the bathroom mirror until Kenji applauds from the doorway. He owes small kind debts everywhere and repays them in lifts.",
+"life": ["I practise saying good morning until it sounds like I mean not to panic.", "Leif fixes bikes and I fix sentences. Kenji judges both at breakfast.", "I owe Elias a lift to the port and a lunch I keep folding into next week."],
+"island": ["Drift Road office men all walk fast past the tower as if the clock might chase.", "The seawall posters went up and my mirror practice got an audience by the hoardings."],
+"friend": ["Dov Kell in our building carries my boxes and pretends he was passing anyway.", "I gave Kenji my old presentation clicker. He uses it on the cat. Fair enough."],
+"secret": "I once presented a whole report to the wrong mirror because the office one had been moved.",
+"ties": [{"id": 19, "line": "Leif can true a wheel and my sentences. He does both without looking up."}, {"id": 20, "line": "Kenji applauds rehearsals from the doorframe. A tough audience with biscuit crumbs."}]
+},
+{
+"id": 19,
+"bio": "Leif Okoro fixes bicycles at Redwing Bikes and can true a wheel by sound the way other men tune guitars. He still cannot fix the bell on his own road bike, which squeaks in B flat.",
+"life": ["A wheel tells you where it is bent if you spin it and listen properly.", "My bell squeaks in B flat. Customers think it is a feature. It is not.", "Kenji pumps the track pump like he is working a forge. He loves that thing."],
+"island": ["Midtown bikes all squeak past the tower at the same slow clock pace.", "Drift Road has a pothole with a family. We feed it cones every winter."],
+"friend": ["Sana Kowal brought her son's bike in with a spoon taped to the frame. I fixed both.", "Brisa Okoro once traded me a brake cable for a bell. Mine still squeaks. Hers does not."],
+"secret": "I keep a spare B flat bell in my drawer because customers ask and I cannot bear to disappoint them.",
+"ties": [{"id": 18, "line": "Goran rehearses to the mirror. I rehearse fixing his sentences to the kettle. We both improve."}, {"id": 20, "line": "Kenji times my wheel truing with a stopwatch and a running commentary."}, {"id": 45, "line": "Brisa Kowal said my bell had character. I had to sit down at the counter."}]
+},
+{
+"id": 20,
+"bio": "Kenji is nine and times his father Leif's wheel repairs with a stopwatch and a sports commentator voice. He also keeps a pothole diary for Drift Road, which the adults pretend not to respect.",
+"life": ["Dad spins the wheel and listens. I time him and shout the result.", "Goran practises speeches. I give him marks out of ten and he minds.", "The pothole by the shop got bigger in rain. I measured it with a ruler in a puddle."],
+"island": ["The tower clock is slow so my timing records are all official and wrong.", "Drift Road cones mark the pothole family. Dad says they are cousins now."],
+"friend": ["Dov Kell held the torch while I measured. He pretended my ruler was a survey.", "Esme Usman timed me back when I raced her to the corner. She cheated beautifully."],
+"secret": "My best time for Leif was ruined because the bell squeaked in B flat and I laughed for a minute.",
+"ties": [{"id": 18, "line": "Goran bows after rehearsals. I mark him nine for effort and six for mirror eye contact."}, {"id": 19, "line": "Leif lets me pump the track pump. It makes a noise like a dragon with a cold."}, {"id": 0, "line": "Keiko gives me the end of her shift biscuit tin. I time how long it lasts. One day."}]
+},
+{
+"id": 21,
+"bio": "Freya works freight at the Container Port and can hear a crane fault from the sound of its cable. At home she is teaching Dara the names of every knot by tying them into the curtains.",
+"life": ["A crane tells you its trouble in the cable. You listen or you guess wrong loudly.", "I started at Oxbow Freight young and cold. The port taught me faster than school did.", "Brisa does office sums. I do harbour sums. Dara checks both with a ruler."],
+"island": ["Container Port nights smell of rain on hot metal and everybody lies about coat weather.", "The old Shell Ballroom posters still show by the pier and Dara asks about the dancing."],
+"friend": ["Greta Halloran once helped me carry rope samples to school. She tied a bowline first try.", "Pavel Zeller waves from the port gate like we are old allies in a rope war."],
+"secret": "I tied a curtain knot so tight that Brisa cut it out rather than tell me. I found the scissors guilty.",
+"ties": [{"id": 22, "line": "Brisa balances the books at Tern and our household at the same speed, which is fast."}, {"id": 23, "line": "Dara names knots by what they resemble. The bowline is now officially a pretzel."}, {"id": 16, "line": "Greta tied a perfect bowline aged seventeen. I have taken that personally and proudly."}]
+},
+{
+"id": 22,
+"bio": "Brisa works at Tern Partners, drives a dented car she loves beyond reason, and does the household accounts in a green ledger kept perfectly straight. She cut one tight curtain knot rather than hurt feelings.",
+"life": ["The green ledger balances before I do. That is the rule of the house.", "My car has a dent shaped like a spoon. Leif Okoro says it is character. He is right.", "Freya hears cranes. I hear invoices. Dara hears both and draws conclusions."],
+"island": ["Kiln Way offices go home at the slow clock and still blame the tower.", "The ferry bell for the Marigold rings through our kitchen window some evenings."],
+"friend": ["Dara Farrow lent me her stapler and got it back annotated. She approved.", "Idris Hask once fixed my ledger totals with a pencil stub. I owe him tea forever."],
+"secret": "I once cut one of Freya's curtain knots with the good scissors and hid the evidence in the recycling. The pretzel end still lives in my drawer.",
+"ties": [{"id": 21, "line": "Freya ties knots into things she loves. The curtains have survived mostly."}, {"id": 23, "line": "Dara checks my ledger with a ruler and found one brave error. She was gentle."}]
+},
+{
+"id": 23,
+"bio": "Dara Okoro is eight and serious about knots, which she renames after food. She can tie a bowline, a pretzel and something called the frightened sausage, but only on curtains.",
+"life": ["The bowline is a pretzel. The frightened sausage is for emergencies.", "Mum Freya taught me knots with rope. The curtains are the practice rope now.", "Mum Brisa cuts tangles. I do not tell her which ones were on purpose."],
+"island": ["The pier ropes are huge and I am not allowed to rename them. I do it mentally.", "Our street clock friend is slow and I tell the buses so they hurry kindly."],
+"friend": ["Adan Novak showed me a knot for boats. I renamed it after toast and he agreed.", "I tied a perfect knot for Greta. It held her school bag all the way home."],
+"secret": "The frightened sausage is just a pretzel tied backwards. Nobody must know until the exam.",
+"ties": [{"id": 21, "line": "Freya says listen to cranes. I listen to curtains. We both hear everything."}, {"id": 22, "line": "Brisa's green ledger has a column for my knot disasters. I am famous in it."}]
+},
+{
+"id": 24,
+"bio": "Vera works at Halyard Partners and keeps her office politics in a notebook she calls the weather. At home she is trying to teach Quinn that a surname is a door, not a ladder.",
+"life": ["I keep the office weather in a notebook. Fair, foul and one man who is always fog.", "Omar drives routes and brings home the city's moods by street name.", "I started at Halyard young and believed the top floor was weatherproof. It is not."],
+"island": ["Ferrow Hill money has its own accent and Midtown copies it badly by lunch.", "The tower clock being slow suits Halyard men, who arrive late like weather."],
+"friend": ["Goran Okoro once summarised a meeting so clearly I framed the compliment in my head.", "Keiko at the Blue Door poured me tea during a bad week and asked nothing. I remember."],
+"secret": "I wrote down exactly who was fog in my notebook and then underlined it so hard the page tore.",
+"ties": [{"id": 25, "line": "Omar can tell a street by the sound of its brakes. He tells me the whole city nightly."}, {"id": 26, "line": "Quinn thinks a surname is a ladder. I keep showing him it is a door he must open himself."}, {"id": 18, "line": "Goran rehearses presentations to a mirror. I rehearse mine to Omar, who is kinder and asleep."}],
+"arc": [
+{"lines": ["My notebook weather turned to storm today. The top floor wants a name for the leak.", "I have the name. I have it underlined. That is the trouble."]},
+{"lines": ["They offered me the safe version of the story, which is a story with my name on the harm."], "choices": [
+{"say": "Tell them the true weather, and I will be there.", "reply": ["You say that like weather can be handcuffed. Perhaps it can.", "I will bring the notebook. Fog has governed long enough, thank you."], "fx": {"trust": 0.04}},
+{"say": "You do not have to carry this alone into that room.", "reply": ["Alone is how fog likes people. I have noticed that pattern.", "Come to the door at least. Omar says a door changes a room."]}]},
+{"lines": ["The meeting went the way weather goes, loud and then clearing a little.", "Quinn asked if the fog man apologised. I said not yet, and that was honest enough."]}
+]
+},
+{
+"id": 25,
+"bio": "Omar has driven transport routes around Midtown for twenty years and narrates traffic like a radio comedy. He brings home street gossip carefully sorted into safe and sorry.",
+"life": ["I can tell Drift Road by its brakes and Yew Street by its school bell.", "Vera keeps office weather. I keep road weather. Quinn keeps neither and still arrives.", "I started driving when the tower was new coffee money. It still smells of that."],
+"island": ["The tower clock slow makes every timetable a polite fiction at rush hour.", "Container Port drivers honk twice for luck at the old crane. Nobody admits it."],
+"friend": ["Ivo Ivers in our building fixes my mirror with trumpet confidence. He has no trumpet here.", "Bea Orme once left a drawing of my bus on the seat. It had wings. I kept it."],
+"secret": "I practised my road narration to Quinn at age five and he corrected my grammar from the back seat.",
+"ties": [{"id": 24, "line": "Vera underlines fog in her notebook. I honk at fog professionally. Both work."}, {"id": 26, "line": "Quinn rides routes with me on Saturdays and rates my commentary. Harsh but improving."}]
+},
+{
+"id": 26,
+"bio": "Quinn Usman is seventeen, acts as if school is a waiting room, and rates his father's driving commentary out of ten in a small notebook. He is kinder than he sounds on paper.",
+"life": ["Dad's commentary was a seven. The bus braking near the bar made it eight.", "Mum Vera says a surname is a door. I try the handle most days, loudly.", "Finn Marsh lent me a book about doors and lighthouses. I finished it and hid the ending."],
+"island": ["Midtown teenagers all pretend the tower clock is right and then run anyway.", "Our building's lift sticks between floors like it is thinking."],
+"friend": ["Ivo from upstairs helped me fix my bike chain without being asked. I owe him actual thanks.", "Keiko at the bar let me prove the clock is slow using her oven timer. Official."],
+"secret": "I gave Dad's driving a ten once at the port lights and then crossed it out so he would not see.",
+"ties": [{"id": 24, "line": "Mum's notebook has a fog man in it. I have deduced who he is and I approve of the underline."}, {"id": 25, "line": "Dad narrates brakes. I score narration. The system works and he knows it."}]
+},
+{
+"id": 27,
+"bio": "Farah works at Fennel Partners, drives a car kept cleaner than her desk, and feeds the oldest man on Yew Street crossword clues and patience. She wins arguments by being quieter.",
+"life": ["I keep the car clean and the desk honest. One of them has to be.", "Luca Kell gets my crossword clues sorted before his tea cools. That is friendship.", "Maren works at Police Headquarters and still asks me for directions at home. Sweetly."],
+"island": ["Yew Street windows open when the freezer van turns. That is the neighbourhood clock.", "The tower clock is four minutes slow and the whole building runs on polite lateness."],
+"friend": ["Clara Okoro once drew my car from memory. The clean desk was missing, accurately.", "Oona Thorne in our building trades me parking gossip like currency."],
+"secret": "I clean the car before desk days and blame the desk for being a storm. Everyone knows.",
+"ties": [{"id": 28, "line": "Maren asks for directions in our own kitchen. I point at the kettle and she navigates perfectly."}, {"id": 8, "line": "Luca Kell finishes my crossword sentences before I do. I bring clues anyway, for his health."}]
+},
+{
+"id": 28,
+"bio": "Maren works at Police Headquarters, hates being given directions in her own kitchen, and keeps a whistle on her keys for calling the cats. She is engaged to Farah in the practical sense of sharing lists.",
+"life": ["I know Midtown by patrol, not by satnav opinions. The streets behave differently after six.", "Farah points at the kettle and I find the fridge. That is our whole system.", "I whistle for cats. Neighbours whistle back. It is a whole language here now."],
+"island": ["Headquarters lift stops at the clock floor and everyone pretends that is normal.", "Second Page ground has been police ground so long the bookshop sign leans toward us."],
+"friend": ["Emeka Thorne from our building runs the cat whistle network. He is fifteen and entirely in charge.", "Farid Okoro, aged three, salutes me when I leave. I salute back. Protocol."],
+"secret": "I learned the cat whistle from Emeka and use it at the station when the printer queues.",
+"ties": [{"id": 27, "line": "Farah keeps her car cleaner than my patrol boots. I have seen both and I respect both."}, {"id": 184, "line": "Emeka runs the landing cat-whistle rota at fifteen. I follow his rota exactly. It works."}]
+},
+{
+"id": 29,
+"bio": "Devi runs the counter at Wick Laundry Midtown and folds other people's clothes as if folding were a promise. She likes the police, drives a small car full of pegs, and claims the twins colour-code themselves.",
+"life": ["A folded shirt should stand up by itself. If it sighs, fold again.", "I started at the laundry folding towels. Now I fold whole households like arguments.", "Tomas brings bread home and I bring pegs. The twins supervise both, loudly."],
+"island": ["Yew Road steam means clean shirts and wet hats at the same time.", "Laundry steam makes the slow tower clock look forgiven. Everything is misted and kind."],
+"friend": ["I folded a man's shirts alphabetically once. He wrote to thank the alphabet.", "Viktor Dray brings his jacket in and discusses the weather like it owes him money."],
+"secret": "I will re-fold a pile three times if the corners disagree. Tomas calls it peacekeeping.",
+"ties": [{"id": 30, "line": "Tomas bakes at Old Mill and brings home flour on his eyebrows. The twins think he is a snowman."}, {"id": 31, "line": "Dario hides in laundry baskets. I fold around him like he is a rumour."}, {"id": 32, "line": "Oren counts pegs. I buy pegs by the hundred because of him."}]
+},
+{
+"id": 30,
+"bio": "Tomas bakes at Old Mill Bread and comes home dusted like weather. He trusts dough more than timetables and lets the twins stir with spoons longer than their arms.",
+"life": ["Dough tells you when it is ready if you stop poking it and listen.", "I rise at four and still beat Devi to the kettle. That is my whole victory.", "Soren Quist paid for a chain repair in cake. I accepted before he finished offering."],
+"island": ["Old Mill smells of warm crust down Yew Road before the slow clock wakes.", "Midtown bread queues argue about rain like it is a topping."],
+"friend": ["Keiko at the bar takes our leftover rolls and tells me which were best. She is honest.", "I taught Dario to tap a loaf. Oren taps everything now, including the cat. Apologies."],
+"secret": "My first loaf at Old Mill came out shaped like a boot. The manager framed the photograph.",
+"ties": [{"id": 29, "line": "Devi folds clothes until they stand. I fold dough until it stands. The twins applaud both."}, {"id": 31, "line": "Dario stirs soup with a spoon big as a paddle. He is learning, mostly about splashing."}, {"id": 32, "line": "Oren taps loaves to check them. He taps the table too. Professional."}]
+},
+{
+"id": 31,
+"bio": "Dario is three and acts as deputy soup stirrer at home, a post he awarded himself. He warns everyone about hot by waving both hands very slowly.",
+"life": ["Hot! Hot! Slow hands. Slow slow hands.", "I stir soup. Big spoon. Splash splash soup.", "Oren is brother. He taps. I stir. Good team."],
+"island": ["Outside loud cars. Inside soup quiet now.", "Clock high up. Ticks slow like soup."],
+"friend": ["Mum folds. Dad bakes. I hide in basket. Surprise folds.", "Farid friend. His hat is funny hat."],
+"secret": "I hid bread in my pocket for later soup. It got squashed very flat.",
+"ties": [{"id": 29, "line": "Mum pegs pegs. Count pegs. Peg peg peg all day."}, {"id": 30, "line": "Dad flour face. Funny snowdad. I tap loaf tap tap."}, {"id": 32, "line": "Oren brother taps table. I stir soup. Team team team."}]
+},
+{
+"id": 32,
+"bio": "Oren is three and taps things to check if they are real, including tables, loaves and his brother. He counts laundry pegs out loud and corrects anyone below two hundred.",
+"life": ["Tap tap. Real table. Real loaf. Real brother.", "Pegs. Pegs pegs pegs. Count again. Count count.", "Hot soup. Slow hands. Dario says slow hands."],
+"island": ["Cars outside real. Clock real but slow. Very slow tap.", "Street noise tap tap tap all the way home."],
+"friend": ["Mum buys pegs hundred. I count hundred. Good pegs.", "Dad flour hat. Tap Dad. Real Dad laughing."],
+"secret": "I tapped the cat. Cat is real and was not amused at all about pegs.",
+"ties": [{"id": 29, "line": "Mum folds shirts to stand up. I tap shirts. They are real and still standing."}, {"id": 31, "line": "Dario stirs. I tap spoon. Soup is real and hot so slow hands please."}, {"id": 34, "line": "Old Leif tap tap my head gently. I tap his hat back. Good game."}]
+},
+{
+"id": 33,
+"bio": "Bram Nakata is seventy, retired, and argues about pigeons with Luca Kell as if the championship were at stake. He drives only when the weather is already decided.",
+"life": ["A pigeon argument needs evidence. I bring timestamps and crumbs.", "I retired and discovered my whole street had been waiting for my opinion. Generous.", "Voices carry on Anchor Street. I carry mine politely and at volume."],
+"island": ["Anchor Street is named for a rest house and for men anchoring arguments here.", "The bell for the Marigold rings and Bram stops mid sentence. Everyone does."],
+"friend": ["Leif my partner hums while I argue with pigeons. He is the accompaniment.", "Gareth Farrow asked me about old copper days. I told him the flood version and the true one."],
+"secret": "I lose every pigeon argument on purpose because Luca Kell enjoys winning that much.",
+"ties": [{"id": 34, "line": "Leif hums at my pigeon reports like music. He is the only audience I trust."}, {"id": 72, "line": "Gareth Farrow asked me about old copper days. I gave him the flood version and the true one."}]
+},
+{
+"id": 34,
+"bio": "Leif Nakata is seventy-nine, retired, and keeps a tiny notebook of small loans and kindnesses in pencil. He hums through arguments and drives slowly enough to read every sign twice.",
+"life": ["I note small kindnesses. The big ones notice themselves.", "Bram argues pigeons. I hum the theme tune. We are a complete programme.", "Oren tapped my hat and I tapped his gently back. That is proper neighbour law."],
+"island": ["Anchor Street bells and brakes compose our evening music, flat notes included.", "Older Midtown has more benches than sense and I use both fully."],
+"friend": ["Dara Dray reads me street signs she has noted. I correct her spelling of excellent.", "Bea Kowal left me a drawing of my car. It had wings, so I drive it carefully now."],
+"secret": "My notebook has one debt I will never collect because paying it back would end the friendship.",
+"ties": [{"id": 33, "line": "Bram argues with pigeons and timestamps. I score him out loud. He pretends to mind."}, {"id": 46, "line": "Bea Kowal waves at my car like a mayor. I wave back with the exact dignity the office requires."}, {"id": 3, "line": "Dara notes my car by its dent. She has three dents listed. I have two. We negotiate."}]
+},
+{
+"id": 35,
+"bio": "Devi Laird works at Halyard Partners and keeps a diary of thank-you notes she has actually sent. She likes the police for their notebooks and says so in meetings, to general alarm.",
+"life": ["A thank you sent late is still a thank you with luggage. Send it anyway.", "Freya runs the shop till like a drum kit. I run Halyard meetings like a library. It balances.", "Marek Sato once returned my diary with a bookmark. I still use the bookmark, not the diary."],
+"island": ["Foundry Street has old iron in the walls and new opinions in every doorway.", "Ferrow Hill gardeners trim hedges into arguments you can see from buses."],
+"friend": ["Omar Usman drives my reports to the depot when the van sulks. I owe him cake and thanks.", "Zofia in our building waters my plant and writes its progress on the diary. Living review."],
+"secret": "I keep thank-you drafts I never sent because the handwriting embarrassed me more than the debt did.",
+"ties": [{"id": 36, "line": "Freya taps the till like drums and my meetings like thunder. The shop thrives on both."}]
+},
+{
+"id": 36,
+"bio": "Freya Laird is fifty-nine, works at Orchard Foods, and has a quick temper that cools before the kettle boils. She scolds the till, forgives the till, and gives Devi the forgiven notes to file.",
+"life": ["Till! Behave! There. Forgiven. Now next customer, quickly and smiling.", "Devi sends thank-you notes. I send apologies with biscuits attached. Faster system.", "Mateo Moreau buys tins and tells me the news in headlines. I correct only the loud ones."],
+"island": ["Foundry Street shop bells ring in two notes and my temper answers in both.", "Orchard Foods window displays get argued over by three streets on Saturdays."],
+"friend": ["Tess Thorne sends me soup recipes I adapt without shame. Devi files the originals.", "Zofia Wray in our building brings me plant gossip. The fern on the landing is thriving scandalously."],
+"secret": "I apologised to the till once during a rush and a customer applauded. I have never lived it down.",
+"ties": [{"id": 35, "line": "Devi files my apologies and sends her own thank-yous. Between us the street is repaired daily."}]
+},
+{
+"id": 37,
+"bio": "Adan Novak is nineteen, works an office job he describes as interestingly beige, and owes his brother a coat he borrowed for a storm. He is trying to earn enough to replace it without admitting the stain.",
+"life": ["My office job is beige in the good way. Nobody shouts. The carpet is a lullaby.", "Quinn lent me his coat in the rain. It rained in my pocket too. That is family weather.", "I am saving for a new coat slowly, like a savings account with sleeves."],
+"island": ["Oxbow office windows face the slow clock and every clock face looks tired by three.", "Yew Road rain turns the laundry steam into a proper debate about coats."],
+"friend": ["Dara Okoro taught me a knot for my coat cord. I wear it like a medal now.", "Idris Hask aged sixty-one in the lift tells me office stories. I listen with both ears open."],
+"secret": "The borrowed coat has a soup stain shaped like an island. I point at it and call it geography.",
+"ties": [{"id": 38, "line": "Quinn lent me his coat in a storm and took the stain as a compliment to the weather."}],
+"arc": [
+{"lines": ["Quinn wants his coat back for the port trip. The island-shaped stain is still there.", "I have a plan that is mostly a new coat and partly an apology with buttons."]},
+{"lines": ["He says family does not charge rent for coats. I say family should get buttons at least."] ,"choices": [
+{"say": "Tell him about the stain before he finds the island.", "reply": ["That is brave and correct. Quinn respects geography and honesty in that order.", "I will confess at tea. Then buy buttons. Then confess again more slowly."] , "fx": {"trust": 0.03}},
+{"say": "A new coat is a fine apology. Present it properly.", "reply": ["Properly, with the tide chart folded in the pocket. My idea, improving.", "He will laugh. That is half the apology done by him. Family weather indeed."]}]},
+{"lines": ["The coat came back with buttons and a tide chart and no hard feelings.", "Quinn wears it to the port. The stain has been promoted to a landmark."]}
+]
+},
+{
+"id": 38,
+"bio": "Quinn Novak is nineteen, works freight at Copper Row, and lends things to his brother Adan with a signed mental receipt. He drives the port roads by memory and corrects Adan's geography kindly.",
+"life": ["I lend Adan things. Coat, charger, dignity. He returns two out of three.", "Port freight teaches you patience with ropes and brothers in equal measure.", "Luca Dray at headquarters waved me through a checkpoint once. I waved like a lord."],
+"island": ["Copper Row freight smells of diesel, rain and old copper arguing about return.", "The slow clock at the port is the crane's clock, not ours. Ours is the tide."],
+"friend": ["Nils Fontane helped me lift a crate and pretended it was light. I know better.", "Tomas Zeller brings rolls to the gate. Freight men salute with crumbs."],
+"secret": "I sewed a spare button into Adan's borrowed coat pocket. He found it months later. He cried laughing.",
+"ties": [{"id": 37, "line": "Adan wears my coat like a weather report. The stain shaped like an island offends nobody now."}, {"id": 1, "line": "Luca Dray waved me through once. I still tell Adan I know important people."}]
+},
+{
+"id": 39,
+"bio": "Rafi Marsh is sixty-two, works at Stonecrop Partners, and narrates his own paperwork like a shipping forecast. He drives a car with a glovebox full of maps creased soft by years of good intentions.",
+"life": ["Paperwork: gale in the in tray, fair later. Outlook improving after invoicing.", "Elif serves at the Blue Door and brings home regulars' stories edited for warmth.", "I wave at Amit Dray because he waves first and because the street needs ceremony."],
+"island": ["Drift Road office windows rattle when the port cranes swing past the slow clock.", "The Midland film of old copper men marching is told at our bar like family history."],
+"friend": ["Hugo Gant, seventeen, asked me about office forecasts. I taught him fog means invoices.", "Keiko at the bar lets me practise forecasts on the regulars. They grade me kindly."],
+"secret": "My glovebox maps are all annotated with forecast jokes. Elif has read three and laughed at two.",
+"ties": [{"id": 40, "line": "Elif edits my forecasts down to weather a human can use. She is the harbour master of our house."}]
+},
+{
+"id": 40,
+"bio": "Elif works at the Blue Door Bar in Midtown and edits everyone's stories down to the warm true part. She keeps a lost property box by the door and knows which regular needs soup before he asks.",
+"life": ["I listen for the warm part of a story. The rest usually walks in later anyway.", "Rafi forecasts his paperwork. I translate it into dinner and sleep, in that order.", "Keiko and I split the bar like sisters split a coat. Fairly and with arguments."],
+"island": ["The bar sits under the slow clock, so punters arrive late with excellent excuses.", "Old Harbour men tell ferry stories at our tables and stretch the timetables kindly."],
+"friend": ["Soren Venn once left his umbrella and came back with it already apologised for. I kept both.", "I keep soup for the man who never asks. He always asks with his eyes."],
+"secret": "I write friendly notes on lost property tags. One man framed his tag and brought it back to show me.",
+"ties": [{"id": 39, "line": "Rafi forecasts invoices like weather. I pack his lunch like a harbour. It works."}, {"id": 0, "line": "Keiko keeps single gloves. I keep single stories until their owners return for them."}]
+},
+{
+"id": 41,
+"bio": "Wes Vance is fifty-six, works at Longshore Partners, and waves at Jamal Okoro's bus with the exact number of fingers Jamal expects. He owes Mateo a quiet favour and repays it in lifts and discretion.",
+"life": ["Jamal waves a number at me. I wave the same number back. Ritual keeps streets polite.", "Mateo and I have carried each other through office storms. Mostly with lifts and tea.", "I like officers on Yew Road. They know whose window waves. That matters."],
+"island": ["Yew Road buses are a neighbourhood calendar and the green one is a holiday.", "Longshore windows face the port cranes and the slow clock beyond them."],
+"friend": ["Greta Sato, aged three, once waved back at my wave with excellent ceremony.", "Oona Quist in our building lends me her ladder and my ladder lends me back eventually."],
+"secret": "I practised Jamal's wave number in the mirror until it matched. Mateo laughed for a week.",
+"ties": [{"id": 42, "line": "Mateo owes me discretion and I owe him lifts. The account stays kind and balanced."}]
+},
+{
+"id": 42,
+"bio": "Mateo Vance is sixty, works at Oxbow Partners, and keeps a small notebook of favours owed and given, underlined where thanks were said twice. He drives with the window down even in rain.",
+"life": ["A favour notebook keeps friendships accurate. Underlines are for thanks said twice.", "Wes and I trade lifts like weather reports. One of us always has rain coming.", "I drive with the window down. Rain is information, said my father, who was wrong weekly."],
+"island": ["Oxbow office carpets smell of rain coming through the seals again.", "Yew Road is where old strike stories get told by men who were not born yet, loudly."],
+"friend": ["Farah Zeller once underlined a thank you in my notebook for me. I framed the page mentally.", "Oona Quist lends me tools and conversation in equal, generous measure.", "Bea Kowal drew my car with the window down. It rained in the drawing. Accurate."],
+"secret": "I have an underlined thank you from a man I have never met, carried in a note by Wes. It counts.",
+"ties": [{"id": 41, "line": "Wes waves the right number at buses and underlines nothing. I trust him entirely."}],
+"arc": [
+{"lines": ["My favour notebook has a page underlined so hard the paper tore. Wes carried a letter for me.", "Now the letter's owner needs a favour back and the book is very quiet about how."]},
+{"lines": ["Wes says favours are not debts, but my notebook disagrees in pencil."] ,"choices": [
+{"say": "Pay the favour forward to someone new today.", "reply": ["Forward. Wes would like that. The underline can stay where it is, then.", "I will drive the neighbour with the heavy bags. Window up this time. Mostly."] , "fx": {"trust": 0.03}},
+{"say": "Write the new favour in, then close the book for the day.", "reply": ["Close the book. That is a Mateon invention I am proud of already.", "Thank you. Rain through the window feels less like information now."]}]},
+{"lines": ["A week later the notebook has a new page and the old underline looks like a shore line.", "Wes waved the right number of fingers at the bus. Some accounts balance themselves."]}
+]
+},
+{
+"id": 43,
+"bio": "Dario Novak is nineteen, works at Council House, and can stamp a form with the satisfaction of a man ringing a bell. He lives with his brother Luca and mediates the kettle by rota.",
+"life": ["A proper stamp says we heard you. I stamp like a harbour bell, once, clearly.", "Luca and I rota the kettle. He cheats by making tea for himself early. I log it.", "Uma Novak, no relation to hurry, tells me which forms people actually read."],
+"island": ["Council House steps face the slow clock and everyone apologises to it arriving.", "Kiln Road queues know me by stamp. I know them by patience levels."],
+"friend": ["Mateo Lind once brought biscuits for the queue. I oval-stamped his form with joy.", "Nikhil Quist in our building fixes the stamp pad and accepts tea as currency."],
+"secret": "I practised the stamp sound at home on an old notice. Luca applauded through the wall.",
+"ties": [{"id": 44, "line": "Luca cheats the kettle rota and boils it early. I log the crime and make toast anyway."}]
+},
+{
+"id": 44,
+"bio": "Luca Novak is eighteen, works at Copper Row Partners, and drives his brother to Council House on route practice runs. He keeps a tide chart in the car for deliveries nobody ordered.",
+"life": ["I drive Dario to work and rate my parking out loud. He rates me back, harshly.", "The tide chart in the car is for luck. Keiko Gant says luck needs paperwork.", "Greta Haddad once sold me a sandwich and refused payment until I drove her home. Fair."],
+"island": ["Copper Row Partners sit where the smelter heat used to write weather on windows.", "Kiln Road in rain sounds like the old works clock clearing its throat."],
+"friend": ["Hugo Quist lent me a spanner and got it back with a thank you note attached to the handle.", "Nikhil Pell in our building timed my kettle boil. I beat his record by singing."],
+"secret": "I keep a spare kettle fuse in the car because Dario's rota failures are a family weather system.",
+"ties": [{"id": 43, "line": "Dario stamps forms like bells. I drive him like a tide chart. The house runs."}]
+},
+{
+"id": 45,
+"bio": "Brisa Kowal works at Kittiwake Partners, drives Bea to school by a route with two waves in it, and likes the police for the way they learn names. She keeps a spare umbrella that gets borrowed weekly.",
+"life": ["Our school route has two waves. Miss them and Bea knows the day is off.", "I like officers who learn names. It makes a street feel listed, not just looked at.", "Yusuf Gant once fixed my umbrella and returned it drier than he found it. Sorcery."],
+"island": ["Quarry Road goes past the old works wall where strike names are still argued about.", "The slow clock helps our route. We wave four minutes late, on purpose now."],
+"friend": ["Idris Sato lent me his coat at the office door once. I returned it with hiccups of thanks.", "Petra Sorrel, aged three, waves at our car and we wave the exact number back."],
+"secret": "The spare umbrella has a name tag inside now. Borrowers write their name and return it cleaner.",
+"ties": [{"id": 46, "line": "Bea waves from the back seat like a mayor. I drive like her chauffeur and her mother."}]
+},
+{
+"id": 46,
+"bio": "Bea Kowal is eight and waves from the back seat on the school route like a mayor inspecting her street. She keeps a wave map of Quarry Road in her head and grades each driver.",
+"life": ["Two waves on our route. Miss one and the day feels wobbly.", "Mum drives. I wave. The police wave back when they remember my name.", "Mateo Vance's car has a rainy window drawing. I drew it better in my head."],
+"island": ["Quarry Road waves happen past the old wall where the strike names are.", "The slow clock means we wave four minutes late and that is exactly right."],
+"friend": ["Emeka Moreau waves from his gate and I grade him. He gets full marks for enthusiasm.", "Leif Nakata once waved with both hands. I had to sit down in my booster seat."],
+"secret": "My wave map has a secret third wave by the bakery. Mum knows. She just drives it in being kind.",
+"ties": [{"id": 45, "line": "Mum's route has two waves and a spare umbrella with names inside. I wave the umbrella at rain."}, {"id": 42, "line": "Mateo's car window is down in rain. He would like my drawing. I underline wheels too."}, {"id": 255, "line": "Emeka Moreau waves from his gate and gets full marks. I grade him in the wave map, kindly."}]
+},
+{
+"id": 47,
+"bio": "Mateo Thorne works at Second Page Midtown bookshop and recommends books by the weather outside. He keeps a small bell for the door that he rings himself when regulars arrive late.",
+"life": ["I match books to weather. Rain gets long sentences and a dry chair by the window.", "Chloe and I argue about shelf order. She wins on Saturdays, I win on quiet Tuesdays.", "Hugo Rowe once bought poetry for a bus driver. That is my favourite sale of the year."],
+"island": ["Second Page smells of paper and wet coats, which is our whole climate in Midtown.", "The bookshop sits on police ground in street folklore, whatever the map says."],
+"friend": ["Adan Kell brings back books with crumbs as bookmarks. I accept crumbs as reviews.", "Leif Ekman, seventy-nine, reads by our window and corrects my weather forecasts kindly."],
+"secret": "I ring the door bell for regulars coming in wet because they have earned a small ceremony.",
+"ties": [{"id": 48, "line": "Chloe argues shelf order like weather. I argue back like rain. The books stay dry."}]
+},
+{
+"id": 48,
+"bio": "Chloe Thorne works at Saltwind Works in Copper Row, drives the early roads empty by choice, and keeps the Mercer Way houseplants in strict alphabetical order. She argues with Mateo about shelves and wins.",
+"life": ["Alphabetical plants, alphabetical shelves. Order is how love shows at home.", "I drive at dawn before the roads fill. The city belongs to cocoa and quiet then.", "Keiko at the Blue Door once kept my lost glove for a month. I claimed it with a speech."],
+"island": ["Copper Row dawn smells of metal rain and the works hooter still sets our kettle.", "Mercer Way houseplants have opinions about the slow clock. They lean left at six."],
+"friend": ["Soren Quist waters my plants when we travel. He files reports on their progress.", "I drive Mateo to the bookshop when his bike sulks. He sings to keep me awake."],
+"secret": "One plant is out of alphabetical order on purpose. It belongs to nobody and thrives scandalously.",
+"ties": [{"id": 47, "line": "Mateo rings a bell for wet regulars. I alphabetise his kindness. The shop survives us both."}, {"id": 0, "line": "Keiko kept my glove on her shelf like an honoured guest. I still visit it gratefully."}]
+},
+{
+"id": 49,
+"bio": "Mira Patel does office work at Saltwind Partners and collects bus tickets from streets she has never visited. She drives a careful car and waters the landing plant in her building like it is a tenant.",
+"life": ["I collect bus tickets from streets I only know by their tickets. It is cheaper than visiting.", "The landing plant gets water every Thursday. Vera Reyes checks my rota kindly.", "Bilal Farrow asked me about reports. I taught him fog means invoices. He laughed properly."],
+"island": ["Kiln Street offices copy Ferrow Hill accents by ten and drop them at lunch.", "The tower clock slow is my excuse for the landing plant being rude on Thursdays."],
+"friend": ["Elias Haddad lent me his ticket album. I returned it with a new street added, drawn accurately.", "Vera in our building waters the plant when I travel and leaves notes in pencil."],
+"secret": "I invented one bus street on a ticket myself. Elias believed it for a whole ride and asked for the stop by name. I felt terrible and proud.",
+"ties": [{"id": 71, "line": "Bilal asked about office fog. I explained invoices. He is seventeen and already fluent."}]
+},
+{
+"id": 50,
+"bio": "Dario Jarrow works at Orchard Foods Midtown and arranges tins by height so the shop looks taller than it is. He likes the police and waves at their patrol before they wave at him.",
+"life": ["Tall tins at the back. Small tins where children can reach. That is retail honesty.", "Rafi Hask once helped me stack crates and refused the ladder. Pride is a kind of forklift.", "Ines Sato asks for soup by its shelf height. We have a whole silent language now."],
+"island": ["Foundry shop bells ring twice for regulars and once for rain, or the other way round.", "The old copper men marched past our shop window in my grandfather's telling, daily."],
+"friend": ["Hiba Novak buys tins in alphabetical order. I stack them with respect and a small bow.", "Adan Kell borrows my trolley for book deliveries and returns it with jam."],
+"secret": "I keep one tin deliberately crooked so new staff learn to check the whole shelf, not just their own bit.",
+"ties": [{"id": 73, "line": "Hiba buys tins alphabetically. I stack them like a parade. She approves with both hands."}]
+},
+{
+"id": 51,
+"bio": "Cato Weir tends bar at the Anchor Rest and keeps a ledger of mended marriages over cocoa. He drives the twins to school by a route past the sea wall posters and makes them read the big words aloud.",
+"life": ["A mended conversation usually starts with cocoa and ends with a better sentence.", "The twins are seventeen and argue in harmony. Farah and I conduct, badly and lovingly.", "Quinn Novak brings crates and reports port gossip. I pay him in rolls and questions."],
+"island": ["The Anchor Rest serves harbour men whose clocks stopped in 1941 and who I never hurry.", "Midtown sea wall posters reach our street as jokes about percentages. The twins read them perfectly."],
+"friend": ["Marek Grieve once carried our barrels and fixed the tap. I owe him a standing tab of cocoa.", "Leif Okoro, aged four, eats crackers here like a lord inspecting taxes. I serve him gravely."],
+"secret": "I write the mended sentences down in a back ledger. Not names. Just the sentences that worked.",
+"ties": [{"id": 52, "line": "Farah reads the sea wall posters at the breakfast table like weather. I make cocoa and listen."}, {"id": 53, "line": "Chloe corrects my spelling of harbour. She is seventeen and correct twice a week."}, {"id": 54, "line": "Quinn logs my cocoa ledger page numbers. He counts kindness like stock. I let him."}, {"id": 55, "line": "Dov argues loudly and apologises first. He gets that from nobody. He invented it."}],
+"arc": [
+{"lines": ["A regular has not come in for nine days. That is not regular, that is a worry with a coat.", "I have his mug and his sentence that worked. I do not have his address in the ledger."]},
+{"lines": ["The building contacts say knock gently. The ledger says remember what cocoa helped last time."] ,"choices": [
+{"say": "We can knock together and bring cocoa, not questions.", "reply": ["Cocoa first. Questions can queue behind the rolls. You sound like Farah at her best.", "I will carry his mug. If he is well, he can tell me the sentence himself."] , "fx": {"trust": 0.03}},
+{"say": "Start with the building list, then the mug run.", "reply": ["List, then mug, then knocking. A bar man's route map. I approve of routes.", "Bring the twins' spare rolls. If he is fine, he feeds them. Everyone wins."]}]},
+{"lines": ["He opened the door on the third knock and asked why cocoa smelled like my bar.", "The sentence that worked this time was his: I was resting and forgot to come back. Written down, no name."]}
+]
+},
+{
+"id": 52,
+"bio": "Farah Weir works at Council House, drives the twins by sea wall posters, and reads planning notices aloud at breakfast as if they were ferry timetables. She settles the Weir arguments by summarising them better than anyone argued.",
+"life": ["I summarise arguments until the arguer hears themselves clearly. It works embarrassingly often.", "Cato mends conversations with cocoa. I mend forms with stamps. The house runs on both.", "The Pell family downstairs trades notice readings. Yusuf, twelve, footnotes me."],
+"island": ["Council House notices about the seawall get folded under cocoa mugs at home for later.", "Foundry Road notices about the tower clock being slow were never issued. Everyone knows anyway."],
+"friend": ["Idris Sato helped me carry council bundles. I paid him in forms correctly filled. He laughed.", "Wes Pell in our building fixes my notice board. I leave him thank-you notes in the frame."],
+"secret": "I keep a summary of our best breakfast argument framed by the kettle. Cato thinks it is a timetable.",
+"ties": [{"id": 51, "line": "Cato writes sentences that worked in a ledger with no names. I write names in forms. Balance."}, {"id": 53, "line": "Chloe footnotes my breakfast summaries. She is seventeen and merciless with a pencil."}]
+},
+{
+"id": 53,
+"bio": "Chloe Weir is seventeen and corrects harbour spelling twice a week because someone in the family must. She keeps a pocket notebook of quotations from the Anchor Rest, cleaned up for school.",
+"life": ["I correct harbour. Dad spells it harber when he is rushing. That is my whole job description.", "Mum summarises arguments. I footnote them. Quinn logs them. Dov performs them.", "Kenji Pell downstairs lends me books with the margins argued. We are a republic of pencils."],
+"island": ["The harbour bell rings and Dad takes his hat off even at the school gate. Embarrassing, lovely.", "Sea wall posters by the school make excellent reading comprehension and terrible morale."],
+"friend": ["Elias Pell and I trade quotations. His are funnier. Mine are spelled correctly.", "I cleaned up a regular's sentence for Dad's ledger. He said it sounded like himself on a good day."],
+"secret": "My quotation notebook has Dad correcting my correction once, in red. I keep that page first.",
+"ties": [{"id": 51, "line": "Dad spells harbour wrong and rings a bell for late regulars. Seventeen years of this. I love both."}, {"id": 52, "line": "Mum summarises the argument and frames it by the kettle. I footnote the frame. That is literature."}, {"id": 54, "line": "Quinn counts Dad's cocoa kindnesses. I collect his sentences. Dov shouts both. Complete set."}, {"id": 55, "line": "Dov apologises before he has finished being angry. A record we all applaud quietly."}]
+},
+{
+"id": 54,
+"bio": "Quinn Weir is seventeen and logs kindnesses at the Anchor Rest the way other boys log football scores. He is the family's quiet accountant of cocoa, rolls and second chances.",
+"life": ["I counted eleven cocoa rescues last month. Dad says counting kindness spoils it. I count anyway.", "Chloe collects sentences. Dov performs arguments. I keep the totals. It adds up to us.", "Wes Pell downstairs fixed my bike and I logged it large. He pretended not to glow."],
+"island": ["The Anchor Rest ledger sits near the bell for the Marigold. Both keep time differently.", "School posters about the seawall get summarized by Mum at breakfast, accurately and grimly."],
+"friend": ["Keiko Pell downstairs lends me pencils for the log. Yusuf Pell, twelve, audits my totals.", "Elias aged ten brought me a feather for the ledger. Feather logged under unexpected gifts."],
+"secret": "My biggest log entry is Dad bringing cocoa to a man who had argued with the whole bar. Filed under miracles, small.",
+"ties": [{"id": 51, "line": "Dad mends conversations and refuses to name them. I count pages. We both keep the ledger."}, {"id": 53, "line": "Chloe footnotes harbour and my arithmetic. She is right more often than the family budget allows."}, {"id": 55, "line": "Dov shouts, apologises, logs nothing. I log the apology. That is our system working."}]
+},
+{
+"id": 55,
+"bio": "Dov Weir is seventeen, quick-tempered and first to apologise, sometimes mid-sentence. He performs family arguments like a one-man weather report and keeps the Anchor Rest regulars thoroughly entertained.",
+"life": ["I shout. Then I apologise. Then I say it properly. It is a three-act play at home.", "Haru Ivers thinks my temper is theatre. Mum says summary is better. I agree loudly.", "Keiko at the Blue Door once gave me cocoa mid argument. I forgave the whole street."],
+"island": ["The Anchor Rest regulars bet on my apologies. Chloe keeps the book. Seventeen and corrupt, fine.", "Harbour bell rings and even my temper takes its hat off for two notes."],
+"friend": ["Yusuf Pell downstairs rates my apologies out of ten. I aim for a nine daily.", "Elias Pell lends me drama tricks. He is ten and a better actor than the school hall allows."],
+"secret": "I practise apologies in the mirror. Quinn logged it under miracles, small. He is correct.",
+"ties": [{"id": 51, "line": "Dad rings a bell for regulars and mends speeches with cocoa. I perform, then apologise properly."}, {"id": 52, "line": "Mum summarises my shouting until I hear it myself. Effective. Annoying. Effective."}, {"id": 139, "line": "Haru Ivers watches my three-act apologies like football. He keeps a score. I keep performing."}]
+},
+{
+"id": 56,
+"bio": "Petra Haddad works at Harbour Clinic in Old Harbour and can triage a waiting room by the sound of coats being hung up. She drives to shifts with a flask and a list of names she will learn by lunch.",
+"life": ["By ten I know every waiting room name and which coat belongs to the anxious one.", "Greta at the minimart sends me home soup in a flask. I drink it standing up, like medicine.", "Chloe Weir once brought a lost-property scarf to clinic. We ran a whole inquiry in the corridor."],
+"island": ["Old Harbour clinic bells ring like the ferry bell, two notes, and everybody looks up.", "Saltwick boats bring clinic gossip quicker than phones on harbour days."],
+"friend": ["Elif Yoon brought clinic biscuits and stayed to help sort forms. A saint with a trolley.", "Dara Farrow and I trade careful introductions in the corridor. Names first, always."],
+"secret": "I learn names by lunch because a name said correctly is half the medicine on a bad day.",
+"ties": [{"id": 57, "line": "Greta sends soup in my flask and minimart gossip in my pocket. Both arrive warm."}, {"id": 53, "line": "Chloe ran a corridor inquiry over a scarf. Seventeen and already a better detective than the noticeboard."}]
+},
+{
+"id": 57,
+"bio": "Greta Haddad works at Eastgate Minimart and knows which regular needs soup by watching their shopping basket shake. She owes kind small debts and repays them in minimart gossip and warm rolls.",
+"life": ["A shaking basket means soup. I put the soup tin in first and argue later, kindly.", "Petra learns clinic names by lunch. I learn basket names by eight. We are a system.", "Bram Orme buys tins alphabetically and I stack them with him. A duet."],
+"island": ["Eastgate market smells loud enough to argue with from two streets away.", "Midtown minimart gossip reaches Old Harbour by Petra faster than the clinic van."],
+"friend": ["Amit Sato, aged eight, guards my till while I fetch soup. He is a fierce cashier.", "Dara Dray rates my minimart queue. I give her the biscuit end for accurate reporting."],
+"secret": "I keep a soup tin behind the till labelled emergency kindness. It gets used weekly and restocked nightly.",
+"ties": [{"id": 56, "line": "Petra drinks my soup standing up like medicine. I put the gossip in the side pocket of her coat."}]
+},
+{
+"id": 58,
+"bio": "Ruth Halloran works at Copper Row Partners, keeps the household accounts in a drawer with the sharp knives, and is slowly repaying a borrowing she describes only as the winter. Her three children argue like a committee.",
+"life": ["Accounts live with the sharp knives. That keeps everyone honest and slightly afraid.", "The winter borrowing is being repaid in pieces. Small pieces, on schedule, like weather.", "Clara footnotes the shopping. Goran performs the kettle. Kofi says nothing and wins."],
+"island": ["Foundry Road accounts are argued in the off-licence queue and the minimart alike. I listen to both.", "Copper Row office windows steam up whenever anyone says the word winter."],
+"friend": ["Kaya Osei in our building lent me her ladder and her calm. I repaid both with cake.", "Sana Kowal receives my thank-you notes. She files them by season."],
+"secret": "The winter borrowing paid for boots for all three children in one week. I have never told them the total.",
+"ties": [{"id": 59, "line": "Clara footnotes the shopping with a pencil. She is fifteen and already audits me accurately."}, {"id": 60, "line": "Goran performs the kettle ceremony at six. Kofi applauds by doing nothing, loudly."}, {"id": 61, "line": "Kofi says nothing in arguments and wins them. Seventeen years of undefeated silence."}]
+},
+{
+"id": 59,
+"bio": "Clara Halloran is fifteen and audits her mother's shopping list in pencil, gently and devastatingly. She is careful not to care about school dinners and cares intensely about whether the soup tins are alphabetical.",
+"life": ["Mum's list needed footnotes. I supplied them. The soup is alphabetical now, mostly.", "Goran performs kettle. Kofi wins by silence. I referee by pencil, which is higher office.", "Amit Sato, eight, trades me jokes for queue places. He is a better economist than the shop."],
+"island": ["Foundry Road shop queues are where local economics is actually taught, in tins.", "The harbour bell reaches our window and even the soup tins stand straighter."],
+"friend": ["Keiko at the Blue Door let me audit her glove shelf. One glove was mine. I knew it.", "Kaya Osei downstairs lends me ladders for the high notices. I footnote her notices back."],
+"secret": "I keep the best footnote I ever wrote about Mum's accounts. It says see soup, alphabetical, proud.",
+"ties": [{"id": 58, "line": "Mum keeps accounts with the sharp knives. I keep footnotes with a pencil. The drawer approves."}, {"id": 60, "line": "Goran kettle-performs at six sharp. I time him. He is proud and late by a minute."}, {"id": 61, "line": "Kofi wins family arguments by silence. I have started footnoting the silence. It helps."}]
+},
+{
+"id": 60,
+"bio": "Goran Halloran is seventeen and performs the six o'clock kettle ceremony at Foundry Road as if officiating a small daily wedding. He keeps a stopwatch for the argument about who boils first.",
+"life": ["Kettle at six. Whoever boils first is married to the tea. That is the law I invented.", "Clara times me and footnotes. Kofi says nothing and the room agrees with him. Unfair system.", "Sana Kowal brings me the kettle gossip. I perform it back at breakfast."],
+"island": ["Foundry Road kettle steam makes the whole street smell like a timetable argument.", "The slow clock helps me: we perform four minutes late like a proud household."],
+"friend": ["Willa Okoro, aged three, applauds my kettle show from the gate. A tough critic, delighted.", "Cyrus Osei downstairs lends me his kettle when ours sulks. I return it with applause."],
+"secret": "I once lost the kettle timing by a minute and blamed the clock. Clara footnoted the blame.",
+"ties": [{"id": 58, "line": "Mum's accounts live with sharp knives. My kettle ceremony lives beside them, equally solemn."}, {"id": 59, "line": "Clara footnotes my ceremony in pencil. I perform better under audit. It is a system."}, {"id": 61, "line": "Kofi wins by saying nothing. I have started performing silence at him. He wins anyway."}]
+},
+{
+"id": 61,
+"bio": "Kofi Halloran is seventeen and wins family arguments by saying nothing at exactly the right moment. He is saving his voice, he says, for a sentence worth the whole winter.",
+"life": ["I am saving one good sentence. Mum calls it the winter sentence. She is right.", "Goran performs kettle. Clara footnotes. I abstain and somehow chair the meeting.", "Silence is just timing with better manners, Dad used to say. I kept the sayings."],
+"island": ["Foundry Road argues in queues and minimarts. I listen from the wall and save my sentence.", "The slow clock is my ally. Most arguments end before I need to speak."],
+"friend": ["I lent Clara a pencil for her footnotes. She underlined the loan twice.", "Goran asked me to chair the kettle timing once. I said kettle, and he performed perfectly."],
+"secret": "My saved sentence is about the winter borrowing. I know the total. I will say it when Mum is ready to hear it.",
+"ties": [{"id": 58, "line": "Mum keeps accounts with knives and courage. My sentence waits for her winter to be repaid. Mostly."}, {"id": 59, "line": "Clara footnotes my silences now. Even silence gets audited in this house. I approve."}, {"id": 60, "line": "Goran performs and I chair by abstaining. Seventeen years of undefeated kettle law."}]
+},
+{
+"id": 62,
+"bio": "Pavel Dray works at Orchard Foods, owes small sums honestly recorded in a bread-tin ledger, and likes the police because they wave at his shop queue. His twin sons argue over whose turn it is to be the quiet one.",
+"life": ["My ledger lives in a bread tin. Debts go in with the flour jokes. Both rise slowly.", "Viktor and Emeka take turns being quiet. I can tell by the kettle timing who is lying.", "Yusuf Gant once settled my small sum with a lift and tea. I logged both, underlined."],
+"island": ["Foundry shop queues are where accounts get argued and occasionally settled with tins.", "Elder Road smells of baking and wet coats in equal, honest measure."],
+"friend": ["Dov Haddad lent me his ladder and his ladder speech. I paid in rolls within the week.", "Keiko at the Blue Door keeps my bread tin ledger safe when the shop floods with steam."],
+"secret": "The bread tin ledger has one sum I added twice by mistake. I corrected it and apologised to the tin.",
+"ties": [{"id": 63, "line": "Viktor argues like a headline. Emeka argues like a footnote. I referee by kettle."}, {"id": 64, "line": "Emeka likes the police and salutes the queue. I wave back so the shop looks orderly."}]
+},
+{
+"id": 63,
+"bio": "Viktor Dray is seventeen and argues in headlines, loudly and for fun, while his brother Emeka argues in footnotes. He works the school gate like a press conference and enjoys it.",
+"life": ["HEADLINE: Viktor boiled kettle first. Subheading: Emeka objects, quietly, correctly.", "Devi Zeller at the laundry folds my shirts and headlines them. She is a better editor than school.", "Odette Marsh asked me to summarise the noticeboard. I did. She underlined the loud bits."],
+"island": ["Elder Road noticeboards are a daily newspaper nobody admits to reading.", "The slow clock is my deadline. Headlines at six, corrections at seven."],
+"friend": ["Dara Fontane aged three applauds my headlines from her pushchair. A tough audience, delighted.", "Gareth Patel lent me his megaphone voice for the school fete. I returned it slightly hoarse."],
+"secret": "My quietest headline ever was about Dad's bread tin ledger. One word. Honest. I framed it nowhere.",
+"ties": [{"id": 62, "line": "Dad's ledger lives in a bread tin and my headlines live on the fridge. The house is well published."}, {"id": 64, "line": "Emeka footnotes my headlines. Brotherhood is just editing with better food."}]
+},
+{
+"id": 64,
+"bio": "Emeka Dray is seventeen, likes the police, and argues in footnotes so his brother Viktor cannot hear the winning part until later. He keeps a small salute register for officers in the shop queue.",
+"life": ["A footnote is just a headline that waited for the quiet part of the room.", "I salute officers in queues. Mum says it is ceremony. Viktor says it is a headline. Both agree.", "Cato Weir at the Anchor Rest rings his bell for me. I footnote the bell in my register."],
+"island": ["Elder Road police wave past the shop like a slow tide of blue. I register them all.", "The slow clock makes my footnotes four minutes wiser than the news."],
+"friend": ["Noor Haddad told me which officer likes paperwork. I salute him especially. He salutes back.", "Farid Okoro aged three salutes me from the shop step. Register entry: smallest officer."],
+"secret": "I footnote Viktor's headlines the next morning. He pretends not to read them. He reads them at breakfast.",
+"ties": [{"id": 62, "line": "Dad underlines thanks in a bread tin ledger. I footnote the underlines. Family publishing house, us."}, {"id": 63, "line": "Viktor headlines. I footnote. By tea the argument is a complete newspaper."}, {"id": 51, "line": "Cato rings his bar bell for regulars. I have a register entry for the ringing. Filed under kindness, loud."}]
+},
+{
+"id": 65,
+"bio": "Anya Yoon works at the Fennel Hotel and folds towels into swans that guests refuse to unfold. She keeps a guest book of requests she has fulfilled exactly as written, including one swan learning to dive.",
+"life": ["Guests write requests like spells. I fulfil them exactly, swans included, dives optional.", "Elif bakes and I fold. Our flat smells of warm crust and clean towels in a good argument.", "Devi Halloran once asked the hotel for a quiet room note. I delivered a swan and silence."],
+"island": ["Fennel Hotel guests watch the slow tower clock and tip the doorman for correcting it.", "Mercer Road hotels all argue about swan standards behind the laundry carts."],
+"friend": ["Nikhil Thorne in our building fixes my towel cupboard hinge. I repay him in swans.", "Finn Thorne carried my laundry basket and pretended the swans were passengers. Great man."],
+"secret": "One swan I folded has a crooked neck. Guests ask for the crooked one by name. I never tell them it was a mistake.",
+"ties": [{"id": 66, "line": "Elif bakes bread that stays warm in a towel. My swans guard it like a heated pool. It worries guests happily."}],
+"arc": [
+{"lines": ["A guest today asked for a quiet room and our noisiest swan, all in one request.", "The swan with the crooked neck is booked. The quiet room is booked. The clash is mine."]},
+{"lines": ["Elif says give them the crooked swan and the far room. She is usually right about bread and diplomacy."] ,"choices": [
+{"say": "Give them the far quiet room and the crooked swan with pride.", "reply": ["Pride and a crooked neck. That guest will write us a poem.", "Elif will bake for the complaint desk. Diplomacy, warm."] , "fx": {"trust": 0.03}},
+{"say": "Move the swan, not the guest. Keep the room quiet.", "reply": ["Move the swan. Safer than moving a poet. I have a cart ready.", "Thank you. The crooked neck stays famous. In the storeroom."]}]},
+{"lines": ["The guest wrote a poem about the swan and asked for the far room again next month.", "Elif says crooked things travel furthest. I put that on the towel card."]}
+]
+},
+{
+"id": 66,
+"bio": "Elif Yoon bakes at Old Mill Bread and keeps a warm towel over her rolls the way Anya keeps swans over guests. She drives a car full of flour ghosts and apologises to loaves she cuts too soon.",
+"life": ["I apologise to loaves I cut too soon. Bread forgives if you steam it kindly.", "Anya folds swans. I fold warm towels. Between us the house is a very polite hotel.", "Jamal Gant once bought rolls and told the queue they tasted like Sunday. I framed that mentally."],
+"island": ["Old Mill steam fills Foundry Road before the slow clock finishes waking.", "Hotel guests from the Fennel queue for our rolls with towel swans in photos."],
+"friend": ["Adan Hask helped me carry flour and insisted on a swan salute. Anya obliged.", "Nikhil Thorne fixes our building things. I repay him in rolls still warm from the towel."],
+"secret": "I keep the ugliest loaf of each month on the windowsill for Anya's swans to judge. They always win.",
+"ties": [{"id": 65, "line": "Anya's crooked swan guards my warm rolls at the hotel. Guests photograph both. Diplomacy, baked."}]
+},
+{
+"id": 67,
+"bio": "Soren Venn works at Fennel Partners and keeps a chair by the window for visiting thoughts. He and Idris have run their Union Road house like a small, well-mannered office for years.",
+"life": ["The window chair is for thoughts that visit and need seating. Idris uses it for shoes, which is his filing system.", "Elif at the Blue Door once saved my seat during a storm of regulars. I repaid her with the good chair by the window.", "I keep a pencil tied to the chair leg. Visiting thoughts must sign in, or Idris moves them to the shoe shelf."],
+"island": ["Union Road offices copy Ferrow Hill curtains and call it strategy by October.", "The slow clock suits visiting thoughts. They arrive late and stay politely."],
+"friend": ["Bea Corley, aged nine, rates my window chair drawings. She is harsh and fair, like a small judge.", "Emeka Halloran sent his thought by seat, not post. It visited for a week and left better folded."],
+"secret": "The visiting thoughts chair has a cushion Idris hates. I keep it anyway for visiting thoughts and Idris alike.",
+"ties": [{"id": 68, "line": "Idris uses my thoughts chair for shoes. I use his patience for everything else. Fair office, fair house."}]
+},
+{
+"id": 68,
+"bio": "Idris Venn works at Stonecrop Partners, likes the police for keeping Union Road calm, and uses Soren's visiting-thoughts chair for shoes without apology. He keeps a shoe shelf in his head exactly.",
+"life": ["The chair is for shoes if nobody is visiting. Thoughts can stand. They have legs, metaphorically.", "Soren sits thoughts down. I move them to the shelf with the shoes. Harmony.", "Leif Okoro aged four once put a spoon on my shoe shelf. I left it. Excellent filing."],
+"island": ["Union Road shoe shelves are a local art form. Mine is a museum of one pair.", "Stonecrop windows face the slow clock and the chair faces the window. Perfect logistics."],
+"friend": ["Hiba Haddad once complimented my shoe shelf. I nearly sat a thought down to celebrate.", "Dov Patel in our building borrows my shoehorn and returns it polished. A gentleman."],
+"secret": "I have a second shoe shelf in my head for shoes I have not bought. It is fuller than the real one.",
+"ties": [{"id": 67, "line": "Soren seats thoughts by the window. I file them with the shoes. The house runs like an office that loves us."}]
+},
+{
+"id": 69,
+"bio": "Dara Farrow works at Tideway Partners and runs a corridor introduction service for shy colleagues. She and Joy keep a shared calendar of who needs saying hello to, and fight pleasantly over the biro.",
+"life": ["Introductions are just doors with names on them. I hold the door and say the name properly.", "Joy's calendar has biro fights. I win ties. She wins arguments. The calendar wins overall.", "Petra Haddad trades corridor names with me at the clinic gate. Names first, always."],
+"island": ["Yew Street corridors have their own weather, made of introductions and kettle steam.", "Tideway office windows face the slow clock and every meeting starts with an apology to it."],
+"friend": ["Devi Varga downstairs lends me her best handwriting for the calendar. It looks like care.", "Oona and Hana Zeller trade corridor hellos with me. A three-building introduction league."],
+"secret": "I once introduced two people who turned out to be cousins. The calendar needed a new page that day.",
+"ties": [{"id": 70, "line": "Joy fights over the biro and wins on arguments. I win ties and the calendar. We share custody."}, {"id": 71, "line": "Bilal gets corridor introductions from me at the gate. Seventeen and shy as a lighthouse."}, {"id": 72, "line": "Gareth gets introductions and a proper name card. He performs gratitude like weather reports."}]
+},
+{
+"id": 70,
+"bio": "Joy Farrow works at Saltwind Partners, drives a car she narrates like a ferry, and keeps a biro for winning the calendar argument. She owes small sums that she repays with lifts and loud thank-yous.",
+"life": ["My car narration: now departing Yew Street, mind the kettle steam. Passengers applaud rarely.", "Dara's introductions are doors. Mine is the ferry. Bilal and Gareth ride both daily.", "I like the police because they learn the calendar names at the gate. That is service."],
+"island": ["Saltwind office lifts stop at the slow clock floor and everyone pretends it is a feature.", "Yew Street ferry narrations reach the harbour by rumour before I finish the street."],
+"friend": ["Gareth Sato lent me his ferry voice for a week. I returned it with thanks and a bell.", "Gareth Patel fixed my mirror and endured the narration. A patient man with a spanner."],
+"secret": "I owe Bilal a lift I keep describing as a ferry crossing. He has started charging imaginary tickets.",
+"ties": [{"id": 69, "line": "Dara holds doors with names. I run ferries with narrations. The boys use both to get to school."}, {"id": 71, "line": "Bilal charges imaginary ferry tickets. I pay in exact change and applause. Family commerce."}, {"id": 72, "line": "Gareth performs gratitude like a weather report. I underscore it with ferry bells."}]
+},
+{
+"id": 71,
+"bio": "Bilal Farrow is seventeen, shy as a lighthouse, and charges imaginary ferry tickets to his mother's car. He collects corridor hellos from Dara's calendar and keeps them folded in his pocket.",
+"life": ["One ticket. Ferry across Yew Street. Mind the kettle steam, please.", "Mum Dara introduces people. Mum Joy narrates ferries. I collect hellos in my pocket.", "Devi Varga downstairs lends me handwriting for the hello cards. Hers is braver than mine."],
+"island": ["Yew Street is a ferry crossing at school time and a corridor at all other times.", "The slow clock means my tickets are always slightly late and therefore official."],
+"friend": ["Oona Zeller trades corridor hellos with me. Hers have better handwriting. Mine are louder.", "I kept a hello from a man I will never meet again. It is folded very small now."],
+"secret": "I once charged my own mother a ticket and then apologised in the ferry voice. She laughed for a mile.",
+"ties": [{"id": 69, "line": "Mum Dara introduces shy people at doors. I am her practice shy person. It works."}, {"id": 70, "line": "Mum Joy's ferry narration is my school transport and my first job. Imaginary, but paid in applause."}, {"id": 72, "line": "Gareth performs hellos like headlines. I fold mine small and keep them. Different filing."}]
+},
+{
+"id": 72,
+"bio": "Gareth Farrow is seventeen and performs gratitude like a weather report, loudly and accurately. He collects name cards from his mother Dara and thanks people in advance for their patience.",
+"life": ["Thank you in advance for your patience. Outlook: sunny, with mild embarrassment later.", "Soren Quist watches my forecasts like football. He scores the thanks. I perform better.", "Hana Castellan once corrected my forecast. She was right. I thanked her twice, on the record."],
+"island": ["Yew Street weather reports reach the harbour corridor by school rumour, fast.", "The slow clock gives my forecasts extra time to be wrong kindly."],
+"friend": ["Hana Zeller downstairs trades name cards with me. Hers are drier. Mine are louder.", "Uri Varga lent me his corridor voice. I returned it with a forecast attached."],
+"secret": "I practise thank-yous in the mirror to a seventeen year old audience called Gareth, retired. He applauds.",
+"ties": [{"id": 69, "line": "Mum Dara makes me name cards for shy hellos. I perform them like weather. Outlook: friends."}, {"id": 70, "line": "Mum Joy narrates ferries. I forecast gratitude. Between us the street is fully announced."}, {"id": 71, "line": "Bilal folds hellos small. I forecast mine loud. Brothers, filing differently since birth."}, {"id": 17, "line": "Soren scores my thank-you forecasts like a league table. He is fifty-nine and unbeaten at judging. A compliment."}]
+},
+{
+"id": 73,
+"bio": "Hiba Novak works at Halyard Partners and keeps a private index of who apologises first in every office quarrel. At home she and Zofia argue about the bank forms like a married weather system.",
+"life": ["I index apologies. First, second, or dramatically never. Halyard is a rich archive.", "Zofia does bank forms. I do quarrel forms. The house is fully administered and mostly happy.", "Uma Novak sends me family news in paragraphs. I reply in indexes. She understands."],
+"island": ["Ferrow Hill apologies are performed slow, Quarry Road ones are quick and useful.", "The Halyard Partners windows face the slow clock, so grudges get extra minutes to harden."],
+"friend": ["Keiko at the Blue Door apologised first in our bar argument. I indexed it gold star.", "Amit Sato aged eight apologises before he has finished the crime. Zofia applauds him. So do I."],
+"secret": "My index has one entry I will never file because apologising first felt like losing the whole marriage.",
+"ties": [{"id": 74, "line": "Zofia indexes bank forms. I index apologies. Between us the house is a small, loving archive."}],
+"arc": [
+{"lines": ["My apology index gained a Halyard entry today and it is not a flattering one.", "A colleague apologised first and I went home and indexed myself instead. In red."]},
+{"lines": ["Zofia says indexes are not apologies. She is right and the red ink agrees."] ,"choices": [
+{"say": "Index yourself honestly, then go and say it aloud.", "reply": ["Aloud is where apologies live. Indexes are just their waiting rooms.", "I will go now. Zofia can file the form under courage, gold star."] , "fx": {"trust": 0.03}},
+{"say": "Bring the index. We will rewrite the entry together first.", "reply": ["Together first. That is marriage filing, proper and kind.", "Come then. The red ink can become pencil. Pencil apologises more easily."]}]},
+{"lines": ["The apology took one minute and the index entry took a page of kind footnotes.", "Zofia filed it under gold star. I filed myself under learning, privately, in pencil."]}
+]
+},
+{
+"id": 74,
+"bio": "Zofia Novak works at First Kestrel Bank, drives a hatchback full of bank pens, and indexes household matters with her partner Hiba like a second, kinder ledger. She keeps Amit Sato's drawings pinned by the forms.",
+"life": ["Bank pens multiply in my car like weather. I surrender one to every visitor kindly.", "Hiba indexes apologies. I index forms. Amit draws both and wins the pinboard.", "Yara and Ruth Sato in our building trade form gossip. I referee with pens."],
+"island": ["Quarry Road bank forms go out like ferry timetables and come back like weather.", "The slow clock at the bank makes every queue four minutes more philosophical."],
+"friend": ["Zane Tarrant once returned a form with a poem in the margin. I filed it under excellent.", "Zane Marsh tells bank jokes at the gate. I laugh and log them under morale."],
+"secret": "I keep one bank pen that only writes kindly. Everyone borrows it for apologies. Hiba knows.",
+"ties": [{"id": 73, "line": "Hiba indexes who apologises first. I index the forms the apology arrives on. The archive is complete."}]
+},
+{
+"id": 75,
+"bio": "Cato Yoon is seventy-nine, quick-tempered with clocks and fond of the police who walk past his Quarry Street bench. He still drives, slowly, and argues with every slow minute as if it were personal.",
+"life": ["The tower clock owes me four minutes a day and I intend to collect. It never pays.", "I drive to prove a point and then drive home to prove another. Dov applauds either way.", "Kenji Dhillon asked about old copper days. I told him the hot version and the true one."],
+"island": ["Quarry Street still sounds like the smelter remembering itself out loud.", "The bell for the Marigold rings and I stop arguing with the clock. Truce, nightly."],
+"friend": ["Omar Grieve fixes my bench confidence weekly. He oils the hinges of my bad temper kindly.", "Cato Mbeki, thirty-two, shares my name and my bench. We argue the clock like brothers."],
+"secret": "I keep a list of the four minutes the tower has stolen. It fills a whole notebook now. Dov has read it twice.",
+"ties": [{"id": 76, "line": "Dov hums through my clock arguments like accompaniment. Seventy-two and still not tired of me arguing kindly."}]
+},
+{
+"id": 76,
+"bio": "Dov Yoon is seventy-two, retired, and keeps a small notebook of kindnesses owed, paid mostly in lifts and opinions. He hums through quarrels and waters other people's plants with commentary.",
+"life": ["A kindness owed is a plant owed water. I water feelings and geraniums in that order.", "Cato argues clocks. I hum the accompaniment. Seventy-two years of marriage is a good band.", "Hana Usman brings me plant cuttings. I give her commentary and a cutting of my own. Trading."],
+"island": ["Quarry Street geraniums lean toward the harbour and argue about the wind, in colour.", "The slow clock gives my watering rounds an extra four minutes of gossip daily."],
+"friend": ["Petra Halloran shortcut through my yard once. I water her atlas with gratitude. It works.", "Tess Thorne sends me plant news. I send back hums. A complete correspondence."],
+"secret": "My kindness notebook has one entry from a man I disliked for a decade. Paid. Closed. Hummed over.",
+"ties": [{"id": 75, "line": "Cato collects stolen clock minutes in a notebook. I read it aloud at tea. He pretends to mind, kindly."}, {"id": 84, "line": "Young Dario Jarrow stacks tins and waters my mood. He is crooked-tin honest. I respect him."}]
+},
+{
+"id": 77,
+"bio": "Oona Dray works at First Kestrel Bank and keeps a drawer of other people's lost umbrellas, returned like minor relics. She drives a car with a boot full of umbrellas for emergencies she schedules.",
+"life": ["Umbrellas return to me like pigeons with appointments. I receipt them and give cocoa.", "Omar at Council House files forms. I file weather. The house is a complete archive service.", "Kofi Lind once returned three umbrellas at once. I gave him a fourth for the collection."],
+"island": ["Quarry Road umbrellas multiply whenever the harbour fog visits the bank queue.", "Bank windows face the slow clock, so lost property gets four extra minutes of fame."],
+"friend": ["Omar Gant lends me his umbrella and gets it back with a thank-you note folded inside.", "Uri Haddad, seventeen, returns umbrellas with jokes attached. I log the jokes under damp."],
+"secret": "One umbrella has stayed with me a year. I have named it in pencil inside the handle. It knows.",
+"ties": [{"id": 78, "line": "Omar files Council House forms by weather. I file umbrellas by owner. The boot is a filing cabinet now."}]
+},
+{
+"id": 78,
+"bio": "Omar Dray works at Council House and files forms by the weather outside the window. He keeps a boot full of his partner Oona's umbrellas and drives them home like small, damp officials.",
+"life": ["Forms: rain gets patience, sun gets speed, fog gets cocoa and a second reading.", "Oona's umbrellas ride in my boot like officials with appointments. I chauffeur damp very seriously.", "Hana Castellan brings Council forms with jokes in the margins. I stamp the jokes gold."],
+"island": ["Council House steps face the slow clock and every form arrives four minutes philosophical.", "Yew Road council notices get read to the harbour bell like family letters."],
+"friend": ["Keiko Marsh gave me a shortcut through the lanes for council deliveries. I use it weekly.", "Ines Grieve, seventeen, files school forms with me on Fridays. She is faster than the stamp."],
+"secret": "I keep one umbrella in the boot named for its handle. Oona named it. I just drive it respectfully.",
+"ties": [{"id": 77, "line": "Oona receipts lost umbrellas and gives cocoa. I drive damp officials home. A working marriage, filed wet."}]
+},
+{
+"id": 79,
+"bio": "Freya Dhillon works at Eastgate Minimart and keeps a till-side book of regulars' orders memorised by coat colour. She drives a small car full of carrier bags and gossip, both reusable.",
+"life": ["Coat colours are my filing system. Red coat gets soup, blue coat gets rolls, everyone gets gossip.", "Jonas at the Fennel Hotel folds towels. I fold carrier bags. The house is an origami argument.", "Dov Yoon waters my shop plant and comments on the gossip. Both thriving."],
+"island": ["Eastgate market gossip reaches Midtown by coat colour faster than the bus.", "Mercer Road minimart windows steam up with regulars' breath and orders in winter."],
+"friend": ["Cyrus Moreau returns carrier bags washed. I grade him gold star and loud.", "Omar Grieve carries my crates and pretends the gossip is light. It is not. He carries it anyway."],
+"secret": "My carrier bag car has one bag I will not lend because it has seen the best gossip of the year.",
+"ties": [{"id": 80, "line": "Jonas folds hotel towels into swans. I fold bags into regulars. The house is soft and argumentative."}, {"id": 76, "line": "Dov waters my plant and hums at my till gossip. Seventy-two and still thirsty for news, kindly."}]
+},
+{
+"id": 80,
+"bio": "Jonas Dhillon works at the Fennel Hotel, folds towels with hotel precision, and keeps a chair mended for Freya's minimart gossip. He drives a car with a glovebox of spare name badges for guests who forget theirs.",
+"life": ["Hotel towels fold themselves in my head now. At home I fold Freya's carrier bags instead.", "Name badges in the glovebox: guests forget theirs and I produce one like a magician with a spare heart.", "Nikhil Fontane asks hotel questions at the gate. I answer like a concierge on patrol."],
+"island": ["Fennel Hotel guests tip for the slow clock correction and photograph the tower being wrong kindly.", "Mercer Road hotels all keep spare badges. Mine has the best drawer organisation, officially."],
+"friend": ["Anya Yoon folds swans at the hotel better than me. I fold towels and applaud neatly from the door.", "Adan Pell once left a badge and came back for it with a poem. Filed under guests, excellent."],
+"secret": "One blank badge in my glovebox is for first-time guests who look nervous. I write their name in myself, carefully, before they ask.",
+"ties": [{"id": 79, "line": "Freya files regulars by coat colour. I file guests by badge. The house is an archive with gossip."}, {"id": 65, "line": "Anya folds swans that guests refuse to unfold. I fold towels and applaud from the laundry door."}]
+},
+{
+"id": 81,
+"bio": "Hana Usman works at Stonecrop Partners, narrates her commute like a ferry announcement, and keeps a spare coat for colleagues caught in harbour rain. She and Chloe run the Kiln Road flat like a small, punctual harbour.",
+"life": ["Now arriving Kiln Road. Mind the puddle by the bar. That is my commute narration, daily.", "Chloe owes the flat small sums and repays them in soup. Fair harbour law.", "Luca Kell waters my hallway plant and narrates the harbour bell back to me. Reciprocal."],
+"island": ["Kiln Road harbour rain makes every coat a passenger and every doorway a small port.", "The slow clock gives my ferry narration four extra minutes of confidence."],
+"friend": ["Yara Sato once lent me her umbrella and got it back with a ferry ticket drawn inside.", "Amit Sato aged eight rates my commute narration. He gave me eight out of ten for puddle accuracy."],
+"secret": "My spare coat has pockets full of colleague names written on tickets. Chloe calls it the passenger manifest.",
+"ties": [{"id": 82, "line": "Chloe repays small flat debts in soup. I narrate the repayment like a harbour announcement. Fair."}, {"id": 83, "line": "Marek rates my ferry narration out of ten. He marks puddles harder than weather. A critic after my own heart."}]
+},
+{
+"id": 82,
+"bio": "Chloe Usman works at Greyline Partners, owes the Kiln Road flat small honest sums, and repays them in soup with footnotes. She keeps Hana's spare coat manifest in a drawer and has read it twice.",
+"life": ["Soup is my repayment currency. Hana accepts it with ferry formality and seconds.", "Greyline reports get my footnotes. The flat gets soup. Both are publishing, of a sort.", "Marek's soup opinions are short: hot, good, more. I file them under reviews."],
+"island": ["Kiln Road soup steam reaches the harbour gate before the ferry bell does.", "Greyline offices argue about the slow clock like it owes them a bonus."],
+"friend": ["Marek Grieve once lent me his coat at the station. I returned it with soup money inside, folded.", "Hana Eskil aged three waves at my soup flask. I wave back with the flask. Diplomacy."],
+"secret": "I keep the spare coat manifest because Hana trusts me with passengers. I have never lost a name yet.",
+"ties": [{"id": 81, "line": "Hana narrates commutes like ferries. I footnote the narration and serve soup. The harbour runs."}, {"id": 83, "line": "Marek reviews my soup in three words. Hot, good, more. I cook to please a seven year old critic."}]
+},
+{
+"id": 83,
+"bio": "Marek Usman is seven and reviews soup in three words, harbour crossings in one, and his mothers' ferry narration out of ten. He keeps a puddle league table for Kiln Road in his school book.",
+"life": ["Soup review: hot, good, more. That is the whole review system. It works.", "Mum Hana narrates ferries. I score puddles. Mum Chloe makes soup. I score that too.", "Farid Novak and I race puddles by the bar. He wins in rain. I win in everything else."],
+"island": ["Kiln Road puddles reflect the slow clock beautifully and inaccurately, like family.", "The harbour rain is the best league weather and everyone knows it."],
+"friend": ["Hana Okoro taught me the long puddle by the shop. It is now top of the league.", "Vera Yildiz, sixty-three, rates my puddle scores. She is fair and very thorough."],
+"secret": "My league table has a secret puddle only I know. It appears after bar steam, not rain. Classified.",
+"ties": [{"id": 81, "line": "Mum Hana narrates through puddles. I score them out of ten. She aims for eight and gets nine often."}, {"id": 82, "line": "Mum Chloe's soup reviews: hot, good, more. I am her toughest and happiest critic, aged seven."}]
+},
+{
+"id": 84,
+"bio": "Dario Jarrow is twenty, works at Birch Partners, and keeps a private league table of office lifts. He is not the Dario Jarrow at Orchard Foods, a confusion he has learned to enjoy at family gatherings of the name.",
+"life": ["Lift two is my champion. Lift one shakes like a ferry in harbour rain. I log them weekly.", "Marek Grieve at the fire station once rescued my umbrella from the lift doors. I owe him cake.", "The bar staff invent a lift gossip column for me on Fridays. There is no bar lift. I log it anyway."],
+"island": ["Elder Lane office lifts argue with the slow tower clock for slowest machine in Midtown.", "Birch Partners corridors have a league table by the door. Mine. Officially unofficial."],
+"friend": ["Dov Yoon waters my office plant and comments on lift drama. Seventy-two and still curious.", "I once held lift two for a lady with three bags and a parrot. Parrot logged under champions."],
+"secret": "I have a third Dario Jarrow joke I use at the office. It is about the other Dario Jarrow and it always works.",
+"ties": [{"id": 93, "line": "Marek from the fire station rescued my umbrella from lift doors. Cake owed, logged and underlined."}],
+"arc": [
+{"lines": ["Lift two, my champion, made a new noise today. Not a ferry noise. A worried noise.", "The office says log it. I have logged it in three leagues and a poem."]},
+{"lines": ["They want a second opinion before calling the engineers, which is slow and sensible."] ,"choices": [
+{"say": "Call the engineers today. Champions deserve care, not logs.", "reply": ["Care, not logs. I will log that sentence instead, under wisdom.", "Lift two will be fixed and lift one can shake alone professionally. Thank you."] , "fx": {"trust": 0.03}},
+{"say": "Log it officially and ride lift one until they answer.", "reply": ["Log it and ride the ferry lift. A hero's commute, damp and brave.", "I will bring cake for lift one. It shakes less when flattered."]}]},
+{"lines": ["Lift two came back quieter than before, with a new button that shines.", "My league table now has a footnote: champions recover. Lift one is furious, professionally."]}
+]
+},
+{
+"id": 85,
+"bio": "Leila Nakata works at Council House, lives at 18 Anchor Street in a room that smells of other people's cooking, and keeps a council stamp rotation of her own design. She drives a small car with a plant on the dashboard.",
+"life": ["My dashboard plant supervises the route to Council House. It leans left at the harbour turning.", "Devi Laird sends thank-you notes to my desk. I stamp them with extra ceremony.", "Pavel Zeller waves from the gate. Kenji Dhillon rates my parking. Both are regulars now."],
+"island": ["Anchor Street council forms arrive with harbour fog in the margins some mornings.", "Council House notices about the seawall get read aloud by the twins at the Anchor Rest."],
+"friend": ["My room key lives at the Blue Door when I forget it. That is council grade loyalty, kept by the till.", "Kenji Dhillon rates my Council parking from the gate. Pavel Zeller waves off my dashboard plant like crew."],
+"secret": "My stamp rotation has a secret stamp for thank-yous. Devi Laird has received three. She knows.",
+"ties": [{"id": 0, "line": "Keiko keeps my room key safe at the bar when I lock myself out, which is monthly and logged."}, {"id": 162, "line": "Pavel Zeller waves from the Council gate. I stamp his forms with extra ceremony, quietly returned."}]
+},
+{
+"id": 86,
+"bio": "Idris Hask is sixty-one, drives transport routes, and keeps a notebook of lifts given and received, thick as a timetable. He knows Adan Novak by lift greetings and Dario Zeller by basket hiding.",
+"life": ["A lift given is a page written. My notebook is a whole novel of passengers.", "Oona Dray sends me umbrella reports from the bank. I drive damp officials home like her.", "Luca Kell narrates my route back to me from the bench. He is right about eighty percent."],
+"island": ["Dock Road transport routes argue with the slow clock and win by timetable law.", "The harbour bell rings over my depot like a second, kinder hooter."],
+"friend": ["Nikhil Fontane lends me his map of shortcuts. I return it with lift notes attached.", "Adan Novak waves from the lift lobby. I log the wave under regulars, young and beige."],
+"secret": "My lift notebook has one page for lifts I gave anonymously. Nadia Varga guessed and applauded anyway.",
+"ties": [{"id": 8, "line": "Luca Kell narrates my Dock Road route from his bench. Eighty percent accurate, one hundred percent welcome."}, {"id": 77, "line": "Oona receipts umbrellas at the bank. I chauffeur them home damp. A working partnership, filed wet."}, {"id": 37, "line": "Adan Novak waves from office lifts like a ferry passenger. I wave back departmentally."}]
+},
+{
+"id": 87,
+"bio": "Elias Marsh works at Copper Row Works on the presses, keeps a glove for every machine, and collects the small kindnesses of the canteen in a notebook he calls the shift log of humans.",
+"life": ["Every press has a glove. Every shift has a human entry. Both get checked before tea.", "Goran Okoro owes me a lift and a lunch. I log the lift, forgive the lunch weekly.", "Finn Marsh lent me his book about lighthouses. I read it on night shift like a lantern."],
+"island": ["Copper Row presses still cough in the rhythm of the old smelter, whatever management says.", "Night shift harbour lights make the works look like a ferry that forgot to leave."],
+"friend": ["Uri Novak and I machine-shop gossip in the yard. He is younger and braver with spanners.", "Farid Novak, eighteen, brings me tea and takes notes. I teach him the glove system."],
+"secret": "My human shift log has one entry I reread monthly: a night shift worker thanked the press out loud. I underlined the kindness, not the noise.",
+"ties": [{"id": 123, "line": "Finn lent me a lighthouse book on night shift. I read presses by its light. A Marsh favour, logged."}, {"id": 153, "line": "Farid Novak brings me tea and takes notes. I teach him the glove system, kindly and by machine."}]
+},
+{
+"id": 88,
+"bio": "Sana Usman works at Oxbow Partners, likes the police for their gate manners, and keeps a harbour bell chime as her ringtone, which startles the office into politeness. She and Devi run Foundry Road like a duet.",
+"life": ["My ringtone is the harbour bell, two notes flat. The office apologises to it daily.", "Devi at Greyline Works brings bank gossip home in a flask. I bring office judgement in a folder.", "Leila, our daughter, rates my ringtone manners. Seventeen and already a critic."],
+"island": ["Foundry Road phones ring in two notes and the whole street answers politely now.", "Oxbow windows face the slow clock, so my bell gets four extra minutes of authority."],
+"friend": ["Anya Dray, sixty-two, once answered my bell like a ferry. I kept her greeting in my notes.", "Luca Wray, nine, draws my phone as a bell tower. Accurate, small, and flat."],
+"secret": "I chose the bell tone because Mum used to answer it from the harbour. The office thinks it is a brand statement.",
+"ties": [{"id": 89, "line": "Devi brings factory gossip in a flask. I bring office judgement in a folder. The twins referee both."}, {"id": 90, "line": "Leila rates my bell manners. She is seventeen and correct about acoustics and everything else weekly."}, {"id": 91, "line": "Esme answers my bell like a ferry. I do not know when she learned that. I am proud."}]
+},
+{
+"id": 89,
+"bio": "Devi Usman works at Greyline Works in Copper Row, drives the early roads with a flask of soup for colleagues, and keeps the factory kindness log in pencil next to the machine log.",
+"life": ["Soup flask first, machine log second. A fed shift is a kind shift. That is factory law.", "Sana's harbour bell ringtone starts our mornings at home. I answer it like the ferry. Habit.", "Leila and Esme rate my flask soups. The twins are seventeen and unanimous about lentils."],
+"island": ["Greyline Works steam makes Foundry Road smell like soup and hot metal arguing kindly.", "Copper Row dawn hooter sets our kettle, as it set my father's."],
+"friend": ["Dara Vance once brought my flask back washed with a thank-you note inside. Logged gold.", "Anya Dray sends me flask advice by post. Sixty-two and still a logistics genius."],
+"secret": "My kindness log has one entry for a machine that behaved. I thanked it in pencil. It has behaved since.",
+"ties": [{"id": 88, "line": "Sana's bell ringtone is our morning ferry. I answer it with soup. The house departs on time."}, {"id": 90, "line": "Leila rates lentil soup like a critic. Seventeen years old and already a factory judge."}, {"id": 91, "line": "Esme rates lentils too and then eats seconds. A twin verdict I accept entirely."}]
+},
+{
+"id": 90,
+"bio": "Leila Usman is seventeen, likes the police for their gate manners, and rates her mother Sana's harbour bell ringtone like a harbour critic. She keeps a notebook of small kindnesses owed by the whole Foundry Road.",
+"life": ["Mum Sana's ringtone: two notes flat, excellent authority, slight overacting. Eight from me.", "Devi's lentil flask gets a nine when it does not argue. My review improves the soup.", "Elif Farrow lent me a book of doors. I finished it and hid the ending from Esme. Briefly."],
+"island": ["Foundry Road phones answer to the harbour bell now. Even the minimart queue stands straighter.", "The slow clock gives my kindness notebook four extra minutes to be accurate in."],
+"friend": ["Auditing the Blue Door glove shelf turned up one of Esme's gloves. Family mystery solved, politely.", "Mira Yoon at the Works answers my gate questions like a philosopher with a press glove. I rate her nine."],
+"secret": "My kindness notebook has Esme owing me a lentil apology. She paid in seconds, so it is closed. Mostly.",
+"ties": [{"id": 88, "line": "Mum Sana's bell gets my critic's mark: eight, with authority. She rings it louder at home now, proudly."}, {"id": 89, "line": "Mum Devi's flask soups get my nine for lentils that do not argue. She aims for ten weekly."}, {"id": 91, "line": "Esme eats seconds of anything I criticise. Seventeen and already a better audience than the factory canteen."}]
+},
+{
+"id": 91,
+"bio": "Esme Usman is seventeen and answers her mother Sana's harbour bell ringtone like a ferry before anyone else can. She rates lentil soup by whether seconds were taken, which is always.",
+"life": ["Bell rings, I answer like a ferry: departing Foundry Road, mind the lentils. Habit now.", "Leila rates soups. I eat seconds. Between us Mum Devi's flask is fully reviewed.", "Keiko at the bar knows my ferry voice. She serves me soup to the sound of it."],
+"island": ["Foundry Road answers two flat notes like it is the harbour itself. We are good at this now.", "The slow clock means my ferry answers arrive four minutes early, which is punctual here."],
+"friend": ["Kenji Okoro timed my seconds-taking once. Nine seconds. A record I defend weekly.", "Leila hid a book ending from me. I forgave her for lentils. Fair exchange, seventeens law."],
+"secret": "I once answered the bell so well a neighbour waved at our door. I waved back professionally.",
+"ties": [{"id": 88, "line": "Mum Sana's ringtone is my ferry. I answer it before the phone finishes. Seventeen years of practice."}, {"id": 89, "line": "Mum Devi's lentils get seconds from me every time. That is the review. File it under nine, with hunger."}, {"id": 90, "line": "Leila criticises. I eat seconds. The flask empties and both reviews are published."}]
+},
+{
+"id": 92,
+"bio": "Omar Grieve drives transport for Stonecrop, keeps a notebook of lifts and road kindnesses, and likes the police because they wave at his depot gate as if he belonged to the street. He and Marek run Quarry Road like a double act.",
+"life": ["Depot gate waves from officers make a driver feel listed, not just licensed. I wave back.", "Marek at the fire station fixes my confidence with tea. I fix his routes with gossip. Trade.", "Finn rates my driving narration. Seventeen and fair, mostly about puddles."],
+"island": ["Quarry Road transport routes run past the slow clock like a polite argument with time.", "Depot hooters and harbour bells compose our family alarm clock, two flats and a honk."],
+"friend": ["Imani Eskil once brought my depot a cake for the gate wave tradition. I logged it gold.", "Haru Ivers narrates my routes back to me. He is right about the puddles. I am right about the rest."],
+"secret": "My lift notebook has a page for the officer who waves first. I have never failed to wave back, even in rain.",
+"ties": [{"id": 93, "line": "Marek fixes fire station confidence and my depot moods with tea. I repay in route gossip, accurately."}, {"id": 94, "line": "Finn rates my narration and owes the family a cleaned boot record. He is improving, mostly in puddles."}]
+},
+{
+"id": 93,
+"bio": "Marek Grieve works at the Midtown Fire Station, drives the ladder truck with ritual calm, and keeps a station kindness log by the kettle. He and Omar have run Quarry Road sensibly for years.",
+"life": ["Kettle log first: who needed tea, who got it, who pretended not to. All logged, all kindly.", "Omar narrates routes. I narrate hoses. Finn narrates everything else at breakfast.", "Clara Haddad brings station biscuits and weather. I file both under morale, gold."],
+"island": ["Fire station bells argue politely with the harbour bell two streets away. Both win nightly.", "Our Quarry Road houses lean toward the depot kindly, as if listening for the kettle log."],
+"friend": ["Dario Jarrow, twenty, owes me cake for an umbrella rescue from lift doors. Logged, underlined.", "Brisa Yoon downstairs waters my station plant. I water her confidence loudly."],
+"secret": "My kettle log has one entry I reread on bad shifts: the day the whole street brought tea unasked. Filed under miracles, station sized.",
+"ties": [{"id": 92, "line": "Omar waves at officers and logs lifts. I log kettles. Finn logs nothing and performs the family loudly."}, {"id": 94, "line": "Finn owes boots cleaning and a cake debt. He pays in performances. I accept the currency, mostly."}]
+},
+{
+"id": 94,
+"bio": "Finn Grieve is seventeen, owes small sums to everyone he knows, and repays them in performances, lifts and exaggerated gratitude. He keeps a boot-cleaning rota he has never once completed.",
+"life": ["My gratitude performances are excellent. My boot rota is a draft document. These facts coexist.", "Dad Marek logs kettles. Dad Omar logs lifts. I log performances. The family is a filing office.", "Adan Kell lent me a book and got a performance back. He applauded and asked for an encore."],
+"island": ["Quarry Road is a filing office with a harbour soundtrack, according to my parents. I perform it.", "The slow clock means my debts are always four minutes younger than they feel. Lucky."],
+"friend": ["Amit Sato aged eight lends me pocket money and gets a thank-you concert. Fair trade, both happy.", "Farah Zeller waved at my performance once and gave me a score. Professional criticism. I framed it."],
+"secret": "I keep one boot permanently muddy as a reminder. Mum Omar says reminders should be cleaned. Dad Marek logs the mud.",
+"ties": [{"id": 92, "line": "Dad Omar narrates routes and logs lifts. My performances are his passengers. He applauds in puddles."}, {"id": 93, "line": "Dad Marek logs kettles and forgives mud. I perform forgiveness concerts. The station applauds kindly."}, {"id": 27, "line": "Farah scored my thank-you performance once. A professional critic. I have kept the score framed by the boots."}]
+},
+{
+"id": 95,
+"bio": "Dara Vance works at Fennel Partners and keeps a desk plant named after the founder's timetable. She and Farah run Foundry Street like a small office with better soup.",
+"life": ["The desk plant is called Schedule. It gets water when my deadlines behave. Both suffer similarly.", "Farah at Council House brings home notices. I bring home plant gossip. Fair division, both thrilling.", "Viktor Dray asked about my reports. I taught him headlines. His brother footnotes. Publishing house again."],
+"island": ["Foundry Street offices copy each other's plants and deny it by the slow clock.", "Fennel Partners windows face Ferrow Hill hedges trimmed into opinions."],
+"friend": ["Devi Mbeki sends me plant cuttings. Schedule has cousins now. A dynasty.", "Uma Fontane downstairs waters Schedule when I travel. She narrates its moods accurately."],
+"secret": "Schedule once outlived a whole office restructure. I have kept it as a tiny, green monument to surviving change.",
+"ties": [{"id": 96, "line": "Farah brings Council notices home like weather. I water Schedule and summarise both. The house is fully consulted."}, {"id": 63, "line": "Viktor headlines my reports. Emeka footnotes them. I publish in the kitchen, weekly, to applause."}]
+},
+{
+"id": 96,
+"bio": "Farah Vance works at Council House, owes small sums she records on the fridge in pencil, and likes the police for learning her neighbour's names. She and Dara run Foundry Street between notices and soup.",
+"life": ["Fridge debts in pencil: honest, erasable, underlined when thanked. Thanks get underlined twice.", "Dara waters Schedule the desk plant. I water the Council notices with summaries. Both grow.", "Tomas Patel tells me which Council forms people actually read. I file that under useful gossip, gold."],
+"island": ["Council House notices about the seawall share our fridge with the debt pencil. Both are weather.", "Foundry Street fridge gossip reaches the minimart by lunch, underlined."],
+"friend": ["Dara brings home plant news. I bring home notice news. We publish the fridge edition nightly.", "Tomas Patel lends me his form-reading secrets. I repay in council gossip, accurately sourced."],
+"secret": "One fridge debt stays in pencil on purpose. The friend who lent it writes the thank-you himself each month, and I keep every draft.",
+"ties": [{"id": 95, "line": "Dara waters Schedule and I summarise notices. The fridge edition of our house newspaper is weekly and loved."}]
+},
+{
+"id": 97,
+"bio": "Yusuf Gant works at Tideway Partners, owes small sums recorded in a pocket notebook, and likes the police for remembering the Foundry Road names in order. He and Bram run their evenings like a debating society with soup.",
+"life": ["Names in order is how you know a street is cared for. Officers learn them. I learn them back.", "Bram debates. I footnote. Soup referees. That is our household constitution, evenings only.", "Pavel Dray's bread tin ledger lent me a pencil once. I logged it under excellent stationery."],
+"island": ["Foundry Road names arrive in order at lunchtime like a register being called kindly.", "Tideway office windows face the slow clock, so debates get four extra minutes to simmer."],
+"friend": ["Omar Dray files council forms by weather. I file names by kindness. We trade registers at the gate.", "Brisa Kowal returns my borrowed umbrella with Fridays gossip attached. Logged under damp, excellent."],
+"secret": "My pocket notebook has one name underlined twice: the officer who learned the whole street in a week. Hero, filed quietly.",
+"ties": [{"id": 98, "line": "Bram debates soup temperatures like weather. I footnote. The constitution holds, mostly at seven."}, {"id": 62, "line": "Pavel's bread tin ledger kept my pencil debt kindly. I repaid in gate gossip, accurately logged."}]
+},
+{
+"id": 98,
+"bio": "Bram Gant works at Oxbow Partners, debates soup temperature with his partner Yusuf like a matter of island security, and keeps a notebook of arguments won by eating the evidence. He drives with the window cracked exactly one finger.",
+"life": ["Soup temperature is a serious subject. Yusuf footnotes. I argue. Dinner decides, as always.", "My window rule is science: one finger cracked, no opinion from the rain allowed.", "Idris Sato lends me his coat opinions at the office. He is right about pockets. Wrong about soup."],
+"island": ["Oxbow office windows steam to the slow clock's rhythm and my arguments follow it kindly.", "Foundry Road soup debates are heard in three houses and quoted in a fourth."],
+"friend": ["Chloe Thorne alphabetises my soup opinions. I argued for months. I lost alphabetically.", "Anya Yoon folds a swan for my soup tureen when we visit. It guards the temperature morally."],
+"secret": "I once won a soup argument by eating both bowls. Yusuf footnoted it as a draw. It was not a draw.",
+"ties": [{"id": 97, "line": "Yusuf footnotes my soup debates and learns street names in order. I debate. He archives. Dinner wins."}],
+"arc": [
+{"lines": ["Yusuf has entered a soup into the Foundry Street cook-off. My temperature opinions are now public property.", "I have strong views. I also have a notebook of views already ruled against by dinner."]},
+{"lines": ["The cook-off judges want the soup served at exactly the disputed temperature. Exactly is doing a lot of work."] ,"choices": [
+{"say": "Serve it at Yusuf's temperature and argue afterwards, kindly.", "reply": ["Afterwards. That is my favourite tense for arguments. I will note it in the margin.", "I will bring the tureen and the one-finger window rule. Soup travels best defended."] , "fx": {"trust": 0.03}},
+{"say": "Let the judges taste both temperatures and pick.", "reply": ["Both temperatures is diplomacy Yusuf would footnote as excellent. I approve.", "I will argue for mine professionally and eat theirs democratically."]}]},
+{"lines": ["Yusuf's soup won on aroma and drew on temperature, which Yusuf calls a away win.", "My notebook now has a new entry: arguments won by eating the evidence, category witnessed."]}
+]
+},
+{
+"id": 99,
+"bio": "Marek Sato works at Tideway Partners, owes small sums he records on the back of dockets, and keeps a desk drawer of thank-you notes actually sent. He and Idris run Yew Road like two departments with one kettle.",
+"life": ["Docket backs are my ledger. Thank-yous sent get their own drawer. Both are tidy. Both lie a little.", "Idris at Kittiwake keeps pockets opinionated. I keep dockets. The kettle keeps us.", "Greta Halloran asked about my drawer. I showed her the thank-yous only. Seventeen and already an archivist."],
+"island": ["Yew Road dockets arrive with harbour smells in the margins on windy days.", "Tideway windows face the slow clock, so my ledger is four minutes behind and proud."],
+"friend": ["Devi Laird returned my diary with a bookmark and a thank-you. Filed in the drawer, top, underlined.", "Hana Usman narrates my commute back to me at the gate. Ferry formality. I wave departmentally."],
+"secret": "One docket back has a sum I keep rewriting bigger. It is smaller than I fear. Idris has checked it. Twice.",
+"ties": [{"id": 100, "line": "Idris keeps coat pockets opinionated and my dockets honest. The kettle department approves both of us."}]
+},
+{
+"id": 100,
+"bio": "Idris Sato works at Kittiwake Partners, drives a car with a coat-pocket opinion system for passengers, and keeps Marek's dockets honest by reading them aloud at tea. He knows which colleague needs a lift by their pocket bulge.",
+"life": ["Pockets tell you who needs a lift. Bulging left pocket, spare umbrella. Bulging right, paperwork panic.", "Marek's docket backs get read aloud at tea. I am the honesty department. He is the drawer.", "Vera Usman once borrowed my pocket opinions. She filed a colleague under left pocket, rain likely."],
+"island": ["Yew Road coat pockets are a local weather system all by themselves.", "Kittiwake windows face the slow clock, so pocket forecasts run four minutes wise."],
+"friend": ["Quinn Kowal lent me his coat once. Left pocket held three opinions and a bus ticket. Excellent filing.", "Haru Usman aged three waved at my car pocket system. I waved back from the correct pocket."],
+"secret": "My left pocket opinion system has a category called Bram soup. Bram Gant invented it. I use it monthly.",
+"ties": [{"id": 99, "line": "Marek keeps thank-yous in a drawer. I read his dockets at tea like news. The kettle edition is nightly."}, {"id": 24, "line": "Vera borrowed my pocket system for her fog man. Filed under right pocket, paperwork panic, with weather attached."}]
+}
+]

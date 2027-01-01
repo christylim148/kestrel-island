@@ -1,0 +1,9 @@
+// Adds lighter versions to each baked person and packs the final file. node tools/people_lods.mjs people   (needs: npm i meshoptimizer)
+import fs from 'fs';import {MeshoptSimplifier as M} from 'meshoptimizer';await M.ready;const dir=process.argv[2];
+for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.raw'))){const id=f.slice(0,-4),B=fs.readFileSync(dir+'/'+f),n=B.readUInt32LE(0),H=JSON.parse(B.subarray(4,4+n)),o=4+n,out=[],P={};let off=0;const put=b=>{const at=off;out.push(b);off+=b.length;if(off%4){out.push(Buffer.alloc(4-off%4));off+=4-off%4}return at};
+  for(const k of['b','h']){const[vo,nv,io,ni,nc]=H.p[k],V=B.subarray(o+vo,o+vo+nv*24),I=new Uint32Array(ni);for(let i=0;i<ni;i++)I[i]=B.readUInt16LE(o+io+i*2);const S=I.subarray(0,ni-nc),C=I.subarray(ni-nc),p=new Float32Array(nv*3),A=new Float32Array(nv*5);
+    for(let i=0;i<nv;i++){for(let c=0;c<3;c++){p[i*3+c]=V.readUInt16LE(i*24+c*2)/65535*3.6-1.2;A[i*5+c]=V.readInt8(i*24+8+c)/127}A[i*5+3]=V.readUInt16LE(i*24+12)/65535;A[i*5+4]=V.readUInt16LE(i*24+14)/65535}
+    const less=(J,tris,w)=>J.length<=tris*3?J:M.simplifyWithAttributes(J,p,3,A,5,[w*.6,w*.6,w*.6,w*9,w*9],null,tris*3,1,[])[0];
+    const L=[I];for(const[ts,tc,w]of k==='b'?[[1900,500,.25],[520,160,.12]]:[[1500,700,.35],[640,220,.35]]){const a=less(S,ts,w),c=C.length?less(C,tc,.1):C,j=new Uint32Array(a.length+c.length);j.set(a);j.set(c,a.length);L.push(j)}
+    const v=put(V);P[k]=[v,nv,...L.flatMap(J=>[put(Buffer.from(Uint16Array.from(J).buffer)),J.length])]}
+  const h=Buffer.from(JSON.stringify({p:P,ah:H.ah}));const pad=Buffer.alloc((4-h.length%4)%4,32),l=Buffer.alloc(4);l.writeUInt32LE(h.length+pad.length);fs.writeFileSync(dir+'/'+id+'.bin',Buffer.concat([l,h,pad,...out]));fs.unlinkSync(dir+'/'+f);console.log(id,[3,5,7].map(i=>(P.b[i]+P.h[i])/3).join(' '))}

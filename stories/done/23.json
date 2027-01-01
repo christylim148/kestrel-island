@@ -1,0 +1,3741 @@
+[
+ {
+  "id": 2315,
+  "bio": "Farah can tell green timber from dry timber by knocking it once, the way other people tell a melon. Kofi says she runs the house like a well labelled store cupboard, and she says he loves it.",
+  "life": [
+   "I knock on wood before I buy it. Not for luck. You can hear if it is lying.",
+   "Kofi loses the same spectacles three times a week, then finds them on his own head at supper.",
+   "I keep every screw in a jar with the year I used the last one on the lid. It makes no sense and I will defend it.",
+   "People at Saltwind ask me about walls. I ask them what the wall is for, and half of them go away wiser."
+  ],
+  "island": [
+   "Eastgate did not go quiet when the factories shut. The markets just learned to sing louder.",
+   "Do not park across Kofi's dropped kerb. He has measured it. Twice."
+  ],
+  "friend": [
+   "My father taught me to knock a beam and listen. He could hear rot through two floors and a lot of bad advice.",
+   "I wrote to the council about the cracked step at Garnet Road. They fixed the step. I checked with a ruler.",
+   "Kofi once wore one shoe to work from this house. The hospital still has a name for that day."
+  ],
+  "secret": "I keep a spare set of house keys in a biscuit tin shaped like a boat, and Kofi thinks it holds sewing things.",
+  "ties": [
+   {
+    "id": 2316,
+    "line": "Kofi can mend a man and mislay his own glasses in the same minute. I love the minute anyway."
+   },
+   {
+    "id": 2348,
+    "line": "Chloe owes the builders for a shelf she never fitted. I have stopped asking about the shelf."
+   }
+  ]
+ },
+ {
+  "id": 2316,
+  "bio": "Kofi is the man at Eastgate Clinic who remembers what shoes you wore when you first came in, though never why you came. Farah insists this is a gift located very near his spectacles.",
+  "life": [
+   "I take blood pressure readings and marriage advice in the same morning. I am better at one.",
+   "My spare spectacles live in a mug marked WORLD'S BEST DAD. I am not a dad. The mug was a gift.",
+   "Farah labels my tools. I label nothing. We are both happy, which seems unfair to someone.",
+   "A patient brought me a cake because I remembered her daughter's name. Her daughter was in the cake queue behind her."
+  ],
+  "island": [
+   "Eastgate Clinic waits are long enough that people finish their Christmas letters in reception.",
+   "The 1956 families put half this street together, brick by brick and argument by argument."
+  ],
+  "friend": [
+   "I practise tying knots on a chair leg so my hands stay useful. Farah says I practise on the chair leg because it never complains.",
+   "I was a porter before this. I know every shortcut that involves a locked door.",
+   "My mother kept a photograph of her wedding shoes. She said the shoes were the only part she chose herself."
+  ],
+  "secret": "I once sent a patient to the wrong ward and walked them there myself rather than admit it, and they got better anyway.",
+  "ties": [
+   {
+    "id": 2315,
+    "line": "Farah knocked on our front door to test it this spring. It passed. She was still annoyed by the paint."
+   },
+   {
+    "id": 2183,
+    "line": "Oren calls me when the clinic forms defeat him. I talk him through page three."
+   }
+  ]
+ },
+ {
+  "id": 2317,
+  "bio": "Yara keeps three lemon trees indoors and speaks to the oldest one when the heating clicks. Neighbours say the lemons are sour and the trees are content, which she accepts as a fair review.",
+  "life": [
+   "My car knows every car park in Eastgate by smell. Petrol and wet leaves, mostly.",
+   "The radiator in the hall sings at six. I answer it. Somebody should.",
+   "I drove ambulances when the clinic phones were still on the wall. Wires everywhere.",
+   "Lemons from my tree go to anyone with a cold. I do not ask if they have a cold."
+  ],
+  "island": [
+   "Foundry Close still points at the sea, even if the foundry is mostly memory now.",
+   "People say Eastgate is noisy. They are listening with the wrong ears."
+  ],
+  "friend": [
+   "I keep my driving gloves in the lemon tree pot. Do not laugh until you have tried cold hands on a wheel.",
+   "One lemon tree came over on a boat in a bucket. Customs waved it through because the officer liked the bucket.",
+   "I learned Polish swear words from a patient and used the polite one for years by mistake."
+  ],
+  "secret": "The smallest lemon tree is not a lemon tree at all. It is a stubborn orange, and I have let the street believe otherwise.",
+  "ties": [
+   {
+    "id": 2449,
+    "line": "Sana heard the radiator sing and thought I had a radio tuned to pipes. She visits anyway."
+   },
+   {
+    "id": 2346,
+    "line": "Bilal carries my shopping up before I can object. All the young men here have that flaw."
+   }
+  ]
+ },
+ {
+  "id": 2318,
+  "bio": "Ivo Laird can open a phone, clean it, mend it and hand it back smoother than new, yet he lets his own phone ring until it gives up. Zane says unknown numbers have hurt him before.",
+  "life": [
+   "People bring me phones that have been dropped in soup, sand and one memorable bucket.",
+   "I do not answer my own phone quickly. If it matters, they will shout through the letterbox.",
+   "Zane likes the police so much he waves at patrol cars. I wave too, but later and smaller.",
+   "At Kittiwake Builders I am the one who reads the tiny print on the plans without squinting."
+  ],
+  "island": [
+   "Beacon Phones leaks light all evening. The street calls it the second sunrise.",
+   "Eastgate hears every rumour twice. Once from a doorway, once from a bus stop."
+  ],
+  "friend": [
+   "My first proper job was sweeping the phone shop floor. I swept for two years before anyone let me hold a screwdriver.",
+   "A cracked screen is a grief people carry in their pocket. I try to be gentle about both.",
+   "I keep a drawer of buttons from dead phones. Zane calls it my button pension."
+  ],
+  "secret": "My own phone is full of messages from a number I recognise and never save, and I read them all and answer none.",
+  "ties": [
+   {
+    "id": 2319,
+    "line": "Zane waves at police cars and then pretends he was waving at a cloud. I know the cloud is guilty."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Ivo, a man came in with a phone that rings by itself at noon. No charger. No signal. It rings anyway.",
+     "He left it with me and said, if it rings again, do not pick it up. He looked serious.",
+     "I put it in the drawer with the buttons. At noon it rang through the wood."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is I keep the drawer shut and the noon ringing keeps its appointment without me.",
+     "Customers ask why the drawer hums. I say antiques, and serve them quickly.",
+     "On the second noon the ringing spelled my name in Morse. I am not proud of how long I listened."
+    ],
+    "choices": [
+     {
+      "say": "Have you tried turning the drawer off?",
+      "reply": [
+       "I tried. The drawer objected. So did three customers."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Leave it alone until he comes back.",
+      "reply": [
+       "That is my plan. My plan has a ringing drawer in it, but still."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "On the third noon the man returned. He asked if I had answered it.",
+     "I said no. He nodded as if I had passed an exam I never revision for.",
+     "He took the phone away in a paper bag and paid for a screen he did not need."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2319,
+  "bio": "Zane works at Eastgate Clinic and greets everyone like a long expected guest, including the police, whom he waves at from the window. Ivo says Zane once labelled a lost glove PROPERTY OF THE EAST WIND.",
+  "life": [
+   "Waving at a patrol car is polite. They protect us. I will wave wherever I like.",
+   "Lost property at the clinic is my favourite drawer. Umbrellas, a party hat, one brave false tooth.",
+   "I know who needs the chair by the door. Feet first, pride second.",
+   "Ivo fixes phones. I fix the pause before people say what is actually wrong."
+  ],
+  "island": [
+   "The clinic window faces the market road. Half of Eastgate has waved from there by accident.",
+   "Eastgate people queue for bread, buses and gossip, in that order on a good day."
+  ],
+  "friend": [
+   "I was shy until I worked nights. Night wards teach you to talk softly and mean it.",
+   "A patient taught me to fold a fitted sheet. I still cannot, but I fold with great confidence.",
+   "Brisa from the works brings me broken things moonlighters cannot fix. I pass them to Ivo."
+  ],
+  "secret": "The false tooth in lost property is mine. I lost it laughing at Ivo, and I have never confessed to the drawer.",
+  "ties": [
+   {
+    "id": 2318,
+    "line": "Ivo pretends not to wave at police cars. His hand rises anyway. We have a silent agreement about clouds."
+   },
+   {
+    "id": 2401,
+    "line": "Brisa brings the factory lads in with splinters. She apologises for each splinter personally."
+   }
+  ]
+ },
+ {
+  "id": 2320,
+  "bio": "Idris walks Saddler Road after breakfast and tests every gate he passes, lifting each latch like a man checking a pulse. He likes the police, helps lost visitors, and has never once been early for anything.",
+  "life": [
+   "A gate that sticks is a promise somebody forgot. I remind the gate, politely.",
+   "I like the police. They once walked my sister home when her bike chain went.",
+   "Retired men need a route. Mine has herons on it in winter and opinions in summer.",
+   "I carry a pencil for parcel labels. People lose labels. I do not judge, I lend."
+  ],
+  "island": [
+   "Saddler Road gates were hung by men who argued about hinges for fun. The arguments outlived them.",
+   "Eastgate in the morning smells of bread and rain on hot concrete. Come early and hear it."
+  ],
+  "friend": [
+   "My wife used to walk the gates route with me and grade them. A for swing, F for screech.",
+   "I can tell which latch will wake a dog. It is a small power and I abuse it kindly.",
+   "Cato Marsh owes me a lift of his ladder. He knows. I know. The ladder knows."
+  ],
+  "secret": "One gate on my route I never test. The house behind it was my first home, and I like leaving that latch alone.",
+  "ties": [
+   {
+    "id": 2498,
+    "line": "Cato and I have been owing each other a ladder since before either ladder existed. It sustains us."
+   },
+   {
+    "id": 2160,
+    "line": "Hana walks fast and calls my gate route a patrol. She is not wrong and I will not admit it."
+   },
+   {
+    "id": 2425,
+    "line": "Chloe Patel once hid a parcel behind the wrong gate to test me. I found it. We argued happily."
+   }
+  ]
+ },
+ {
+  "id": 2321,
+  "bio": "Kofi Mbeki loses his temper mainly about parking, kerbs and men who reverse without looking. He also drives the old men to market, waves at the police, and swears softly at gears he has known for forty years.",
+  "life": [
+   "Park across my dropped kerb and you will meet my temper before breakfast. I keep it polished.",
+   "I drive Pavel to his appointments. He directs me. He has directed since before I could reach the pedals.",
+   "The car smells of mints and wet coats. That is its personality and I respect it.",
+   "I like the police because they once helped me find a wheel nut in the dark. Heroism is small and specific."
+  ],
+  "island": [
+   "Saddler Close kerbs have been argued over longer than most marriages on this street.",
+   "Eastgate market opens early enough that even the pigeons queue."
+  ],
+  "friend": [
+   "My temper goes quiet around children and dogs. Around double parkers it finds its voice.",
+   "I learned gear changes from my father while he shouted directions at other drivers.",
+   "Luca Orme taught me to back a trailer straight. I repaid him with market lifts for a year."
+  ],
+  "secret": "I keep a spare wheel nut in my pocket. The one we found that night. I never told the officers which pocket it ruins.",
+  "ties": [
+   {
+    "id": 2322,
+    "line": "Pavel directs my driving from the passenger seat like a general. I let him. The roads behave better."
+   },
+   {
+    "id": 2109,
+    "line": "Pavel Gant reverses over my kerb edge every Tuesday. Tuesday is our special shouting day."
+   }
+  ]
+ },
+ {
+  "id": 2322,
+  "bio": "Pavel Mbeki is eighty-five, still drives, and carries a road atlas from before the bypass in the door pocket. His son Kofi says the atlas is accurate about everything except the last fifty years.",
+  "life": [
+   "Kofi drives too fast to see anything worth seeing. I sit beside him and see it for both of us.",
+   "My atlas has every road we had and several we argued about. A map should have opinions.",
+   "I salute the police when they pass. A manners thing. My generation salutes.",
+   "The car horn is not for anger. It is for announcing that Pavel Mbeki has arrived, briefly."
+  ],
+  "island": [
+   "Saddler Close was built for horses and Doctor's boys. Cars squeezed in later and never apologised.",
+   "Eastgate remembers 1956 the way old houses remember foundations, quietly and everywhere."
+  ],
+  "friend": [
+   "I drove a milk lorry before the bypass existed. I still judge a corner by milk bottle memory.",
+   "Kofi once got lost driving me to hospital and blamed the atlas. The atlas was innocent.",
+   "My wife drew our street on the atlas flyleaf. The drawing is better than the street."
+  ],
+  "secret": "I keep the atlas because her drawing is in it. The roads are an excuse I tell Kofi with a straight face.",
+  "ties": [
+   {
+    "id": 2321,
+    "line": "Kofi shouts at other drivers so I do not have to. A division of labour we settled in 1985."
+   },
+   {
+    "id": 2485,
+    "line": "Luca Mbeki and I disagree about whether the bypass improved anything. We have forty years of evidence."
+   }
+  ]
+ },
+ {
+  "id": 2323,
+  "bio": "Goran Quist inspects containers at the port and still checks every label twice, a habit Sana calls love and Goran calls not getting shouted at. A builders' merchant invoice sits unpaid in his coat, getting heavier.",
+  "life": [
+   "I read labels the way priests read calendars. Outwardly calm, inwardly checking.",
+   "I owe the merchant for timber I bought in a hurry. Hurry is expensive. I am learning slowly.",
+   "I like the police. They return lost property quickly and ask fewer questions than relatives.",
+   "Sana drove the fire tender past our house once with the lights on for a neighbour boy. Heroism, local."
+  ],
+  "island": [
+   "Container Port at dawn is a forest of painted boxes and gulls with seniority.",
+   "Eastgate men will carry a sofa three streets to avoid borrowing a trolley. Pride is heavy."
+  ],
+  "friend": [
+   "My grandfather stamped cargo with a brass stamp. I keep it in a sock. Stamp socks matter.",
+   "I once cleared a wrongly labelled crate by reading it aloud to a crane driver who sang back.",
+   "Dara Wray knows every shortcut from the port gate and charges nothing but conversation."
+  ],
+  "secret": "The unpaid invoice is for timber to mend our fence before Sana notices it leaning. The fence notices me first, every time.",
+  "ties": [
+   {
+    "id": 2324,
+    "line": "Sana can hear a smoke alarm in a dream. I can hear a mislabelled crate in my sleep. We are well matched."
+   },
+   {
+    "id": 2337,
+    "line": "Dara once rerouted me through three yards to avoid a queue. She called it a scenic inspection."
+   },
+   {
+    "id": 2349,
+    "line": "Rafi borrowed my brass stamp for a joke certificate. The joke is now in his kitchen, framed."
+   }
+  ]
+ },
+ {
+  "id": 2324,
+  "bio": "Sana Quist fights fires at Eastgate Station and still keeps a toy ladder from her first school visit on her helmet shelf. She drives the tender, waves at Goran's gate, and believes in practice drills the way others believe in weather.",
+  "life": [
+   "Practice the escape route before the smoke gives you homework.",
+   "I like the police. We borrow each other's ladders in our heads during bad nights.",
+   "Goran reads labels twice. I read exits twice. Between us we could empty a building and a port.",
+   "My first toy ladder melted in a training fire. I kept the bent one. Sentiment is not flammable."
+  ],
+  "island": [
+   "Eastgate Station bell travels further than any church bell here. Everyone wakes just a little.",
+   "The market stalls make their own fire lanes. Stallholders move fast when we shout kindly."
+  ],
+  "friend": [
+   "I taught a class of six year olds to crawl under a table singing. They were better than most adults.",
+   "My helmet shelf holds the bent ladder and a thank you card shaped like a hose.",
+   "Greta Usman once brought our station a cake shaped exactly like a tender. We ate the wheels first."
+  ],
+  "secret": "I am frightened of heights on ladders, not in buildings. I climb the building stairs instead and tell the crew it is cardio.",
+  "ties": [
+   {
+    "id": 2323,
+    "line": "Goran checks my turnout gear labels as if they were cargo. The gear passes. So does he, mostly."
+   },
+   {
+    "id": 2371,
+    "line": "Greta knows which biscuits the night crew prefers. She is officially our supply chain now."
+   }
+  ]
+ },
+ {
+  "id": 2325,
+  "bio": "Ruth Tarrant is twenty-five, works at Eastgate Station, and keeps a pocket notebook of kind things strangers did. She drives the pool car too carefully, then apologises to the kerb. Colleagues say she notices the person others step around.",
+  "life": [
+   "I write down small kindnesses because memory tidies them away. The notebook resists tidying.",
+   "My driving instructor married my aunt. Every lesson was also a family summit.",
+   "I am careful with the pool car. It has one good cup holder and a smell of plums.",
+   "People tell me things in lifts. I do not know why. I listen anyway."
+  ],
+  "island": [
+   "Eastgate Station steps have been sat on by witnesses, lovers and grandmothers since before the station.",
+   "The market crowds part for a uniform, then close again like water. I miss the closing bit."
+  ],
+  "friend": [
+   "An old man once gave me a boiled sweet during a storm stop. I still have the wrapper in the notebook.",
+   "I practise saying difficult things in the mirror so they come out in the right order at doors.",
+   "Noor Reyes took me to see the pier lights when I felt useless. She pretended it was for her."
+  ],
+  "secret": "The kind things notebook has one page I never show anyone. It is about a constable who was kind when I was fifteen and nobody noticed.",
+  "ties": [
+   {
+    "id": 2374,
+    "line": "Noor walks me down from bad shifts the way you talk down a ledge, kindly and without looking at the drop."
+   },
+   {
+    "id": 2439,
+    "line": "Mateo once reported a lost glove to the station. He described it for ten minutes. We found the glove by then."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Ruth, a woman aged about eighty came to the desk asking for a constable who carried her shopping in 1962.",
+     "She had no name for him, only that he whistled while he carried the bags.",
+     "I told her I would look. My notebook has a space for old kindnesses too."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is the records end, and memories begin arguing with each other.",
+     "One neighbour remembers a whistle. Another remembers a bicycle bell.",
+     "Both agree about the shopping bags. Some things survive better than facts."
+    ],
+    "choices": [
+     {
+      "say": "Tell her what the neighbours remember, not just the file.",
+      "reply": [
+       "I did. She cried at the bicycle bell and laughed at the whistle. Both were hers to keep."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Keep searching the records another day.",
+      "reply": [
+       "I will. She left her address twice, in case I forget. I will not."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A week later she brought biscuits to the station and asked for the whistling constable by description.",
+     "We gave her a photograph of a young officer with shopping bags and no bicycle anywhere near him.",
+     "She said, that would do nicely, and carried the photograph home like groceries."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2326,
+  "bio": "Farah Ivers runs the pharmacy counter with a memory for coughs, birthdays and who hates grape flavour. Her partner Petra says Farah has never once forgotten a dose, which is true and also slightly alarming.",
+  "life": [
+   "I can tell a cold coming by the way a person holds their throat.",
+   "Petra makes the cafe drinks. I make sure nobody gets the wrong straw in the wrong house.",
+   "Shoppers tell me their ailments and their daughters' engagements in one breath.",
+   "I keep a spare glasses chain behind the counter. Half Eastgate borrows it.",
+   "People ask for advice and then buy the thing anyway. I let them. Free will is also medicine."
+  ],
+  "island": [
+   "The pharmacy queue on Monday is a village meeting with coughing.",
+   "Eastgate used to smell of coal and fryers. Now it smells of rain and everyone else's dinner."
+  ],
+  "friend": [
+   "My mother measured medicine in spoonfuls and courage in equal parts.",
+   "Petra once labelled my lunch with my own handwriting. I ate it suspiciously and enjoyed it.",
+   "Odette Tarrant brings me library books with the sad endings marked. I read the marked ones first."
+  ],
+  "secret": "I keep a list of customers who pay late and never chase them. The list is only so I can pretend I might.",
+  "ties": [
+   {
+    "id": 2327,
+    "line": "Petra pretends my lunch is hers and I pretend not to notice. We have done this for years. It works."
+   },
+   {
+    "id": 2206,
+    "line": "Soren asks for cough sweets by describing his throat like weather. I translate. It is a gift."
+   }
+  ]
+ },
+ {
+  "id": 2327,
+  "bio": "Petra Ivers works the Anchor Rest counter and remembers every regular's order, chair and grudge against the weather. Farah says Petra's memory is a filing cabinet with opinions.",
+  "life": [
+   "Coffee first, gossip second, chair third. That order has run this cafe longer than any manager.",
+   "Farah counts tablets. I count who has not come in and worry in the right direction.",
+   "A man proposed at table four last spring. I moved the sugar bowl so they had room.",
+   "I weigh coins for the till by feel. The till agrees with me, which is how all good partnerships work."
+  ],
+  "island": [
+   "Anchor Rest windows steam up by nine. The street outside looks blurred and kinder.",
+   "Eastgate rain finds every awning gap and argues with each umbrella personally."
+  ],
+  "friend": [
+   "Haru Moreau taught me to steam milk without the scream. The machine stopped screaming. I did not.",
+   "I keep a lost scarf hook by the door. Scarves come back. People rarely notice they left them.",
+   "Priya Usman writes poems on napkins and leaves them folded. I read them after closing, like letters."
+  ],
+  "secret": "Table four has a wobbly leg I prop with folded menus. I have propped it so long the menus are part of the furniture now.",
+  "ties": [
+   {
+    "id": 2326,
+    "line": "Farah knows every dose on this street. I know every chair. Between us, nobody sits wrongly."
+   },
+   {
+    "id": 2241,
+    "line": "Haru still corrects my milk steam by demonstration, wordlessly, like a man tuning a violin."
+   }
+  ]
+ },
+ {
+  "id": 2328,
+  "bio": "Noor Hask works the Copper Row factory line and can spot a misprint forty boxes away. Her partner Cyrus says she wins arguments with machines, and the machines mostly listen.",
+  "life": [
+   "My eyes were made for small mistakes. A crooked label feels like a shout.",
+   "Cyrus brings home curried something and calls it experimental. I eat experimentally.",
+   "Kofi from the clinic sorted my father's hip appointment in one phone call. I owe that man cake.",
+   "I practise patience on the factory bus. It arrives when it arrives, loudly."
+  ],
+  "island": [
+   "Copper Row factories hum through the pavements. You feel the shifts in your teeth.",
+   "Eastgate took in forty-four families in 1956 and has been making room ever since, kindly."
+  ],
+  "friend": [
+   "My grandmother misprinted funeral cards once and added a smiley. We kept one. It made us laugh for years.",
+   "I sing to myself on the line, quietly, in tune, against regulations and for morale.",
+   "Uri Achebe once fixed our lane light with a broom handle and optimism. Both held."
+  ],
+  "secret": "I keep one misprinted factory label taped inside my locker. It reads NOOR H ASK. I have never fixed it because H Ask makes me laugh.",
+  "ties": [
+   {
+    "id": 2329,
+    "line": "Cyrus calls my experiments with dinner brave. He eats them brave too. That is love with seasoning."
+   },
+   {
+    "id": 2316,
+    "line": "Kofi sorted my father's appointment and refused cake. I bring cake anyway. It is our arrangement."
+   }
+  ]
+ },
+ {
+  "id": 2329,
+  "bio": "Cyrus Hask packs at Saltwind Works and waves at police cars as they pass the gate, a habit the lads call his salute. Noor says he is the gentlest man on a forklift and the loudest at five a side.",
+  "life": [
+   "I wave at the police. They keep the gate roads clear. A wave costs nothing and pays dividends.",
+   "Noor spots mistakes I cannot see. I spot lunches going cold in the cab. We cover each other.",
+   "My forklift has a name. The name changes with the weather conditions.",
+   "I drive, I wave, I pack. People think that is a small life. The boxes disagree loudly."
+  ],
+  "island": [
+   "Copper Row at shift change is a river of hi-vis and thermos steam dignity.",
+   "The Eastgate markets feed the factories in spirit, even when the factories feed themselves."
+  ],
+  "friend": [
+   "Umar on nights taught me to reverse a pallet blindfolded, metaphorically and once literally in a yard game.",
+   "I dropped a whole pallet of tins in 2019. Nobody remembers except me and the floor.",
+   "Nikhil Vance lost a bet about my forklift reversing. He paid in pastries and pride."
+  ],
+  "secret": "The forklift name is Bridget. I have never told the lads because Bridget has a temper and so do I when teased.",
+  "ties": [
+   {
+    "id": 2328,
+    "line": "Noor once found a misprint on a box I had packed and saved me a lecture. I renamed a pallet corner after her."
+   },
+   {
+    "id": 2292,
+    "line": "Uma laughed at Bridget the forklift. Bridget now has a fan. Uma denies everything, fondly."
+   }
+  ]
+ },
+ {
+  "id": 2330,
+  "bio": "Cato Sato works at Eastgate Clinic and is the man patients ask for when paperwork makes them cry. Quinn says Cato remembers forms the way some men remember football scores, by heart and with feeling.",
+  "life": [
+   "A form is just fear wearing boxes. I tick the boxes and talk the fear down.",
+   "Quinn mends books at Second Page. I mend mornings. We compare damage over tea.",
+   "I drive patients home who have no one. The car smells of antiseptic and mints.",
+   "People apologise for crying at my desk. I tell them the desk has heard worse, which is true."
+  ],
+  "island": [
+   "Eastgate Clinic mornings begin with kettle steam and the smell of other people's courage.",
+   "The market road fills before the clinic opens. Eastgate wakes in layers."
+  ],
+  "friend": [
+   "My father was a porter and knew every ward by its squeak. I inherited the squeaks.",
+   "I keep a spare pen shaped like a carrot. Patients laugh. Laughing helps the forms.",
+   "Mira Achebe brought me her late husband's letters to file. I read none and kept them safe. That is the job."
+  ],
+  "secret": "One form I once filled in wrong and corrected before anyone saw. The patient recovered anyway, and I still think about the box.",
+  "ties": [
+   {
+    "id": 2331,
+    "line": "Quinn can tell a book's age by its smell. I can tell a patient's fear by their pen grip. We are both detectives."
+   },
+   {
+    "id": 2468,
+    "line": "Mira trusted me with letters I never opened..page three. That kind of trust stays with a man."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Cato, a young man came to reception with a hospital letter addressed to someone else.",
+     "Same name, same street, different year. He wanted to know if he should open it.",
+     "I told him to bring it to me unopened. His hands shook more than the paper."
+    ]
+   },
+   {
+    "lines": [
+     "We opened it together in the quiet room. It was an old appointment for his namesake.",
+     "He laughed then went very quiet. Some letters are just time arriving late.",
+     "The clinic had mixed two files years ago. I found both. Neither belonged to a straight apology."
+    ],
+    "choices": [
+     {
+      "say": "Tell the young man exactly what went wrong.",
+      "reply": [
+       "I did. Honesty made his shoulders drop. That matters more than tidy files."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Fix the files quietly and apologise once, properly.",
+      "reply": [
+       "I did that too. Once, properly, looking him in the eye. Files forgive less easily than people."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month later both files were straight, and the young man sent the clinic a plant.",
+     "He named it in the card. The plant now lives by reception and gets better light than I do.",
+     "Quinn says every archive deserves one plant. I agree and water it on Fridays."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2331,
+  "bio": "Quinn Sato mends books at Second Page and talks to broken spines like injured birds. Cato says Quinn can smell a damp attic through a closed door and has strong views about glue.",
+  "life": [
+   "A book with a cracked spine wants gentleness, not strength. Most things do.",
+   "Second Page smells of dust and other people's underlinings. I find the best ones by accident.",
+   "Cato sorts patients. I sort chapters. Tea sorts the rest at home.",
+   "I keep offcuts of endpaper in colours for people who cannot choose. Choosing is hard. Colour helps."
+  ],
+  "island": [
+   "Second Page survived because Eastgate readers refuse to throw a story away.",
+   "The bookshop cat judges customers by their bookmarks. Fair and final."
+  ],
+  "friend": [
+   "A woman brought in a cookbook with gravy on page forty. Page forty is now famous in my shop.",
+   "I learned to sew signatures from a binder who hummed while he worked. The humming is in my hands now.",
+   "Devi Zeller once asked me to mend a factory manual like a love letter. I obliged, stiffly."
+  ],
+  "secret": "I keep one book I refuse to mend. It belonged to a man who wrote furious notes in pencil throughout, and I like his anger preserved.",
+  "ties": [
+   {
+    "id": 2330,
+    "line": "Cato cries at forms so patients do not have to. He comes home and I give him the less sad book to hold."
+   },
+   {
+    "id": 2341,
+    "line": "Devi brought a manual with love poetry tucked inside. I mended both. Neither admits a thing."
+   },
+   {
+    "id": 2188,
+    "line": "Yara treats my repairs like surgery and asks after the patient. I report back in stitches and chapters."
+   }
+  ]
+ },
+ {
+  "id": 2332,
+  "bio": "Brisa Lomax works at Tideway Works and keeps a pouch of spare buttons for anyone whose shift outruns their sewing. Lena says Brisa would mend the factory itself if it asked nicely.",
+  "life": [
+   "A button on the floor is a small emergency. I carry extras for the whole line.",
+   "Lena fixes containers. I fix hems. Between us the port and the factory stay dressed.",
+   "Clara Yildiz once sewed a cuff for me between buses. Eastgate women are a union of their own.",
+   "I measure twice and cut once, and still keep the offcuts, just in case courage is needed."
+  ],
+  "island": [
+   "Tideway Works makes a thump you can set a clock by, if you want your clock set by thumping.",
+   "Garnet Road washing lines tell the street's stories better than any noticeboard."
+  ],
+  "friend": [
+   "My mother ran a mending basket bigger than our table. Surgery for clothes, she called it.",
+   "I hemmed a wedding dress in a bus shelter once. The bride cried. The hem held. Both matter.",
+   "Leila Haddad taught me to sew on a boat. The needle went overboard. We fished it with a magnet."
+  ],
+  "secret": "I have a button from a coat nobody in my family wore. I keep it for luck and have never once sewn it on anything.",
+  "ties": [
+   {
+    "id": 2333,
+    "line": "Lena can lift a crate I cannot. I can hem a sleeve she cannot. This is not a contest. She wins anyway."
+   },
+   {
+    "id": 2210,
+    "line": "Clara once sewed my cuff at a bus stop without being asked. Eastgate kindness has very quick fingers."
+   }
+  ]
+ },
+ {
+  "id": 2333,
+  "bio": "Lena Lomax moves freight at Longshore and judges a load by the sound it makes settling. Brisa says Lena talks to crates the way some people talk to horses, low and encouraging.",
+  "life": [
+   "A crate that settles wrong will tell you before the paperwork does.",
+   "Brisa sews buttons. I sew shifts together with tea breaks and patience.",
+   "I like the police because they wave back at the port gate. Morale is a two way street.",
+   "My boots have outlived three sheds and one supervisor. We are all veterans here."
+  ],
+  "island": [
+   "The port at night smells of diesel, rain and other people's holidays in boxes.",
+   "Eastgate feeds the port and the port feeds the island. Nobody says thank you enough to either."
+  ],
+  "friend": [
+   "Zane from the clinic once fixed my thumb in four minutes flat. I brought him cake and a percentage of spikes.",
+   "I learned crate sounds from a man who listened with his forehead, literally. It worked.",
+   "Chloe Iqbal at the bakery end of my route always saves the burnt roll for me. Friendship."
+  ],
+  "secret": "I keep a crate stencil from my first job. It says THIS SIDE UP and the arrow points sideways. I treasure sideways.",
+  "ties": [
+   {
+    "id": 2332,
+    "line": "Brisa hemmed my jacket while I lifted her toolbox. Teamwork is just love with practical timing."
+   },
+   {
+    "id": 2319,
+    "line": "Zane fixed my thumb and then asked about the crate. I told him the crate apologises to everyone it hits."
+   }
+  ]
+ },
+ {
+  "id": 2334,
+  "bio": "Adan Ekman builds at Oxbow and carries a tape measure he trusts more than his own memory. He owes the tool shop, drives a dented car with a singing door, and swears the door knows the words now.",
+  "life": [
+   "The car door sings when I turn left. I have stopped correcting people who hum along.",
+   "I owe the tool shop because a job paid late and pride paid never.",
+   "Odette measures rooms by pacing. I measure by tape. We argue happily in doorways.",
+   "I keep spare pencils behind my ear. One is lucky. The others fear replacement."
+  ],
+  "island": [
+   "Foundry Close car doors sing in chorus on winter mornings. Eastgate is a choir with dents.",
+   "Oxbow sites smell of sawdust and other men's packed lunches waiting to be judged."
+  ],
+  "friend": [
+   "Elif Eskil once lent me a level and got three back. Generosity with interest.",
+   "I built a bird box that fell apart legally. The birds moved in anyway, which is the review that matters.",
+   "Joy Reyes at the deli gives me end cuts. I pay in door repairs and gratitude."
+  ],
+  "secret": "The singing door is not broken. I loosened a hinge years ago for a cousin's joke, and I have been too proud to tighten it since.",
+  "ties": [
+   {
+    "id": 2280,
+    "line": "Odette paces a room and announces its size like a town crier. I tape it anyway. She is usually right."
+   },
+   {
+    "id": 2444,
+    "line": "Elif lent me a level and received it with a small speech. I frame that level in my memory."
+   },
+   {
+    "id": 2343,
+    "line": "Joy saves me deli end cuts and I mend her counter latch. A fair and delicious economy."
+   }
+  ]
+ },
+ {
+  "id": 2335,
+  "bio": "Jamal Iqbal retired from the port gates and now referees the argument between his garden hose and the street gutter. Joy says Jamal has strong views on neighbouring cats and weaker ones on doing his own shopping.",
+  "life": [
+   "The hose and I have an understanding. It goes where it wants, I follow with opinions.",
+   "I wave at the young father across the road. Parenting looks like a shift job with no clocking out.",
+   "Oona Yoon once persuaded me to try a new bakery. I have been loyal since, loudly.",
+   "Retirement is a full time job supervising things I used to do between buses."
+  ],
+  "island": [
+   "Saddler Street cats hold committee meetings under the cars at dusk. I chair none of them.",
+   "Eastgate shops remember your first purchase and forgive your later extravagances."
+  ],
+  "friend": [
+   "My knees retired before I did. They send regards and weather forecasts.",
+   "Pavel Pell and I have disputed the same fence line for a decade. The fence is thriving on attention.",
+   "Gwen Sato showed me how to prune roses without a fight. The roses are winning politely."
+  ],
+  "secret": "I pretend to supervise the hose. Really I nap in the garden chair and let the street think I am guarding it. Joy knows.",
+  "ties": [
+   {
+    "id": 2336,
+    "line": "Joy has a quick temper and a slow decider. I am the decider she argues with. She wins on points."
+   },
+   {
+    "id": 2476,
+    "line": "Oona once talked me into a bakery queue with one sentence. That sentence should be illegal."
+   },
+   {
+    "id": 2420,
+    "line": "Pavel Pell and I have argued about one fence since the fence was young. We both water it now."
+   }
+  ]
+ },
+ {
+  "id": 2336,
+  "bio": "Joy Iqbal speaks quickly, decides slowly, and keeps the loudest laugh on Saddler Street. She likes the police, loses at cards on purpose, and has a temper that arrives like summer lightning: brief, bright, gone.",
+  "life": [
+   "I lose at cards so the grandchildren stay humble about winning. Strategy is love with rules.",
+   "Jamal supervises the hose. I supervise Jamal. The hose supervises us both.",
+   "My temper visits like a storm. It leaves the garden cleaner and me apologetic with cake.",
+   "Emeka Thorne once fixed my gate before I finished complaining. That boy has manners set in concrete."
+  ],
+  "island": [
+   "Saddler Street turns golden at six and everyone suddenly remembers errands.",
+   "Eastgate grandmothers run the street the way harbormasters run a port, firmly and with biscuits nearby."
+  ],
+  "friend": [
+   "I learned card cheating from my brother, then spent forty years unlearning it in front of children.",
+   "Jamal Gant sings in the stairwell. I pretend the walls are thin. They are not. He is just loud.",
+   "My first job was wrapping parcels at Christmas. I still fold corners like a surgeon."
+  ],
+  "secret": "I keep the cards we used for my late mother packed in rice. Not eaten rice. A different rice. She would have approved of the system.",
+  "ties": [
+   {
+    "id": 2335,
+    "line": "Jamal naps guarding the hose and I guard his nap from the doorstep. Marriage is a relay race."
+   },
+   {
+    "id": 2276,
+    "line": "Emeka fixed my gate mid complaint. I gave him cake as damages. We call it even."
+   },
+   {
+    "id": 2138,
+    "line": "Jamal Gant sings loudly and carries my bags quietly. A fair trade that favours me."
+   }
+  ]
+ },
+ {
+  "id": 2337,
+  "bio": "Dara Wray drives for Saltwind Transit and knows every Copper Row shortcut by the smell of the yard it passes. Her partner Amara says Dara treats timetables like rumours: useful, never entirely true.",
+  "life": [
+   "A timetable is a suggestion the road makes politely. I drive the road, not the suggestion.",
+   "Amara at the clinic keeps my knees in order. I keep her tea warm. A balanced marriage.",
+   "Farah Vance once flagged my bus down carrying a door. I took the door. The timetable survived.",
+   "I wave at the police and the seagulls equally. Both have their uses."
+  ],
+  "island": [
+   "Copper Row buses arrive smelling of rain, oil and somebody's lunch escaping.",
+   "Eastgate commuters know drivers by their whistles. Mine is the two-note one, not showing off."
+  ],
+  "friend": [
+   "My father drove a tram and swore the island ran on his bell. I inherited the bell in my head.",
+   "I once drove a wedding party where the bride directed traffic. She was excellent. We arrived married.",
+   "Noor Reyes rides my route and reads tide tables to the back seat. Education, moving."
+  ],
+  "secret": "I keep a spare bus ticket from my first route pinned above the mirror. It is the only ticket I ever kept, and it is to nowhere now.",
+  "ties": [
+   {
+    "id": 2338,
+    "line": "Amara sorted my knee and my rota in one week. I now owe her two favours and all my punctuality."
+   },
+   {
+    "id": 2315,
+    "line": "Farah flagged my bus with a door under her arm. I took both. Eastgate cargo has rules I respect."
+   },
+   {
+    "id": 2374,
+    "line": "Noor reads tide tables aloud to my passengers. They complain less about delays now. Magic, daily."
+   }
+  ]
+ },
+ {
+  "id": 2338,
+  "bio": "Amara Wray works at Eastgate Clinic and knows regular patients by the sound of their walk down the corridor. Dara says Amara can hear a worried footstep and a hurried one with equal accuracy.",
+  "life": [
+   "A hurried step and a worried step sound different at the clinic door. I fetch chairs by sound before faces.",
+   "Dara leaves a scarf in her bus cab for me to find. I leave cake tins shaped like the answer to that.",
+   "I kept night shifts when the street lights failed and a constable walked me home with my bag over his shoulder.",
+   "Names I write down twice. Footsteps I remember once. The corridor is my filing system with shoes."
+  ],
+  "island": [
+   "Eastgate Clinic car park floods every spring and creates a small honourable lake of staff vehicles.",
+   "Market loudspeakers announce bargains in weather. Rain means umbrellas at full price, shouted kindly."
+  ],
+  "friend": [
+   "Leif Fontane brought the clinic a trolley wheel he had mended at home. We named the wheel in the handover notes.",
+   "Brisa Farrow sent flowers after a copier jammed on a bad morning. The copier got forwarded to a quieter corner. Justice, partial.",
+   "My apology cake tin has no label. Dara labels it out loud anyway, volume eleven, every time."
+  ],
+  "secret": "One corridor footstep I know belongs to a woman who never becomes a patient. She walks the clinic garden at lunch, thinking. I keep her bench clear by instinct. Some regulars are only weather.",
+  "ties": [
+   {
+    "id": 2337,
+    "line": "Dara leaves scarves in her bus cab for me to find. I leave cake tins. Our marriage is well stocked."
+   },
+   {
+    "id": 2306,
+    "line": "Marek returned my lost pen with a bow. I had shouted at the wrong Marek that week. Balance restored."
+   },
+   {
+    "id": 2352,
+    "line": "Freya once told me to stop apologising to machines. I apologised to her for apologising. Progress."
+   }
+  ]
+ },
+ {
+  "id": 2339,
+  "bio": "Yusuf Grieve works at Eastgate Clinic in the mornings and fixes neighbours' taps in the evenings, badly but cheerfully. His partner Bilal says Yusuf's plumbing motto is open it and see what forgives you.",
+  "life": [
+   "A tap that drips is a tap asking a question. I answer with a wrench and optimism.",
+   "Bilal at the port brings home containers of stories. I bring home forms. We trade daily.",
+   "Tomas Kell once held my torch for an hour under a sink. Friendship is holding lights.",
+   "I keep spare washers in my coat pockets. My coat pockets are a hardware shop with sleeves."
+  ],
+  "island": [
+   "Eastgate Clinic plumbing sings after rain. The pipes have opinions and a repertoire.",
+   "Saddler Street taps drip in harmony at night. The street is tuning itself, slowly."
+  ],
+  "friend": [
+   "My uncle taught me plumbing and swearing in equal measure on the same wrench.",
+   "I once flooded a kitchen fixing a leak. The leak apologised. I dried the floor and my pride.",
+   "Brisa from the works sewed my overalls back where the pocket tore. I owe her a button pension."
+  ],
+  "secret": "The spare washers in my pockets are mostly the wrong size. I carry them for morale. Yusuf Grieve, prepared, incorrectly.",
+  "ties": [
+   {
+    "id": 2340,
+    "line": "Bilal carries the heavy stories home from the port. I carry the dripping taps. We share the carrying."
+   },
+   {
+    "id": 2269,
+    "line": "Tomas held my torch under a sink for an hour and only complained about the floor. True friendship."
+   },
+   {
+    "id": 2401,
+    "line": "Brisa sewed my pocket back on. I now carry washers with confidence. She calls it borrowed tailoring."
+   }
+  ]
+ },
+ {
+  "id": 2340,
+  "bio": "Bilal Grieve handles freight at Kittiwake and keeps a small brass key from the first gate he ever locked. Yusuf says Bilal locks up worry as neatly as containers, then carries the key around anyway.",
+  "life": [
+   "Every gate I lock is a morning I survived. I keep the brass key for the first one. Sentiment weighs less than rust.",
+   "Yusuf fixes taps badly and diagnoses patients well. I transport his stories home by the crate.",
+   "I owe money to the fuel card company. Pride got me there. Arithmetic gets me out, slowly.",
+   "I like the police. They once found my gloves in a cab in February. Gloves are half a marriage in winter."
+  ],
+  "island": [
+   "Old Harbour freight yards ring with chains at dawn like a poor relation of church bells.",
+   "Eastgate men fear asking directions so much they invent shortcuts. I am a poet of shortcuts."
+  ],
+  "friend": [
+   "My first gate job was at seventeen. The lock stuck and I cried into a crate of oranges.",
+   "Brisa Lomax once hemmed my work jacket before a inspection. I passed the jacket and failed at thanks.",
+   "Ruth Reyes knows where every shortcut ends. I ask her. Pride has a map now."
+  ],
+  "secret": "The brass key does not fit any gate now. I keep it anyway, and I check it is there the way other men check for a wedding ring.",
+  "ties": [
+   {
+    "id": 2339,
+    "line": "Yusuf floods kitchens fixing taps. I lock gates over the sound. A household in fine working order."
+   },
+   {
+    "id": 2332,
+    "line": "Brisa hemmed my jacket and refused payment in stories. I paid in worse stories. We settled."
+   },
+   {
+    "id": 2180,
+    "line": "Ruth knows my shortcuts better than I do. She redraws my pride weekly, kindly."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Bilal, the fuel card company sent a letter to the port gate addressed to me in red ink.",
+     "Red ink at a gate means everybody reads it before you do. The lads were gentle, worse luck.",
+     "Yusuf said pay it in pieces and stop carrying the letter like a pet. I kept carrying it."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is pride charges interest faster than any card. I told the lads I was fine.",
+     "I was not fine. I was doing arithmetic on crate labels and getting the crates wrong.",
+     "A foreman noticed. He offered a shift swap, not charity. That I could accept. My face hated it less."
+    ],
+    "choices": [
+     {
+      "say": "Take the shift swap and tell Yusuf the truth tonight.",
+      "reply": [
+       "I told him at the sink, where truths behave better. He said pieces, Bilal. Pieces. We started."
+      ],
+      "fx": {
+       "stress": -3
+      }
+     },
+     {
+      "say": "Pay the smallest piece first, whatever the letter says.",
+      "reply": [
+       "I paid it small and loud, at the counter, so the letter stops being a rumour. It worked."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month on, the red ink is black and smaller. The brass key still rides in my pocket.",
+     "Yusuf and I divide the pieces each Sunday like a crate we share carrying.",
+     "Pride is lighter in pieces. I recommend them to any man reading labels wrong."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2341,
+  "bio": "Devi Zeller works at Marram and sings while she packs, a low factory song with no words anyone can place. Her partner Uri says Devi can hear a wrong note in a machine before the machine knows.",
+  "life": [
+   "I sing to the line. The boxes come straighter when they are serenaded. Science agrees, probably.",
+   "Uri at Fennel Works brings home small metal offcuts shaped like animals. I keep the elephants.",
+   "Quinn at Second Page mended a manual for me like a treasure. It was just a manual. It felt honoured.",
+   "I drive carefully and park like a person apologising in advance."
+  ],
+  "island": [
+   "Copper Row packing halls have their own weather, made of cardboard dust and humming.",
+   "Eastgate evenings smell of packing glue and somebody else's fried onions. Both delicious."
+  ],
+  "friend": [
+   "My grandmother packed eggs and sang to them. I sing to boxes. Heresy runs in the family.",
+   "Greta Farrow taught me to fold a box corner without crushing it. Greta folds like origami royalty.",
+   "Wes Moreau once replaced a fuse at the factory social. He is now our electrician by acclaim."
+  ],
+  "secret": "I keep the saddest factory song in my head on purpose. I sing it only when packing goes wrong. It rights the boxes and me.",
+  "ties": [
+   {
+    "id": 2342,
+    "line": "Uri brings home metal animals from offcuts. I keep the elephants and defend them from dust."
+   },
+   {
+    "id": 2457,
+    "line": "Greta folds box corners like royalty. I fold like a person with deadlines. Both hold, eventually."
+   },
+   {
+    "id": 2310,
+    "line": "Wes saved the factory social with a fuse. I serenaded the fuse box. It hummed back, eventually."
+   }
+  ]
+ },
+ {
+  "id": 2342,
+  "bio": "Uri Zeller cuts metal at Fennel Works and makes tiny animals from the leftovers, which Devi lines up on the sill. He drives an old car whose heater works only when forgiven.",
+  "life": [
+   "Offcuts remember what they were. I listen until they become elephants.",
+   "Devi sings at Marram. I hear the line tone through our kitchen wall. A duet, long distance.",
+   "The car heater works when I forgive it. I forgive it weekly. Warmth is a relationship.",
+   "Kaya Zeller says my elephants multiply. She is right and she counts them weekly like a census."
+  ],
+  "island": [
+   "Fennel Works sparks shower the yard like a small honest fireworks show.",
+   "Copper Row offcuts become garden ornaments across Eastgate. Treasure is waste with better posture."
+  ],
+  "friend": [
+   "My father cut copper and whistled only when the cut was true. I inherited the whistle and the ears.",
+   "Ivo Sato lent me a file that changed my elephants forever. Better ears, he said. He was right.",
+   "Zofia Gant bought an elephant and named it Sir Trunk. It sits on her shelf doing nothing beautifully."
+  ],
+  "secret": "One elephant on our sill is not mine. I found it at a bus stop and I have kept it as a foundling. Devi knows. We let it rule the sill.",
+  "ties": [
+   {
+    "id": 2341,
+    "line": "Devi sings to boxes. I hear her through the wall and cut straighter. Music is a tool that hums."
+   },
+   {
+    "id": 2252,
+    "line": "Kaya counts my metal elephants weekly. She reports growth. I deny a breeding programme. Weakly."
+   },
+   {
+    "id": 2251,
+    "line": "Ivo lent me a file and improved my elephants. I repaid him with Sir Trunk's smaller cousin."
+   }
+  ]
+ },
+ {
+  "id": 2343,
+  "bio": "Joy Reyes works the Bramble Deli counter and remembers who takes the crust, who pretends not to, and who is lying about both. She likes the police, waves them in for coffee, and breaks up queue arguments with cake.",
+  "life": [
+   "The crust is a preference, not a character flaw. I note it anyway.",
+   "I like the police. One once carried my flour sack in and refused thanks. I gave cake behind a napkin.",
+   "Willa Yildiz comes in for soup and gossip in equal bowls. Both seasoned.",
+   "My hands smell of herbs by noon. I consider that a uniform of my own."
+  ],
+  "island": [
+   "Bramble Deli queues double on market days. Eastgate eats in lines and talks in circles.",
+   "Garnet Close children treat the deli bins like a small brave harbour."
+  ],
+  "friend": [
+   "Adan brought me end cuts and fixed my latch. I paid him in sandwiches and respect.",
+   "Farah Vance once flagged a bus holding a door. I held the counter for her and her door stories.",
+   "Odette Reyes taught me to fold napkins like swans. Our swans mostly look surprised."
+  ],
+  "secret": "I write the regulars order on the back of receipts I never throw away. The bin is empty. The drawer is a novel.",
+  "ties": [
+   {
+    "id": 2315,
+    "line": "Farah flagged a bus with a door. I held her place and her dignity. Both were heavy that day."
+   },
+   {
+    "id": 2431,
+    "line": "Odette folds napkins into swans that look alarmed. I serve them anyway. Alarmed swans sell cake."
+   },
+   {
+    "id": 2423,
+    "line": "Willa takes soup and gossip in equal bowls. I season both and charge for one. Fair."
+   }
+  ]
+ },
+ {
+  "id": 2344,
+  "bio": "Hana Osei retired years ago and still runs Saddler Street by kindness and biscuit diplomacy, though Greta insists the diplomacy is Hana eating most of them. She likes the police and remembers everyone's birthdays to the day.",
+  "life": [
+   "A birthday remembered is a door opened. I keep the dates the way Greta keeps grudges, accurately.",
+   "Greta and I divide the street between us. She remembers faces. I remember cakes.",
+   "Omar Fontane parks badly and apologises beautifully. We have exchanged both for years.",
+   "I like the police. They once carried Greta's medicine up three flights and stayed for tea."
+  ],
+  "island": [
+   "Saddler Street birthdays are announced by the smell of icing from whichever house is on duty.",
+   "Eastgate winters are survived by borrowed scarves and second helpings."
+  ],
+  "friend": [
+   "Gareth Ivers wrote my name in icing once. I ate the evidence and complimented the handwriting.",
+   "Chloe Moreau brings me seeds. I bring her cake. We are a slow bank with excellent interest.",
+   "My sister taught me to ice a cake with a palette knife and courage. The courage is the knife."
+  ],
+  "secret": "I pretend to forget Greta's birthday every year so she can surprise herself by remembering mine first. She never falls for it. She plays along. That is the gift.",
+  "ties": [
+   {
+    "id": 2345,
+    "line": "Greta handles faces, I handle cakes. The street runs itself and thinks we are in charge."
+   },
+   {
+    "id": 2434,
+    "line": "Omar parks badly and apologises like a poet. I keep a cake slice ready for the apology hour."
+   },
+   {
+    "id": 2459,
+    "line": "Gareth wrote my name in icing. I ate it with ceremony and complimented the spelling."
+   }
+  ]
+ },
+ {
+  "id": 2345,
+  "bio": "Greta Osei played piano in halls across the island and now plays the kitchen radio louder than the street outside. Hana says Greta has never lost an argument with a melody, which is true because she hums through them.",
+  "life": [
+   "Music is not background. Background is what happens to people who stop listening.",
+   "Hana remembers birthdays. I remember the songs played at them. Between us, nobody is forgotten.",
+   "Lena Orme brings me sheet music with difficult corners. I play the corners first, angrily.",
+   "I keep a metronome wound to spite. It ticks in the hall like a small impatient heart."
+  ],
+  "island": [
+   "Eastgate radios leak through windows on summer evenings. The whole street shares a programme.",
+   "Piano lessons here have ended more arguments than the council ever settled."
+  ],
+  "friend": [
+   "Freya Varga says my left hand argues and my right hand mediates. She is not wrong about the left.",
+   "Rafi Sato once fixed a piano leg with a hymn book. The hymn book still holds. So does the leg.",
+   "Kenji Jarrow brought me a tuning fork from the mainland. I tuned the kettle to it. The kettle minds."
+  ],
+  "secret": "I stopped playing weddings years ago and never told Hana why. The last bride asked for a song my mother wrote, and I could not bear the room knowing it.",
+  "ties": [
+   {
+    "id": 2344,
+    "line": "Hana remembers birthdays, I remember the songs at them. Together no one in this street goes uncelebrated."
+   },
+   {
+    "id": 2352,
+    "line": "Freya says my left hand argues. I told her my right hand lost that argument in 1974 and enjoys it."
+   },
+   {
+    "id": 2518,
+    "line": "Kenji brought a mainland tuning fork. I tuned the house to it. Even the kettle behaves better now."
+   }
+  ]
+ },
+ {
+  "id": 2346,
+  "bio": "Bilal Patel builds at Marram and still measures doorways by his grandfather hat, which fits no modern door and every old story. Leif keeps his splinter kit where Bilal can reach it without asking.",
+  "life": [
+   "Grandfather measured by hat. I measure by tape, then check with the hat out of respect and weather.",
+   "Leif removes splinters at the clinic while I remove the circumstances. We divide the injuries between us fairly.",
+   "My passenger door opens only for the hopeful. Yara qualifies daily, lemons and all, without knocking.",
+   "I keep a pencil stub from every house I built. The stubs are short, the houses are not. That is the deal."
+  ],
+  "island": [
+   "Foundry Street doorways were hung for shorter men and taller opinions. Both still argue in the frames.",
+   "Eastgate builders drink tea standing up at sites, a parliament with sawdust minutes."
+  ],
+  "friend": [
+   "Lena Orme held a beam once while I swore at it professionally. The beam moved. She took the credit and gave me cake.",
+   "My grandfather hat smells of rain and cedar. I check it before storms the way sailors check rigging.",
+   "Leif Mbeki lent me his square for a summer cottage. It came back with a travelogue. Squares here get holidays."
+  ],
+  "secret": "The hat measure is in my pocket now, flattened under a tape. Grandfather would call that progress and steal the tape for his own hat.",
+  "ties": [
+   {
+    "id": 2347,
+    "line": "Leif removes splinters like a magician removes coins. I build the walls he rescues people from."
+   },
+   {
+    "id": 2158,
+    "line": "Lena Orme held a beam while I cursed it kindly. The beam moved for her, not me. Teamwork explained."
+   },
+   {
+    "id": 2364,
+    "line": "Leif Mbeki lent me his square for a doorway and got it back with a report on its travels."
+   }
+  ]
+ },
+ {
+  "id": 2347,
+  "bio": "Leif Patel works at Eastgate Clinic and carries a pocket full of plasters shaped like animals for children who have decided courage needs decoration. Bilal says Leif treats splinters like small visitors.",
+  "life": [
+   "A plaster with a tiger on it hurts less. That is not science. It is bedside engineering.",
+   "Bilal apologises to walls. I apologise to splinters for removing them. We are a polite household.",
+   "Noor Kell at the clinic trades tigers for dinosaurs. The ward economy is thriving.",
+   "I drive with the window down even in rain. Rain is a consultation I enjoy."
+  ],
+  "island": [
+   "Clinic waiting rooms here smell of raincoats and bravery in roughly equal parts.",
+   "Eastgate children collect plaster animals the way other islands collect shells."
+  ],
+  "friend": [
+   "Haru Novak taught me to tie bandages without knots, a mercy discovered late and loved instantly.",
+   "Elias Jarrow once asked for a tiger and got a zebra. He wore it like rank. Fair.",
+   "My mother kept a first aid tin big enough for a small nation. I inherited the tin and its standards."
+  ],
+  "secret": "I keep a tiger plaster in my own wallet. I have never needed it. I need to know it is there. Courage is also decoration.",
+  "ties": [
+   {
+    "id": 2346,
+    "line": "Bilal apologises to walls he dents. I apologise to splinters I remove. Our house runs on apologies and tea."
+   },
+   {
+    "id": 2377,
+    "line": "Noor trades my tigers for her dinosaurs at the clinic. The children arbitrage us shamelessly."
+   },
+   {
+    "id": 2271,
+    "line": "Haru taught me knotless bandages. My thumbs send thanks in the traditional manner, silently."
+   }
+  ]
+ },
+ {
+  "id": 2348,
+  "bio": "Chloe Thorne runs the Eastgate Minimart and keeps a chalkboard of jokes she insists are improving. She owes the wholesaler, drives slowly past the shop, and turns a blind eye to children stealing glances at the sweet jars.",
+  "life": [
+   "The chalkboard joke changes weekly. Complaints are filed in the till, unread and treasured.",
+   "I owe the wholesaler because a freezer died in August and took August with it. August and I are rebuilding.",
+   "Rafi builds shelves. I build queues. We meet in the middle arguing about brackets.",
+   "Farah from the pharmacy sends me warnings about grape sweets. I watch the grape sweets. Carefully."
+  ],
+  "island": [
+   "Eastgate Minimart is where the street learns the weather by what people carry home.",
+   "Garnet Road corners accumulate bicycles, gossip and one departed sofa a year."
+  ],
+  "friend": [
+   "Amara Marsh once wrote a joke for the board better than mine. I framed it in chalk and denial.",
+   "Gwen Castellan brings me her shopping list backwards. I shop it forwards. We both win.",
+   "June Sato pays her bread debts in flowers. The till smells lovely. The accounts smell confusing."
+  ],
+  "secret": "The chalkboard jokes are mine, all of mine, despite what Rafi claims. One pun a week keeps the street honest. I will die on this hillock.",
+  "ties": [
+   {
+    "id": 2349,
+    "line": "Rafi builds shelves I then fill with other people's needs. The brackets are his. The arguments are ours."
+   },
+   {
+    "id": 2478,
+    "line": "Amara wrote my best chalkboard joke. I still chalk it monthly under a false name. Hers."
+   },
+   {
+    "id": 2460,
+    "line": "Gwen shops backwards on purpose to test me. I pass weekly. She denies the test exists."
+   }
+  ]
+ },
+ {
+  "id": 2349,
+  "bio": "Rafi Thorne builds shelves for Birch and judges level by humming a note against the wood. Chloe says Rafi shelves outlast marriages, including, she hopes nightly, theirs.",
+  "life": [
+   "I hum a shelf level. If the note wobbles, the shelf lies. Timber cannot sing and cheat at once.",
+   "Chloe fills my shelves with the neighbourhood needs list. I level them and deny authorship of her puns.",
+   "Nadia Weir judged a shelf straight by eye before my plumb line was out of its case. I now ask Nadia first.",
+   "My temper lasts four minutes and kicks only loose floorboards. The boards have filed no complaint since Tuesday."
+  ],
+  "island": [
+   "Eastgate shelves sag under tins, christening mugs and toys nobody admits to keeping.",
+   "Birch sites radio weather reports that the scaffolding politely ignores."
+  ],
+  "friend": [
+   "Mateo Nakata taught me the water jar test in a cafe. My shelves now pass a thirsty man standard.",
+   "Elias Okoro borrowed my ladder and returned it with a bent rung named Gerald. Gerald is respected and retired.",
+   "Goran Quist lent his grandfather brass stamp for a joke certificate. It hangs framed, giving the kitchen an air of customs."
+  ],
+  "secret": "The hum test fails on my own kitchen shelf. I re-level it monthly and blame the house settling. Chloe levels it by eye in five seconds and says nothing. Kindness, carpentered.",
+  "ties": [
+   {
+    "id": 2348,
+    "line": "Chloe fills my shelves with the street's needs. I level them and deny writing her chalkboard jokes."
+   },
+   {
+    "id": 2238,
+    "line": "Nadia judged a shelf level by eye better than my plumb line. I now check her opinion before the jar."
+   },
+   {
+    "id": 2491,
+    "line": "Mateo taught me water levels in a jar. My shelves now pass a test invented by a thirsty man."
+   }
+  ]
+ },
+ {
+  "id": 2350,
+  "bio": "Brisa Varga packs at Copper Row Foods and carries spare carrier bags for neighbours whose own bags split publicly. Bea Rowe calls Brisa the plant human lost property office, unofficial and essential.",
+  "life": [
+   "Carrier bags split at the worst corner of the day. Mine are doubled, tripled and waiting in three pockets.",
+   "I owe the corner shop for a hungry week. I repay by watching their counter on market Saturdays. We call it even and neither believes it.",
+   "Hiba Reyes covered my early shift without a word when my bus died. I think about that silence weekly, gratefully.",
+   "My scarves smell of cardboard by Friday. I consider that a uniform with seniority."
+  ],
+  "island": [
+   "Copper Row Foods smells of warm cardboard and the whole island lunch break being packed at once.",
+   "Eastgate debts run on trust and soup delivered at hours when nobody admits to being hungry."
+  ],
+  "friend": [
+   "Maren Yildiz shares my bus stop umbrella and my weather opinions. We rotate both by season.",
+   "Amara Nakata taught me to stack tins by weight. I stack by weight and forgive by Friday. Progress.",
+   "Bea Rowe waved a mislabelled pallet through after I sang its paperwork. Art moves boxes at this plant."
+  ],
+  "secret": "The spare bags are not charity. One held my mother shopping home through a storm in 2011 and she arrived dry enough to scold me. I restock the pockets in her honour and her scolding.",
+  "ties": [
+   {
+    "id": 2432,
+    "line": "Hiba covered my shift unasked. I think about it weekly. Eastgate gratitude has a long half life."
+   },
+   {
+    "id": 2441,
+    "line": "Maren shares my umbrella and my opinions. We rotate both by season and neither by principle."
+   },
+   {
+    "id": 2447,
+    "line": "Amara stacks tins by weight and grudge. I stack by weight only. My stacks forgive faster."
+   }
+  ]
+ },
+ {
+  "id": 2351,
+  "bio": "Elias Varga retired from driving lorries and still checks his mirrors when walking, a habit Freya calls looking for the past approvingly. He drives rarely now, slowly, and salutes the police from the garden.",
+  "life": [
+   "Mirrors taught me backwards is a direction, not a mood. I check doorways the same way.",
+   "Freya keeps the house accounts bright and cross in equal columns. I keep the car keys Polish-shaped by habit.",
+   "Yusuf Achebe carries my messages to the clinic fast and without commentary. A prince.",
+   "I salute police from the garden. Freya salutes back at me, which ruins the ceremony fondly."
+  ],
+  "island": [
+   "Foundry Close lorries used to shake the tea in its cups. The cups miss it, I think.",
+   "Eastgate old men salute things: police, trains, weather that behaved. Standards matter."
+  ],
+  "friend": [
+   "Keiko Reyes once drove me to the harbour in rain and refused a fuss. I still polish that memory monthly.",
+   "My first lorry had a gear lever like a stubborn spoon. I miss it in the way of old quarrels.",
+   "Freya taught me to read a room by its exits. Decades of driving. I read gardens now."
+  ],
+  "secret": "I keep one lorry mirror in the garden shed. I check it when I leave the house. Somewhere in it, a younger man is still reversing perfectly.",
+  "ties": [
+   {
+    "id": 2352,
+    "line": "Freya keeps accounts bright and cross in columns. I keep keys. The house runs on both economies."
+   },
+   {
+    "id": 2407,
+    "line": "Keiko drove me through rain without fuss. I polish that kindness monthly and tell Freya about it."
+   },
+   {
+    "id": 2219,
+    "line": "Yusuf carries messages faster than gossip. A prince with delivery standards."
+   }
+  ]
+ },
+ {
+  "id": 2352,
+  "bio": "Freya Varga keeps house accounts and grievances in the same bright handwriting, which Elias finds unfair and effective. She owes the book club for a lost volume and has a temper aimed mainly at lost things.",
+  "life": [
+   "I write accounts in red when they annoy me. Colour is a warning system, not a mood.",
+   "Elias checks mirrors walking backwards into rooms. I check him. We are both traffic control.",
+   "Rafi Sato fixed our gate and refused payment in cake for a week. Then he accepted cake. Victory mine.",
+   "I owe the book club for a volume about harbours. I lost it reading about harbours. Irony noted, filed."
+  ],
+  "island": [
+   "Eastgate book clubs run on lost volumes and found opinions, both in circulation.",
+   "Foundry Close accounts for rain every spring by flooding the same corner with ceremony."
+  ],
+  "friend": [
+   "Haru Orme once returned my library book with a pressed flower in it. I kept both. The flower is owed an apology.",
+   "Elias hid my account pencil once to test my temper. I found it in his coat. The pencil knows the columns now."
+  ],
+  "secret": "The lost harbour book is behind Elias's lorry mirror in the shed. I hid it there during a spring clean and forgot on purpose. Guilt lives there too.",
+  "ties": [
+   {
+    "id": 2351,
+    "line": "Elias checks mirrors for the past. I check accounts for the future. We meet in the present arguing about keys."
+   },
+   {
+    "id": 2148,
+    "line": "Rafi fixed our gate, refused cake a week, then accepted. I respect a man who negotiates with cake."
+   },
+   {
+    "id": 2480,
+    "line": "Haru returned my book with a flower pressed inside. I keep both. The flower owes no one anything."
+   }
+  ]
+ },
+ {
+  "id": 2353,
+  "bio": "Leif Grieve teaches at Eastgate Academy and collects the questions children ask when they think nobody is listening. He has no family listed nearby, which he says is a rumour spread by his timetable.",
+  "life": [
+   "Children ask the real questions while tying shoelaces. I tie a lot of laces.",
+   "Brisa Lomax once fixed a costume hem five minutes before the school play. The play forgives the factory.",
+   "I keep a jar of lost teeth tags from the nurse. Not teeth. Tags. Standards matter even here.",
+   "Hana Weir argues history with me like a duel. She wins on footnotes and loses on hats."
+  ],
+  "island": [
+   "Eastgate Academy bells set the street's heartbeat. Children arrive in waves and homework goes out in tides.",
+   "The school yard oak is fought over by conkers and philosophers in equal numbers."
+  ],
+  "friend": [
+   "Sana Rowe once ran a bake sale that funded the whole spring term. The term smelled of cake and triumph.",
+   "Maren Orme and I disagree about homework like duelists who respect each other's footwork.",
+   "Farid Kell asked why the sea stops. I gave him a tide answer and a better question. He kept both."
+  ],
+  "secret": "I keep the best unanswerable question from each class in a box. This year's winner is from a boy who asked where the echo sleeps.",
+  "ties": [
+   {
+    "id": 2160,
+    "line": "Hana argues history with me on footnotes and beats me on hats. I mark her generously and lose gracefully."
+   },
+   {
+    "id": 2332,
+    "line": "Brisa hemmed a costume minutes before curtain. Eastgate stitching saved the play and my reputation."
+   },
+   {
+    "id": 2382,
+    "line": "Sana funded a term with cake. I funded nothing that week except gratitude, in slices."
+   }
+  ]
+ },
+ {
+  "id": 2354,
+  "bio": "Cato Sato bakes at Harbour Bakes and judges a customer's day by how they butter their toast. He owes the flour man, drives a van that rattles in key, and sings to dough that has refused to rise on principle.",
+  "life": [
+   "Dough that refuses to rise is making a point. I listen, flour my hands, and try kindness.",
+   "I owe the flour man because winter ate my savings and spring ate my excuses. Both were delicious.",
+   "Yusuf Achebe brings me news and takes rolls. News is cheaper and older.",
+   "The van rattles in B flat. Musicians on the road approve. Mechanics despair."
+  ],
+  "island": [
+   "Harbour Bakes perfumes Foundry Street before the gulls finish their first argument.",
+   "Eastgate bread has ended more neighbourhood disputes than the council, and with better crusts."
+  ],
+  "friend": [
+   "Esme Farrow once bought every roll I burnt and called them rustic. I named a loaf after her grudge.",
+   "Finn and Tess Farrow argue about my van's rattle in harmony. Three part, all wrong, very Eastgate.",
+   "Zane Sato swears my morning buns fix his bus route. I take no responsibility and full credit."
+  ],
+  "secret": "I keep one burnt roll in a paper bag behind the counter. It failed every test except memory. I look at it when orders go wrong.",
+  "ties": [
+   {
+    "id": 2219,
+    "line": "Yusuf brings news and takes rolls. I pay for gossip in carbs and consider it journalism."
+   },
+   {
+    "id": 2198,
+    "line": "Zane says my buns fix his route. I accept blame for his punctuality and credit for the rest."
+   },
+   {
+    "id": 2261,
+    "line": "Esme called my burnt rolls rustic. I named a loaf after her generosity and her grudge."
+   }
+  ]
+ },
+ {
+  "id": 2355,
+  "bio": "Bea Rowe checks freight at Customs House and taps each crate twice, once for the label and once for the story it is not telling. Her partner Esme says Bea can hear a lie in cardboard.",
+  "life": [
+   "A crate tapped twice will confess at least once. Paperwork is just the rehearsal.",
+   "Esme at the food plant brings home samples I identify blindfolded. Blindfolds improve honesty.",
+   "Zofia Nakata once argued a label into correctness with me for an hour. We shook hands over cardboard.",
+   "I keep a pencil stub from my first inspection year. It stopped writing in 1998. I keep it stopped."
+  ],
+  "island": [
+   "Customs House sheds echo like large wooden ears listening for somebody else's cargo.",
+   "Container Port gulls supervise inspections with the entitlement of retired managers."
+  ],
+  "friend": [
+   "Hugo Orme once tried to smuggle a birthday cake through my line in a crate. I signed it and sang.",
+   "Nadia Marsh asked about a parcel for a school play. I found it by tapping. The play proceeded.",
+   "Brisa Varga sang paperwork to me once and got a mislabel waved through. Art moves boxes."
+  ],
+  "secret": "The pencil stub stopped in 1998 and I have used ten since without telling it. Loyalty is complicated and also stationery.",
+  "ties": [
+   {
+    "id": 2356,
+    "line": "Esme brings samples I name blindfolded. She wins when I call a biscuit a principle. It happens."
+   },
+   {
+    "id": 2301,
+    "line": "Hugo tried smuggling a birthday cake past my tapping. I signed it and sang. Standards bend for cake."
+   },
+   {
+    "id": 2350,
+    "line": "Brisa sang her paperwork at me once. I waved the pallet through halfway through the chorus."
+   }
+  ]
+ },
+ {
+  "id": 2356,
+  "bio": "Esme Rowe tastes samples at Copper Row Foods and keeps a palate notebook she refuses to tidy. Bea says Esme's notebook is half recipes, half grudges about salt, and entirely hers.",
+  "life": [
+   "Salt is a argument in small white crystals. I season like a peacekeeper with opinions.",
+   "Bea taps crates for lies. I tap samples for sugar. A household of inspectors.",
+   "Elias Varga once asked my opinion of his tomatoes and received one for twenty minutes. He grew braver.",
+   "Zane from the clinic once sent me honey for a sore throat. I prescribed toast. He complied."
+  ],
+  "island": [
+   "Copper Row Foods tweaked a recipe last year and the whole street noticed by Thursday.",
+   "Eastgate palates are educated by markets, aunties and one heroic pickle seller."
+  ],
+  "friend": [
+   "Noor Kell once traded me a clinic biscuit for a sample tray. The clinic won. I keep winning too.",
+   "Ines Nakata asked me what nostalgia tastes like. I said warm bread and being forgiven. She wrote it down.",
+   "Yara Ekman and I argue about cinnamon like scholars with spoons. Both armed, both delighted."
+  ],
+  "secret": "My palate notebook has a page titled DO NOT SERVE AGAIN. It is blank. I keep it blank in case hope needs paperwork.",
+  "ties": [
+   {
+    "id": 2355,
+    "line": "Bea taps crates for lies. I tap samples for sugar. Our kitchen inspections are thorough and delicious."
+   },
+   {
+    "id": 2351,
+    "line": "Elias asked about his tomatoes and got twenty minutes of opinion. He grew braver and better tomatoes."
+   },
+   {
+    "id": 2319,
+    "line": "Zane sent honey for my throat. I prescribed toast. He obeyed. A medical first for both of us."
+   }
+  ]
+ },
+ {
+  "id": 2357,
+  "bio": "Bilal Kowal moves freight at Tern and keeps his cab so tidy the lads call it a chapel. His partner Willa says Bilal whistles only when the route is clear, which the whole depot uses as weather forecast.",
+  "life": [
+   "A tidy cab is a clear head with cup holders. I whistle down open roads.",
+   "Willa at Longshore counts my whistling like traffic. When I stop, she knows there is a queue.",
+   "Idris Usman once waved me through his gate route with a salute. A one man customs post.",
+   "I keep a spare fuse for every light in the cab. Darkness is a suggestion I reject."
+  ],
+  "island": [
+   "Tern Freight yard makes every farewell sound like a chain being dragged through a cathedral.",
+   "Eastgate drivers measure distance in favours returned, not streets."
+  ],
+  "friend": [
+   "Maren Lind once rerouted my whole morning with one sentence about a closed lane. Witchcraft, municipal sort.",
+   "Lena Orme carries my spare words when my throat gives out. Drivers lose voices to radios and weather.",
+   "Amara Nakata shares my cab tea on cold routes. Warmth circulates here like gossip."
+  ],
+  "secret": "I whistle a different tune when the route is bad. Willa has composited them into a storm chart. The chart is accurate and insulting.",
+  "ties": [
+   {
+    "id": 2358,
+    "line": "Willa counts my whistling like traffic reports. Silence from me means a queue. She is never wrong."
+   },
+   {
+    "id": 2320,
+    "line": "Idris saluted my cab like a one man customs post. I whistled him a reply in two notes."
+   },
+   {
+    "id": 2390,
+    "line": "Maren rerouted my morning with one sentence. I owe that lane a debt of honking gratitude."
+   }
+  ]
+ },
+ {
+  "id": 2358,
+  "bio": "Willa Kowal works at Longshore Works, keeps a spare glove in her toolbox for visitors who forget winter, and still checks weather by smelling her coat. Bilal says Willa can forecast rain to the minute and does, at strangers.",
+  "life": [
+   "A coat knows rain before the sky admits it. Smell the collar. Science, damp edition.",
+   "Bilal whistles. I read the whistling and dress the depot accordingly.",
+   "Goran Okoro once bet me a crate of oranges on a dry Thursday. It rained at noon. Oranges were excellent.",
+   "I keep a spare glove rule: one in the box, one in the heart, none lost."
+  ],
+  "island": [
+   "Longshore Works sheds leak opinions about weather faster than they leak rain.",
+   "Eastgate forecasts come from coats, knees and grandmothers, in that order of reliability."
+  ],
+  "friend": [
+   "Elif Eskil once asked my coat about Friday. It said rain. Friday said rain. We are all professionals now.",
+   "Adan Sorrel lends me his umbrella and receives it back smelling of diesel and thanks.",
+   "Yusuf Ekman argued with my forecast all lunch. Weather sided with me by tea. Vindication, damp."
+  ],
+  "secret": "The spare glove is not for visitors. It is for Bilal, who loses gloves like other men lose arguments, weekly and loudly.",
+  "ties": [
+   {
+    "id": 2357,
+    "line": "Bilal whistles down open roads. I read his silence like a storm chart. Our marriage is well forecast."
+   },
+   {
+    "id": 2444,
+    "line": "Elif consulted my coat about Friday. We now run a forecast service, unpaid and accurate."
+   },
+   {
+    "id": 2284,
+    "line": "Adan lends his umbrella and gets it back smelling of diesel. He calls that interest."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Willa, Goran Okoro offered me oranges if Thursday stayed dry. My coat said otherwise.",
+     "I told him rain at noon and took the bet because oranges are a language I respect.",
+     "Bilal whistled twice that morning. Twice means trouble with a hat on."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is a depot bet becomes a depot weather service by lunchtime.",
+     "Three men asked my coat about the weekend. One asked it about his knees. The coat declined medical work.",
+     "Goran started watering nothing, defiantly, under a sky already practising."
+    ],
+    "choices": [
+     {
+      "say": "Tell Goran the coat was right and take the oranges graciously.",
+      "reply": [
+       "I took them graciously and shared half. A forecast shared is a forecast doubled."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Tell the depot the coat accepts questions but not bets.",
+      "reply": [
+       "The coat accepts both, actually. Bets keep the forecasting honest. So do oranges."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "Thursday rained at noon. Goran paid in oranges and began smelling his own coat like a student.",
+     "Bilal upgraded my forecast to official by whistling in advance of the weather.",
+     "The depot now has two forecasters: a coat and a cab. Eastgate is prepared for anything damp."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2359,
+  "bio": "Leila Yildiz packs at Oxbow and keeps a pencil behind her ear that has survived three managers. She owes the library two books and her partner Soren one apology about the library, delivered weekly, in instalments.",
+  "life": [
+   "The pencil behind my ear is a tool, a flag and a small antenna for good ideas.",
+   "Soren at Beacon Phones answers questions I have not asked yet. It is his love language and my library fine.",
+   "Esme Rowe once tasted my lunch and gave it a review. Three stars, supportive salt.",
+   "I owe money to nobody except the library, which I treat as a landlord with better stories."
+  ],
+  "island": [
+   "Oxbow Works breaks smell of solder, soup and gossip leaking from the canteen hatch.",
+   "Garnet Close reads its library books slowly on purpose. Fines are a subscription of guilt."
+  ],
+  "friend": [
+   "Goran Okoro at the works brought me a book about weather. I returned it with the pages dog eared by rain. He keeps it anyway.",
+   "Maren never asks about the books, which is her way of lending me courage. I repay her in lunch reviews."
+  ],
+  "secret": "The library books are behind the paint tins in our shed. I took them there during a clear out and they have formed a small shy civilisation.",
+  "ties": [
+   {
+    "id": 2360,
+    "line": "Soren answers my unasked questions before breakfast. I pay my library guilt in weekly instalments of truth."
+   },
+   {
+    "id": 2356,
+    "line": "Esme reviewed my lunch. Three stars, supportive salt. I framed the salt in memory."
+   },
+   {
+    "id": 2445,
+    "line": "Goran lent me a weather book. I returned it rain eared. He keeps it like a trophy of my honesty."
+   }
+  ]
+ },
+ {
+  "id": 2360,
+  "bio": "Soren Yildiz sells phones at Beacon and diagnoses cracked screens like heartbreak, gently. Leila says Soren once fixed a phone, a kettle and a neighbour's confidence in one afternoon, in that order.",
+  "life": [
+   "A cracked screen is a face that fell. I treat them gently and charge honestly.",
+   "Leila owes the library. I owe her an apology about the library, which I deliver in daily instalments of tea.",
+   "Zofia Marsh once asked if a phone could shuffle like a deck. I said no and showed her the shuffle setting anyway.",
+   "I keep a drawer of charging cables for strangers. Cables are promises with plugs."
+  ],
+  "island": [
+   "Beacon Phones window lights the street like a small useful moon.",
+   "Eastgate calls are mostly apologies arriving by phone, which saves shoes and pride."
+  ],
+  "friend": [
+   "Jamal Usman once brought a phone that rang for his lost cousin. We found the cousin setting first, then the cousin.",
+   "Ines Nakata sends me screen protectors shaped like animals. Children choose bravery by species.",
+   "Soren Achebe taught me that a phone ringtone is a personality. Mine is apologetic. His is a drum solo."
+  ],
+  "secret": "My own phone has a crack I will not fix. It reminds me every customer trusts a stranger with their small glass heart.",
+  "ties": [
+   {
+    "id": 2359,
+    "line": "Leila owes the library books. I owe her apologies about them. We trade guilt for tea at a fair rate."
+   },
+   {
+    "id": 2513,
+    "line": "Zofia asked if her phone could shuffle like cards. I found the setting. She now shuffles her calls happily."
+   },
+   {
+    "id": 2204,
+    "line": "Jamal's phone rang for family. We found cousin settings before we found the cousin. Both answered."
+   }
+  ]
+ },
+ {
+  "id": 2361,
+  "bio": "Ines Sato loads freight at Oxbow and keeps a flat cap she swears belonged to a crane driver who vanished in 1987. She owes the bank, drives everywhere, and tells gate stories like they are ballads with paperwork.",
+  "life": [
+   "The flat cap fits nobody and therefore me. Sentiment is a size beyond size.",
+   "I load freight and collect gate stories. A gate kept is a ballad with a hinge.",
+   "Sana Jarrow owes me a story about a harbour crane. I collect in instalments, with tea.",
+   "My car knows the port roads in the dark. I drive them in the light, cautiously, singing."
+  ],
+  "island": [
+   "Oxbow Freight gates have been locked by four generations and opened by one argumentative seagull.",
+   "Eastgate port roads hum even when empty. The island keeps a low note running, always."
+  ],
+  "friend": [
+   "Joy Marsh at the station once let me sit in a tender cab. Fires aside, it is a beautiful office.",
+   "Quinn Wray owes me a hinge story. I collect hinge stories the way others collect stamps.",
+   "Noor Reyes rides my route sometimes to read tide tables. Freight and tides. A literate cargo."
+  ],
+  "secret": "The flat cap belonged to my uncle. He lent it the week before he vanished from the cranes, and I have worn his leaving as a hat ever since. That is the whole romance of it.",
+  "ties": [
+   {
+    "id": 2449,
+    "line": "Sana owes me a crane story. I collect in instalments with tea. The crane story is worth the wait."
+   },
+   {
+    "id": 2258,
+    "line": "Joy let me sit in a tender cab once. Beautiful office, terrible cup holders. I reported both."
+   },
+   {
+    "id": 2541,
+    "line": "Quinn owes me a hinge story. I collect hinges the way others collect stamps, with joy and dust."
+   }
+  ]
+ },
+ {
+  "id": 2362,
+  "bio": "Farid Rowe works at Eastgate Academy and owes money with the cheerful fatalism of a man who once paid a bet in conkers. He knows every corridor cupboard by sound and runs the lost property museum nobody asked for.",
+  "life": [
+   "Lost property here has its own archaeology. A glove from 2014 still receives visitors.",
+   "I owe money because I lent a colleague my wages during a strike of printers. Printers returned. Wages are shy.",
+   "Priya Zeller argues about museum labels with me weekly. The glove deserves a plaque. She agrees, loudly.",
+   "Clara Patel once brought a frog in a jar for show and tell. It escaped into art. Art won."
+  ],
+  "island": [
+   "Eastgate Academy corridors remember every prank by acoustic echo, long after the culprits graduate.",
+   "School gates here are wiser than most councils. They open exactly when needed."
+  ],
+  "friend": [
+   "Amit Kell once found a shoe in the library. We catalogued it under mysterious sole. Nobody claims it.",
+   "Odette Pell knows which cupboard holds the good scissors. She guards them like a dragon with reading glasses.",
+   "Ines Zeller in my building keeps a spare key for the museum. She calls it the east wing. It is a cupboard."
+  ],
+  "secret": "The museum glove receives a monthly polish from me, on the first Friday, before the children arrive. Some exhibits are loved. Mine is scheduled.",
+  "ties": [
+   {
+    "id": 2213,
+    "line": "Clara brought a frog for show and tell that escaped into art. Art won and I keep the jar as evidence."
+   },
+   {
+    "id": 2250,
+    "line": "Priya argues glove plaques with me weekly. We agree loudly and label nothing. The museum thrives."
+   },
+   {
+    "id": 2493,
+    "line": "Ines keeps a spare museum key and calls a cupboard the east wing. She is right by decree."
+   }
+  ]
+ },
+ {
+  "id": 2363,
+  "bio": "Hana Mbeki is eighty-six, drives when the weather behaves, and keeps the street's smallest garden hostage to optimism. Neighbours bring her cuttings and leave with advice they did not ask for.",
+  "life": [
+   "A garden is a slow argument with weather. I win by persistence and naming the weeds.",
+   "Soren Achebe once carried my compost and my opinions in the same trip. Both heavy, both welcome.",
+   "Lena Sato visits and reads seed packets aloud like scripture. She has the voice for it.",
+   "I drive when the sun behaves. The car respects my standards and the standards are strict."
+  ],
+  "island": [
+   "Garnet Road gardens bloom in the gaps of other people's fences, defiantly.",
+   "Eastgate soil holds every decade's dropped tools and secrets, richly."
+  ],
+  "friend": [
+   "Mira Kowal once traded me a cutting for a story about 1956. I gave both. The cutting rooted. The story grew.",
+   "Devi Venn in my building lends me her ladder and takes it back with a blessing. A practical saint.",
+   "Anaya Weir waters my pots when I visit my sister. The pots now expect her. So do I."
+  ],
+  "secret": "One corner of my garden grows only what the birds plant. I water it and take credit. The birds and I have an arrangement of mutual lying.",
+  "ties": [
+   {
+    "id": 2146,
+    "line": "Soren carried my compost and my opinions in one trip. Both heavy. Both welcome. A strong neighbour."
+   },
+   {
+    "id": 2544,
+    "line": "Mira traded a cutting for a 1956 story. Both rooted. Eastgate trades stories like cuttings, seasonally."
+   },
+   {
+    "id": 2119,
+    "line": "Devi lends her ladder and returns it with a blessing. Practical saints exist and live upstairs."
+   }
+  ]
+ },
+ {
+  "id": 2364,
+  "bio": "Leif Mbeki drives freight for Copper Row and keeps a route map annotated with every driver's tea stop on three islands of roads. Hana Osei calls him her courier to the past because he carries her messages with the post.",
+  "life": [
+   "A map without tea stops is just geography showing off. I annotate by kettle.",
+   "Hana Osei sends me with parcels and returns me with stories. The stories weigh more.",
+   "Viktor Achebe once fixed my mirror with string and theology. Both held for a hundred miles.",
+   "Greta Osei hums through my cab window when I pass. Morale, delivered by music, unsigned."
+  ],
+  "island": [
+   "Copper Row roads are measured by drivers in tea stops and by planners in metres. Drivers win.",
+   "Eastgate freight smells of cardboard dawn and everybody's patience in transit."
+  ],
+  "friend": [
+   "Uma Mbeki once rode with me to learn the tea geography. She now corrects my map in red. Progress.",
+   "Dara Nakata knows a shortcut through a yard that fits exactly one courtesy honk. I use it weekly.",
+   "Uri Thorne taught me to reverse by mirrors and memory. My memory now has a reversing beep."
+  ],
+  "secret": "My route map has one tea stop circled in red and no name. It is where I ate the first meal after my father's funeral. I return annually and order bravely.",
+  "ties": [
+   {
+    "id": 2344,
+    "line": "Hana sends parcels and returns me with stories. The stories weigh more and cost less to carry."
+   },
+   {
+    "id": 2150,
+    "line": "Viktor fixed my mirror with string and theology. Both held a hundred miles. I respect both crafts."
+   },
+   {
+    "id": 2345,
+    "line": "Greta hums at my cab window. I drive straighter for an hour after. Music is a road surface."
+   }
+  ]
+ },
+ {
+  "id": 2365,
+  "bio": "Dario Gant builds at Northgate and keeps a level in his boot in case honesty is needed at short notice. His partner Uri says Dario apologises to scaffolding he bumps, which scaffolding respects.",
+  "life": [
+   "I carry a level everywhere. Truth should travel first class.",
+   "Uri at Saltwind keeps my toolbox calmer than I do. He labels the hammers. The hammers approve.",
+   "Jonas Kell once held a plank for me an hour without being thanked properly. I thanked the plank too, afterwards.",
+   "I drive a van where the passenger seat is a library of other men's mistakes."
+  ],
+  "island": [
+   "Northgate sites face the same wind as the airport. Banners flap their opinions all day.",
+   "Eastgate builders argue about levels the way scholars argue about footnotes, forever and fondly."
+  ],
+  "friend": [
+   "Amit Yoon lent me a drill and got a lecture on torque with it. Generosity, returned with footnotes.",
+   "Oren Tarrant once surveyed my garden and declared it load bearing. It holds up the tomatoes. Proud.",
+   "Uri Gant sorted my father's shed so well I wept into sawdust. He pretended not to notice. Thank you, Uri."
+  ],
+  "secret": "The level in my boot is a fake. A bubble spirit level from a childrens kit. I carry it because carrying the real truth all day is exhausting, and the fake keeps me honest about carrying it.",
+  "ties": [
+   {
+    "id": 2366,
+    "line": "Uri labels my hammers so they feel managed. I label nothing and feel free. A household balanced."
+   },
+   {
+    "id": 2555,
+    "line": "Jonas held a plank an hour. I thanked him and the plank. Both deserved it equally."
+   },
+   {
+    "id": 2157,
+    "line": "Amit lent me a drill and received a lecture. He says the lecture was the interest. Fair."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Dario, a new lad on site asked me to check his wall. It leaned like a tired uncle.",
+     "I checked with my boot level, the childrens one. The bubble sat dead centre.",
+     "He looked at me as if I had performed a small miracle with a toy. I had, sort of."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is the wall was wrong by two inches and my level told the truth wrongly.",
+     "A real level would have saved us both a dressing down from the foreman. Toys have limits.",
+     "I confessed at the tea bench. The lads laughed, then handed me a proper level without a word."
+    ],
+    "choices": [
+     {
+      "say": "Confess to the foreman before he finds the lean himself.",
+      "reply": [
+       "I did. He sighed, then nodded at the proper level now permanently in my hand. Honesty travels well."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Mend the wall quietly and keep the toy level for luck.",
+      "reply": [
+       "I mended it with the lads watching. The toy level now hangs in the shed, retired with honours."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A week later the wall stood straight and the lad asked to borrow my level for his own shed.",
+     "I gave him the proper one and kept the toy in my boot out of old loyalty to it.",
+     "Uri says loyalty to a fake level is the most Dario sentence ever spoken. He wrote it on the shed wall."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2366,
+  "bio": "Uri Gant works the Saltwind line, labels every tool in the house, and owes money with a thoroughness his partner Dario calls accounting. Uri keeps a census of the street cats and updates it by weather.",
+  "life": [
+   "Labelling tools is how a house stays honest. Dario labels nothing. The house compromises at my labels.",
+   "I owe money because lists are cheaper than asking for help. I am learning to ask. Slowly.",
+   "Noor Kell once returned my missing wrench by describing it better than I had. We married the wrench back.",
+   "Farah Ivers at the pharmacy labels my mother's doses. I label my hammers. A family resemblance."
+  ],
+  "island": [
+   "Saltwind Works whistles its shift changes across the rooftops like a kettle with authority.",
+   "Eastgate cats are counted by weather. Uri counts by autumn and accepts autumn's corrections."
+  ],
+  "friend": [
+   "Hiba Reyes once praised my labelling system and spoiled me rotten with approval. I labelled the praise.",
+   "Jonas Mbeki borrowed a spirit level and returned it with a thank you cake. Cake is also a level, emotionally.",
+   "Amara Marsh asked why my tools need names. I said so they answer when lost. She named her kettle."
+  ],
+  "secret": "One hammer in my box has a label that reads MY HAMMER. I labelled it for Dario, who cannot read labels in dim light, and the joke is that it works every time.",
+  "ties": [
+   {
+    "id": 2365,
+    "line": "Dario carries a toy level in his boot. I labelled my real ones. Between us, walls stand a chance."
+   },
+   {
+    "id": 2377,
+    "line": "Noor returned my wrench by describing it better than I did. I apologised to the wrench and her."
+   },
+   {
+    "id": 2326,
+    "line": "Farah labels doses. I label hammers. We are both keeping this street from taking the wrong thing home."
+   }
+  ]
+ },
+ {
+  "id": 2367,
+  "bio": "Lena Yildiz packs food at Birch and keeps a spoon for tasting that she refuses to wash in anyone else's sink. Pavel Pell calls her the sternest taster on Copper Row, which she accepts as a promotion.",
+  "life": [
+   "Taste is a tool. Wash the tool. Respect the tool. Repeat.",
+   "Pavel Pell once brought me a plum from his tree for professional judgement. I judged it ripe, loudly, to applause.",
+   "Chloe Moreau sends me samples with notes in the form of questions. I answer in spoonfuls.",
+   "Soren Yildiz at Beacon Phones fixes screens. I fix soups that have lost their way. Adjacent crafts."
+  ],
+  "island": [
+   "Birch Foods halls smell of warm sugar and arguments about cinnamon held at professional volume.",
+   "Eastgate plum trees are unofficially mapped by their owners and officially by everyone else."
+  ],
+  "friend": [
+   "Brisa Halloran once asked me to judge a factory cake. I judged it with my eyes closed and my heart open. It passed.",
+   "Kenji Tarrant makes jam like a man apologising to fruit. I forgive him weekly, in spoonfuls."
+  ],
+  "secret": "My tasting spoon belonged to my grandmother, who tasted everything twice and blamed the spoon for bad news. I have washed it carefully for thirty years and never once blamed it.",
+  "ties": [
+   {
+    "id": 2420,
+    "line": "Pavel's plum received a loud ripe verdict from me. His tree now seeks my opinion yearly, like a judge."
+   },
+   {
+    "id": 2422,
+    "line": "Chloe sends samples as questions. I answer in spoonfuls. Correspondence has never been tastier."
+   },
+   {
+    "id": 2360,
+    "line": "Soren fixes screens. I fix soups. We compare tools over tea and neither lends the other anything sharp."
+   }
+  ]
+ },
+ {
+  "id": 2368,
+  "bio": "Willa Patel moves freight at Longshore and reads container labels upside down without thinking. Her partner Leif teaches at the academy and says Willa's party trick is reversing a forklift and a bad mood in one movement.",
+  "life": [
+   "Upside down labels are just labels with a different education. I read them fine.",
+   "Leif marks homework. I mark crates. We compare handwriting over supper and neither wins.",
+   "Cato Sato at the bakery guesses my mood by my order. Coffee means loaded. Tea means mercy.",
+   "I keep a spare hi-vis for visitors who dress for weather that does not exist."
+  ],
+  "island": [
+   "Longshore gates process weather, paperwork and grudges in the same efficient queue.",
+   "Eastgate children learn forklift reversing beeps songs. The island is musical in this way."
+  ],
+  "friend": [
+   "Lena Achebe once asked me to teach her label reading. She now reads my crates before I do. Betrayal, educational.",
+   "Priya Zeller shares my route stories at the school gate. Leif pretends not to collect them. He collects."
+  ],
+  "secret": "I keep one misprinted label pinned inside my locker. It read FRAGILE with the same confidence as a shout. I have never taken it down because shouting worked.",
+  "ties": [
+   {
+    "id": 2369,
+    "line": "Leif marks homework. I mark crates. We compare handwriting at supper. Nobody wins. Everybody eats."
+   },
+   {
+    "id": 2354,
+    "line": "Cato reads my mood in my bakery order. Coffee is loaded. Tea is mercy. He is always correct."
+   },
+   {
+    "id": 2250,
+    "line": "Priya retells my route stories at the school gate. Leif collects them while pretending not to."
+   }
+  ]
+ },
+ {
+  "id": 2369,
+  "bio": "Leif Patel teaches at Eastgate Academy, likes the police enough to invite them for road safety talks, and drives a car whose horn sounds apologetic. Willa says Leif apologises to hiccups in class.",
+  "life": [
+   "A horn that apologises is just good manners at speed. I use it sparingly, like pepper.",
+   "Willa reads labels upside down. I read essays right way up and still miss the point sometimes.",
+   "Jamal Usman once brought his nephew to my class to see the fish tank. The fish approved of us both.",
+   "Hiba Patel sends me spare pencils in bundles. Teachers run on pencils and gratitude, both renewable."
+  ],
+  "island": [
+   "Academy road safety talks end with children directing traffic in the playground. Order restored hourly.",
+   "Eastgate horns apologise more than they honk. A civic sound, mostly polite."
+  ],
+  "friend": [
+   "Elif Castellan once repaired the class clock with a hairpin and optimism. It keeps perfect school time.",
+   "Kofi Grieve in our building lends me his ladder for display boards. The boards lean less thanks to him.",
+   "Dario Grieve waters the class plants when I forget. Forgetting is a curriculum I am improving."
+  ],
+  "secret": "The apologetic horn is not broken. I tuned it that way after a neighbour baby slept through my departure for a term. Manners, upgraded.",
+  "ties": [
+   {
+    "id": 2368,
+    "line": "Willa reads crates upside down. I read essays upright and miss points. Supper arbitrates fairly."
+   },
+   {
+    "id": 2204,
+    "line": "Jamal brought his nephew to see the fish. The fish approved. A curriculum endorsement, rare."
+   },
+   {
+    "id": 2575,
+    "line": "Elif fixed our clock with a hairpin. It keeps school time perfectly and other time approximately."
+   }
+  ]
+ },
+ {
+  "id": 2370,
+  "bio": "Sana Usman packs at Copper Row Works and keeps her partner Greta's spare keys on a ring shaped like a tiny anchor. She drives a car that everyone on the street can identify by its cough at the corner.",
+  "life": [
+   "The anchor keyring is Greta's. I keep it because anchors are a promise not to drift.",
+   "My car coughs at the corner of Foundry Road. Neighbours wave at the cough. Then at me.",
+   "Priya Vance at the clinic once treated my splinter like a state occasion. Tea and ceremony followed.",
+   "Leila Lind rides my route sometimes and names the factories like trains. Eastgate is full of stations."
+  ],
+  "island": [
+   "Copper Row Works coughs back at my car every morning. A duet of elderly machines.",
+   "Eastgate corners have personalities. Mine coughs. Everyone knows which corner is mine."
+  ],
+  "friend": [
+   "Sana Thorne once returned a lost glove from my route with a note saying the glove had travelled first class. I framed the note.",
+   "Greta Usman brings home biscuits from Birch that taste like apologies. I eat them for morale."
+  ],
+  "secret": "The anchor ring lost its anchor last winter. I kept the ring and Greta keeps anchoring us by other means, mostly cooking. The ring is a symbol now, not a key promise.",
+  "ties": [
+   {
+    "id": 2371,
+    "line": "Greta's anchor ring rides my keys. The anchor fell off. The promise did not. We checked."
+   },
+   {
+    "id": 2182,
+    "line": "Priya treated my splinter like a state occasion with tea. The splinter is fine. The ceremony remains."
+   },
+   {
+    "id": 2307,
+    "line": "Sana returned my lost glove first class. I framed her note. The glove declined framing."
+   }
+  ]
+ },
+ {
+  "id": 2371,
+  "bio": "Greta Usman packs food at Birch, likes the police who direct Saturday markets, and keeps a tray of biscuits for night crews that nobody officially orders. Sana says Greta's tray has ended more arguments than any speech.",
+  "life": [
+   "A biscuit tray is diplomacy you can eat. The night crew negotiates well.",
+   "I like the police at the market. They wave children through chaos like conductors.",
+   "Sana Quist at the fire station once accepted my tray for the crew and returned it polished. Polished trays are love notes.",
+   "Zofia Farrow, aged eight, rates my biscuits out of ten. She is merciless and fair."
+  ],
+  "island": [
+   "Saturday market traffic is directed by police, grandmothers and habit, in rotating authority.",
+   "Birch Foods biscuits reach Eastgate night crews by routes no timetable admits to."
+  ],
+  "friend": [
+   "Sana Usman keeps my anchor keyring story straight for strangers. She tells it better than the ring does.",
+   "Elias Sato at the bakery taught me crimping. My biscuits now have opinions and pleats."
+  ],
+  "secret": "The biscuit tray was my mother's. I brought it to Birch packed with my lunch and never took it home. The works kitchen adopted it. So did I, by staying.",
+  "ties": [
+   {
+    "id": 2370,
+    "line": "Sana keeps my anchor ring honest. The anchor fell off. The biscuits continue. Both are symbols now."
+   },
+   {
+    "id": 2324,
+    "line": "Sana at the fire station returned my tray polished. I refilled it. Diplomacy requires refills."
+   },
+   {
+    "id": 2523,
+    "line": "Zofia rates my biscuits out of ten with merciless fairness. I bake for a better score than pride allows."
+   }
+  ]
+ },
+ {
+  "id": 2372,
+  "bio": "Hugo Lind loads freight at Oxbow and keeps a lucky bolt in his cab that he has never explained to anyone. He drives past the academy gates at bell time and slows for no reason anyone believes.",
+  "life": [
+   "The bolt is lucky. Do not ask. Luck hates paperwork.",
+   "I slow past the academy at bell time. Children cross like a small determined parade. I salute the parade.",
+   "Nikhil Vance once borrowed my lucky bolt for an exam. He passed. Coincidence filed under bolt.",
+   "Haru Orme fixes my mirrors when I apologise to them. Apologies improve glass."
+  ],
+  "island": [
+   "Oxbow Freight roads are paced by school bells and shift whistles, both musical and absolute.",
+   "Eastgate children crossing at bell time own the road by ancient treaty of hi-vis."
+  ],
+  "friend": [
+   "Uma Moreau once blessed my cab with a sachet of herbs. The cab smells like a garden and a shrine. Both hold.",
+   "Elias Sorrel, aged eight, drew my truck with a face. It now has a face in the depot mural. A promotion.",
+   "Jonas Zeller knows my bolt story and tells it only when I am present to deny it. Friendship, precise."
+  ],
+  "secret": "The lucky bolt is from my father's first lorry. He gave it to me the week he taught me to reverse. I have kept it through three cabs and one divorce from a gearbox.",
+  "ties": [
+   {
+    "id": 2236,
+    "line": "Nikhil borrowed my lucky bolt for an exam and passed. I claim no credit and take full credit. Both."
+   },
+   {
+    "id": 2465,
+    "line": "Jonas tells my bolt story only when I am present to deny it. That is friendship with stage management."
+   },
+   {
+    "id": 2402,
+    "line": "Leif crosses my route at bell time. I slow. He salutes the cab. A treaty renewal, daily."
+   }
+  ]
+ },
+ {
+  "id": 2373,
+  "bio": "Marek Dray builds at Northgate and keeps a spirit level tattooed in his head, which is to say he eyeballs doorframes and seldom misses. Anya Novak says Marek notices crooked pictures in other people's houses before greeting them.",
+  "life": [
+   "I eyeball a doorframe and know. Years of work is a ruler you carry in your skull.",
+   "Uri Gant lent me a square once and got back a speech about its childhood. Squares need biographies.",
+   "Chloe Moreau once asked me to hang a picture. I hung it and three others she had not mentioned. Eastgate hosts are helpless.",
+   "Farah Iqbal brings site tea in a flask big enough to qualify as plumbing."
+  ],
+  "island": [
+   "Northgate scaffolding silhouettes against the estates like scaffolding in a drawing lesson.",
+   "Eastgate pictures hang crooked in houses where nobody with my skull ever visits. Tragic."
+  ],
+  "friend": [
+   "Anya Novak notices crooked pictures before hellos too. We are a plague two households wide.",
+   "Mateo Patel once showed me a level app for his phone. I used it once, respectfully, then returned to my skull."
+  ],
+  "secret": "My skull ruler failed once on my own kitchen shelf. It leaned for a week before Yusuf Grieve, visiting, noticed and said nothing. Kindness is also a measurement.",
+  "ties": [
+   {
+    "id": 2270,
+    "line": "Anya notices crooked pictures before saying hello. We are two plagues in one street. Hosts tremble fondly."
+   },
+   {
+    "id": 2366,
+    "line": "Uri lent me a square and received its biography. He now labels biographies. Progress, labelled."
+   },
+   {
+    "id": 2422,
+    "line": "Chloe asked for one picture hung. I hung four. She framed the surprise instead of complaining."
+   }
+  ]
+ },
+ {
+  "id": 2374,
+  "bio": "Noor Reyes drives for Saltwind Transit, reads tide tables aloud on slow routes, and keeps a spare umbrella that has rescued nine strangers and one wedding. Ruth Tarrant from the station calls Noor a walking shelter with a timetable.",
+  "life": [
+   "A spare umbrella is a public service carried in one hand. Weddings appreciate it most.",
+   "I read tide tables to the back seat when the road is slow. Passengers request storms now.",
+   "Leif Mbeki knows my shortcuts by tea stop. Drivers are a nation with kettles for borders.",
+   "Hiba Jensen once left a poem on my seat. I kept it in the cab and read it at red lights, carefully."
+  ],
+  "island": [
+   "Saltwind buses carry tides, umbrellas and other people's mornings in the same warm cabin.",
+   "Eastgate rain arrives sideways and leaves everyone sharing corners under awnings like theatre."
+  ],
+  "friend": [
+   "Ruth from the station walks me down from bad shifts by the pier. The sea does the talking. It is good at it.",
+   "Dara Wray drove my route once when my knee sulked. She was timetable poetry. I now imitate her at lights.",
+   "Emeka Tarrant fixed my umbrella rib with wire and optimism. Both held through a wedding."
+  ],
+  "secret": "The spare umbrella was my mother's. She used it for one wedding in 1989 and lent it onward ever since. I am its current keeper, and the weddings keep finding me.",
+  "ties": [
+   {
+    "id": 2462,
+    "line": "Jamal Iqbal once carried my spare umbrella back to the depot. He left a thank you folded in the handle."
+   },
+   {
+    "id": 2364,
+    "line": "Leif knows my shortcuts by tea stop. We are a nation with kettles for borders and friendly honks for passports."
+   },
+   {
+    "id": 2311,
+    "line": "Hiba left a poem on my seat. I read it at red lights, carefully, and kept it in the cab thereafter."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Noor, the spare umbrella came back from a wedding with a bent rib and a thank you note in the handle.",
+     "The note said the bride's grandmother had carried it down the aisle in the rain, laughing.",
+     "I put it by the office door. Morning drivers all asked whose it was, in reverent tones."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is half the depot now wants to borrow it for luck at their own occasions.",
+     "Luck is not a lending library. My mother would have opinions, delivered posthumously and firmly.",
+     "One driver offered to trade his good umbrella and a cake. The cake was excellent. I hesitated."
+    ],
+    "choices": [
+     {
+      "say": "Keep the umbrella for strangers, not the depot.",
+      "reply": [
+       "That is its job, honestly. Strangers borrow weather worst. The cake I accepted separately."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Let the depot borrow it once, with the note attached.",
+      "reply": [
+       "I did. It came back with a second note and smelling of cake. Luck multiplies when shared. My mother would approve, smiling."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month later the umbrella has two notes, one bent rib mended by Emeka, and a waiting list.",
+     "The bride's grandmother sent a postcard saying she carried it again to a christening.",
+     "I keep it by the door for whoever the weather ambushes next. Strangers first. Cake negotiable."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2375,
+  "bio": "Jonas Fontane packs at Longshore and keeps his work gloves paired by a knot only he can untie. His partner Leif says the knot is Jonas's way of marrying his own gloves, a ceremony neither glove requested.",
+  "life": [
+   "Untie my glove knot and you earn my morning. Nobody has. The gloves are safe from promotion.",
+   "Leif at Birch brings home samples and reviews them like theatre. I applaud the crisps.",
+   "Tomas Yoon once borrowed a glove and returned it with a speech about the fingers. I keep the speech.",
+   "I drive a route where every gate operator knows my knot and fears it respectfully."
+  ],
+  "island": [
+   "Longshore yards at dawn smell of diesel, rope and Jonas's knot being tested hourly.",
+   "Eastgate gloves lost become street mythology. Paired gloves elsewhere are a miracle story."
+  ],
+  "friend": [
+   "Clara Varga at the noodle bar once fed me on a night shift breakdown. I still repay her in packed boxes of quiet.",
+   "Chloe Patel knows my knot secret and pretends not to try it. We manage the deception weekly.",
+   "Zofia Marsh, seventeen, untied a practice knot in seconds. I have never recovered, or retied with pride."
+  ],
+  "secret": "The knot is not complicated. It is a simple granny knot I tied once to keep gloves dry in rain, and pride welded it into a legend. I untie it nightly with my teeth and retie it before dawn.",
+  "ties": [
+   {
+    "id": 2376,
+    "line": "Leif reviews crisps like theatre. I applaud from the packing line with glove knots. A cultural household."
+   },
+   {
+    "id": 2393,
+    "line": "Clara fed me during a breakdown night. I repay her in quiet boxes and loud gratitude, weekly."
+   },
+   {
+    "id": 2425,
+    "line": "Chloe pretends not to try my knot. Her fingers betray her weekly. We manage the fiction kindly."
+   }
+  ]
+ },
+ {
+  "id": 2376,
+  "bio": "Leif Fontane packs at Birch Foods and reviews crisps like plays, with interval biscuits. Jonas says Leif's reviews are kinder than the factory's own quality notes and twice as musical.",
+  "life": [
+   "A crisp reviewed is a crisp understood. I give notes. The crisps improve yearly.",
+   "Jonas knots his gloves into legend. I review snacks into theatre. A household of specialists.",
+   "Devi Zeller at Marram sings to boxes. I hear her through the wall and time my reviews to the chorus.",
+   "Luca Reyes once ate a whole sample tray while reviewing my review. We now review together, competitively."
+  ],
+  "island": [
+   "Birch Foods interval biscuits are a real break institution, recognised by nobody in writing.",
+   "Eastgate reviewers gather at food plants the way sailors gather at railings, watching flavour arrive."
+  ],
+  "friend": [
+   "Soren Yoon borrowed my review notebook and returned it annotated. I framed the annotation for a week.",
+   "Jamal Venn once brought me a mainland snack to review. I gave it two stars and a standing ovation. Both cruel, both kind."
+  ],
+  "secret": "I have never written a bad review in ink. Bad ones are pencilled, then erased by Jonas, who says reviews should leave room for improvement. The crisps know. They improve.",
+  "ties": [
+   {
+    "id": 2375,
+    "line": "Jonas knots gloves into legend. I review crisps into theatre. Between us, the packing line is culture."
+   },
+   {
+    "id": 2341,
+    "line": "Devi sings through the wall to her boxes. I time my crisp reviews to her chorus. Timing is everything."
+   },
+   {
+    "id": 2299,
+    "line": "Luca ate a sample tray while reviewing my review. We now compete. The crisps referee and win."
+   }
+  ]
+ },
+ {
+  "id": 2377,
+  "bio": "Noor Kell works at Eastgate Clinic, trades tiger plasters for dinosaur ones with Leif Patel, and keeps a calm voice for frightened grandparents. Her partner Amit teaches down the road and trades corridor stories at supper.",
+  "life": [
+   "A calm voice is equipment. I keep mine polished for grandparents and lost children alike.",
+   "Amit at the academy brings home corridor news. I bring home ward news. Supper is our evening bulletin.",
+   "Leif Patel and I run a plaster animal exchange for the children's ward. Tigers are currency. Dinosaurs are wealth.",
+   "Lena Tarrant once organised my waiting room plants by height. Order followed. So did compliments."
+  ],
+  "island": [
+   "Eastgate Clinic plants get rotated by volunteers like a slow parade seeking better light.",
+   "The children's ward plaster economy is the island's most honest market."
+  ],
+  "friend": [
+   "Farid Nakata once fixed a wobbly ward chair and restored my faith in furniture. I bring him tea in gratitude.",
+   "Hiba Patel trades me dinosaur plasters for tiger ones weekly. The children arbitrage us both shamelessly.",
+   "Joy Wray sings to frightened relatives in reception. I harmonise when the ward allows. Healing, off key."
+  ],
+  "secret": "My calm voice fails at home about once a month, usually over burnt toast. Amit pretends the toast is a drill. The drill is kind and the toast knows.",
+  "ties": [
+   {
+    "id": 2378,
+    "line": "Amit brings corridor news home. I bring ward news. Supper is our bulletin and neither of us trusts the other source."
+   },
+   {
+    "id": 2570,
+    "line": "Hiba Patel keeps the dinosaur plaster supply steady at the ward. The children thank her by name."
+   },
+   {
+    "id": 2554,
+    "line": "Lena organised my ward plants by height. Order followed, and I now rotate them like a slow honour guard."
+   }
+  ]
+ },
+ {
+  "id": 2378,
+  "bio": "Amit Kell teaches at Eastgate Academy, owes money for a repaired bicycle he barely rides, and keeps corridor gossip classified by volume. Noor says Amit surrenders his bicycle money weekly to a bus pass and a conscience.",
+  "life": [
+   "Corridor gossip classified by volume: a whisper is a rumour, a shout is a timetable change.",
+   "I owe for the bicycle because fixing pride is cheaper than fixing the bike. Both are pending.",
+   "Noor at the clinic trades tigers for dinosaurs. I trade corridor news for ward news. Supper is the summit.",
+   "Freya Varga once returned my lost umbrella with ginger biscuits. I now lose umbrellas strategically."
+  ],
+  "island": [
+   "Eastgate Academy corridors carry news faster than the school bell carries children.",
+   "Bicycles here are repaired by optimism first and mechanics second, in that order."
+  ],
+  "friend": [
+   "Leila Lind borrowed my marker pens for a poster and returned them with a thank you speech. Posters now demand speeches.",
+   "Ruth Tarrant, the other Ruth, once directed traffic outside school during works. I learned crowd control from her waves.",
+   "The bicycle shop keeps my tab in a book called Optimism. I read it weekly and pay in instalments of hope."
+  ],
+  "secret": "The bicycle is fixed. I tell Noor it is pending because paying the last instalment feels like ending a serial. I will pay next week and invent a new debt.",
+  "ties": [
+   {
+    "id": 2377,
+    "line": "Noor trades plaster animals. I trade corridor news. Our supper bulletin runs the household and the street."
+   },
+   {
+    "id": 2191,
+    "line": "Leila borrowed my pens and returned them with a speech. Posters on this street now require oratory."
+   },
+   {
+    "id": 2352,
+    "line": "Freya returned my umbrella with ginger biscuits. I lose umbrellas strategically now. She knows."
+   }
+  ]
+ },
+ {
+  "id": 2379,
+  "bio": "Bilal Dray drives Saltwind buses and keeps a shelf of poems passengers leave behind, laminated against rain. Sana Thorne calls his bus the only mobile library on the island that also announces stops.",
+  "life": [
+   "A poem left on a seat is a passenger still travelling. I laminate them against weather and forgetfulness.",
+   "Yusuf Achebe wrote about a bus stop with a singing shelter leak. It hangs by the door like a second timetable.",
+   "Elias Okoro fixed my poem shelf with wire and a blessing. Literature held at every red light since.",
+   "Shelter leaks here tune themselves to the rain. Passengers choose stops by melody now, destination second."
+  ],
+  "island": [
+   "Saltwind shelters leak in keys. Eastgate commuters navigate by tune when the timetable sulks.",
+   "Poems travel better by bus than by book here. They arrive with company and a change."
+  ],
+  "friend": [
+   "Uma Lomax recited a poem so long once that my route circled the block twice. I drove slow. Nobody minded the extra circle.",
+   "Farah Patel trades me poems for route news. The exchange rate favours poems. I accept being cheated poetically.",
+   "Hiba Jensen writes about drivers from the back seat. I keep hers by the mirror and brake kinder for a week."
+  ],
+  "secret": "One poem on the shelf is mine, written at the depot between routes. I blame passengers for the handwriting. Hiba recognised the rhyme scheme and said nothing. Poets keep each other secrets here.",
+  "ties": [
+   {
+    "id": 2219,
+    "line": "Yusuf wrote a poem about a bus stop that now hangs laminated by my door. Literature with a route number."
+   },
+   {
+    "id": 2531,
+    "line": "Elias fixed my poem shelf with wire. Literature held. The bus passengers applauded at the lights."
+   },
+   {
+    "id": 2307,
+    "line": "Sana calls my bus a library that honks. I have accepted the title and laminated it."
+   }
+  ]
+ },
+ {
+  "id": 2380,
+  "bio": "Maren Orme works at Eastgate Academy, lives above the orchard shop, and keeps a window box of herbs that the school cooks raid by treaty. Soren Yoon says Maren settles playground disputes with the authority of a harbourmaster.",
+  "life": [
+   "A dispute settled with herb tea is a dispute that stayed settled. I keep the treaty kettle ready.",
+   "The school cooks raid my window box by treaty. Basil travels to lessons. Learning smells better.",
+   "Leif Grieve argues history footnotes with me. He wins on hats. I win on dates. The children referee.",
+   "Jonas Wray, aged three, pats my cat through the railings weekly. Diplomacy begins early here."
+  ],
+  "island": [
+   "Eastgate Academy playground operates under maritime law, established by Maren, aged six, sustained ever since.",
+   "Orchard shop awnings drop apples on scholars who dawdle. Education, seasoned."
+  ],
+  "friend": [
+   "Lena Lind once brought me tomatoes from a shared plot and stayed for a treaty of tea. Tomatoes are still arriving.",
+   "Nikhil Reyes knows every shortcut from the academy gate to anywhere urgent. Urgency loves him."
+  ],
+  "secret": "The harbourmaster authority is borrowed. I once directed playground traffic during works and discovered command suits me. At home I take tea orders from a cat. Balance.",
+  "ties": [
+   {
+    "id": 2206,
+    "line": "Soren calls me harbourmaster of the playground. The title stuck. The children salute and so do I, gravely."
+   },
+   {
+    "id": 2475,
+    "line": "Nikhil Reyes can find the academy gate shortcut blindfolded, paperwork in hand. I send urgent things with him."
+   },
+   {
+    "id": 2438,
+    "line": "Lena shared tomatoes and stayed for tea. The treaty now includes her whole plot. Generosity is contagious here."
+   }
+  ]
+ },
+ {
+  "id": 2381,
+  "bio": "Oren Rowe builds for Birch and keeps a joke for every scaffold level, escalating with height. His partner Sana sings factory songs at home and says Oren's jokes are load bearing.",
+  "life": [
+   "A joke per scaffold level keeps the crew honest about altitude. The top joke is silent respect.",
+   "Sana at Fennel Works sings packing songs in our kitchen. I add creaks. A duet, mostly structural.",
+   "Elif Eskil once borrowed my level and returned it with a joke for the top scaffold. I promoted it upward.",
+   "Pavel Lind next door reverses like a careful submarine. Our street parking is a ballet with grudges."
+  ],
+  "island": [
+   "Birch sites at height see every Eastgate roof and half the arguments on them.",
+   "Saddler Street parking is negotiated sulkily and resolved by cake, in that order."
+  ],
+  "friend": [
+   "Leila Lind in our building once hid my tape measure as a joke. I found it in the biscuit tin. Good hiding respects hunger.",
+   "Gwen Sato once judged my scaffold jokes. She gave the top one silence, which is the highest honour.",
+   "Freya Mbeki at the clinic once told me altitude affects humour. I tested it. She was right, annoyingly."
+  ],
+  "secret": "The top scaffold joke is not silent respect. It is the one about my own fear of heights, told only when nobody looks down. The crew looks down every time. We laugh upward together.",
+  "ties": [
+   {
+    "id": 2382,
+    "line": "Sana sings factory songs in the kitchen. I add scaffold creaks. Our duets hold up the house, mostly."
+   },
+   {
+    "id": 2444,
+    "line": "Elif returned my level with a top scaffold joke. I promoted it upward as instructed. It now leads the crew."
+   },
+   {
+    "id": 2190,
+    "line": "Pavel reverses like a submarine. I spot him. Our street ballet rehearses daily without music."
+   }
+  ]
+ },
+ {
+  "id": 2382,
+  "bio": "Sana Rowe works at Fennel Works, likes the police who walk the factory gate at shift change, and keeps a songbook of packing chants she claims are older than the factory. Her partner Oren builds jokes like scaffolds.",
+  "life": [
+   "Packing chants keep rhythm honest. A box packed to a chant never argues.",
+   "I like the police at the gate. They wave the shift out like shepherds with radios.",
+   "Odette Tarrant once sang a chant back at me in the market. She was wrong in three places. We corrected together, loudly.",
+   "My songbook has no words, only rhythms and notes about who was tired that day. A history, hummed."
+  ],
+  "island": [
+   "Fennel Works chants leak through the walls and set the street's walking pace at shift change.",
+   "Eastgate factory songs are older than the factories and will outlast several managers. Already have."
+  ],
+  "friend": [
+   "Jonas Zeller once harmonised a packing chant from memory. He had only heard it through a wall. Walls here are teachers.",
+   "Zofia Nakata borrowed my songbook and returned it with margin drawings of boxes dancing. I kept the drawings under the rhythms."
+  ],
+  "secret": "One chant in the book has no rhythm, only a pause marked REMEMBER. It is for a packing day in 1998 when we lost a colleague to a road accident. The pause keeps the place. The songbook is a memorial with boxes.",
+  "ties": [
+   {
+    "id": 2381,
+    "line": "Oren builds jokes by scaffold level. I answer with packing chants. Our kitchen is load bearing and musical."
+   },
+   {
+    "id": 2465,
+    "line": "Jonas harmonised a chant heard through a wall. Walls on this street teach music whether invited or not."
+   },
+   {
+    "id": 2166,
+    "line": "Zofia returned my songbook with dancing box drawings. I keep them under the rhythms, in order."
+   }
+  ]
+ },
+ {
+  "id": 2383,
+  "bio": "Yusuf Sato, aged twenty-two, builds at Northgate and keeps a notebook of site jokes nobody laughs at twice, which he counts as success. Leif Grieve calls Yusuf the academy's unofficial apprentice laureate. ",
+  "life": [
+   "A joke that dies once is a lesson. A joke that dies twice is a tradition. I collect both.",
+   "Farah Dhillon once fed the whole Northgate crew from a flask and a flat refusal of thanks. Legends ride shotguns.",
+   "Jonas Yoon and I trade site jokes at the gate. He wins on delivery. I win on footnotes nobody reads.",
+   "Leif at the academy once let me read a joke notebook to his class. The children were merciless. I framed their verdict."
+  ],
+  "island": [
+   "Northgate scaffolding above Eastgate carries more jokes per plank than any theatre here.",
+   "Gate jokes at shift change are the street's evening bulletin, delivered with sawdust."
+  ],
+  "friend": [
+   "Freya Fontane once bought my joke notebook a coffee. It came back with better jokes and a stain. Both improvements accepted.",
+   "Kofi Farrow helped me catalogue jokes by groan level. Our catalogue is the site's oral literature, classified."
+  ],
+  "secret": "One joke in the notebook is about my father, who laughed at it before anyone else. I never read that page aloud. Some jokes retire undefeated, in a drawer, at home.",
+  "ties": [
+   {
+    "id": 2353,
+    "line": "Leif let me read jokes to his class. The children were merciless. I framed their verdict beside the notebook."
+   },
+   {
+    "id": 2499,
+    "line": "Freya bought my notebook a coffee and it returned stained and funnier. Improvements both."
+   },
+   {
+    "id": 2522,
+    "line": "Kofi and I catalogue jokes by groan level. Our oral literature is classified and heavily footnoted."
+   }
+  ]
+ },
+ {
+  "id": 2384,
+  "bio": "Luca Zeller drives freight for Copper Row and keeps a glove compartment shrine to lost gloves he has returned, each labelled by owner and weather. Odette Tarrant says Luca's cab is a lost property office with a horn.",
+  "life": [
+   "Every returned glove gets a label: owner, weather, forgiveness level. The shrine grows.",
+   "Odette once lost a glove in my cab and received it back with a weather report. She framed the report. I drive a filing cabinet.",
+   "Goran Rowe borrowed my good glove for a cold morning. He returned it washed. Washed gloves are apologies.",
+   "Ruth Usman knits replacements for the shrine's permanent residents. Kindness, wearable."
+  ],
+  "island": [
+   "Copper Row Freight cabs accumulate other people's belongings like tide pools gather shells.",
+   "Eastgate lost gloves form a shadow economy of gratitude, denominated in returned property."
+  ],
+  "friend": [
+   "Goran Jensen once drove a glove across town at dawn because its owner had a hospital appointment. I now keep spare gloves for dawns.",
+   "Clara Yildiz at the chapel of lost things once sewed a cuff for a shrine glove. It serves again, proudly."
+  ],
+  "secret": "One glove in the shrine has no label. It belonged to a woman who waved at my cab in rain and never stopped. I keep it unlabelled on purpose. Some returns are completed by the keeping.",
+  "ties": [
+   {
+    "id": 2280,
+    "line": "Odette lost a glove in my cab and framed its weather report. My shrine gained a curator and a frame."
+   },
+   {
+    "id": 2413,
+    "line": "Goran borrowed my glove and returned it washed. Apologies can be laundry. I accept them weekly."
+   },
+   {
+    "id": 2205,
+    "line": "Ruth knits replacements for shrine gloves. Kindness, wearable, in Eastgate colours."
+   }
+  ]
+ },
+ {
+  "id": 2385,
+  "bio": "Yusuf Sato is seventy-eight, retired from the sheds, and still drives with royally slow ceremony. His partner Dara says Yusuf's temper lives in his eyebrows, which rise before his voice does and give everyone fair warning.",
+  "life": [
+   "My eyebrows warn first. A man is entitled to warning before thunder, even his own.",
+   "Dara and I divide the week: weather, garden, grievances. All three are gardening to me.",
+   "Noor Ekman once taught me a phone game. I beat her. She demanded a recount from the internet. Youth.",
+   "I drive slowly because the roads here were built by arguments, not engineers, and deserve respect."
+  ],
+  "island": [
+   "Anchor Road was laid in curves so carts would slow. Cars inherited the wisdom and resent it.",
+   "Eastgate sheds remember every foreman by the sound of his boots. Yusuf's boots retire loudly."
+  ],
+  "friend": [
+   "Imani Patel once showed me how to video call my nephew. The nephew now gets weekly weather reports. He asked for them. Allegedly.",
+   "Goran Gant, aged five, directs my parking with a stick like a tiny marshal. I obey. Authority is authority.",
+   "Kenji Jarrow once fixed my gate and refused soup. I served soup to his mailbox. Fair terms, exchanged."
+  ],
+  "secret": "My temper's eyebrows are an act these days. Mostly. Dara learned the act in 1971 and has directed it kindly since. The thunder is real on Mondays. Ask the kettle.",
+  "ties": [
+   {
+    "id": 2386,
+    "line": "Dara divides my week into weather, garden and grievances. All gardening. She is right and I water it."
+   },
+   {
+    "id": 2293,
+    "line": "Imani taught me video calls. My nephew now receives weekly weather. He asked for them. Allegedly."
+   },
+   {
+    "id": 2597,
+    "line": "Goran, aged five, marshals my parking with a stick. I obey a marshal. Standards are standards."
+   }
+  ]
+ },
+ {
+  "id": 2386,
+  "bio": "Dara Sato is seventy-eight, retired, drives her own car, and keeps a garden that humours her opinions. Yusuf says Dara's garden returns arguments better than any committee on the island.",
+  "life": [
+   "A committee argues. A garden decides slowly and wins. I garden with committee manners and no minutes.",
+   "Yusuf's eyebrows warn before his temper. I taught the eyebrows. Credit is due and occasionally given.",
+   "Amara Sato once lent me secateurs and got back a lecture on roses. She prunes better for it.",
+   "Goran Gant at five pats my roses like old friends. We negotiate watering duties with total seriousness."
+  ],
+  "island": [
+   "Anchor Road gardens bloom in defiance of salt wind and committee rulings alike.",
+   "Eastgate roses know Dara and behave for her. The rest of us negotiate."
+  ],
+  "friend": [
+   "Yusuf Grieve once carried my compost before I finished asking twice. I labelled that favour in my head as permanent.",
+   "A five year old negotiates watering with me like a union rep. I accept his terms. Roses are diplomats."
+  ],
+  "secret": "One rose in my garden is not mine by right. It seeded itself through the fence from a neighbour's prize bush after the neighbour moved. I water it and take no credit in public. In private, I tell it daily that it chose well.",
+  "ties": [
+   {
+    "id": 2385,
+    "line": "Yusuf's eyebrows warn before his temper. I trained them in 1971. They still take direction kindly."
+   },
+   {
+    "id": 2404,
+    "line": "Amara lent secateurs and received a rose lecture. She prunes better now. Lectures have yield."
+   },
+   {
+    "id": 2597,
+    "line": "Goran at five negotiates watering like a union rep. I accept his terms. The roses ratified them."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Dara, my fence rose bloomed this year exactly where the neighbour's old bush used to lean.",
+     "It seeded itself through two gardens and a property line, like it had opinions about ownership.",
+     "Yusuf says it is ours now by botany. I say it is ours by watering. We compromised by arguing."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is the neighbour's daughter wrote asking after her mother's rose.",
+     "She remembered it leaning, pink, argumentative. She wanted a cutting, if the garden allowed.",
+     "I have watered that rose for nine years under an alias of silence. A cutting feels like confession."
+    ],
+    "choices": [
+     {
+      "say": "Offer the daughter a cutting, and tell her the truth carefully.",
+      "reply": [
+       "I will. The rose chose and I watered. Both true. She can have the cutting and the fence story together."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Send a cutting without the story, just the rose.",
+      "reply": [
+       "I sent it plain. Roses travel better than explanations. She wrote back that it smelled like her childhood. Enough."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month on, a cutting travelled to the mainland in damp newspaper, labelled in my best handwriting.",
+     "The daughter replied with a photograph of her own fence. The rose leans there now, pink and argumentative.",
+     "Yusuf says botany has settled it. I say watering settled it first. We argue happily over both."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2387,
+  "bio": "Leif Rowe is seventy-eight and repairs chairs in a shed that smells of glue, linseed and other people patience restored. Tess Okoro brings chairs with family histories attached, which Leif reads before the glue.",
+  "life": [
+   "A wobbly chair is a household argument made solid. I glue slowly and let the family argue somewhere softer.",
+   "Tess brought a chair and a grandson to judge it. Both sat. Both passed, eventually, with cake.",
+   "Freya Kowal lends workshop light and takes it back blessed. Borrowed light, well used, returned cleaner.",
+   "Gwen Tarrant sends chairs with notes about the families who sat in them. I read the notes aloud to the glue."
+  ],
+  "island": [
+   "Mercer Street chairs have been mended by three generations on one shed bench. The street sits on Leif memory.",
+   "Eastgate repairs things the council would replace and sits better for the stubbornness."
+  ],
+  "friend": [
+   "Mateo Patel delivered a chair by bicycle, two wheels and a prayer. It arrived porch ready and smug.",
+   "My father hummed scales while glue set. I inherited the scales. The glue sets faster when criticised musically.",
+   "A nurse chair came in smelling of ward tea. I repaired it and refused every biscuit offered. The biscuits arrived anyway."
+  ],
+  "secret": "One chair has waited fifteen years for an owner who moved to the mainland leaving no address. I oil it monthly. Postage is a philosophy I have not solved, so the chair stays, patiently owned by the shed.",
+  "ties": [
+   {
+    "id": 2532,
+    "line": "Tess brought a chair and a grandson to judge it. Both sat. Both passed. The glue approved of both."
+   },
+   {
+    "id": 2203,
+    "line": "Freya lends workshop light and takes it back blessed. Borrowed light, upholstered properly."
+   },
+   {
+    "id": 2248,
+    "line": "Mateo delivered a chair by bicycle with a prayer. It arrived porch ready. Two wheels, one faith."
+   }
+  ]
+ },
+ {
+  "id": 2388,
+  "bio": "Chloe Castellan builds for Halyard at Larkspur and keeps a theodolite she polished herself during a night shift she claims was an accident. Priya Usman says Chloe measures friendships in millimetres and forgives in metres.",
+  "life": [
+   "Millimetres are for walls. Metres are for forgiveness. I carry both instruments, metaphorically.",
+   "Priya once forgave me a ruined plan in one sentence. I have measured everything since with gratitude.",
+   "Uma Moreau at the reunion lunch told me my surveying story backwards. She was right. Memory resequences.",
+   "Quinn Wray owes me a site visit and a story about a leaning tower. I collect both in tea."
+  ],
+  "island": [
+   "Larkspur estates were laid out by surveyors who argued about millimetres in public, a civic tradition.",
+   "Eastgate builders measure friendship generously and doorframes exactly. Priorities, visible."
+  ],
+  "friend": [
+   "Brisa Varga once packed me lunch for a site in the wind. The wind ate half. I ate the argument.",
+   "Nils Quist borrowed my theodolite story and returned it polished better. Stories, like lenses, improve with handling.",
+   "Rafi Thorne once levelled my shelf by eye better than my instruments. I bought him a plumb line. He lost it. We laughed."
+  ],
+  "secret": "The theodolite I polished was not mine. I polished a stranger's instrument on a night shift because its owner was asleep in a cab. I have never confessed. Surveying is confession with better tools.",
+  "ties": [
+   {
+    "id": 2193,
+    "line": "Priya forgives in metres. I measure in millimetres. Our friendship survives its instruments."
+   },
+   {
+    "id": 2350,
+    "line": "Brisa packed my windblown lunch. The wind ate half. I ate the argument and sent thanks."
+   },
+   {
+    "id": 2349,
+    "line": "Rafi levelled my shelf by eye. I bought him a plumb line. He lost it. We laughed upward."
+   }
+  ]
+ },
+ {
+  "id": 2389,
+  "bio": "Uri Lind packs food at Marram and can fold a packing crate corner so neatly apprentices photograph it. Maren says Uri treats cardboard the way sailors treat rope, with respect and a story.",
+  "life": [
+   "A crate corner folded clean is a small proof the day behaved. I frame the good ones in memory only.",
+   "Maren routes freight past my bench on loud days because my corner folding slows panic down to walking pace.",
+   "Hiba Reyes harmonises with the packing line hum on shifts when the machines argue. Two hums settle a hall faster than shouting.",
+   "I keep a square of sailcloth my grandfather cut for a harbour awning. I patch crate corners with offcuts of it on Fridays."
+  ],
+  "island": [
+   "Marram halls smell of warm cardboard and the island lunch break being packed by hand.",
+   "Eastgate workshops run on corners, knots and one man who can fold both better than the instruction sheet."
+  ],
+  "friend": [
+   "Nikhil Vance once filmed my corner fold for his brother. The brother now folds corners for a mainland crew. Export, cardboard division.",
+   "Quinn Yildiz hears the line through pipes in our building and keeps time with a spoon. A percussionist who pays rent in rhythm.",
+   "Amara Wray sent a clinic biscuit by driver to mark a perfect packing week. I ate it corner first, ceremonially."
+  ],
+  "secret": "The sailcloth patch is not grandfather. It is from a harbour awning I mended for a stranger in 2009 and was paid in cloth when money failed. Sentiment arrived by barter and stayed for the folding.",
+  "ties": [
+   {
+    "id": 2390,
+    "line": "Maren times her tea breaks to my murmur through the wall. A household synchronised by packing."
+   },
+   {
+    "id": 2338,
+    "line": "Amara sent a clinic biscuit by driver. I ate it to line rhythm. Morale now has a metre."
+   },
+   {
+    "id": 2432,
+    "line": "Hiba harmonises my murmur on loud days. Two murmurs are a choir if the foreman is out."
+   }
+  ]
+ },
+ {
+  "id": 2390,
+  "bio": "Maren Lind runs freight movements at Copper Row and keeps a route pencil that has rerouted three weddings and one funeral procession, politely. Uri folds corners; Maren folds traffic.",
+  "life": [
+   "Three weddings rerouted by pencil. I charge nothing. Ceremony is a kind of traffic with flowers.",
+   "A funeral procession took my long quiet route once because the short road was all drilling. Dignity travels better unshaken.",
+   "Noor Kell prescribed a walking route for my blood pressure in the clinic corridor. I followed it and brought back tea.",
+   "Quinn Yildiz hung a route map in our hall. Tenants now find dinners, post boxes and each other by kettle."
+  ],
+  "island": [
+   "Copper Row freight routes double as wedding processions when the pencil intervenes at the junction.",
+   "Eastgate hallways have become unofficial maps since Quinn hung one. Visitors navigate by kettle and confidence."
+  ],
+  "friend": [
+   "Bilal Kowal followed my pencil route and delivered an hour early. He told nobody. I tell everybody at the depot.",
+   "Leif Patel class mapped my route for a lesson. The children added a dragon at the roundabout. Freya insists the dragon stays.",
+   "Uri timed a crate corner to my rerouted wedding day. The photos came back quieter and better. Taste, routed."
+  ],
+  "secret": "The wedding reroutes were not kindness alone. The short road passed my mother window. I sent three brides the long way past her roses instead. She waved at all three. Traffic, redeemed by taste and roses.",
+  "ties": [
+   {
+    "id": 2389,
+    "line": "Uri murmurs to boxes. I route freight past the murmur on hard days. The boxes have manners. Drivers learn."
+   },
+   {
+    "id": 2377,
+    "line": "Noor prescribed a route for my blood pressure. I followed it mostly. Tea was the scenic stop."
+   },
+   {
+    "id": 2102,
+    "line": "Quinn hung a route map in our hall. Tenants navigate dinners by kettle now. A civic improvement."
+   }
+  ]
+ },
+ {
+  "id": 2391,
+  "bio": "Bram Osei works at Harbour Clinic and keeps spare hair ties, plasters and patience in his pockets for days that come loose. Willa Kowal says Bram calm is a tide other people sail by.",
+  "life": [
+   "A hair tie offered at the right second is a small rescue with elastic. I carry three grades of mercy.",
+   "Willa at Longshore weighs my calm against freight every Friday. Calm wins narrowly. Freight demands recounts.",
+   "Uri Gant returned a wrench I had labelled for him. He labelled my label back. A system was born in the cab area.",
+   "Bea Achebe and I trade exhausted smiles at shift change and keep the supply honest between wards."
+  ],
+  "island": [
+   "Harbour Clinic corridors run on carried bags, offered chairs and one calm orderly per crisis.",
+   "Eastgate carries other people burdens so routinely it has developed customs for kindness at the door."
+  ],
+  "friend": [
+   "Petra Reyes left soup at my door during flu week. I returned the container with a note accepting her terms.",
+   "Pavel Osei taught me bag carrying: offer once, accept refusal once, carry anyway if the bus is coming.",
+   "Nadia Weir asked me to hold her bag while she argued with a form. I held both. She won both engagements."
+  ],
+  "secret": "A patient returned a year later to thank the hair tie, not the treatment. I still carry that tie. Gratitude with elastic refuses to retire, and I have stopped trying to pension it.",
+  "ties": [
+   {
+    "id": 2358,
+    "line": "Willa weighs my calm against freight every day. Calm wins narrowly. Freight demands a recount."
+   },
+   {
+    "id": 2366,
+    "line": "Uri returned a labelled wrench joke in kind. A system was born in the cab area. It holds."
+   },
+   {
+    "id": 1983,
+    "line": "Petra left soup during my flu week. I returned the container with a bargain. Both kept."
+   }
+  ]
+ },
+ {
+  "id": 2392,
+  "bio": "Tomas Varga works at the Copper Row Power Station and judges a generator's mood by its hum, which he describes to Clara like weather. Clara says Tomas greets the hum before he greets her, and the hum takes it well.",
+  "life": [
+   "A generator hums its report before the gauges agree. I listen to both and believe the hum first.",
+   "Clara at Lantern Noodles sends me samples with notes. I judge generators. She judges soup. A household of inspectors.",
+   "Dara Sato once asked if our power hums at night in a friendly way. I told her friendly, if fed visits.",
+   "Leif Halloran at Oxbow borrowed my ear for hums. He now hears three stations where one worked. Progress, audible."
+  ],
+  "island": [
+   "Copper Row Power Station hum sets the neighbourhood's teeth for miles, a civic tuning.",
+   "Eastgate evenings run on hums, bells at the station and somebody's radio forgiving the street."
+  ],
+  "friend": [
+   "Maren Yildiz once packed me lunch for a night shift and labelled it by hum colour. I ate by colour code. It worked.",
+   "Goran Gant, aged five, asked the hum to sing louder. It obligingly changed key. Children conduct the island."
+  ],
+  "secret": "The hum I trust most is not a generator. It is Clara's noodle water approaching the boil, a smaller power station with better reviews. I listen for it from two streets away.",
+  "ties": [
+   {
+    "id": 2393,
+    "line": "Clara's noodle water hums at the boil from two streets away. I trust it like a gauge. Dinner agrees."
+   },
+   {
+    "id": 2386,
+    "line": "Dara asked if our power hums friendly at night. I told her friendly, if visited. She visits generators now."
+   },
+   {
+    "id": 2441,
+    "line": "Maren labelled my shift lunch by hum colour. I ate by code. Night shifts improve with colour."
+   }
+  ]
+ },
+ {
+  "id": 2393,
+  "bio": "Clara Varga runs Lantern Noodles and keeps a ladle she inherited from a cook who seasonied by listening. Her partner Tomas tends the power hum, and Clara says they are married to two kinds of boiling.",
+  "life": [
+   "Season by listening. A broth approaching right sings a level note. Cooks who rush miss the song and the salt.",
+   "Tomas hums generators. I hum broths. Our kitchen is a duet with steam and opinions.",
+   "Maren Haddad once brought a friend who seasoned by committee. I fed both and a compromise. Friendship survived the salt talks.",
+   "Lena Tarrant asked for extra chilli as diplomacy. I gave diplomacy and a glass of milk. All parties honoured."
+  ],
+  "island": [
+   "Lantern Noodles steam fogs Garnet Close by six. The street navigates by soup weather.",
+   "Eastgate broths are judged by humming standards at the counter, informally and severely."
+  ],
+  "friend": [
+   "Dov Varga in our building once repaired my ladle handle with patience and twine. The ladle still sings right.",
+   "Freya Orme sends me herbs from a balcony garden above the steam. Herbs above steam taste like altitude. Worth it."
+  ],
+  "secret": "The inherited ladle is not from a cook. It is from my grandmother, who seasoned by listening and gossiping in equal measure. I have kept both skills in the family ladle ever since.",
+  "ties": [
+   {
+    "id": 2392,
+    "line": "Tomas trusts generator hums. I trust broth songs. Our kitchen runs two power stations and one marriage."
+   },
+   {
+    "id": 2179,
+    "line": "Maren brought a committee seasoner to my counter. I fed both a compromise. The salt talks continue weekly."
+   },
+   {
+    "id": 2554,
+    "line": "Lena ordered chilli as diplomacy. I gave diplomacy and milk. All parties honoured, tongues retired."
+   }
+  ]
+ },
+ {
+  "id": 2394,
+  "bio": "Soren Jensen is seventy-nine, retired, and still drives Leila to appointments with the air of a chauffeur in a private navy. Leila says Soren salutes traffic lights that behave, which is most of them, daily.",
+  "life": [
+   "A traffic light that behaves deserves a salute. Standards are standards, even at red.",
+   "Leila directs my driving from force of fifty years' habit. I accept direction at lights, junctions and marriages.",
+   "Vera Orme once honked at my salute. I saluted her honk. Traffic etiquette, escalating politely.",
+   "Bilal Weir fixed my mirror and refused payment in weather reports. I paid in weather reports anyway. Generosity is stubborn."
+  ],
+  "island": [
+   "Nettle Road lights behave better than the buses. Soren credits discipline and Leila."
+  ],
+  "friend": [
+   "Ines Ivers once navigated us through roadworks with a paper map and total confidence. We arrived somewhere better. That is navigation.",
+   "Vera Orme once honked a salute back at me during roadworks. I framed that honk in memory. Leila directed the framing."
+  ],
+  "secret": "The salutes are not for lights. They are for the driver I was at twenty, who drove a Navy truck and saluted everything. Leila knows. She directs the salute now and gives it a name, Stan.",
+  "ties": [
+   {
+    "id": 2395,
+    "line": "Leila directs my driving at lights and junctions. The salute to Stan is hers to conduct. I just drive."
+   },
+   {
+    "id": 2610,
+    "line": "Vera honked at my salute. I saluted her honk. Etiquette escalates politely on Nettle Road."
+   },
+   {
+    "id": 2456,
+    "line": "Bilal fixed my mirror and refused weather payment. I paid in weather anyway. Stubborn generosity runs both ways."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Soren, Leila wants me to stop saluting traffic lights, because Stan has retired honourably.",
+     "Stan is the young driver I salute. Leila says he should rest, and so, frankly, should my arm.",
+     "I agreed to rest the arm. The lights looked disappointed for a full minute. Services were rendered."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is stopping a fifty year habit needs a replacement ceremony, not a ban.",
+     "Leila suggested saluting only lights that turn green on approach. That is a fair standard.",
+     "We tried Tuesday. Four lights behaved. My arm filed a union complaint. Leila mediated."
+    ],
+    "choices": [
+     {
+      "say": "Keep the salute, but only for green-on-approach lights.",
+      "reply": [
+       "Four on Tuesday, by Leila's count. Stan approves from his rest. My arm approves from ice."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Retire the salute and wave at Leila instead.",
+      "reply": [
+       "I wave at Leila now. She waves back with the authority of a harbour. Stan salutes us both, retired."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month later the arm rests, Leila conducts traffic like a harbourmaster, and Stan has a deckchair in the glovebox.",
+     "Nettle Road lights behave with suspicious frequency. Coincidence is doing a lot of work there.",
+     "I drive Leila to appointments in private navy style. She directs. The lights applaud silently, green."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2395,
+  "bio": "Leila Jensen is eighty-one, retired, directs Soren's driving with a harbourmaster's calm, and keeps a garden log of every borrowed tool on Nettle Road. Tess Pell says being directed by Leila feels like being piloted by weather.",
+  "life": [
+   "I direct Soren at lights, junctions and marriages. He accepts all three with a salute. A good crew.",
+   "Tess Pell once borrowed my secateurs and returned them sharpened with a confession. Sharpened confessions are accepted here.",
+   "Lena Yildiz, twenty, once navigated my garden requests by phone. She earned a permanent place in the log as a reliable tide.",
+   "My garden log records borrowings and returns, a harbour chart of favours. The favours dock punctually, mostly."
+  ],
+  "island": [
+   "Nettle Road tools circulate like small tides. Leila logs the high water marks in pencil.",
+   "Eastgate gardens are run by directed husbands and log-keeping wives, a system unfair only in its accuracy."
+  ],
+  "friend": [
+   "Soren salutes traffic lights for a young driver named Stan. I conduct the salute now. Retirement needs ceremony.",
+   "I once directed a wedding car through roadworks by phone. The bride arrived directed and delighted. My finest hour, unrecorded."
+  ],
+  "secret": "The garden log is not about tools. It is about remembering who needed what in a hard winter. I keep it so nobody on this street struggles unwitnessed. Soren thinks it is secateurs. Bless him.",
+  "ties": [
+   {
+    "id": 2394,
+    "line": "Soren salutes Stan at lights. I conduct. Retirement needs ceremony and my arm is the orchestra."
+   },
+   {
+    "id": 2178,
+    "line": "Tess returned secateurs sharpened with a confession. Sharpened confessions dock punctually in my log."
+   },
+   {
+    "id": 2500,
+    "line": "Lena navigated my garden requests by phone and earned a tide mark in the log. Reliable tides are rare."
+   }
+  ]
+ },
+ {
+  "id": 2396,
+  "bio": "Leila Achebe packs food at Copper Row, owes the bank with a spreadsheet she updates apologetically, and likes the police who once found her lost scarf in a cab. Her partner Hiba works the clinic and keeps Leila's spreadsheets fed with tea.",
+  "life": [
+   "A spreadsheet apologising for itself is still a spreadsheet. I update mine with tea and courage.",
+   "Hiba at the clinic keeps my accounts fed. I keep her lunches coming. A balanced, delicious economy.",
+   "Zofia Jarrow once audited my spreadsheet as a favour. She found hope in column C. I keep column C polished.",
+   "I drive a car with a glovebox full of receipts and one optimistic glove."
+  ],
+  "island": [
+   "Copper Row Foods pays on Fridays and the street spends by Saturday with theatrical confidence.",
+   "Eastgate banks send letters that arrive like weather, inevitable and faintly damp."
+  ],
+  "friend": [
+   "Farah Patel at the clinic end of my route once found my lost scarf in a cab. The police returned it. I bake for both parties annually.",
+   "Hiba once read a bank letter aloud in her calm voice and the figures behaved better. Calm is an accounting method here."
+  ],
+  "secret": "Column C is not hope. It is a small extra shift I took without telling Hiba, to surprise the bank before it surprises us. The spreadsheet knows. Hiba will learn from the debt shrinking, kindly.",
+  "ties": [
+   {
+    "id": 2397,
+    "line": "Hiba keeps my spreadsheet fed with tea. I keep her lunches coming. Column C keeps secrets from us both."
+   },
+   {
+    "id": 2536,
+    "line": "Zofia audited my spreadsheet and found hope in column C. I polish column C weekly now."
+   },
+   {
+    "id": 2569,
+    "line": "Farah found my scarf in a cab and the police returned it. I bake for both parties every year."
+   }
+  ]
+ },
+ {
+  "id": 2397,
+  "bio": "Hiba Achebe works at Eastgate Clinic, likes the police enough to wave them through reception queues, and keeps Leila's lunches labelled with encouraging lies. Soren Jensen says Hiba's labels could improve any hospital meal.",
+  "life": [
+   "An encouraging label turns a sandwich into a campaign. Leila believes the labels. I believe Leila.",
+   "Soren Jensen once navigated me to a patient's house by paper map during roadworks. We arrived. Maps forgive.",
+   "Nikhil Reyes at the clinic once returned my lost pen washed in gratitude. Pens here lead charmed lives.",
+   "Leila's spreadsheet gets fed tea by me nightly. Column C gets ignored by mutual agreement. Secrets need tea too."
+  ],
+  "island": [
+   "Clinic lunches travel by label and love through Eastgate like small edible postcards.",
+   "Paper maps still pilot this island when phones sulk during roadworks. Soren is a library with a hat."
+  ],
+  "friend": [
+   "Goran Iqbal once fixed our lane light with a broom handle during a dinner blackout. I now label forks in case of theatre.",
+   "Viktor Zeller in our building keeps a spare key for emergencies. He has used it twice, both times for soup diplomacy."
+  ],
+  "secret": "Leila's optimistic labels are my handwriting imitating her mother's. Her mother labelled lunches like battle plans. I inherited the handwriting by marriage and the courage by practice.",
+  "ties": [
+   {
+    "id": 2396,
+    "line": "Leila believes my lunch labels. I believe her spreadsheet. Column C believes neither and holds."
+   },
+   {
+    "id": 2394,
+    "line": "Soren navigated me by paper map through roadworks. We arrived. He saluted the map. I saluted Soren."
+   },
+   {
+    "id": 2475,
+    "line": "Nikhil returned my pen washed in gratitude. Pens lead charmed lives in this clinic. So do we."
+   }
+  ]
+ },
+ {
+  "id": 2398,
+  "bio": "Clara Vance drives for Saltwind Transit and collects compliment stickers on her mirror arm like small flags. Zofia Brandt calls the cab a rolling thank you card with a route number.",
+  "life": [
+   "Stickers accumulate where passengers can reach them honestly. I drive the route those hands deserve.",
+   "Police waders directed my bus around a flooded underpass once. I still wave at drains with respect.",
+   "Bilal Iqbal refused a sticker at the depot, so I stuck mine on his toolbox. Democracy, adhesive division.",
+   "Leila Lind leaves committee stickers designed by children. They vote yearly. I win and treat the bus to singing."
+  ],
+  "island": [
+   "Saltwind underpasses flood theatrically and buses reroute like rivers changing their minds in public.",
+   "Eastgate passengers thank drivers in stickers, songs and occasionally a cake that must be balanced on the dashboard."
+  ],
+  "friend": [
+   "Brisa Kowal knitted a cover for my mirror arm. It receives compliments in wool now and looks considerably warmer.",
+   "Zofia Brandt catalogues my stickers for a school kindness project. I am her fieldwork and her favourite bus. Both honoured.",
+   "A passenger once stuck a blank sticker at the centre to say what words failed at. I keep the blank central."
+  ],
+  "secret": "The blank sticker is not blank in my head. I know whose hand stuck it and why she could not write that day. I have never asked. Some reviews are silence, correctly placed.",
+  "ties": [
+   {
+    "id": 2429,
+    "line": "Zofia collects my compliment stickers for a kindness economy project. My cab is her fieldwork, honoured."
+   },
+   {
+    "id": 2191,
+    "line": "Leila leaves committee compliment stickers. The children vote. I win yearly and drive accordingly."
+   },
+   {
+    "id": 2545,
+    "line": "Brisa knitted my mirror arm a cover. It receives compliments in wool now. Passengers approve."
+   }
+  ]
+ },
+ {
+  "id": 2399,
+  "bio": "Goran Corley works at Fennel Works, owes money to the corner shop and to dignity, and apologises to Joy Iqbal's gate for a dent he swears was weather. His partner Rafi says Goran's apologies are a local industry.",
+  "life": [
+   "I owe the corner shop because winter ladders through my wages like a cat through a fence. Both slip through holes I made.",
+   "Joy Iqbal once accepted my gate apology with cake as damages. Cake damages are my favourite legal category.",
+   "Soren Jensen salutes my reversing. I reverse like a man apologising in advance. A salute encourages apology, apparently.",
+   "My toolbox labels are worn off by confession. Rafi relabels them weekly. I re-wear them by Thursday."
+  ],
+  "island": [
+   "Garnet Road corner shops extend credit, judgement and occasionally soup, in that order of generosity.",
+   "Eastgate gates bear the scars of apologies delivered in person, in cake, and once in song."
+  ],
+  "friend": [
+   "Rafi Corley relabels my toolbox weekly. He calls it maintenance of the apology industry. I call it love, labelled.",
+   "The corner shop keeps my tab in a book called Goran, Optimistic. I read it weekly and pay in instalments of hope."
+  ],
+  "secret": "The gate dent was mine. Weather was an alibi I invented at the corner shop. Joy knows. She accepted cake. I have been paying interest in cake ever since, gladly.",
+  "ties": [
+   {
+    "id": 2400,
+    "line": "Rafi relabels my toolbox weekly. I wear the labels off by Thursday. Love, maintained and confessed."
+   },
+   {
+    "id": 2336,
+    "line": "Joy accepted my gate apology payable in cake. The industry thrives. I am its happiest debtor."
+   },
+   {
+    "id": 2394,
+    "line": "Soren salutes my reversing. I reverse apologetically. A salute spends well on this street."
+   }
+  ]
+ },
+ {
+  "id": 2400,
+  "bio": "Rafi Corley drives freight at Tideway and keeps a relabelling kit for other men's tools, bikes and occasionally tempers. His partner Goran owes the corner shop, and Rafi keeps the accounts in pencil so they can be forgiven lightly.",
+  "life": [
+   "Relabelling a tool is handing a man back his own competence. I do it weekly, with tape and affection.",
+   "Goran owes the corner shop. I keep his accounts in pencil. Pencil debts forgive themselves faster, and so do I.",
+   "Farah Patel once borrowed my relabel kit for her bicycle. It came back labelled FARAH, FAST. She kept the name.",
+   "Zane Halloran at the market end of my route trades me labels for jokes. Inflation is rampant and hilarious."
+  ],
+  "island": [
+   "Tideway freight yards run on relabelled crates, renumbered routes and renamed tempers.",
+   "Eastgate toolboxes are libraries of other men's handwriting, mostly Uris, occasionally mine."
+  ],
+  "friend": [
+   "Sana Rowe once asked me to relabel her factory songbook. I labelled the margins DANCE, QUIETLY. She kept the label and the song.",
+   "Kofi Haddad, seventeen, borrowed my kit for a school bike. It returned labelled RESPONSIBLE, RELUCTANTLY. A name for life.",
+   "Cato Marsh at eighty taught me relabelling is also a form of apology. I now label everything twice."
+  ],
+  "secret": "The pencil accounts are real accounts in disguise. I keep the true figures in a second book behind the glovebox. Goran thinks his debts are light: love in pencil, arithmetic in ink. Both books agree at year end.",
+  "ties": [
+   {
+    "id": 2399,
+    "line": "Goran's debts live in pencil in our house. The true book lives in my glovebox. Both agree at year end."
+   },
+   {
+    "id": 2569,
+    "line": "Farah borrowed my labels for her bicycle. It returned named FAST. She kept the name. Names stick here."
+   },
+   {
+    "id": 2200,
+    "line": "Zane trades me labels for jokes at the market. Inflation is rampant. The jokes are devalued yearly."
+   }
+  ]
+ },
+ {
+  "id": 2401,
+  "bio": "Brisa Halloran is twenty, works at Longshore, drives her brother Leif to apprentice shifts, and keeps a glovebox full of spare pencils for his notebook. Quinn Fontane says Brisa runs the family like a depot with excellent tea.",
+  "life": [
+   "A spare pencil in the glovebox is a brother insured against forgetfulness. Leif forgets weekly. The pencils retire honourably.",
+   "Quinn Fontane at seventy-two once taught me container maths with a abacus of oranges. I still check sums by fruit.",
+   "Keiko Sato at school once borrowed my brother for a project on brothers. He performed adequately. Family, documented.",
+   "Leif Haddad next door returns my pencils sharpened. Neighbourhood stationery, circulating kindly."
+  ],
+  "island": [
+   "Foundry Close siblings commute like small freight companies, moving each other through the week.",
+   "Eastgate depots run on family logistics disguised as lifts, pencils and oranges."
+  ],
+  "friend": [
+   "Zane Laird at the clinic once mended Leif's thumb after a shed incident. I repaid in depot oranges. Fruit abacus, honoured.",
+   "Nikhil Kowal next door borrowed a pencil and returned it with a label saying THIS END UP. He now labels everything. Contagious logistics."
+  ],
+  "secret": "The glovebox pencils are not spares. They are Leif's, collected over years each time he swore he had lost his last. I keep his whole pencil history in a car. When he asks for one, I produce destiny, sharpened.",
+  "ties": [
+   {
+    "id": 2402,
+    "line": "Leif forgets pencils weekly. My glovebox holds his whole history, sharpened. Family logistics, moving."
+   },
+   {
+    "id": 2442,
+    "line": "Quinn Fontane taught me container maths with an abacus of oranges. I still check sums by fruit weekly."
+   },
+   {
+    "id": 2581,
+    "line": "Keiko Sato borrowed Leif for a school project on brothers. He performed adequately. Family, documented."
+   }
+  ]
+ },
+ {
+  "id": 2402,
+  "bio": "Leif Halloran is eighteen, works at Oxbow, forgets pencils with industrial consistency, and keeps a notebook Brisa stocks from her glovebox. Zane Sato calls Leif the works' most promising forgetter and its fastest learner.",
+  "life": [
+   "I lose pencils the way other men lose arguments: weekly, publicly, with witnesses.",
+   "Brisa stocks my glovebox notebook from her pencil reserves. A sister is a supply chain with opinions.",
+   "Hugo Lind taught me freight basics and bolt lore. The bolt story is now my problem too. Luck is contagious.",
+   "Noor Ekman at fifteen once organised my apprentice notes by colour. I now lose colour coded pencils. Progress, categorised."
+  ],
+  "island": [
+   "Oxbow apprentice benches collect pencils, pride and other men's spare gloves in equal measure.",
+   "Eastgate eighteen year olds run on borrowed stationery and borrowed confidence, both renewable weekly."
+  ],
+  "friend": [
+   "Uma Fontane at Longshore once lent me a pencil for a form and got it back with a speech. Forms here require oratory, apparently.",
+   "Esme Haddad next door sharpens my pencils wholesale. She calls it the apprentice tithe. I pay gladly, forgetfully."
+  ],
+  "secret": "I do not lose the pencils. I lend them onward and forget the lending. Brisa knows. The glovebox route is my lending library with wheels, and borrowers return them sharpened by guilt.",
+  "ties": [
+   {
+    "id": 2401,
+    "line": "Brisa stocks my notebook from the glovebox. A supply chain with opinions. I lose, she resupplies."
+   },
+   {
+    "id": 2198,
+    "line": "Zane calls me the most promising forgetter here. I am learning fastest too. Both filed under apprentice."
+   },
+   {
+    "id": 2372,
+    "line": "Hugo taught me bolt lore. Luck is contagious and now my problem. The cab shrine grows by one apprentice."
+   }
+  ]
+ },
+ {
+  "id": 2403,
+  "bio": "Elias Sato bakes at Harbour Bakes, owes the flour merchant with a baker's dignity, and whistles police cars past the shop like traffic at a bakery parade. His partner Amara sews factory seams and says Elias's whistling seasons the bread.",
+  "life": [
+   "Bread rises better whistled at. Science has not been consulted. The loaves attend anyway.",
+   "Amara at Stonecrop sewed my apron pocket back. I now carry receipts and courage in separate compartments.",
+   "Lena Achebe once brought a school project loaf to my counter. It had a face. I baked it a friend. Both sold.",
+   "Chloe Thorne at the minimart trades me gossip for rolls. The rolls appreciate and the gossip compounds interest."
+  ],
+  "island": [
+   "Harbour Bakes whistling carries down Weaver Road like a second shop bell, musical and proprietorial.",
+   "Eastgate flour merchants extend credit to bakers the way tides extend patience to harbours."
+  ],
+  "friend": [
+   "Farah Ivers at the pharmacy once sent cough sweets with my rolls. I sent rolls back with thanks. Medicine, exchanged.",
+   "Mateo Nakata once judged my loaves by whistle pitch. He declared Tuesdays correctly seasoned. A critic with dry humour."
+  ],
+  "secret": "The flour debt is smaller than the story. I owe for a wedding order a nephew cancelled, flour already ordered, vanity already baked. Amara knows the true size and sews my pockets shut against heroic spending.",
+  "ties": [
+   {
+    "id": 2404,
+    "line": "Amara sewed my apron pocket shut against heroic spending. Receipts and courage now separate. Bread approves."
+   },
+   {
+    "id": 2510,
+    "line": "Lena's school loaf had a face. I baked it a friend. Both sold by noon. Friendships, risen."
+   },
+   {
+    "id": 2348,
+    "line": "Chloe trades gossip for rolls at a fair compounding rate. Her chalkboard improves. My till appreciates."
+   }
+  ]
+ },
+ {
+  "id": 2404,
+  "bio": "Amara Sato sews seams at Stonecrop Works and keeps a thimble her grandmother used for sails, now retired to buttons. Her partner Elias bakes, and Amara says their house runs on flour dust and sailor yarn.",
+  "life": [
+   "Grandmother's thimble sewed sails and buttons with equal naval authority. I retire it to buttons only. Honours kept.",
+   "Elias's apron pocket now holds courage only since I sewed receipts elsewhere. A domestic customs system, working.",
+   "Rafi Sato once brought me a torn jacket from a harbour job. I sewed it and a story into the lining. He wears both.",
+   "Lena Sato visits and unpicks my test seams for practice. Learning by undoing is family tradition."
+  ],
+  "island": [
+   "Stonecrop seams hold Eastgate together literally, through jackets, sails and one heroic awning.",
+   "Harbour households run on flour, thread and yarns about other people's weather."
+  ],
+  "friend": [
+   "Priya Usman once commissioned a pocket for a secret note. I sewed it shut with instructions. Delivery remains pending, as designed.",
+   "Amara Nakata brought me buttons from a harbour coat. Each button had a voyage. I matched them by weather.",
+   "Farah Patel helped me sort buttons by story. The harbour buttons voted with their holes. Democracy, sewn."
+  ],
+  "secret": "The thimble's sail sewing is a family tall tale improved by Elias. Grandmother sewed buttons and one memorable flag. I retired the thimble to spare the flag. Elias sails on regardless, buttering toast.",
+  "ties": [
+   {
+    "id": 2403,
+    "line": "Elias whistles bread risen. I sew his pockets against spending. Flour and thread govern this house jointly."
+   },
+   {
+    "id": 2578,
+    "line": "Rafi's jacket holds a sewn story in the lining. He wears both. Winter will be narrative as well as warm."
+   },
+   {
+    "id": 2305,
+    "line": "Lena unpicks my test seams for practice. Learning by undoing runs in the family, stitch by stitch."
+   }
+  ]
+ },
+ {
+  "id": 2405,
+  "bio": "Ines Reyes packs food at Stonecrop and keeps a pocket notebook of kind phrases in four languages, collected at bus stops and counters. Vera Iqbal says Ines can apologise a queue back into good humour before the kettle boils.",
+  "life": [
+   "A kind phrase in the right language is a small door opened politely. I collect them like bus tickets.",
+   "Elias Sato at the bakery once took my phrase practice with his rolls. He now greets a dozen languages badly and bravely.",
+   "Nikhil Eskil, seventeen, once lent me a phrase for an apology he did not owe. Borrowed courage, returned improved.",
+   "Wes Moreau at the plant trades me phrases for soup recipes. The exchange rate favours soup. I accept."
+  ],
+  "island": [
+   "Stonecrop canteen runs a phrase market at lunch. Languages trade at par with cake.",
+   "Eastgate queues are calmed less by patience than by one well timed kindness, loudly punctuated."
+  ],
+  "friend": [
+   "Mateo Patel once apologised to a whole bus in my collected phrase. The bus applauded at the next stop. Public transport, redeemed linguistically.",
+   "June Sato at the clinic once traded me a thank you phrase for a cinnamon bun. The phrase now opens doors at the plant. Sweet diplomacy."
+  ],
+  "secret": "One phrase in the notebook is in a language nobody claims. I collected it from a sailor who laughed and would not translate. I keep it for emergencies and emergencies of the heart. Both remain pending.",
+  "ties": [
+   {
+    "id": 2403,
+    "line": "Elias took my phrase practice with his rolls. He now greets a dozen languages badly and bravely. Worth it."
+   },
+   {
+    "id": 2540,
+    "line": "Nikhil lent me an apology phrase he did not owe. Borrowed courage returned improved, as always here."
+   },
+   {
+    "id": 2310,
+    "line": "Wes trades phrases for soup recipes. The rate favours soup. I accept soup and phrases both."
+   }
+  ]
+ },
+ {
+  "id": 2406,
+  "bio": "Uma Venn runs Bramble Deli in the Old Harbour and keeps a chalk menu she rewrites when the day feels dishonest, which is often. Freya Kowal says Uma's menu is the island's most honest document after the tides.",
+  "life": [
+   "A menu rewritten is a day reconsidered. I chalk the truth at opening and forgive it by lunch.",
+   "Freya Kowal once corrected my menu spelling in front of a queue. The queue applauded her. I framed the correction.",
+   "Bea Marsh, seventeen, once wrote a poem on my chalkboard about soup. I kept the soup and the poem both. Customers read the poem to the soup.",
+   "Uri Hask at the deli end of the harbour once traded me herbs for cheese. Both improved. Trade is a language here."
+  ],
+  "island": [
+   "Old Harbour menus change with tides, honestly chalked and occasionally apologised. Customers keep both.",
+   "Bramble Deli queues read the harbour weather off Uma's chalk before checking the sky."
+  ],
+  "friend": [
+   "Vera Hask in our building once escorted me home through a storm with a borrowed umbrella and opinions about both.",
+   "Freya Kowal still audits my chalk monthly. Her spelling corrections are framed. The menu is honest and framed twice over."
+  ],
+  "secret": "One menu item stays chalked though we never serve it. PUDDING, BECAUSE THURSDAY. It began as a joke in a slow week and customers now ask after Thursday pudding by name. I serve imagination. It sells out nightly without stock.",
+  "ties": [
+   {
+    "id": 2203,
+    "line": "Freya corrected my menu before a queue. The queue applauded. I framed the correction. Honesty, displayed."
+   },
+   {
+    "id": 2590,
+    "line": "Bea wrote a soup poem on my chalkboard. Customers read it to the soup now. Both seasoned."
+   },
+   {
+    "id": 2592,
+    "line": "Uri traded herbs for cheese at the harbour. Both improved. Trade remains a language we speak."
+   }
+  ]
+ },
+ {
+  "id": 2407,
+  "bio": "Keiko Reyes machines parts at Greyline and keeps a small oilcloth apron she has sewn three times, each repair better than the last. Her partner Idris checks crates at Customs, and Keiko says their house runs on stamps and stitching.",
+  "life": [
+   "Three repairs make an apron honest. The fourth is character. I sew character weekly.",
+   "Idris at Customs stamps crates. I stitch aprons. Our house runs on stamps, thread and other people's deadlines arriving early.",
+   "Marek Dray on Northgate once hung my workshop picture straight without being asked. I straightened his whole bench in return. Craft, reciprocated.",
+   "Tess Halloran at Longshore traded me a glove pattern for a soup. The glove fits the soup hand perfectly."
+  ],
+  "island": [
+   "Greyline Works aprons accumulate repairs like harbours accumulate barnacles, each a season survived.",
+   "Eastgate stitchers and stampers marry often and argue about hems the way scholars argue footnotes."
+  ],
+  "friend": [
+   "Zofia Farrow, aged eight, once sewed a button crookedly for me and declared it character. I kept the button. Character accepted.",
+   "Imani Sato once modelled my repaired apron for the works photo. It won. The apron accepts modelling work now, reluctantly."
+  ],
+  "secret": "The fourth repair is a pocket for Idris's confiscated good pen. He forgets pens in crates. I sew pockets like traps for forgetful customs men. Three pens retired there. Idris denies everything fondly.",
+  "ties": [
+   {
+    "id": 2408,
+    "line": "Idris stamps crates. I stitch aprons. Our house runs on stamps, thread and deadlines arriving early."
+   },
+   {
+    "id": 2373,
+    "line": "Marek hung my picture straight unasked. I straightened his bench in return. Craft reciprocates, loudly."
+   },
+   {
+    "id": 2523,
+    "line": "Zofia sewed a crooked button and called it character. I kept it. Character is now a sewn feature."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Keiko, Idris lost his good pen in a crate again, and Customs blamed a seagull with audacity.",
+     "The pen was a gift from his father, who stamped crates before ink was fashionable.",
+     "I offered to sew him a fourth pocket. He offered the seagull an apology. Both were declined by events."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is a depot legend grows its own paperwork: lost pen reports in triplicate.",
+     "Idris filed one. I sewed three pockets. The seagull filed nothing and took the blame beautifully.",
+     "A colleague found a pen in a crate of oranges. Wrong pen, right smell. Idris carried it like evidence."
+    ],
+    "choices": [
+     {
+      "say": "Sew the pocket and let Idris file the seagull report.",
+      "reply": [
+       "Pockets sewn. Report filed. The seagull received a written warning, which it ignored with style."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Keep the apron pockets for tools, not pens.",
+      "reply": [
+       "The pockets hold tools now and one emergency pen. Emergencies are pens, here. Idris agrees, smelling of oranges."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month later Idris has retired two pens to apron pockets and filed no further gull reports.",
+     "The orange pen lives on his desk as a cautionary citrus. He signs crates with it on slow days.",
+     "I have sewn the apron a fourth time. It is character now, pocketed, and Idris checks it like a tide."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2408,
+  "bio": "Idris Reyes checks crates at Customs House, likes the police who borrow his calm at the gate, and keeps a confiscated pen story involving oranges he tells only on slow tides. His partner Keiko sews aprons and pen pockets for him.",
+  "life": [
+   "A crate checked is a story half told. Oranges especially keep their secrets badly.",
+   "Keiko sews pockets for my pens. I lose pens to crates, gulls and one memorable tide.",
+   "Tess Okoro at the clinic once rescued my thumb from a crate lid. I repaid in oranges. Citrus diplomacy continues.",
+   "Kenji Tarrant at the port traded me a crate story for a pen story. His was longer. Mine smelled better."
+  ],
+  "island": [
+   "Customs pens vanish into crates the way coins vanish into harbour fountains, optimistically.",
+   "Eastgate gate calm is a shared resource. Idris lends his weekly, Keiko sews the loan pocket."
+  ],
+  "friend": [
+   "Bilal Dray once delivered a crate with my lost pen riding on top like a captain. I signed for captain and pen both.",
+   "Dara Hask, fifteen, once filed my pen story for a school project accurately, including the seagull. Journalism, coastal division."
+  ],
+  "secret": "The orange pen is not evidence. It is a replacement a colleague gave me after the gull incident, and I keep it because being teased kindly by a whole port is a kind of retirement present. Keiko sews the teasing into pockets.",
+  "ties": [
+   {
+    "id": 2407,
+    "line": "Keiko sews pen pockets for my crate losses. I lose pens weekly. The apron is a library of my forgetfulness."
+   },
+   {
+    "id": 2532,
+    "line": "Tess rescued my thumb from a crate lid. I repaid in oranges. Citrus diplomacy is our treaty."
+   },
+   {
+    "id": 2379,
+    "line": "Bilal delivered my pen atop a crate like a captain. I signed for both. The pen accepted command."
+   }
+  ]
+ },
+ {
+  "id": 2409,
+  "bio": "Ines Ivers is sixty-seven, retired, lives with her mother Petra in Saddler Street, and owed money for a new boiler she discusses like a relative. Petra says Ines navigates the house, the money and Petra herself with equal diplomacy.",
+  "life": [
+   "The boiler has a name now, Bloss. We feed it money and ask it for warmth. Households negotiate.",
+   "Mum Petra directed my holiday once with a hairpin map. We arrived somewhere better. Navigation is inherited, loudly.",
+   "Brisa Halloran next door carries my parcels in without knocking patterns I have approved. Young strength, regulated.",
+   "Yara Kell in our building once lent me a spanner and a prediction about Bloss. Both held."
+  ],
+  "island": [
+   "Saddler Street boilers carry names because houses here are relatives with radiators.",
+   "Eastgate mothers navigate daughters the way harbours navigate tides, by loving insistence."
+  ],
+  "friend": [
+   "Farid Kell downstairs once kept Bloss alive with a borrowed valve during a freeze. Plumbing diplomacy, neighbour sealed.",
+   "Devi Hask once translated a repair bill for me into plain language and cake. Translation now runs the house."
+  ],
+  "secret": "Bloss is not new. I renamed our old boiler after paying Blossom the plumber in full, which felt like a christening and cheaper than a party. Mum thinks Bloss is younger. Let her. Warmth benefits from flattery.",
+  "ties": [
+   {
+    "id": 2410,
+    "line": "Mum navigates me by hairpin map, as she navigated Dad by love and insistence. The steering is hereditary."
+   },
+   {
+    "id": 2401,
+    "line": "Brisa carries my parcels under approved knock patterns. Young strength, regulated by sign language of the door."
+   },
+   {
+    "id": 1985,
+    "line": "Yara lent a spanner and a Bloss prediction. Both held. The boiler respects prophecy and wrenches."
+   }
+  ]
+ },
+ {
+  "id": 2410,
+  "bio": "Petra Ivers is eighty-five, lives with her daughter Ines, owes the library two large print novels, and navigates by hairpin and memory. Ines says Petra has forgotten nothing except where she put her reading glasses, which are on her head.",
+  "life": [
+   "My glasses live on my head in a permanent holiday. Ines finds them by looking up. A system.",
+   "Ines names boilers. I name streets by who owed whom tea there. Navigation is character with landmarks.",
+   "Gareth Fontane once carried my library novels home in weather. He shelved them by grudge level. Accurate.",
+   "Nikhil Vance down the road returns my borrowed umbrella with weather reports attached. Reports are excellent. Umbrellas damp."
+  ],
+  "island": [
+   "Saddler Street landmarks are debts of tea and umbrellas returned damp with commentary.",
+   "Eastgate large print readers read the novels as thoroughly as the roads, character first."
+  ],
+  "friend": [
+   "Noor Sato once read me the small print of a repair estimate. I annotated it in large print. Diplomacy, enlarged.",
+   "Gareth Fontane still shelves by grudge when he visits. I borrow his system for the sewing box, where my two novels hide."
+  ],
+  "secret": "The two library novels are missing on purpose. I keep them in my sewing box as the stories improve guarded like buttons. Ines thinks I mislaid them under the chair. The chair guards nothing. I will return them when the characters settle.",
+  "ties": [
+   {
+    "id": 2409,
+    "line": "Ines names boilers Bloss. I navigate by tea debts. The house runs on christenings and landmarks."
+   },
+   {
+    "id": 2435,
+    "line": "Gareth shelved my novels by grudge level. Accurate filing. I borrow his system for the sewing box."
+   },
+   {
+    "id": 2236,
+    "line": "Nikhil returns umbrellas damp with weather reports. Excellent reports. I dry both with ceremony."
+   }
+  ]
+ },
+ {
+  "id": 2411,
+  "bio": "Uma Fontane works freight at Longshore, keeps a pencil for visitors in her cab, and once lent it to a customs man who returned it with a form filled in. Her partner Petra makes sandwiches in the Old Harbour and says Uma's cabs are libraries with deadlines.",
+  "life": [
+   "A visitor's pencil is diplomacy. I lend it, I retrieve it with a form attached. Systems.",
+   "Petra at the deli labels my lunches with route jokes. I arrive fed and slightly annotated.",
+   "Cato Sato at Harbour Bakes once graded my pencil lending. A minus for circulation, A for returns. Mechanics of kindness.",
+   "Kaya Marsh at the market once traded me a pencil case for a story about containers. Both circulate now."
+  ],
+  "island": [
+   "Longshore cabs run lending libraries of pencils, forms and other men's forgotten lunches.",
+   "Eastgate freight women keep the island's paperwork moving by lending the means to sign it."
+  ],
+  "friend": [
+   "Petra Fontane labels my lunches. I label her sandwiches with return addresses. Postal sandwiches, delivered warm.",
+   "Kaya Marsh still trades me stories for cases. Circulation, annotated by Petra, remains our economy."
+  ],
+  "secret": "The pencil returned with a form filled in was mine. I filled it myself during a slow tide and blamed a customs man for the joke. Petra knows. She annotated my lunch about it for a month.",
+  "ties": [
+   {
+    "id": 2412,
+    "line": "Petra labels my lunches with route jokes. I label her sandwiches with return addresses. Postal, warm, honest."
+   },
+   {
+    "id": 2354,
+    "line": "Cato graded my pencil lending A for returns, minus for circulation. The bakehouse is a generous examiner."
+   },
+   {
+    "id": 2512,
+    "line": "Kaya traded a pencil case for a container story. Both circulate. Circulation is our economy."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "Uma, Petra labelled my lunch with a return address yesterday. It arrived back with a sandwich inside.",
+     "She sent Petra a sandwich by cab, labelled FROM THE PORT, WITH HONKING. I drove it myself at lunch.",
+     "Petra annotated the return: received warm, honked upon appropriately. Postal diplomacy, edible wing."
+    ]
+   },
+   {
+    "lines": [
+     "The trouble is the depot now wants a lunch post service, with forms in triplicate and a pencil.",
+     "I lend the pencil. I retrieve the form. Petra provides sandwiches and editorial standards.",
+     "A customs man asked if lunch post needed stamps. I said honking counts. He filed that solemnly."
+    ],
+    "choices": [
+     {
+      "say": "Run the lunch post once, properly, with Petra's labels.",
+      "reply": [
+       "We did. Sandwiches arrived warm, annotated, and on time. The depot applauded the returning form."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     },
+     {
+      "say": "Keep lunch post personal, just Petra and the cab.",
+      "reply": [
+       "Personal it stayed. One sandwich, warm, annotated. The depot can keep its triplicate nostalgia."
+      ]
+     }
+    ]
+   },
+   {
+    "lines": [
+     "A month later Petra still labels my lunches and I still return sandwiches by cab, honked upon.",
+     "The pencil has its own form now, filed under circulation, A for returns, minus for jokes.",
+     "Kaya Marsh trades me stories for cases still. The port runs on pencils, sandwiches and editorial Petra."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2412,
+  "bio": "Petra Fontane makes sandwiches at Bramble Deli in the Old Harbour and labels lunches for Uma with route jokes sharp enough to cut mustard. Cato Sato at the bakery asks Petra's labels by name, like weather.",
+  "life": [
+   "A label with a joke turns lunch into a letter. Uma reads hers aloud at the gate. Morale rises measurably.",
+   "Cato at Harbour Bakes once asked for my labels by name. I sent him one for his rolls. He framed it. Bakery wall, honoured.",
+   "Goran Iqbal once delivered my sandwich labels to the wrong depot. Corrections arrived with cake. Cake corrects everything here.",
+   "Lena Sato trades me label ideas for sandwich recipes. The exchange inflates both of us pleasantly."
+  ],
+  "island": [
+   "Old Harbour sandwich labels are read before menus here. Weather by label, lunch by name.",
+   "Bramble Deli chalk and labels double as the harbour's evening bulletin, annotated by Petra."
+  ],
+  "friend": [
+   "Sana Thorne once labelled a colleague's lunch so well it got promoted. The colleague ate the promotion. Both nourished.",
+   "Omar Mbeki once returned a sandwich with a label back saying RECEIVED, HONKED. Postal Petra now has a rival route. Uma wins on honking."
+  ],
+  "secret": "Uma's return sandwich was my idea, tested on a slow Tuesday. It worked so well I now label ambient lunches just in case the port replies. The port has replied, warm, with honking reported.",
+  "ties": [
+   {
+    "id": 2411,
+    "line": "Uma reads my lunch labels aloud at the gate. I run a postal sandwich service with honking. Both delivered."
+   },
+   {
+    "id": 2330,
+    "line": "Cato at the bakery asked for my labels by name and framed one. A bakery wall honoured, rolls annotated."
+   },
+   {
+    "id": 2307,
+    "line": "Sana's label got a colleague promoted. He ate the promotion. Nutrition and career, both served."
+   }
+  ]
+ },
+ {
+  "id": 2413,
+  "bio": "Goran Rowe is twenty-six, works at Eastgate Clinic, has a quick temper aimed at printers and his kettle, and keeps a sister Petra who borrows his shirts. Leif Patel says Goran apologises to machines better than to people, then does both.",
+  "life": [
+   "Printers fear me and I fear printers. A mutual treaty of cartridge and temper.",
+   "Petra my sister borrows shirts whole. I lend them reluctantly and reclaim them ironed. Laundering as sibling law.",
+   "Joy Patel once brought the clinic a kettle she had fixed with a lecture. The kettle behaves. I apologise to it weekly.",
+   "Oona Yoon lends me calm in the corridor. I return it with a temper report. Balanced exchange."
+  ],
+  "island": [
+   "Eastgate Clinic printers are the street's most disputed technology, cursed by Goran and forgiven by patients.",
+   "Sibling shirt borrowing is governed here by unwritten maritime law, enforced by ironing."
+  ],
+  "friend": [
+   "Leif Patel once lent me his calm corridor technique. I returned it with apologies to a printer. Progress, documented.",
+   "Emeka Marsh once fixed a clinic printer by unplugging it during my temper. Diplomacy by plug. I apologised to the plug."
+  ],
+  "secret": "The kettle I apologise to is Joy Patel's repaired one. I apologise because it forgave a boiling failure during a night shift and saved my tea dignity. Machines here have rein, I have grudges, we negotiate.",
+  "ties": [
+   {
+    "id": 2414,
+    "line": "Petra borrows my shirts and returns them ironed. Sibling law at its most absorbent. I lend reluctantly."
+   },
+   {
+    "id": 2426,
+    "line": "Joy fixed the clinic kettle with a lecture. I apologise to it weekly. It boils forgivingly."
+   },
+   {
+    "id": 2347,
+    "line": "Leif lent me corridor calm. I returned it with a printer apology. Progress is a borrowed technique."
+   }
+  ]
+ },
+ {
+  "id": 2414,
+  "bio": "Petra Rowe is twenty, bakes at Old Mill Bread, drives a borrowed car carefully, and returns her brother Goran's shirts ironed like flags. Quinn Sato at Second Page lends Petra endpapers for wrapping loaves, a trade both shops advertise.",
+  "life": [
+   "A returned shirt ironed is a sibling treaty signed in steam. Goran honours the treaty and grumbles correctly.",
+   "Quinn at Second Page lends endpapers for my loaves. Bread wrapped in stories sells itself. I take no credit singly.",
+   "Hiba Reyes once traded me a sourdough starter for a shirt ironing. The starter rose. The shirt is still being complimented.",
+   "Goran Okoro at the works brings me flour sacks and takes rolls. Sack exchange is our municipal economy."
+  ],
+  "island": [
+   "Old Mill Bread smells of endpapers and morning before the street remembers breakfast.",
+   "Eastgate sibling treaties are enforced by steam and flour, the island's twin ministries."
+  ],
+  "friend": [
+   "Oren Rowe once judged my loaf by tap. It sang. He now judges all bread by song. A baker's vindication, daily.",
+   "Zofia Jarrow once wrapped a loaf in endpapers with me for a wedding. The bride kept the endpaper. Bread, archived."
+  ],
+  "secret": "The sourdough starter from Hiba is named Doughlene. She rises in a jar on my sill with a paper hat Quinn made. Goran talks to her. I talk to Goran, who is jealous of a jar. Households.",
+  "ties": [
+   {
+    "id": 2413,
+    "line": "Goran lends shirts reluctantly and reclaims them ironed. Treaty signed in steam. He grumbles correctly."
+   },
+   {
+    "id": 2432,
+    "line": "Hiba traded a starter for ironing. Doughlene rises on my sill. Goran is jealous of a jar. Warmth continues."
+   },
+   {
+    "id": 2381,
+    "line": "Oren judges bread by tap-song. My loaves sing. A baker's career sponsored by a builder's ear."
+   }
+  ]
+ }
+]

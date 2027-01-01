@@ -1,0 +1,2041 @@
+[
+ {
+  "id": 3725,
+  "bio": "Marek runs the bakery counter at Maple and Rye and can tell by tapping a loaf whether a student watched it properly. He keeps the tap sound private and generous.",
+  "life": [
+   "Students come in for bread and ask me what day their exam is. I tell them which roll will keep till then.",
+   "I stamp a little wheat stalk on loaves that cracked in the oven. Nothing wrong with them. They are listening loaves.",
+   "Cyrus says I should retire my apron. I say the flour has not retired me yet.",
+   "A girl once paid me with a poem. It was not money, but the meter was honest."
+  ],
+  "island": [
+   "University Quarter smells of rain on hot pavement and other people's deadlines.",
+   "The students leave mugs in the bike baskets. We wash them and somebody always claims one that is not theirs."
+  ],
+  "friend": [
+   "I learned the tap test from my father, who worked nights and never wasted a crust.",
+   "I keep one loaf from every graduating class in my head. Not the names. The sounds they made when it rang hollow."
+  ],
+  "secret": "I put my father's name, spelled wrong, on the counter board. Customers learn it wrong and I cannot bear to correct them.",
+  "ties": [
+   {
+    "id": 3726,
+    "line": "Cyrus Venn can find a lost patient, a lost umbrella, and my keys, usually in that order."
+   },
+   {
+    "id": 3736,
+    "line": "Joy Ivers buys four rolls and explains she only needed one. She is not lying, exactly."
+   }
+  ]
+ },
+ {
+  "id": 3726,
+  "bio": "Cyrus works at Kestrel General Hospital and knows every ward by its sounds at night. Neighbours borrow his calm the way they borrow sugar.",
+  "life": [
+   "I take the long way through the hospital when a family needs a minute to find their brave faces.",
+   "The lifts talk. Not really. One of them sighs when it stops at the third floor, and I have stopped arguing.",
+   "Marek feeds half of Beacon Road. I just carry his bags home and pretend that is a different job.",
+   "I keep spare reading glasses in three pockets. Somebody always needs the third pair."
+  ],
+  "island": [
+   "The hospital windows face the avenue, so students wave at the wrong floor and we wave back anyway.",
+   "People say the University Quarter never sleeps. It does. It just dreams in seminar rooms."
+  ],
+  "friend": [
+   "I once pushed a man in a wheelchair while he directed me with a spoon. We arrived. He apologised to the spoon.",
+   "Marek thinks I am tidy. I am not tidy. I am well hidden."
+  ],
+  "secret": "I still keep the little plastic wristband from my first hospital day. It says visitor. I was too shy to correct it.",
+  "ties": [
+   {
+    "id": 3725,
+    "line": "Marek Venn judges bread by ear and people by whether they share the crust."
+   },
+   {
+    "id": 3704,
+    "line": "Zofia Marsh asks for directions and then takes the scenic route, on purpose."
+   }
+  ]
+ },
+ {
+  "id": 3727,
+  "bio": "Kenji works at Oxbow Farm and lives in the University Quarter with two small daughters. He can name a cloud, a weed, and which boot is Petra's by the mud alone.",
+  "life": [
+   "Petra corrects my weeding. She is six and merciless with a trowel.",
+   "Lena hides my hat. She is three, so I have bought three hats and hidden them myself.",
+   "The farm van loses its hubcap on the same puddle every wet week. We have named the puddle.",
+   "I grow things students photograph and then ask if they are real."
+  ],
+  "island": [
+   "Greenmarch feeds the whole island when the boats cannot cross, or so my grandfather said while stealing our potatoes.",
+   "Barley Avenue gets a new bicycle bell every spring and loses three to the canal drain."
+  ],
+  "friend": [
+   "Petra reads seed packets aloud like weather warnings. Rain expected. Doom likely.",
+   "I learned farm work from a woman who kept a dead sunflower as a warning to the others."
+  ],
+  "secret": "I let Lena water the same plant twice. I tell Petra it needs a rest and then move it when nobody looks.",
+  "ties": [
+   {
+    "id": 3728,
+    "line": "Petra Lind inspects my boots for mud crimes every evening. She finds them."
+   },
+   {
+    "id": 3729,
+    "line": "Lena Lind has hidden my good hat somewhere dignified. I have checked the dignified places."
+   }
+  ]
+ },
+ {
+  "id": 3728,
+  "bio": "Petra is six, serious about mud, and convinced her father is spoiling the farm by being too kind to weeds. She carries a trowel bigger than it should be.",
+  "life": [
+   "That weed is not a weed. It is a plant in the wrong chair.",
+   "My sister buried my shoe. It grew a worm. We are even now.",
+   "Dad says the puddle ate the van cap again. The puddle is hungry every week.",
+   "I can spell harvest. I cannot spell embarrassed and I do not care."
+  ],
+  "island": [
+   "The canal drain steals bells. It is a bell thief. My teacher knows.",
+   "Greenmarch has cows that look at you like you owe them money."
+  ],
+  "friend": [
+   "I put a stone on the biggest worm so he does not get lost. He lives there now.",
+   "Lena wants to be a tractor. I told her tractors need brakes and she said, brake this."
+  ],
+  "secret": "I watered the pavement once because it looked thirsty. It was not thirsty. I checked today and it is fine.",
+  "ties": [
+   {
+    "id": 3727,
+    "line": "Dad is kind to weeds but strict about socks. That is the rule of the farm."
+   },
+   {
+    "id": 3729,
+    "line": "Lena hid my shoe and then cried because it was gone. A confusing criminal."
+   }
+  ]
+ },
+ {
+  "id": 3729,
+  "bio": "Lena is three and treats hats, shoes, and small stones as precious cargo. Petra watches her; Kenji pretends not to be watching either of them.",
+  "life": [
+   "Hat gone again. Hat home soon.",
+   "Stone for Petra. No. Stone for me.",
+   "Puddle splash. Boot splash. Dad splash.",
+   "Tractor. Big tractor. Beep."
+  ],
+  "island": [
+   "Canal water goes fast past our road. Petra says it is racing.",
+   "The cows say moo at the fence. I say moo back. They win."
+  ],
+  "friend": [
+   "I hid a spoon in the plant. It is a spoon plant now.",
+   "Petra reads to me fast. I turn the pages slow."
+  ],
+  "secret": "I know where Dad hat is. It is under the cushion because cushions are shy.",
+  "ties": [
+   {
+    "id": 3727,
+    "line": "Dad hat under there. Dad look up there."
+   },
+   {
+    "id": 3728,
+    "line": "Petra fast reading. I slow pages. Good team."
+   }
+  ]
+ },
+ {
+  "id": 3730,
+  "bio": "Viktor sells toys at Puffin Toys and tests every wind-up bird himself, much to the annoyance of customers trying to leave. He apologises to the birds when they fall over.",
+  "life": [
+   "A toy should survive being dropped by a child who loves it too suddenly.",
+   "I wind the penguins backwards. They walk into the shelf and learn manners.",
+   "Yusuf says my shop needs fewer demonstrations. I say demonstrations are the shop.",
+   "I keep a broken drum because its rattle is better than its drum."
+  ],
+  "island": [
+   "The university students buy toys for their desk plants. The plants look unimpressed.",
+   "Beacon Road floods with bicycles after lectures. The toys in the window watch like an audience."
+  ],
+  "friend": [
+   "Farid Tarrant once fixed a bird with a paperclip and great confidence. It flew. Sideways, but it flew.",
+   "I name the display birds. Yusuf pretends not to know their names and then uses them."
+  ],
+  "secret": "I practise the shop whistle after closing. Yusuf thinks it is the radiators. The radiators do not know any tunes.",
+  "ties": [
+   {
+    "id": 3731,
+    "line": "Yusuf Tarrant pretends my penguins are trouble. He checks their batteries weekly."
+   },
+   {
+    "id": 3758,
+    "line": "Farid Tarrant repaired a wind-up bird with a paperclip and total confidence."
+   }
+  ]
+ },
+ {
+  "id": 3731,
+  "bio": "Yusuf runs the deli counter at Bramble and remembers regulars by what they refuse to eat. He is Viktor's partner, steady hand, and unofficial battery checker.",
+  "life": [
+   "I remember the no olives, extra anger, light on the chilli. That is a person to me.",
+   "Viktor names the penguins. I check if they walk straight. Standards matter.",
+   "Students order sandwiches with thesis deadlines in them. I add a free pickle of sympathy.",
+   "I slice cheese thinner when someone looks tired. It cheers nobody, but it is a gesture."
+  ],
+  "island": [
+   "The Quarter eats late and complains early. I respect the rhythm.",
+   "Somebody keeps leaving gloves on the deli rail. Half the island has one glove missing, I think."
+  ],
+  "friend": [
+   "Viktor once sang to a penguin that would not walk. It walked. I deny hearing it.",
+   "I keep the first sandwich order I ever got wrong. It was for a man who wanted everything removed."
+  ],
+  "secret": "I eat the end slice of every loaf. Yusuf the deli man, judge of ends. It is a small sorrow and a bigger pleasure.",
+  "ties": [
+   {
+    "id": 3730,
+    "line": "Viktor Tarrant apologises to toys he has knocked over. I have stopped mentioning it."
+   },
+   {
+    "id": 3650,
+    "line": "Bea Venn asks for a sandwich with no decisions in it. I try my best."
+   }
+  ]
+ },
+ {
+  "id": 3732,
+  "bio": "Maren works the grill at Harrow Kebab and drives a battered car with a steering wheel wrapped in tape. She knows student orders by handwriting on napkins.",
+  "life": [
+   "I can read a napkin through three layers of sauce. That is a gift and a curse.",
+   "My car honks by itself at the corner by the library. Students applaud. I wave like it is planned.",
+   "Imani pretends she does not eat my cooking when friends are round. She eats it loudly.",
+   "Wes marks my kebabs out of ten. I mark his lectures for appetite."
+  ],
+  "island": [
+   "Drift Road is all scooters, shouting, and somebody's lost coursework in a puddle.",
+   "The university bell is not the loudest bell here. The kebab shop bell has opinions."
+  ],
+  "friend": [
+   "I once served a whole examination hall. They smelled of chips for a week and passed.",
+   "My car's tape on the wheel is older than Imani. She says it is load-bearing tape."
+  ],
+  "secret": "I still keep the first napkin order I could not read. It said something kind about the sauce, I think.",
+  "ties": [
+   {
+    "id": 3733,
+    "line": "Wes Halloran scores my cooking and then asks for seconds. A flawed judge."
+   },
+   {
+    "id": 3734,
+    "line": "Imani Halloran denies liking my kebabs in front of friends, then eats mine at home."
+   }
+  ]
+ },
+ {
+  "id": 3733,
+  "bio": "Wes teaches at Kestrel University and likes the police for directing traffic outside lectures without once confiscating a megaphone. He rates kebabs aloud, unfairly.",
+  "life": [
+   "I lecture about verbs and lose most of the room to a passing food cart. Fair enough.",
+   "The police waved my students across at the crossing. One said it felt like being trusted. I agreed.",
+   "Maren's car honks itself. I call it extracurricular noise and she calls it character.",
+   "I keep spare pens for students who arrive with only courage and a spoon."
+  ],
+  "island": [
+   "The Quarter runs on borrowed umbrellas and returned excuses.",
+   "You can hear a seminar argument from the bus stop if the windows are open. Usually about footnotes."
+  ],
+  "friend": [
+   "Imani corrects my slides. She is seventeen and has better taste than the department.",
+   "I once gave a lecture with chalk on my nose. Nobody told me. A student drew it kindly."
+  ],
+  "secret": "I still use the overhead projector transparencies because the marker squeak makes me feel academic.",
+  "ties": [
+   {
+    "id": 3732,
+    "line": "Maren Halloran cooks for a crowd and grades my lectures with her eyebrows."
+   },
+   {
+    "id": 3734,
+    "line": "Imani Halloran fixes my slides and my sentences, usually at breakfast."
+   }
+  ]
+ },
+ {
+  "id": 3734,
+  "bio": "Imani is seventeen, edits her father's lectures over breakfast, and hides her mother's kebab wrappers under her books as evidence of a double life.",
+  "life": [
+   "Dad's slides have forty bullet points. I cut them to twelve and he acts betrayed, then relieved.",
+   "Mum's kebabs are famous at school. I deny it at school and eat two at home.",
+   "I am applying everywhere and nowhere. My bag has three versions of the same form.",
+   "The bus stop audience hears our seminar arguments. We should charge admission."
+  ],
+  "island": [
+   "The library steps are a parliament for people who skipped the parliament.",
+   "Everyone in the Quarter has a podcast now. Even the pigeons, probably."
+  ],
+  "friend": [
+   "I found Dad's old transparency of a cat sitting on a thesis. He kept it for morale.",
+   "Mum's car honks at every library corner. I have started timing the applause."
+  ],
+  "secret": "One application form has my real city choice on it. The other two are decoys I show people at breakfast.",
+  "ties": [
+   {
+    "id": 3732,
+    "line": "Mum pretends her kebabs are secret and then serves a queue of students by accident."
+   },
+   {
+    "id": 3733,
+    "line": "Dad lectures with chalk on his nose and calls it methodology."
+   }
+  ]
+ },
+ {
+  "id": 3735,
+  "bio": "Priya minds the front desk at Longshore Partners in Midtown and remembers every visitor by their apology. She is nineteen, polite under pressure, and tired of letters she cannot answer honestly.",
+  "life": [
+   "People apologise to the desk before they apologise to the person they came for. I collect those.",
+   "I learned the office printer's moods. It sulks on Mondays and only forgives after lunch.",
+   "My wages go out in a neat queue at the end of the month. The queue has opinions.",
+   "I like seeing police on our street. It means the day might be ordinary, just louder."
+  ],
+  "island": [
+   "Midtown offices all smell of carpet cleaner and hurry. The Quarter smells more honest.",
+   "The tower makes everyone look up. We are all late, but looking up feels deliberate."
+  ],
+  "friend": [
+   "A visitor once brought me a cake because she had shouted at the lift. The lift had done nothing.",
+   "I keep misdelivered post in a drawer until the owner looks ready. Timing is a kindness."
+  ],
+  "secret": "I covered a colleague's error with my own name. It cost me money I had saved for a course, and I would do it again, slower.",
+  "ties": [
+   {
+    "id": 3939,
+    "line": "Farid Fontane leaves my desk tidier than he found it. I suspect witchcraft and kindness."
+   },
+   {
+    "id": 3690,
+    "line": "Vera Tarrant asks for forms in triplicate and then apologises to the forms."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "You know that drawer I keep for other people's post? Somebody's letter has been waiting three weeks.",
+     "It is not mine to open. That is the whole problem sitting in a drawer."
+    ]
+   },
+   {
+    "lines": [
+     "The owner asked me today, straight out, if anything had come for her.",
+     "I said not yet. My voice did a little jump I did not authorise."
+    ],
+    "choices": [
+     {
+      "say": "Tell her the truth today, while it is still small.",
+      "reply": [
+       "I will. I rehearsed it to the printer. It sulked, which felt supportive."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Give me the envelope. I will help you hand it over gently.",
+      "reply": [
+       "You would do that? Then I am not holding it alone anymore. Thank you."
+      ],
+      "fx": {
+       "stress": -5
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "She cried at the desk, then laughed, then made me a card with a lopsided cat on it.",
+     "The drawer is empty now. It squeaks less. I notice these things."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3736,
+  "bio": "Joy works at Kittiwake Partners and keeps her office life in a bag that never quite closes. At home she is partner to Tess and mother of Elif and Soren, all at volume.",
+  "life": [
+   "My work bag contains forty pens and not one charger. This is known in the office.",
+   "Elif negotiates bedtime like a treaty. Soren negotiates with a cushion fort and hunger.",
+   "Tess says I rehearse meetings in the shower. I say the acoustics improve the agenda.",
+   "I buy four rolls when I need one because Marek makes the fourth one look lonely."
+  ],
+  "island": [
+   "Ivy Lane has more bicycles than people and the bicycles are winning.",
+   "Midtown pretends to be calm. The lifts are full of people pretending calmly."
+  ],
+  "friend": [
+   "I once presented with a child's sticker on my sleeve. The client pointed at it kindly. I promoted it to a logo.",
+   "Tess hides my bag when guests come so I cannot fetch a pen for the doorbell."
+  ],
+  "secret": "I enjoy the office less than I say and home more than I admit. The bag stays open either way.",
+  "ties": [
+   {
+    "id": 3737,
+    "line": "Tess Ivers hides my work bag before guests arrive. Fair. It is a hazard."
+   },
+   {
+    "id": 3738,
+    "line": "Elif Ivers negotiates bedtime for twenty minutes and wins in nineteen."
+   },
+   {
+    "id": 3739,
+    "line": "Soren Ivers builds cushion forts with diplomatic immunity from tidying."
+   }
+  ]
+ },
+ {
+  "id": 3737,
+  "bio": "Tess tends bar at the Blue Door and drives home with the windows down even in winter. She hides Joy's work bag, feeds half the building, and remembers every regular's quiet corner.",
+  "life": [
+   "I drive with the window down because winter air keeps me honest. Joy disagrees in words.",
+   "Emeka and Noor downstairs argue about a plant and then water it together. I supply water and silence.",
+   "Elif treats bedtime as a border dispute. Soren treats it as weather.",
+   "Regulars tell me things they would not tell a diary. I pour, listen, and forget on purpose."
+  ],
+  "island": [
+   "The Blue Door lets students revise near the jukebox until the music wins.",
+   "Ivy Lane at night is all lit windows and somebody practising one song badly."
+  ],
+  "friend": [
+   "A customer once tipped me with a drawing of Joy's bag. Accurate, sadly.",
+   "I like the police passing the bar. They wave and the whole room behaves for ten minutes."
+  ],
+  "secret": "I keep a spare charger in the bar till. Joy thinks it is for staff. It is for emergencies and Joy.",
+  "ties": [
+   {
+    "id": 3736,
+    "line": "Joy Ivers carries forty pens and no charger. I keep one behind the bar anyway."
+   },
+   {
+    "id": 3738,
+    "line": "Elif Ivers can talk a bar full of adults into a second story. She is eight."
+   },
+   {
+    "id": 3739,
+    "line": "Soren Ivers has declared our sofa a sovereign fort. The sofa agrees."
+   }
+  ]
+ },
+ {
+  "id": 3738,
+  "bio": "Elif is eight and negotiates like a small lawyer with muddy shoes. She owes Noor Achebe a drawing of a plant and intends to pay with interest.",
+  "life": [
+   "Bedtime treaty is twenty minutes. I accept snacks as witnesses.",
+   "Soren's fort needs a flag. I made one from a tea towel. It is also a surrender flag.",
+   "Noor's plant is leaning. I drew it standing up so it feels better.",
+   "Mum Joy's bag has no charger. I checked. Forty pens, no charger."
+  ],
+  "island": [
+   "Our building stairs echo every secret. Whispering is just loud stairs.",
+   "The canal by the Quarter is not for boats. It is for leaves with ambitions."
+  ],
+  "friend": [
+   "Emeka waters the plant when Noor is out. He talks to it like a landlord.",
+   "I owe a drawing because I borrowed Noor's pencil and drew on my arm instead."
+  ],
+  "secret": "I hid the charger Tess keeps at the bar. I need it for my drawing lamp. I will return it at bedtime treaty time.",
+  "ties": [
+   {
+    "id": 3736,
+    "line": "Mum Joy presents with my stickers on her sleeve and calls it branding."
+   },
+   {
+    "id": 3737,
+    "line": "Mum Tess drives with windows down and sings wrong on purpose."
+   },
+   {
+    "id": 3739,
+    "line": "Soren Ivers rules the fort. I rule the flag. It works."
+   }
+  ]
+ },
+ {
+  "id": 3739,
+  "bio": "Soren is seven, builds cushion forts with great ceremony, and thinks policemen have the best hats on the island. Elif runs foreign policy; he runs the walls.",
+  "life": [
+   "The fort is sovereign. Cushions are citizens. The remote is a sceptre.",
+   "Elif made the flag. I made the moat from laundry. Mum says the moat leaks socks.",
+   "I want a police hat but a smaller one, for fort negotiations with neighbours.",
+   "Emeka upstairs hears our drums. He knocks the beat back. He is a good fort ally."
+  ],
+  "island": [
+   "Ivy Lane stairs are loud enough to be a drum. We use them.",
+   "The university students wave at our fort from the street. They do not understand sovereignty."
+  ],
+  "friend": [
+   "I let Elif be ambassador because she talks longer than me.",
+   "Dad? Mum Tess hid a charger at the bar. I saw it. Fort intelligence."
+  ],
+  "secret": "One cushion in the fort is secretly the best cushion. I cannot say which or the citizens will revolt.",
+  "ties": [
+   {
+    "id": 3737,
+    "line": "Mum Tess knows the fort rules and still brings snacks inside. Respect."
+   },
+   {
+    "id": 3738,
+    "line": "Elif Ivers negotiates with the sofa. The sofa usually surrenders."
+   }
+  ]
+ },
+ {
+  "id": 3740,
+  "bio": "Quinn stacks shelves at Corner Larder on the Sandpiper road and drives the route with his toddler's shoes always in the footwell. His temper is quick, his apologies quicker, and both surprise him.",
+  "life": [
+   "I drive to Sandpiper before the gulls are awake. Oren's shoes ride in the footwell like passengers.",
+   "A driver cut me off by the pier and I honked something I am still apologising for in my head.",
+   "Uri at the stationers can fix my label printer by swearing at it in three languages.",
+   "I rehearse calm in the van. It lasts until the third roundabout."
+  ],
+  "island": [
+   "Sandpiper hotels light up early and pretend guests are already awake and thrilled.",
+   "The road from the Quarter to the beach tells on your mood by the pier."
+  ],
+  "friend": [
+   "Oren puts his shoes on the wrong feet and walks like a small penguin with opinions.",
+   "I wrote the honk apology on a napkin and left it in the van. Some courage, that napkin."
+  ],
+  "secret": "I practised saying sorry out loud in an empty car park. A gull watched. I felt judged and helped.",
+  "ties": [
+   {
+    "id": 3741,
+    "line": "Oren Sato wears shoes on the wrong feet and walks like he means it."
+   },
+   {
+    "id": 3820,
+    "line": "Jamal Rowe told me to breathe before the roundabout. It half works."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "I left a note on a windscreen. Polite. Too polite. Like a lawyer wrote it.",
+     "The driver found me at the Larder and read it back, word by word. I went red all the way to my ears."
+    ]
+   },
+   {
+    "lines": [
+     "He says his kid was in the car. That is the bit that will not leave my head."
+    ],
+    "choices": [
+     {
+      "say": "Say it to him plainly, not like a note.",
+      "reply": [
+       "I am sorry. There. No lawyer talk. Sorry about the honk and the shouting after. both."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "I will stand with you while you say it.",
+      "reply": [
+       "Would you? I might go red again, but at least I will finish the sentence."
+      ],
+      "fx": {
+       "stress": -5
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "He shook my hand. His kid waved from the car like nothing had happened, which helped.",
+     "I still talk to myself at roundabouts. Quieter now. Practising."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3741,
+  "bio": "Oren is three, wears his shoes on the wrong feet with total confidence, and keeps a stone in each pocket for emergencies. Quinn calls him the small foreman.",
+  "life": [
+   "Shoes on. Wrong feet. Still walking.",
+   "Stone pocket. Other stone pocket. Good.",
+   "Penguin walk to the van. Beep is Dad job.",
+   "Gull says sorry? Dad says sorry. Gull hungry."
+  ],
+  "island": [
+   "Beach sand stays in shoes all the way home. Dad shakes them at the door.",
+   "Pier lights are for ships and for me counting."
+  ],
+  "friend": [
+   "Ruth also has three. I give her the round stone. She gives me the flat one.",
+   "Dad practises sorry in the car park. I practise beep."
+  ],
+  "secret": "One stone is a dinosaur egg. Dad must not sit on it. It is in the left pocket.",
+  "ties": [
+   {
+    "id": 3740,
+    "line": "Dad beep less now. Good Dad. Stone pocket check."
+   },
+   {
+    "id": 3815,
+    "line": "Ruth Castellan trades stones at the fence. Fair trades only."
+   }
+  ]
+ },
+ {
+  "id": 3742,
+  "bio": "Adan is eighty-one, retired, and quick to argue with the hedge clippers he insists are rustling deliberately. June, his partner of fifty years, wins most rounds by changing the subject to cake.",
+  "life": [
+   "The neighbour's hedge leans. I lean back. June calls it diplomacy and brings cake.",
+   "I was quick-tempered at forty. At eighty-one I am quick and then tired, so it evens out.",
+   "Tess Dhillon, three doors down, waves like a mayor. I wave like a reluctant monument.",
+   "June hides my pruning shears when I start an argument with a shrub."
+  ],
+  "island": [
+   "Vicar Road was named for a man who lost three sermons to the wind. We keep the flag.",
+   "Students cut through our lane and learn the shortcut is uphill. It teaches humility."
+  ],
+  "friend": [
+   "June won our first argument in 1969 by laughing at the wrong moment. I have been losing happily since.",
+   "I keep a spare watering can for neighbours who water with enthusiasm and no aim."
+  ],
+  "secret": "I talk to the hedge because June planted it the year we married. Winning that argument would feel like losing her.",
+  "ties": [
+   {
+    "id": 3743,
+    "line": "June Quist ends my arguments with cake and better evidence. A dangerous woman."
+   },
+   {
+    "id": 3790,
+    "line": "Tess Dhillon waves from three doors down like she runs the street. She might."
+   }
+  ]
+ },
+ {
+  "id": 3743,
+  "bio": "June is eighty-one and has out-argued Adan for decades with cake, timing, and a sudden interest in his coat. She hides the pruning shears before trouble starts.",
+  "life": [
+   "Adan argues with the hedge. I argue with Adan about lunch. We are all occupied.",
+   "I hide the shears in the jam cupboard. He looks by the shed, furious and thirsty.",
+   "Tess Dhillon's wave starts my morning. I wave back and feel extremely official.",
+   "I still drive Adan's temper down the lane by offering cake at the exact right bend."
+  ],
+  "island": [
+   "Vicar Road students learn shortcuts the hard way, uphill, with maps upside down.",
+   "Our lane smells of cut grass and somebody else's dinner argument."
+  ],
+  "friend": [
+   "Adan planted that leaning hedge row for me when we married. He calls it a border. I call it June-proof.",
+   "I keep the good teapot for when the argument turns serious, which is to say, honest."
+  ],
+  "secret": "I wrote Adan a letter in 1970 and never gave it. He keeps pruning. I keep the letter in the good teapot tin.",
+  "ties": [
+   {
+    "id": 3742,
+    "line": "Adan Quist argues with shrubs and wins by staying upright longer than they do."
+   },
+   {
+    "id": 3567,
+    "line": "June Kowal and I compare hidden husbands, the things we hide to keep peace."
+   }
+  ]
+ },
+ {
+  "id": 3744,
+  "bio": "Sana works with boats at Tideway in Saltwick and drives between the village and the Quarter with a car full of rope ends. She owes money she talks about rarely and jokes about often.",
+  "life": [
+   "I can tell Saltwick rope by smell. Diesel, salt, and someone else's lunch.",
+   "My car carries rope, boots, and a tuba nobody claims. Mateo says it sounds better than it looks.",
+   "Soren, upstairs in antiques, prices a chair while I price a hull. We argue happily through the ceiling.",
+   "The money I owe sits like a stone in one pocket. I joke with the other pocket."
+  ],
+  "island": [
+   "Saltwick boats come in smelling of weather. The Quarter needs more weather, honestly.",
+   "The lighthouse blinks for ships and for students who swear they saw it wink."
+  ],
+  "friend": [
+   "Ruth and Mateo sing in the car. The tuba is a duet partner and complains in tune.",
+   "I keep a spare rope on the house stairs. Neighbours trip kindly over it."
+  ],
+  "secret": "I lent Mateo the tuba money and told Ruth it was a gift. She suspects both. She is right about both.",
+  "ties": [
+   {
+    "id": 3745,
+    "line": "Soren Ivers sells old chairs and sits in new worry. I sit him downstairs with tea."
+   },
+   {
+    "id": 3746,
+    "line": "Mateo Ivers plays a tuba that rattles our windows like friendly thunder."
+   },
+   {
+    "id": 3747,
+    "line": "Ruth Ivers hears the tuba money story coming before I finish it. Spooky girl."
+   }
+  ]
+ },
+ {
+  "id": 3745,
+  "bio": "Soren sells antiques at Tern and prices things by the stories attached, not the scratches. His most honest label said a chair had listened to four divorces and one good forgiving.",
+  "life": [
+   "I price a chair by who sat in it during bad news. Scratches are just punctuation.",
+   "Sana argues with the ceiling about hulls. I answer with chair legs. We are a very practical marriage.",
+   "A student brought me a spoon and a whole romance with it. I bought the spoon. The romance was free.",
+   "Mateo's tuba rattles my best window. I charge it rent in practice time."
+  ],
+  "island": [
+   "Antiques shops in the Quarter sell yesterday to people revising today.",
+   "Barley Avenue antiques upstairs complain through the floorboards about boat prices."
+  ],
+  "friend": [
+   "I kept a broken music box because its tune stops at the kind part. Customers hum the rest.",
+   "Ruth appraises my labels. She crossed out romantic and wrote accurate. I framed that too."
+  ],
+  "secret": "The four-divorce chair is mine to sit in. I am not selling it because it already knows my bad news by heart.",
+  "ties": [
+   {
+    "id": 3744,
+    "line": "Sana Ivers argues about boats through the ceiling and wins on points."
+   },
+   {
+    "id": 3746,
+    "line": "Mateo Ivers pays his tuba rent by rattling my shop window politely."
+   },
+   {
+    "id": 3747,
+    "line": "Ruth Ivers edits my antique labels into truth. Ruthless. Accurate, though."
+   }
+  ]
+ },
+ {
+  "id": 3746,
+  "bio": "Mateo is seventeen, plays a tuba that rattles windows, and wants to study how harbours move water. Ruth, his twin, thinks he practices through walls on purpose for her revision.",
+  "life": [
+   "I practise tuba in the stairwell because the echo does half the work and all the showing off.",
+   "Ruth says my low notes shake her paint water. She is right and paints anyway.",
+   "Mum lent me tuba money and called it a gift. Dad called it rent. Everyone is kind in a different currency.",
+   "I want marine physics, which is a grand way of saying I watch puddles professionally."
+  ],
+  "island": [
+   "The Quarter echo in stairwells is free tuition for brass players.",
+   "Saltwick suits Mum, but the commute makes her car smell of rope forever. We love it."
+  ],
+  "friend": [
+   "Ruth painted my tuba case with a whale. It honks respectfully now, in whale colours.",
+   "I once played so low the antiques rattled in formation. Dad applauded through the floor."
+  ],
+  "secret": "I failed one physics test and told nobody. I keep redoing it in pencil at night until it behaves.",
+  "ties": [
+   {
+    "id": 3744,
+    "line": "Mum Sana Ivers lent me tuba money and called it a gift. I have not forgotten."
+   },
+   {
+    "id": 3745,
+    "line": "Dad Soren Ivers charges the tuba rent in window rattles. Fair tenancy."
+   },
+   {
+    "id": 3747,
+    "line": "Ruth Ivers paints the ripples my tuba makes in her water cup."
+   }
+  ]
+ },
+ {
+  "id": 3747,
+  "bio": "Ruth is Mateo's twin and paints ripples, rain, and any water that moves after her brother plays. She knows the tuba money story before Sana finishes telling it.",
+  "life": [
+   "Mateo plays. My paint water ripples. That is not a metaphor, that is Tuesday.",
+   "I label Dad's antiques truthfully. Romantic is not a condition report.",
+   "Mum jokes about money owing and I hear the serious bit underneath. Twins hear luggage.",
+   "I painted Oren Sato's stone collection once. He said the dinosaur one needed spots."
+  ],
+  "island": [
+   "Barley Avenue windows rattle in bass weather. Mateo makes his own.",
+   "The Quarter rain makes everyone painters or philosophers. Usually both, badly."
+  ],
+  "friend": [
+   "I know where the tuba money came from and where it went. Mum knows I know. Nobody says it loudly.",
+   "Mateo's whale painting on his case is my best work. He honks it daily."
+  ],
+  "secret": "I painted Mum a picture she thinks is abstract. It is our car, the tuba, and the money leaving in different directions.",
+  "ties": [
+   {
+    "id": 3744,
+    "line": "Mum Sana Ivers jokes about the tuba money. I hear the serious note underneath."
+   },
+   {
+    "id": 3745,
+    "line": "Dad Soren Ivers sells a chair that listened to four divorces. Mine is the forgiving."
+   },
+   {
+    "id": 3746,
+    "line": "Mateo Ivers plays tuba. My paint ripples. We call it collaboration."
+   }
+  ]
+ },
+ {
+  "id": 3748,
+  "bio": "Goran is nineteen, works the Harrow Kebab grill under Maren, and drives deliveries in a car whose horn plays half a tune. His sister Farah checks his oil and his confidence weekly.",
+  "life": [
+   "Maren taught me order by smell. If it smells apologetic, it is a student's third attempt.",
+   "My car horn plays half a tune. People finish it at crossings. I never know if that is traffic law.",
+   "Farah checks my oil like a priest checks conscience. Weekly, quietly, completely.",
+   "Yusuf at the deli sends me customers who want decisions made for them. I decide, kindly."
+  ],
+  "island": [
+   "Drift Avenue at student hour is scooters, horns, and my half tune finishing itself.",
+   "The university queue for kebabs forms a weather system of its own."
+  ],
+  "friend": [
+   "I once delivered to a lecture hall and the whole row applauded the chips. Maren took credit.",
+   "Farah fixed my horn to play less. It plays more proudly now."
+  ],
+  "secret": "I practise the full horn tune in the car park after closing. Farah heard once and said walking was fine too.",
+  "ties": [
+   {
+    "id": 3749,
+    "line": "Farah Novak checks my oil and my nerve weekly. Both were low once."
+   },
+   {
+    "id": 3731,
+    "line": "Yusuf Tarrant sends me indecisive sandwich customers. I feed them decisions."
+   },
+   {
+    "id": 3745,
+    "line": "Soren Ivers sold me a chair shaped like my driving posture. Useful."
+   }
+  ]
+ },
+ {
+  "id": 3749,
+  "bio": "Farah works at the Water Works in Copper Row and keeps Goran's car alive with weekly oil checks. She trusts gauges, distrusts compliments, and drinks tea standing up.",
+  "life": [
+   "Tea standing up tastes better. Do not ask me to science it.",
+   "Goran sings to his oil dipstick. I pretend it is a maintenance ritual and let him have it.",
+   "Copper Row water smells of iron before rain. The pipes announce weather early.",
+   "I check gauges the way some people check faces. Both tell you a story first."
+  ],
+  "island": [
+   "Copper Row remembers the smelter in its fences. The metal leans history-wards.",
+   "The Quarter students think water arrives by magic. It arrives by Farah and friends."
+  ],
+  "friend": [
+   "Goran's horn plays half a tune. I removed the wrong wire once and it played apologies for a week.",
+   "I keep the dipstick cloth in my pocket. It has seniority over Goran."
+  ],
+  "secret": "I still keep the first spanner I was given, engraved wrong. The wrong spelling is why I kept it.",
+  "ties": [
+   {
+    "id": 3748,
+    "line": "Goran Novak sings to the dipstick. I let him. The car runs better for morale."
+   },
+   {
+    "id": 3569,
+    "line": "Brisa Dhillon brings tea to the works gate. Standing up, as is correct."
+   }
+  ]
+ },
+ {
+  "id": 3750,
+  "bio": "Maren works Birch Farm in Greenmarch and commutes with a thermos she refuses to discuss. Her daughter Farah wants to direct traffic for every living creature in the Quarter.",
+  "life": [
+   "I drive to Greenmarch past fields that argue about seasons in colour.",
+   "Farah once directed the ducks across Barley Avenue with a ruler. Traffic obeyed. Ducks also obeyed.",
+   "Wes Halloran borrows my farm stories for lectures and improves them into sociology.",
+   "I mend gloves with red thread. A red mend is a signature, not a mistake."
+  ],
+  "island": [
+   "Greenmarch barns glow red at dusk like the fields are embarrassed by the sun.",
+   "The Quarter clocks are late but the farm cows are punctual about complaints."
+  ],
+  "friend": [
+   "Farah would wave every car through like royalty. I told her royalty still wears seatbelts.",
+   "I keep one red-threaded glove from my first harvest. It holds no hand now, only history."
+  ],
+  "secret": "I learned to drive in reverse around the barn to impress a boy who left. The barn still knows. I never tell Farah.",
+  "ties": [
+   {
+    "id": 3751,
+    "line": "Farah Dray directs ducks with a ruler. The ducks, to their credit, follow orders."
+   },
+   {
+    "id": 3733,
+    "line": "Wes Halloran turns my farm stories into lectures. I charge him in cakes."
+   }
+  ]
+ },
+ {
+  "id": 3751,
+  "bio": "Farah is seventeen and loves the police for stopping traffic so her school crossing feels important. She has directed ducks with a ruler and would happily do it daily.",
+  "life": [
+   "A police officer waved the whole crossing through and looked at me like I counted. I counted extra.",
+   "I directed ducks across Barley Avenue with a ruler. Orderly ducks. We had a system.",
+   "Mum's red-thread gloves are signatures. Mine will be hi-vis, eventually.",
+   "Yusuf at the deli lets me carry trays. He calls it governance practice."
+  ],
+  "island": [
+   "The Quarter crossing at school-out is a small parliament of backpacks.",
+   "Ducks have right of way if you ask them nicely with a ruler."
+  ],
+  "friend": [
+   "I wrote a thank-you note to the crossing officer. He kept it in his hat band until it faded.",
+   "Mum drove the barn in reverse to impress someone. I found out from the barn itself, emotionally."
+  ],
+  "secret": "I practise traffic hand signals in my bedroom mirror. The mirror waves back. It is very compliant.",
+  "ties": [
+   {
+    "id": 3750,
+    "line": "Mum Maren Dray mends gloves in red thread and signatures her work like art."
+   },
+   {
+    "id": 3731,
+    "line": "Yusuf Tarrant lets me carry deli trays. Governance training, he says."
+   }
+  ]
+ },
+ {
+  "id": 3752,
+  "bio": "Clara works at Birch Partners in Midtown and keeps other people's deadlines in a blue folder that has outlasted three jobs. She owes money she discusses in numbers but feels in weather.",
+  "life": [
+   "The blue folder has survived longer than my last office chair. It contains everyone's panic, filed.",
+   "Jonas Iqbal, same building, lends me his quiet for phone calls. I repay him in kettle gossip, which I should avoid mentioning.",
+   "I like police on our street. They make the drama feel somebody else's for an hour.",
+   "My money worries arrive at night like weather through a cracked window. I close it with lists."
+  ],
+  "island": [
+   "Midtown folders multiply if you look away. I look away rarely and still they scheme.",
+   "The tower offices hum. The Quarter hums back, tuneless and human."
+  ],
+  "friend": [
+   "A client once apologised to my folder instead of me. We both felt seen.",
+   "I keep the first blue folder's bent corner as a warning with personality."
+  ],
+  "secret": "One page in the folder is my own debt plan, written backwards so nobody can read it over my shoulder.",
+  "ties": [
+   {
+    "id": 3762,
+    "line": "Jonas Lomax sells books and once sold me calm disguised as a novelty ruler."
+   },
+   {
+    "id": 3940,
+    "line": "Jonas Iqbal lends me quiet for phone calls and asks for nothing. Suspicious saint."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "The blue folder is heavy today. Mostly mine, if we are being precise, which I am paid to be.",
+     "A letter came about a payment I missed. It is very polite and very final sounding."
+    ]
+   },
+   {
+    "lines": [
+     "I have rewritten the reply six times. Each version sounds braver and less true."
+    ],
+    "choices": [
+     {
+      "say": "Send the shortest true version. I will sit here while you do.",
+      "reply": [
+       "Short and true. Six drafts and you pick the plain one. That is probably correct, annoyingly."
+      ],
+      "fx": {
+       "trust": 0.04
+      }
+     },
+     {
+      "say": "Phone them with me nearby. No need to face the pause alone.",
+      "reply": [
+       "You would listen for the pauses? Then yes. I can do hard things with an audience of one."
+      ],
+      "fx": {
+       "stress": -4
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "They agreed a plan, in writing, with kinder numbers. I filed it in blue, forwards this time.",
+     "The folder is lighter. Weather through the window feels less personal now."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3753,
+  "bio": "Greta works at Kestrel General Hospital and drives to shifts with her partner Jamal, singing to keep them both awake. She likes the police who escort ambulances and never make it drama.",
+  "life": [
+   "Jamal and I harmonise badly on the drive in. The road improves our confidence anyway.",
+   "A police escort once cleared our way and I felt proud for strangers. That is a good shift habit.",
+   "Ruth Tarrant, six, once told me my badge was upside down. It was. She was right for a week.",
+   "I keep a spare pen in my shoe during long nights. The shoe survives. The pen is a legend."
+  ],
+  "island": [
+   "Hospital nights in the Quarter have their own weather, all fluorescent and kind.",
+   "Barley Avenue students leave thank-you notes on the hospital wall in spring. We read them on breaks."
+  ],
+  "friend": [
+   "Jamal sings the low harmony and apologises to it. I tell him the road does not mind.",
+   "I once wore one shoe full of notes to a quiet ward. The notes were for courage, not cheating."
+  ],
+  "secret": "I still keep that first full shoe of notes. It smells of new leather and panic. I open it before hard shifts.",
+  "ties": [
+   {
+    "id": 3754,
+    "line": "Jamal Orme sings low harmony on the drive in and apologises to the road."
+   },
+   {
+    "id": 3757,
+    "line": "Ruth Tarrant told me my badge was upside down. She was correct."
+   }
+  ]
+ },
+ {
+  "id": 3754,
+  "bio": "Jamal works at the hospital alongside Greta and provides low harmony on night drives. He is careful with patients, careless with his own gloves, and beloved by the lift.",
+  "life": [
+   "I sing the low part. Greta sings the brave part. The road keeps time badly and kindly.",
+   "My gloves vanish nightly. Greta finds them in the car door like eggs. I do not ask how.",
+   "Elif Jensen asked me to fix a toy ambulance. I did, in the staff room, with great ceremony.",
+   "Night shifts teach you which corridors hum. Ours hums in B flat, I swear."
+  ],
+  "island": [
+   "The hospital at night is a small town with better lighting and worse coffee.",
+   "The Quarter students wave at lit windows. We wave back from the wrong floor by accident."
+  ],
+  "friend": [
+   "Greta keeps a pen in her shoe. I keep mine behind my ear and lose it with style.",
+   "I apologised to the lift once and it answered with a ding. We understood each other."
+  ],
+  "secret": "I practised the toy ambulance siren in the staff room. Greta heard and pretended the corridor did it.",
+  "ties": [
+   {
+    "id": 3753,
+    "line": "Greta Orme keeps courage notes in her shoe. I keep losing pens behind my ear."
+   },
+   {
+    "id": 3943,
+    "line": "Elif Jensen asked me to fix her toy ambulance. I did, with ceremony."
+   }
+  ]
+ },
+ {
+  "id": 3755,
+  "bio": "Ruth runs the Anchor Rest counter and drives with one accurate opinion about every pot-hole on Beacon Road. Her children, Ruth junior, Farid, and Oona, run her in shifts.",
+  "life": [
+   "I know which pot-hole wobbles a pram and which one wobbles a bicycle. Beacon Road is my atlas.",
+   "Gareth trusts the police crossing. I trust the crossing and the cake behind it.",
+   "Farid fixes things and announces them. Oona fixes moods quietly. Little Ruth fixes nothing and leads.",
+   "Regulars order by storm. Sunny means soup gossip. Rain means somebody's cousin."
+  ],
+  "island": [
+   "The Anchor Rest University branch is where students revise and lie about revising.",
+   "Beacon Road floods with bicycles after lectures and with opinions after matches."
+  ],
+  "friend": [
+   "Farid once repaired our till drawer with a spoon and confidence. It opens like a secret now.",
+   "I keep a pot-hole map in my head for prams. Gareth calls it traffic planning. I call it Tuesday."
+  ],
+  "secret": "I named a pot-hole after my first boyfriend. Gareth knows. He drives around it with respect.",
+  "ties": [
+   {
+    "id": 3756,
+    "line": "Gareth Tarrant trusts crossings and cake in that order. Sensible man."
+   },
+   {
+    "id": 3757,
+    "line": "Ruth Tarrant, small Ruth, leads the house like a weather system with opinions."
+   },
+   {
+    "id": 3758,
+    "line": "Farid Tarrant fixes the till with a spoon and announces it like a pilot."
+   },
+   {
+    "id": 3759,
+    "line": "Oona Tarrant fixes moods quietly and leaves no paperwork, which is her superpower."
+   }
+  ]
+ },
+ {
+  "id": 3756,
+  "bio": "Gareth teaches at Kestrel University and likes the police crossing outside the gates more than any syllabus. He is father to three Tarrants who treat home as a small republic.",
+  "life": [
+   "The crossing officer knows my children by backpack colour. I trust a man with that filing system.",
+   "Ruth senior maps pot-holes for prams. I map them for bicycles and lost dignity.",
+   "Farid repairs things aloud. Oona repairs people quietly. Little Ruth repairs nothing and is in charge.",
+   "I lecture on maps. At home I am outvoted by a six-year-old with a flag."
+  ],
+  "island": [
+   "The university gates crossing is the calmest border on the island at eight in the morning.",
+   "Beacon Road students learn potholes by surprise, which is a curriculum."
+  ],
+  "friend": [
+   "I once lost a lecture to a busker outside and let him finish. The students took notes. Of the busker.",
+   "Oona edits my handouts with a red pen and no mercy, which is love in academic dress."
+  ],
+  "secret": "I keep my own pot-hole map, worse than Ruth's, in my jacket. I would rather be corrected by her than right alone.",
+  "ties": [
+   {
+    "id": 3755,
+    "line": "Ruth Tarrant maps pot-holes like a general. I follow her flag with a bicycle."
+   },
+   {
+    "id": 3759,
+    "line": "Oona Tarrant edits my handouts in red and improves my honesty."
+   }
+  ]
+ },
+ {
+  "id": 3757,
+  "bio": "Small Ruth is six and leads the Beacon Road house with a flag she made from a pillowcase. Her big sister Oona and brother Farid take orders, mostly.",
+  "life": [
+   "Flag means meeting. Pillowcase flag means important meeting.",
+   "Farid fixes things loud. Oona fixes feelings quiet. I fix nobody. I lead.",
+   "Greta badge was upside down. I told her. Myself Ruth told a grownup. Correctly.",
+   "Pot-hole by the shop is a jump if you run. Do not run. Walk like a leader."
+  ],
+  "island": [
+   "Beacon Road potholes are jumps for leaders only.",
+   "University students wave at my flag. They understand republics."
+  ],
+  "friend": [
+   "Oona makes the flag meetings end with cake. Good sister. Good law.",
+   "Farid fixed the till with a spoon. I inspected. Spoon passed."
+  ],
+  "secret": "The pillowcase flag has a smaller flag inside it for secret meetings. Farid is not invited to secret. He repairs too loud.",
+  "ties": [
+   {
+    "id": 3755,
+    "line": "Mum Ruth maps potholes. I jump only the leader one."
+   },
+   {
+    "id": 3756,
+    "line": "Dad Gareth maps worse. I allow it. He is learning."
+   },
+   {
+    "id": 3758,
+    "line": "Farid Tarrant fixes loud. Secret meetings cannot have loud."
+   },
+   {
+    "id": 3759,
+    "line": "Oona Tarrant ends meetings with cake. Best law ever."
+   }
+  ]
+ },
+ {
+  "id": 3758,
+  "bio": "Farid is thirteen, repairs things with spoons, paperclips, and announcements, and keeps Viktor's wind-up birds flying sideways. He likes police hats and hates being called careful.",
+  "life": [
+   "I fixed the till with a spoon. It opens like a secret now. Mum says announcements are extra.",
+   "Viktor's penguin walks sideways since my paperclip. He says sideways is a style.",
+   "Little Ruth holds secret flag meetings and excludes me for loudness. Unfair. Accurate, but unfair.",
+   "Oona fixes moods. I fix hinges. Between us the house functions."
+  ],
+  "island": [
+   "Beacon Road has a crossing officer who knows backpack colours. That is real filing.",
+   "The toy shop birds look at me like veterans. Sideways veterans."
+  ],
+  "friend": [
+   "I once fixed a chair with tape and a speech. Dad sat in it carefully for a month.",
+   "Oona told me to announce less and listen more. I announced that I would listen more."
+  ],
+  "secret": "One drawer in my room is full of almost-fixed things. I visit them like patients. Guilty, hopeful patients.",
+  "ties": [
+   {
+    "id": 3730,
+    "line": "Viktor Tarrant lets me repair his birds with paperclips. Sideways is a style."
+   },
+   {
+    "id": 3755,
+    "line": "Mum Ruth maps pot-holes for prams. I map them for bicycles, badly."
+   },
+   {
+    "id": 3757,
+    "line": "Ruth Tarrant holds secret meetings without me. Loudness is my crime."
+   }
+  ]
+ },
+ {
+  "id": 3759,
+  "bio": "Oona is fifteen and edits everyone, including her father's handouts, in red pen. She fixes moods in the Tarrant house and keeps the small republic running without a flag.",
+  "life": [
+   "I edit Dad's handouts. Red pen, no mercy, all love. He pretends to be wounded professionally.",
+   "Little Ruth runs flag meetings. I end them with cake, which is constitutional.",
+   "Farid announces repairs. I announce nothing and everyone feels repaired anyway.",
+   "Mum's pot-hole map is accurate. My mood map of the house is more accurate."
+  ],
+  "island": [
+   "Beacon Road potholes are the only honest map of the Quarter.",
+   "The crossing officer and his backpack colours are a better system than the university timetable."
+  ],
+  "friend": [
+   "I once hid Dad's red pen to test him. He borrowed three. Resilience, that man.",
+   "Small Ruth's secret inner flag exists. I have seen it. I am a trusted traitor."
+  ],
+  "secret": "I keep the worst draft of everything I write. One day I will publish the drafts and watch the Quarter faint.",
+  "ties": [
+   {
+    "id": 3756,
+    "line": "Dad Gareth Tarrant borrows three red pens when I hide one. He learns slowly."
+   },
+   {
+    "id": 3757,
+    "line": "Ruth Tarrant has an inner flag. I am sworn to secrecy and cake."
+   },
+   {
+    "id": 3758,
+    "line": "Farid Tarrant announces repairs. I repair moods. Teamwork."
+   }
+  ]
+ },
+ {
+  "id": 3760,
+  "bio": "Nikhil works high up at Meridian Tower and comes down to Drift Lane each evening carrying the day in his shoulders. His son Yusuf is asleep, or pretending, most arrivals.",
+  "life": [
+   "The tower lifts make small talk unavoidable. I have become fluent in weather between floors.",
+   "Yusuf pretends sleep when I get in. His breathing gives a thorough performance review.",
+   "Jonas Iqbal and I share a building with opposite opinions about meetings. We are both right, alternately.",
+   "I keep a paper map of my desk drawers because the tower keeps rearranging my courage."
+  ],
+  "island": [
+   "Meridian Tower makes the whole city look arranged. It is not. I have proof by drawer.",
+   "Drift Lane students leave revision mugs on every sill. The sills are the Quarter's second library."
+  ],
+  "friend": [
+   "Yusuf once rearranged my desk by colour. Clients complimented the chaos as strategy.",
+   "I miss the ground floor lifts where nobody performs calm. Ground floor calm is honest."
+  ],
+  "secret": "I take the stairs down two floors daily to remember my legs. I tell nobody because the lifts would gossip.",
+  "ties": [
+   {
+    "id": 3761,
+    "line": "Yusuf Kowal pretends to be asleep when I come home. Bad actor, good son."
+   },
+   {
+    "id": 3940,
+    "line": "Jonas Iqbal holds opposite meeting opinions to mine. We rotate being right."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "The tower rearranged my team today. New desk, new neighbour, same lift small talk.",
+     "I smiled through it so hard my face ached by the third floor."
+    ]
+   },
+   {
+    "lines": [
+     "At home Yusuf had colour-sorted my papers again. Beautiful. Useless. He watched my face for the verdict."
+    ],
+    "choices": [
+     {
+      "say": "Tell him the chaos worked. Let him keep the system one more day.",
+      "reply": [
+       "I did. He beamed, then filed my apology under colour as well. The tower could learn from a seventeen-year-old."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Show him your drawer map. Let him beat the tower at its own game.",
+      "reply": [
+       "He studied it like scripture. Said the tower rearranges courage because it fears organised drawers."
+      ],
+      "fx": {
+       "trust": 0.02
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "We compromised. Colour for his shelf, drawers for mine, lift silence on Fridays.",
+     "I take the stairs down two floors still. Some systems survive towers."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3761,
+  "bio": "Yusuf is seventeen, colour-sorts his father's papers, and owes money he earned back in a week of odd jobs. He pretends to sleep when Nikhil arrives and fails at breathing quietly.",
+  "life": [
+   "Dad's papers by colour. Blue is urgent, red is meetings, yellow is pretend urgent. I am a filing ministry.",
+   "I owe a neighbour for a broken phone screen I caused skateboarding. I paid in instalments and apologies.",
+   "Maren Dray once let me sit at her farm gate and think. It was quieter than any desk.",
+   "I pretend sleep at Dad's arrival. He pretends not to notice. We are both professionals."
+  ],
+  "island": [
+   "Drift Lane sills hold revision mugs like a second library with worse lighting.",
+   "The tower dominates the Quarter skyline and my father's shoulders equally."
+  ],
+  "friend": [
+   "Dad's drawer map is sacred. I colour-coded around it, not through it. That is diplomacy.",
+   "I keep the broken phone screen in my pocket sometimes. A debt reminder with edges."
+  ],
+  "secret": "I skateboarded through the stairwell once at dawn. I have never told Dad. The stairwell remembers, I think.",
+  "ties": [
+   {
+    "id": 3760,
+    "line": "Dad Nikhil Kowal takes stairs down two floors. I know. The lifts told me via gravity."
+   },
+   {
+    "id": 3750,
+    "line": "Maren Dray let me think at her farm gate. Quieter than any office."
+   }
+  ]
+ },
+ {
+  "id": 3762,
+  "bio": "Jonas keeps Tolland Books and lets customers read first chapters standing up, like people in a waiting room for a train that might be interesting. His children Adan and Brisa guard the poetry shelf.",
+  "life": [
+   "A first chapter standing up is a promise. I stock promises near the door.",
+   "Brisa shelters the poetry shelf from browsers who only want the sad bits. Adan shelters everyone from boredom.",
+   "I drive a car with a book-shaped dent from a dropped atlas. The atlas won.",
+   "Clara Brandt buys novelty rulers and apologises to them. I sell her calm in stationery form."
+  ],
+  "island": [
+   "Barley Avenue bookshop smells of rain coming through a door left open for students.",
+   "The Quarter reads standing up, walking down, and arguing in doorways."
+  ],
+  "friend": [
+   "Brisa once hid a book she thought I would shelve wrong. It was a love story. I shelved it by heartbreak instead.",
+   "Adan keeps a list of customers who return books with sandwiches inside. He fines them in jokes.",
+   "Clara Brandt apologises to novelty rulers. I sell her the calm ones."
+  ],
+  "secret": "I keep one unsold book behind the counter that I read instead of sleeping. It is about a lighthouse keeper who hated heights.",
+  "ties": [
+   {
+    "id": 3763,
+    "line": "Adan Lomax fines sandwich-book borrowers in jokes. The jokes are strict."
+   },
+   {
+    "id": 3764,
+    "line": "Brisa Lomax guards poetry from sad-bit hunters. She is fearless with a bookmark."
+   }
+  ]
+ },
+ {
+  "id": 3763,
+  "bio": "Adan is twelve and runs unofficial fines for people who return library books with sandwiches inside. He works the bookshop till with the confidence of a customs officer.",
+  "life": [
+   "Sandwich in book equals one joke fine. Double sandwich equals two. I am merciful.",
+   "Brisa guards poetry like a dragon with better hair. I guard boredom. Both posts matter.",
+   "Dad stocks promises near the door. I move the boring ones back. Quality control.",
+   "Farah Pell once returned a book with a ticket stub and a love note. I fined her nothing. Romance exemption."
+  ],
+  "island": [
+   "Barley Avenue smells of book rain and students pretending not to be late.",
+   "The bookshop door gives a little bell squeak. Romance exemption applies to squeaks too."
+  ],
+  "friend": [
+   "I keep the list of sandwich offences in the till. Dad pretends not to read it daily.",
+   "Brisa hid a book Dad shelved by heartbreak. She was right. I testified."
+  ],
+  "secret": "I once fined Dad one joke for a sandwich in the atlas. He paid in full, with a pickle.",
+  "ties": [
+   {
+    "id": 3762,
+    "line": "Dad Jonas Lomax stocks promises by the door. I patrol for boring ones."
+   },
+   {
+    "id": 3764,
+    "line": "Brisa Lomax guards poetry from sad-bit hunters. I guard cheese."
+   }
+  ]
+ },
+ {
+  "id": 3764,
+  "bio": "Brisa is seventeen and protects the poetry shelf at Tolland Books from people who only come for the sad bits. She hid one love story from her father because he shelved by heartbreak.",
+  "life": [
+   "Poetry is not a sadness vending machine. I say this hourly, in a librarian voice I invented.",
+   "Dad shelves by heartbreak. I re-shelve by hope and commit minor paperwork crimes.",
+   "Adan fines sandwich readers. I fine people who dog-ear pages, in sighs, which are heavier.",
+   "Petra Ekman downstairs waters our window box and rates the poems by watering."
+  ],
+  "island": [
+   "Barley Avenue bookshop is a waiting room for a train that might be interesting.",
+   "The Quarter students buy one poem and quote it for a month, incorrectly."
+  ],
+  "friend": [
+   "I hid the love story behind the atlases. Dad found it by heartbreak instinct and forgave me by shelving it near hope.",
+   "Adan testified for me at the poetry tribunal. There is no tribunal. There should be."
+  ],
+  "secret": "One poem in the shop is mine, unsigned, about a till bell. Adan has guessed. He guards it now too.",
+  "ties": [
+   {
+    "id": 3762,
+    "line": "Dad Jonas Lomax shelves by heartbreak. I commit hopeful re-shelving crimes."
+   },
+   {
+    "id": 3763,
+    "line": "Adan Lomax patrols sandwiches. I patrol dog-ears. The shop is safe."
+   },
+   {
+    "id": 3900,
+    "line": "Petra Ekman waters our window box and rates poems by watering. Harsh judge."
+   }
+  ]
+ },
+ {
+  "id": 3765,
+  "bio": "Tess works at Sandpiper Rescue and drives the coast road like it owes her an explanation. She knows Jonas Lomax by his bookshop bell and Goran by his half-tune horn.",
+  "life": [
+   "Rescue work is mostly waiting, then being exactly calm when waiting stops.",
+   "Goran's horn plays half a tune at the pier crossing. I have finished it in my head a hundred times.",
+   "Jonas's bookshop bell squeaks in B flat. Useful for locating booksellers in fog, emotionally.",
+   "I drive home past hotels lighting up and pretend I am a guest arriving somewhere kinder."
+  ],
+  "island": [
+   "Sandpiper pier lights look reversed from the rescue station, like the town is upside down being polite.",
+   "The coast road tells you your mood by which hotel sign you read first."
+  ],
+  "friend": [
+   "I once talked a stranded swimmer through box breathing while the tide kept interrupting. Team effort, tide included.",
+   "Rafi Sorrel brings me spare batteries and stronger tea. I bring him back alive and unimpressed."
+  ],
+  "secret": "I keep a pebble from every rescue. The jar is heavy. It is the only weight I carry on purpose.",
+  "ties": [
+   {
+    "id": 3748,
+    "line": "Goran Novak honks half a tune at the pier. I finish it silently and drive on."
+   },
+   {
+    "id": 3762,
+    "line": "Jonas Lomax keeps a book I read instead of sleeping. He knows it. We manage."
+   }
+  ]
+ },
+ {
+  "id": 3766,
+  "bio": "Dara works at Kestrel General Hospital and drives home listening to the building hum settle. Her brother Farid owes money at the Sandpiper deli, and she keeps his spare keys and his secrets separately labelled.",
+  "life": [
+   "Hospital corridors hum in different keys. I know which ward is settling by its pitch.",
+   "Farid's spare key lives in my drawer with a label only I can read. Brother, contained.",
+   "I like police on the ward door at night. They make the quiet feel supervised, not empty.",
+   "A patient taught me to fold a fitted sheet by walking me through it slowly. I still do it his way."
+  ],
+  "island": [
+   "The hospital at night is a town where corridors hum and nobody sleeps in the right key.",
+   "Barley Avenue at dawn smells of deliveries and students discovering breakfast."
+  ],
+  "friend": [
+   "Farid once brought the deli to the ward in a bag. Sandwiches for night staff are a love language.",
+   "I labelled his key brother, contained. He labelled mine sister, supreme."
+  ],
+  "secret": "I keep the sheet-folding instructions taped inside our hall cupboard. The patient who taught me moved away. The sheet remembers.",
+  "ties": [
+   {
+    "id": 3767,
+    "line": "Farid Marsh owes money and sandwiches in equal measure. I hold his key, not his debts."
+   },
+   {
+    "id": 3683,
+    "line": "Cato Marsh shares my surname and my opinion that corridors should hum lower."
+   }
+  ]
+ },
+ {
+  "id": 3767,
+  "bio": "Farid works at Corner Larder in Sandpiper and owes money he repays in sandwiches, apologies, and one memorable repaired shelf. His sister Dara holds his spare key and his dignity in separate drawers.",
+  "life": [
+   "I owe money and pay it in sandwiches. The sandwiches are excellent. The owing is less so.",
+   "Dara labels my spare key brother, contained. I labelled hers sister, supreme. Diplomacy.",
+   "I drive the coast road with the windows down and sing to the gulls. They remain critics.",
+   "Mateo Varga, nine, once traded me a drawing for chips. The drawing is on the deli wall now."
+  ],
+  "island": [
+   "Sandpiper Larder serves hotel guests who ask for the beach view from an indoor counter. We point.",
+   "The coast road at closing smells of salt and somebody else's holiday."
+  ],
+  "friend": [
+   "I repaired a deli shelf with a bread knife handle and prayer. It holds. Mostly held. It taught me humility.",
+   "Dara brought night staff my sandwiches once and introduced me as a debt with lettuce."
+  ],
+  "secret": "I keep one sandwich wrapper from the first debt I paid off. It is in my apron pocket, washed and folded flat as a flag.",
+  "ties": [
+   {
+    "id": 3766,
+    "line": "Dara Marsh holds my key and labels me contained. Sister is a security system."
+   },
+   {
+    "id": 3812,
+    "line": "Noor Castellan once fed half my shift when the till sulked. Legend."
+   }
+  ]
+ },
+ {
+  "id": 3768,
+  "bio": "Farid works Saltwind Farm in Greenmarch and drives home with soil under his nails like a uniform. His partner Luca fires pottery hot-tempered and kind, and their son Marek argues with both.",
+  "life": [
+   "Soil under nails at dinner is a farm badge. Luca makes me wash up to the elbow on Sundays.",
+   "Marek argues with the weather forecast. The forecast, so far, is winning.",
+   "I drive past the Quarter with the window down so Greenmarch can follow me home a little.",
+   "Greta Orme once brought hospital tea to the farm gate. Kindness travels well in a flask."
+  ],
+  "island": [
+   "Greenmarch fields change colour faster than students change opinions. Both are seasonal.",
+   "Hawthorn Road smells of rain on leaves and Luca's kiln cooling down."
+  ],
+  "friend": [
+   "Luca threw a pot that looks exactly like Marek's scowl. It holds pencils now, scowling usefully.",
+   "I taught Marek to read rain by smell. He argues with it in both languages."
+  ],
+  "secret": "I keep the first handful of soil I ever earned wages near, in a jar by the door. Luca waters it symbolically. Very funny, Luca.",
+  "ties": [
+   {
+    "id": 3769,
+    "line": "Luca Laird fires pots hot and tempers hotter, then makes tea like an apology with steam."
+   },
+   {
+    "id": 3770,
+    "line": "Marek Laird argues with forecasts. The forecast is ahead on points."
+   },
+   {
+    "id": 3753,
+    "line": "Greta Orme brought tea to our farm gate once. Still counts as hospitality history."
+   }
+  ]
+ },
+ {
+  "id": 3769,
+  "bio": "Luca throws pottery at Kiln and drives home rehearsing apologies for his temper. He made a pot shaped like his son Marek's scowl, which now holds pencils and grudges equally well.",
+  "life": [
+   "I throw a pot shaped like Marek's scowl. It holds pencils. He holds grudges. Both useful.",
+   "Farid washes soil to the elbow on Sundays. I watch and learn about patience from a sink.",
+   "My temper rises fast and cools in the kiln room. The pots forgive sooner than I do.",
+   "Clara Gant once bought a chipped bowl and called the chip a door. Salesmanship is kindness with clay."
+  ],
+  "island": [
+   "The pottery kiln makes Hawthorn Road warm at the edges, like the street is blushing.",
+   "Greenmarch mud follows Farid home and gets promoted to farm story."
+  ],
+  "friend": [
+   "Marek scowled at the scowl pot for an hour, then used it. Victory, in pencil form.",
+   "I keep my first collapsed pot. It is a birdbath for sparrows who enjoy irony."
+  ],
+  "secret": "I rehearse apologies to the kiln when temper gets ideas. The kiln answers with ticking осты cooling clay, which is fair.",
+  "ties": [
+   {
+    "id": 3768,
+    "line": "Farid Laird carries Greenmarch soil home in his nails. I supply the sink sermon."
+   },
+   {
+    "id": 3770,
+    "line": "Marek Laird inherited my temper and out-argues forecasts. The pot holds both."
+   }
+  ]
+ },
+ {
+  "id": 3770,
+  "bio": "Marek is fourteen, quick-tempered, and currently losing an argument with the weather forecast. His fathers Farid and Luca take turns losing arguments with him, by design.",
+  "life": [
+   "The forecast said rain. My dad said maybe. The rain arrived like it owned the field. I respect that.",
+   "Dad Luca made a scowl pot. I use it for pencils and pretend it is not a portrait.",
+   "I argue with both fathers and lose politely at dinner. The potatoes referee.",
+   "Maren Halloran once fed me after a row and said nothing wise. That was the wise part."
+  ],
+  "island": [
+   "Hawthorn Road smells of kiln and argument, in that order, daily.",
+   "Greenmarch rain ignores forecasts and fathers equally. Honest weather."
+  ],
+  "friend": [
+   "I apologised to the scowl pot once, quietly, for custody of the pencils. Family peace achieved.",
+   "Farid taught me rain smell. Luca taught me temper cooling. I am a whole weather system."
+  ],
+  "secret": "I won an argument with the forecast once by being wrong loudly. Rain came anyway, which I count as a draw.",
+  "ties": [
+   {
+    "id": 3768,
+    "line": "Dad Farid Laird taught me rain by smell. The rain cheats by arriving."
+   },
+   {
+    "id": 3769,
+    "line": "Dad Luca Laird made my scowl into a pot. I use it. Portrait accepted."
+   },
+   {
+    "id": 3732,
+    "line": "Maren Halloran fed me once without wise words. Best referee on Drift Road."
+   }
+  ]
+ },
+ {
+  "id": 3771,
+  "bio": "Viktor teaches at Greenmarch School, drives the farm lanes too fast on principle, and apologises to sheep. He likes the police who slowed his corner without a lecture he had to give himself.",
+  "life": [
+   "I slow for sheep, speed for clocks, and apologise to both in advance.",
+   "The police waved me through a flooded lane and then slowed me at my own gate. Fair trade.",
+   "Greta Orme sent her hospital tea stories to school. The children now rate corridor hums.",
+   "Hiba Lind, same building, grows tomatoes that argue with my timetable. Both ripen late."
+  ],
+  "island": [
+   "Greenmarch lanes are sheep parliaments with hedges. I drive like a respectful guest.",
+   "The school bell sounds like a small brave liberty bell for people who forgot homework."
+  ],
+  "friend": [
+   "I once apologised to a sheep by name. Her name was not recorded. We understood each other.",
+   "A pupil corrected my map of the school. The toilets are, in fact, a continent."
+  ],
+  "secret": "I keep a pupil's wrong answer framed: the moon is a lamp for astronauts. It is the best wrong thing I own.",
+  "ties": [
+   {
+    "id": 3753,
+    "line": "Greta Orme lends school our corridor hum stories. The children hum professionally now."
+   },
+   {
+    "id": 3781,
+    "line": "Hiba Lind grows tomatoes that argue with my timetable. I concede seasonally."
+   }
+  ]
+ },
+ {
+  "id": 3772,
+  "bio": "Elif works Oxbow Farm and owes money she repays in jars of pickled everything. Her partner Esme drives between farms and keeps the accounts in two notebooks, one polite and one true.",
+  "life": [
+   "I repay debts in pickles. The jar labels are honest, unlike my first excuses.",
+   "Esme keeps two notebooks. I read the polite one aloud and the true one in my head.",
+   "Kenji's daughters visit the farm. Petra weeds with a trowel like a magistrate.",
+   "My car smells of vinegar and good intentions. Both preserve things."
+  ],
+  "island": [
+   "Greenmarch pickles are a currency the Quarter pretends not to accept, then accepts hungrily.",
+   "Oxbow rows make students walk in lines until the line becomes a dance. Severely supervised."
+  ],
+  "friend": [
+   "I pickled beetroots for a debt and the lender sent back the jar with flowers. Debt diplomacy.",
+   "Esme's true notebook has my name underlined twice. I have not asked why. I am afraid of poetry.",
+   "Kenji Lind brings Petra, who weeds like a magistrate with a small trowel."
+  ],
+  "secret": "I eat the smallest pickle from every jar before delivery. A tax. I write it in Esme's polite notebook as shrinkage.",
+  "ties": [
+   {
+    "id": 3773,
+    "line": "Esme Yildiz keeps a polite notebook and a true one. I read the true one with my eyebrows."
+   }
+  ]
+ },
+ {
+  "id": 3773,
+  "bio": "Esme works Greyline Farm and keeps two notebooks, one polite and one true, about work and money and other people's courage. She drives the farm lanes with Elif's pickle jars buckled in the back.",
+  "life": [
+   "My polite notebook says output steady. My true notebook says courage uneven. Both are accurate.",
+   "Elif buckles pickle jars into the back seat. Safety first, vinegar second, truth third.",
+   "Hana Lomax once read my polite notebook and declared it a novel. I declared it a warning.",
+   "I like police passing the farm school. It slows everyone, including my thoughts."
+  ],
+  "island": [
+   "Greyline hedges lean toward Greenmarch like gossiping neighbours.",
+   "The farm lanes smell of vinegar when Elif has paid a debt that week."
+  ],
+  "friend": [
+   "Elif's smallest pickle tax is recorded as shrinkage. I know. The true notebook knows more.",
+   "I underline Elif twice in the true notebook. Courage is a genre."
+  ],
+  "secret": "The true notebook's last page is a letter to Elif about the money story. She has read the polite version only. So have I, officially.",
+  "ties": [
+   {
+    "id": 3772,
+    "line": "Elif Yildiz pays debts in pickles and taxes them in smallest bites. I file both."
+   },
+   {
+    "id": 3917,
+    "line": "Zofia Ivers reads my polite notebook like a novel. She has excellent taste in warnings."
+   }
+  ]
+ },
+ {
+  "id": 3774,
+  "bio": "Amit repairs shoes at Pebble Shoes and can tell a person's week by their heel wear. His partner Willa farms and brings him soil reports disguised as dinner conversation.",
+  "life": [
+   "Left heel worn means hurry. Right heel worn means somebody is avoiding a conversation. I repair both kinds.",
+   "Willa brings soil news to dinner. I bring heel news. We are a very informed marriage.",
+   "Uri Yildiz at the stationers buys glue and leaves with a lecture on soles. Fair trade.",
+   "I keep one shoe from a famous dancer, anonymous, because its toe told a whole career."
+  ],
+  "island": [
+   "University Quarter feet tell the truth before mouths do. Cobblers are confessors with lasts.",
+   "Hawthorn Road soil travels to Greenmarch in Willa's boots and back in mine, emotionally."
+  ],
+  "friend": [
+   "Willa once brought a turnip to dinner as evidence. I examined the heel wear of the soil. Passed.",
+   "I repaired a boot and the owner cried about the stitching. Leather remembers hands."
+  ],
+  "secret": "I keep the dancer's shoe in the back room and polish it monthly. No customer has ever asked. Everybody knows.",
+  "ties": [
+   {
+    "id": 3775,
+    "line": "Willa Brandt brings soil reports to dinner. I answer with heel reports. Balanced marriage."
+   },
+   {
+    "id": 3784,
+    "line": "Uri Yildiz buys glue and lectures me on soles. I sell him the lecture, kindly."
+   }
+  ]
+ },
+ {
+  "id": 3775,
+  "bio": "Willa farms at Stonecrop and treats dinner as a soil briefing with better lighting. Her partner Amit answers with heel reports, and together they know the Quarter from ground level.",
+  "life": [
+   "I bring soil news to dinner. Amit brings heel news. Between us, the ground is fully documented.",
+   "A turnip once testified at dinner. I presented it as evidence and Amit examined my boots for soil. Fair court.",
+   "Greta Nakata and I compare farm gossip. Hers is about people, mine about drains. Both leak.",
+   "Pavel Jarrow borrows my spade and returns it cleaner than his conscience. I approve."
+  ],
+  "island": [
+   "Stonecrop soil smells of last year's weather remembering itself.",
+   "Hawthorn Road boots carry Greenmarch to the Quarter and back, commuting mud."
+  ],
+  "friend": [
+   "I keep a jar of each field's soil. Amit labels them by heel wear they cause. Science flirts with footwear.",
+   "Amit polished an anonymous dancer's shoe. I watered the grass near it. Teamwork."
+  ],
+  "secret": "One field I call the apologetic field. It yields badly whenever I am cross. The soil has noticed my character.",
+  "ties": [
+   {
+    "id": 3774,
+    "line": "Amit Brandt reads weeks by heel wear. I read fields by soil. We are ground truth, married."
+   },
+   {
+    "id": 3565,
+    "line": "Greta Nakata gossips about people. I gossip about drains. Both leak usefully."
+   }
+  ]
+ },
+ {
+  "id": 3776,
+  "bio": "Ruth works at the Marram Hotel on Sandpiper Beach and lives above the Bramble Deli with Kenji. She drives guests' luggage more carefully than the guests and keeps a lost umbrella stand of great diplomatic value.",
+  "life": [
+   "Hotel guests leave umbrellas like they are shedding skin. I keep diplomacy by the door.",
+   "Kenji and I live above a deli, so our flat smells of pickle negotiations all day.",
+   "Zofia Sato once identified a guest by his hat shadow. We caught the umbrella thief politely.",
+   "I drive the beach road with the windows down so the salt can supervise my mood."
+  ],
+  "island": [
+   "Sandpiper hotels light up before guests wake, pretending enthusiasm is a utility.",
+   "The beach road smells of sunscreen, chips, and promises made in deckchairs."
+  ],
+  "friend": [
+   "A guest tipped me with a shell shaped like a hearing. I keep it by the umbrella stand.",
+   "Kenji repairs hotel lifts' dignity by riding them slowly with nervous guests."
+  ],
+  "secret": "I keep the nicest lost umbrella in the back room. Its owner was rude about the rain. The umbrella is happier now.",
+  "ties": [
+   {
+    "id": 3777,
+    "line": "Kenji Farrow rides slow lifts with nervous guests. I run the diplomatic umbrella stand."
+   },
+   {
+    "id": 3891,
+    "line": "Zofia Sato identified an umbrella thief by hat shadow. Gifted hat detective."
+   }
+  ]
+ },
+ {
+  "id": 3777,
+  "bio": "Kenji works at the hospital and lives above the deli with Ruth, whose umbrella diplomacy he greatly admires. He is a slow-lift specialist for nervous patients and a man who keeps his own courage in small, labelled tins.",
+  "life": [
+   "Slow lifts with nervous patients are a skill. I narrate floors like a tour guide with a kind voice.",
+   "Ruth runs umbrella diplomacy above the deli. I run corridor calm below. We are a vertical partnership.",
+   "Mateo Okoro, eighty-two, once rode my lift and graded my narration. Eight out of kindness, he said.",
+   "I keep labelled tins for courage, patience, and spare spoons. The spoons multiply. Courage stays."
+  ],
+  "island": [
+   "The hospital above ground is all narration and lifts. Our flat smells of deli pickles and peace.",
+   "Sandpiper guests wave at hospital windows. We wave back from inside the building."
+  ],
+  "friend": [
+   "Ruth's lost umbrella stand has a queue some Fridays. Diplomacy needs seating, apparently.",
+   "I was once graded by an eighty-two-year-old lift passenger. I framed the eight."
+  ],
+  "secret": "One tin labelled courage is empty except for a bus ticket from my first shift. I open it on hard mornings and ride the memory slowly.",
+  "ties": [
+   {
+    "id": 3776,
+    "line": "Ruth Farrow runs deli-flat umbrella diplomacy. I ride slow lifts. Vertical teamwork."
+   },
+   {
+    "id": 3700,
+    "line": "Vera Jensen once rode my lift and called the narration theatre. I took it as a compliment."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "A patient asked me to stop the lift between floors. Just for a minute. Said the moving made his thoughts spill.",
+     "We stopped. The hospital hummed around us like a held breath."
+    ]
+   },
+   {
+    "lines": [
+     "He told me he was afraid of going home, not the lift. That stuck with me all shift."
+    ],
+    "choices": [
+     {
+      "say": "Tell him the stop did not bother you at all.",
+      "reply": [
+       "I did. He laughed and said floors should visit patients sometimes. I wrote that down in the courage tin, mentally."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Walk him down the corridor instead of the lift next time.",
+      "reply": [
+       "We walked. Slowly. He narrated the corridor back. Honestly, his tour was better than my lift."
+      ],
+      "fx": {
+       "stress": -3
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "He went home two days later and sent the ward a card. Inside: a drawing of a lift, paused, with curtains.",
+     "Ruth put it by the umbrella stand. Diplomacy, vertical edition."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3778,
+  "bio": "Luca runs Tern Antiques and sells objects by their second lives. His twin sons Elias and Adan, both seventeen, run a silent contest over who can be less impressed by treasure.",
+  "life": [
+   "Every object gets a second life in my shop. Some get third lives from Elias, who re-prices from boredom.",
+   "Soren Ivers, down the road, labels chairs by divorces. I label teapots by reconciliations. We cover the spectrum.",
+   "Elias and Adan compete in unimpressed standing. Customers find it refreshing and slightly haunted.",
+   "Omar Quist buys a broken clock and calls it a meditation. I call it inventory."
+  ],
+  "island": [
+   "Barley Avenue antiques upstairs smell of polish and other people's grandmothers.",
+   "University students buy old things to feel haunted in a vintage way."
+  ],
+  "friend": [
+   "Elias once sold a mirror by saying it was too haunted for students. It sold to a retired librarian instantly.",
+   "Adan keeps a straight face near treasure. I keep the shop's second life ledger in my head."
+  ],
+  "secret": "One teapot labelled reconciliation is actually for my first wife's apologies, never sent. It pours fine. It is the apology that leaks.",
+  "ties": [
+   {
+    "id": 3779,
+    "line": "Elias Novak wins unimpressed contests and resells mirrors by haunting."
+   },
+   {
+    "id": 3780,
+    "line": "Adan Novak keeps a straight face at treasure. A gift and a risk to business."
+   }
+  ]
+ },
+ {
+  "id": 3779,
+  "bio": "Elias is seventeen and the reigning champion of unimpressed standing in his father's antique shop. He re-prices objects from boredom and sells haunted mirrors to librarians.",
+  "life": [
+   "I can stand unimpressed beside a crown for a full minute. Adan cracks at forty seconds. Record stands.",
+   "Dad's teapots get reconciliations. I add a sticker: handles grudges separately.",
+   "Adan talks to customers. I talk to objects. Between us, Tern Antiques has a full conversation.",
+   "A mirror I called too haunted sold to a librarian before lunch. Haunting is a sales category."
+  ],
+  "island": [
+   "Barley Avenue upstairs antiques polish the air itself. It smells expensive and dusty.",
+   "The Quarter students buy haunted things and then blame the homework."
+  ],
+  "friend": [
+   "Adan once laughed at a suit of armour. I bowed to it. It did not bow back. Unimpressed, like us.",
+   "Dad's reconciliation teapot leaks apologies. I have offered glue. He declined, emotionally."
+  ],
+  "secret": "I practice unimpressed in the mirror each morning. The mirror is unimpressed back. We have an understanding.",
+  "ties": [
+   {
+    "id": 3778,
+    "line": "Dad Luca Novak gives objects second lives. I give mirrors hauntings. Business."
+   },
+   {
+    "id": 3780,
+    "line": "Adan Novak cracks at unimpressed after forty seconds. I hold the record and the crown."
+   }
+  ]
+ },
+ {
+  "id": 3780,
+  "bio": "Adan is Elias's twin and the shop's talker, which makes his lost unimpressed contests all the funnier. He keeps customers chatting while Elias stands impressively still near the expensive things.",
+  "life": [
+   "I talk, Elias looms unimpressed. Customers buy from the loomer and thank the talker. Division of labour.",
+   "I laughed at a suit of armour. Elias bowed. The armour won. We put it by the door as security.",
+   "Tess Rowe from the rescue station once bought a buoy as a doorstop. Nautical safety, she called it.",
+   "Dad's reconciliation teapot leaks. I carry it like a small emotional cup. Carefully."
+  ],
+  "island": [
+   "Barley Avenue antiques upstairs have their own weather: polish, dust, and twin pressure.",
+   "The Quarter students argue about hauntings in the shop doorway. Free theatre."
+  ],
+  "friend": [
+   "Elias taught me unimpressed breathing. I still crack at crowns, mirrors, and good sales.",
+   "I keep the armour's name tag: Sir Rattles. Customers ask after him."
+  ],
+  "secret": "I am the one who laughs at treasure because I am secretly impressed by everything. Elias knows. He looms extra to cover.",
+  "ties": [
+   {
+    "id": 3778,
+    "line": "Dad Luca Novak runs second lives. I narrate them; Elias outstands them."
+   },
+   {
+    "id": 3779,
+    "line": "Elias Novak holds unimpressed records. I crack at forty seconds and sell anyway."
+   }
+  ]
+ },
+ {
+  "id": 3781,
+  "bio": "Hiba works Longshore Farm and drives the Greenmarch lanes with tomatoes that argue with timetables. She is same-building neighbour to Viktor Okoro and keeps a weather diary in the margins of seed packets.",
+  "life": [
+   "My tomatoes ripen when they feel like it. I schedule around their character, not the calendar.",
+   "Viktor apologises to sheep. I apologise to tomatoes. We are a polite building with a flora problem.",
+   "I write weather in seed packet margins. Rain predicted, humility appended.",
+   "Farah Pell brings me seeds from the mainland in envelopes that smell of other climates."
+  ],
+  "island": [
+   "Greenmarch lanes are sheep parliaments. My tomatoes are the opposition party, red and late.",
+   "The Quarter rain arrives in student jumpers first, then the ground."
+  ],
+  "friend": [
+   "A seed packet margin once predicted a storm better than the radio. I framed the prediction with humility.",
+   "Viktor's sheep apology habit has improved our building manners. Tomatoes remain rebellious.",
+   "Viktor Okoro apologises to sheep. I apologise to tomatoes. Polite neighbours."
+  ],
+  "secret": "One margin entry simply says sorry to a tomato plant I neglected. It fruited anyway. Forgiveness is a climate.",
+  "ties": [
+   {
+    "id": 3878,
+    "line": "Farah Pell sends mainland seeds in envelopes smelling of other climates."
+   }
+  ],
+  "arc": [
+   {
+    "lines": [
+     "The margin diary says a late frost came the year my father stopped planting.",
+     "I found the packet this morning and sat down with it like an old neighbour."
+    ]
+   },
+   {
+    "lines": [
+     "Inside was a note I do not remember writing. It said: plant anyway. Underlined twice."
+    ],
+    "choices": [
+     {
+      "say": "Plant that packet first this season, in his row.",
+      "reply": [
+       "I did. The row is marked with a chipped blue peg. Tomatoes may argue, but the row is his."
+      ],
+      "fx": {
+       "trust": 0.03
+      }
+     },
+     {
+      "say": "Read me the margin notes. We can plant by weather, not grief.",
+      "reply": [
+       "Rain, humility, frost, plant anyway. It is a whole philosophy in seed handwriting. Thank you for listening to it."
+      ],
+      "fx": {
+       "stress": -4
+      }
+     }
+    ]
+   },
+   {
+    "lines": [
+     "The first tomatoes came in red as an argument won politely.",
+     "I wrote in the margin: plant anyway worked. Then I underlined it twice, in his style."
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3782,
+  "bio": "Maren throws pots at Kiln Pottery and drives the Quarter with clay dust on her sleeves like a second jumper. Her partner Bram delivers groceries in Old Harbour and believes in exact change as a moral stance.",
+  "life": [
+   "Clay dust is my jumper. Bram says exact change is his. We dress for our virtues.",
+   "I throw mugs with lopsided handles for left-handed drinkers. They sell to right-handed poets, confusingly.",
+   "Zofia Marsh downstairs sings while watering. My pots dry faster to music. I claim no science.",
+   "Bram counts change like a priest counts beads. I count cracks in drying clay. Holy hobbies."
+  ],
+  "island": [
+   "Kiln Pottery makes Hawthorn Road warm at the edges most afternoons.",
+   "The Quarter students buy lopsided mugs and call the wobble personality."
+  ],
+  "friend": [
+   "Bram once delivered groceries to a boat. Exact change, open water, no apology for either.",
+   "I keep my first lopsided mug. It pours like it is thinking."
+  ],
+  "secret": "I write Bram's name inside one mug before firing. It is our best seller because people sense a hidden blessing. It is literally hidden.",
+  "ties": [
+   {
+    "id": 3783,
+    "line": "Bram Quist counts change like beads and grocers like a harbour master. Exact man."
+   },
+   {
+    "id": 3704,
+    "line": "Zofia Marsh sings so my pots dry faster. I encourage the concert, accidentally."
+   }
+  ]
+ },
+ {
+  "id": 3783,
+  "bio": "Bram delivers from Penny Row Grocer in Old Harbour and treats exact change as a small moral architecture. Maren's name is hidden inside one of her best-selling mugs, which he pointed out to a customer once.",
+  "life": [
+   "Exact change keeps the queue honest. I count like a harbour master counts ropes.",
+   "Maren hides my name in a mug. Customers feel blessed and buy a second. I feel managed.",
+   "Omar Kell once paid me in exact buttons. I accepted. The queue applauded the audacity.",
+   "I like police by the harbour. They make exactness feel civic."
+  ],
+  "island": [
+   "Old Harbour grocer queues form like tide lines, then argue like gulls afterwards.",
+   "Penny Row exact change echoes off harbour brick. Satisfying acoustics."
+  ],
+  "friend": [
+   "Maren's hidden-name mug outsold the honest ones. I told a customer the truth and her cue widened.",
+   "Button payment is framed by the till now. Audacity deserves a shelf."
+  ],
+  "secret": "I keep one button from Omar's payment in my pocket. It is my moral architecture, round edition.",
+  "ties": [
+   {
+    "id": 3782,
+    "line": "Maren Quist hides my name in mugs and sells blessings. I count the change wrongly, happily."
+   },
+   {
+    "id": 3680,
+    "line": "Omar Kell paid in exact buttons once. I framed one. Audacity, catalogued."
+   }
+  ]
+ },
+ {
+  "id": 3784,
+  "bio": "Uri runs Quill Stationers, sells glue like a philospher, and is father to twins Nikhil and Adan, both three and both convinced every pencil is theirs by birthright.",
+  "life": [
+   "Glue is philosophy you can stick. I sell both, carefully labelled, in that order.",
+   "Nikhil and Adan claim pencils by shouting mine in harmony. Twins are a rent increase in stationery.",
+   "Petra Lind, six, inspects my paper clips like a customs board. She passes most, rejects shiny ones.",
+   "Amit Brandt buys glue and lectures me on soles. I buy glue back and lecture on glue. Exchange rates vary."
+  ],
+  "island": [
+   "Ivy Lane stationers serve the Quarter's plans, essays, and emergency birthday cards.",
+   "Twin toddlers increase paper consumption by shouting at it. It is research."
+  ],
+  "friend": [
+   "Petra Lind once reorganised my clips by moral shine. The system lasted a day and improved sales.",
+   "I keep a twin-proof drawer. It is mostly proof against my own optimism.",
+   "Amit Brandt lectures on soles in exchange for glue. I accept the exchange."
+  ],
+  "secret": "I buy back my own pencil sharpeners from the twins' mouths with biscuits. Stationery diplomacy is delicious.",
+  "ties": [
+   {
+    "id": 3785,
+    "line": "Nikhil Yildiz claims pencils by birthright and volume. Twin parliament."
+   },
+   {
+    "id": 3786,
+    "line": "Adan Yildiz harmonises mine shouts with his brother. Rent increase, miniature."
+   }
+  ]
+ }
+]
