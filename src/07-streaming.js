@@ -172,7 +172,7 @@ function junctionPiece(g,n){const arms=W.arms[n],m=arms.length;if(m<1)return;if(
     let gap=B.ang-A.ang;if(gap<=0)gap+=TAU;const o1=pt(A,ca.hw+ca.walk),o0=pt(B,-cb.hw-cb.walk);o1[1]=ya;o0[1]=yb;
     // control point where the two kerb lines cross
     const X=(p,ua,q,ub)=>{const d=ua[0]*ub[1]-ua[1]*ub[0];if(Math.abs(d)<0.12)return[(p[0]+q[0])/2,(p[1]+q[1])/2,(p[2]+q[2])/2];const t=((q[0]-p[0])*ub[1]-(q[2]-p[2])*ub[0])/d;return[p[0]+ua[0]*t,(ya+yb)/2,p[2]+ua[1]*t]};
-    const S=gap>Math.PI*0.97?1:5;const c1=X(a1,[A.ux,A.uz],b0,[B.ux,B.uz]),c2=X(o1,[A.ux,A.uz],o0,[B.ux,B.uz]);const bz=(p,c,q,t)=>[0,1,2].map(i=>S===1?lerp(p[i],q[i],t):(1-t)*(1-t)*p[i]+2*(1-t)*t*c[i]+t*t*q[i]);
+    const S=gap>Math.PI*.97&&!(m===2&&gap>Math.PI*1.03)?1:5;const c1=X(a1,[A.ux,A.uz],b0,[B.ux,B.uz]),c2=X(o1,[A.ux,A.uz],o0,[B.ux,B.uz]);const bz=(p,c,q,t)=>[0,1,2].map(i=>S===1?lerp(p[i],q[i],t):(1-t)*(1-t)*p[i]+2*(1-t)*t*c[i]+t*t*q[i]);
     let pi=a1,po=o1;for(let i=1;i<=S;i++){const t=i/S,qi=bz(a1,c1,b0,t),qo=bz(o1,c2,o0,t);if(i<S)ring.push(qi);
       const up=(p,h)=>[p[0],p[1]+h,p[2]];
       if(ca.walk||cb.walk){walkOf(g);g.quad(up(pi,0.15),up(qi,0.15),up(qo,0.15),up(po,0.15),null,[0,1,0]);fixUp(g);g.mat('concrete','#b4b1a9',0);g.quad(up(qi,-0.02),up(pi,-0.02),up(pi,0.15),up(qi,0.15));flipToward(g,cx,cz);g.quad(up(po,-0.7),up(qo,-0.7),up(qo,0.15),up(po,0.15));flipToward(g,cx,cz,true)}
@@ -295,14 +295,17 @@ function streamUpdate(px,pz,budget){ // returns true when everything near is loa
 function markRegion(k){for(const r of ST.regions)if(r.parts.has(k))r.dirty=true}
 
 // ---- props ----
-const PRANGE={lamp:230,signal:220,container:900,silo:900,busstop:220,boat:420,hedge:150,pole:260,reed:90,rock:260,umbrella:300,bale:260,skip:180,tree:0,bin:110,bench:120,bollard:80,cabinet:110,hydrant:80,pallet:120,barrel:120,cone:90,fence:160};
+// the box with the red and green man, facing across the road, and the push button under it. side: which way the road lies
+function walkHead(g,s){g.mat('paint','#15181a',0);const a=s*.07,b=s*.25;g.box(Math.min(a,b),2.02,-.13,Math.max(a,b),2.62,.13);g.mat('paint','#e8c21c',0);g.box(Math.min(a,s*.16),1.02,-.07,Math.max(a,s*.16),1.24,.07);g.mat('plain','#d8dcdc',0);g.box(Math.min(s*.16,s*.175),1.09,-.03,Math.max(s*.16,s*.175),1.15,.03)}
+const PRANGE={lamp:230,signal:220,walkpole:130,container:900,silo:900,busstop:220,boat:420,hedge:150,pole:260,reed:90,rock:260,umbrella:300,bale:260,skip:180,tree:0,bin:110,bench:120,bollard:80,cabinet:110,hydrant:80,pallet:120,barrel:120,cone:90,fence:160};
 function propGeo(k){const g=new GB(600);g.dist=15;
   if(k==='lamp'){g.mat('paint','#4a5154',0);g.lathe(0,0,[[0.16,0],[0.13,0.9],[0.075,1.1],[0.055,7.4]],8);g.beam([0,7.35,0],[0,7.75,2.0],0.07);g.mat('paint','#5d6568',0);g.box(-0.14,7.66,1.55,0.14,7.8,2.45);g.mat('plain','#ffd09a',3,0,0,70);g.box(-0.11,7.635,1.6,0.11,7.66,2.4)}
   else if(k==='bench'){g.mat('timber','#8a6a4a',0);for(let i=0;i<4;i++)g.box(-0.85,0.44,-0.2+i*0.12,0.85,0.47,-0.1+i*0.12);for(let i=0;i<3;i++)g.box(-0.85,0.55+i*0.13,-0.29-i*0.03,0.85,0.65+i*0.13,-0.26-i*0.03);g.mat('paint','#26292b',0);for(const s of[-0.68,0.68]){g.beam([s,0,0.2],[s,0.44,0.16],0.05);g.beam([s,0,-0.2],[s,0.95,-0.34],0.05);g.beam([s,0.42,0.2],[s,0.42,-0.25],0.05)}}
   else if(k==='bin'){g.mat('paint','#2c3a35',0);g.lathe(0,0,[[0.25,0],[0.27,0.05],[0.27,0.92],[0.3,0.96],[0.3,1.0],[0.17,1.08]],14);g.mat('plain','#111213',0);g.box(-0.16,0.74,0.24,0.16,0.88,0.29)}
   else if(k==='bollard'){g.mat('paint','#303437',0);g.lathe(0,0,[[0.1,0],[0.085,0.12],[0.085,0.88],[0.105,0.92],[0.06,1.02],[0,1.04]],10);g.mat('paint','#dcdcd2',0);g.lathe(0,0,[[0.087,0.72],[0.087,0.82]],10,false)}
   else if(k==='busstop'){g.mat('paint','#727c80',0);for(const x of[-1.9,1.9])for(const z of[-0.65,0.55])g.beam([x,0,z],[x,2.4,z],0.08);g.box(-2.1,2.4,-0.85,2.1,2.5,0.9);g.mat('plain','#93a9ad',0);const q=(a,b,c,d)=>{g.quad(a,b,c,d);g.quad(b,a,d,c)};q([-1.85,0.3,-0.66],[1.85,0.3,-0.66],[1.85,2.2,-0.66],[-1.85,2.2,-0.66]);g.mat('timber','#7b5f45',0);g.box(-1.2,0.45,-0.55,1.2,0.5,-0.15);const s=SIGNS.poster1;g.mat('plain','#ffffff',6,0,10);g.quad([-1.91,0.5,0.45],[-1.91,0.5,-0.55],[-1.91,2.1,-0.55],[-1.91,2.1,0.45].map(v=>v),[s[0],s[1],s[2],s[1],s[2],s[3],s[0],s[3]]);g.quad([-1.86,0.5,-0.55],[-1.86,0.5,0.45],[-1.86,2.1,0.45],[-1.86,2.1,-0.55],[s[0],s[1],s[2],s[1],s[2],s[3],s[0],s[3]]);const b=SIGNS.bus;g.quad([2.2,2.1,0.6],[2.75,2.1,0.6],[2.75,2.65,0.6],[2.2,2.65,0.6],[b[0],b[1],b[2],b[1],b[2],b[3],b[0],b[3]]);g.quad([2.75,2.1,0.58],[2.2,2.1,0.58],[2.2,2.65,0.58],[2.75,2.65,0.58],[b[0],b[1],b[2],b[1],b[2],b[3],b[0],b[3]]);g.mat('paint','#727c80',0);g.tube([2.47,0,0.59],[2.47,2.1,0.59],0.04,6)}
-  else if(k==='signal'){g.mat('paint','#2b2f31',0);g.lathe(0,0,[[0.11,0],[0.075,0.3],[0.06,3.6]],8);g.box(-0.17,2.55,0.06,0.17,3.5,0.3);g.mat('plain','#111',0);for(let i=0;i<3;i++)g.box(-0.13,2.66+i*0.28,0.3,0.13,2.7+i*0.28,0.42)}
+  else if(k==='signal'){g.mat('paint','#2b2f31',0);g.lathe(0,0,[[0.11,0],[0.075,0.3],[0.06,3.6]],8);g.box(-0.17,2.55,0.06,0.17,3.5,0.3);g.mat('plain','#111',0);for(let i=0;i<3;i++)g.box(-0.13,2.66+i*0.28,0.3,0.13,2.7+i*0.28,0.42);walkHead(g,-1)}
+  else if(k==='walkpole'){g.mat('paint','#2b2f31',0);g.lathe(0,0,[[0.09,0],[0.06,0.25],[0.05,2.72],[0.055,2.76],[0,2.78]],8);walkHead(g,1)}
   else if(k==='hydrant'){g.mat('paint','#9b2a22',0);g.lathe(0,0,[[0.16,0],[0.16,0.06],[0.11,0.09],[0.11,0.55],[0.14,0.58],[0.11,0.7],[0.04,0.78]],10);g.tube([-0.2,0.42,0],[0.2,0.42,0],0.055,8)}
   else if(k==='cabinet'){g.mat('paint','#5c6b62',0);g.box(-0.5,0.08,-0.2,0.5,1.25,0.2);g.mat('concrete','#9b988f',0);g.box(-0.55,0,-0.25,0.55,0.08,0.25);g.mat('plain','#2b322e',0);g.box(-0.005,0.15,0.2,0.005,1.2,0.206)}
   else if(k==='fence'){g.mat('timber','#a08a6e',0);for(let i=0;i<13;i++)g.box(-0.98+i*0.155,0.08,-0.012,-0.85+i*0.155,1.15,0.012);g.box(-1.0,0.3,-0.05,1.0,0.38,-0.012);g.box(-1.0,0.85,-0.05,1.0,0.93,-0.012);g.box(-1.04,0,-0.09,-0.94,1.2,0.02)}
@@ -341,7 +344,7 @@ function refreshProps(x,z){const full=PROPN.map((_,i)=>0),scale=R.q.view/2500*0.
       _qt.setFromAxisAngle(YAX,p.rot);const s=p.s;_m4.compose(_v3.set(p.x,p.y,p.z),_qt,_s3.set(PROPN[k]==='hedge'?1:p.sx||s,s,PROPN[k]==='hedge'?Math.max(0.8,s*0.8):s));m.setMatrixAt(full[k],_m4);if(k===PROP.container)m.setColorAt(full[k],CONTC[p.c]);full[k]++}}
   for(let k=0;k<full.length;k++){const m=ST.props[k];if(!m)continue;m.count=full[k];m.visible=full[k]>0;m.instanceMatrix.needsUpdate=true;if(k===PROP.container)m.instanceColor.needsUpdate=true}
   // signal lenses follow the nearest junctions
-  ST.sigs=[];for(const i of W.pGrid.query(x,z,150,_pq)){const p=W.props[i];if(p.k===PROP.signal)ST.sigs.push(p)}
+  ST.sigs=[];ST.walks=[];for(const i of W.pGrid.query(x,z,150,_pq)){const p=W.props[i];if(p.gone)continue;if(p.k===PROP.signal)ST.sigs.push(p);if((p.k===PROP.signal||p.k===PROP.walkpole)&&dist2(p.x,p.z,x,z)<90*90)ST.walks.push(p)}
   ST.doorsDirty=true}
 function refreshDoors(){const n=[0,0,0,0];for(const c of ST.chunks.values()){if(!c.doors)continue;for(const b of c.doors){const D=b.door,k=D.style;const m=DOORM[k];if(n[k]>=260||dist2(D.x,D.z,R.cam.x,R.cam.z)>130*130)continue;const op=ST.doorOpen.get(b.id)||0;_qt.setFromAxisAngle(YAX,D.rot+(k===2?0:op*1.65));let ox=0,oz=0,sw=D.w;if(k===2&&op>0){ox=Math.cos(D.rot)*D.w*0.92*op;oz=-Math.sin(D.rot)*D.w*0.92*op}
       _m4.compose(_v3.set(D.x+ox,D.y,D.z+oz),_qt,_s3.set(sw,D.h,1));m.setMatrixAt(n[k],_m4);m.setColorAt(n[k],k===2||k===1?WHITE:DOORC[b.seed%DOORC.length]);n[k]++}}

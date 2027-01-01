@@ -171,4 +171,4 @@ function pathLane(p,off,out=[]){ // node path to points kept to one side of the 
 const laneOff=(e,lane=0)=>{const c=CONFIG.roads[e.cls];return e.cls==='motorway'?3.2+lane*3.7:e.cls==='main'?1.7+lane*3.0:e.cls==='street'?1.35:c.hw*0.46};
 const walkOff=(e,side)=>{const c=CONFIG.roads[e.cls];return side*(c.walk?c.hw+c.walk*0.55:c.hw+0.9)};
 // signals: arms pointing the same way share a phase
-function signalState(n,e){const E=W.edges[e],o=E.a===n?E.b:E.a;const a=Math.atan2(W.nz[o]-W.nz[n],W.nx[o]-W.nx[n]);const first=W.arms[n][0].ang;let k=Math.abs(wrapPi((a-first)*2))<Math.PI/2?0:1;const T=26,t=((R.t+n*7.3)%T);const p=t<T/2?0:1,q=t%(T/2);if(k!==p)return 0;return q<T/2-3.4?2:q<T/2-1.4?1:0}
+function signalState(n,e){const E=W.edges[e],o=E.a===n?E.b:E.a;const a=Math.atan2(W.nz[o]-W.nz[n],W.nx[o]-W.nx[n]);const first=W.arms[n][0].ang;let k=Math.abs(wrapPi((a-first)*2))<Math.PI/2?0:1;const G=SIGT.go,t=sigClock(n);if(t>=G*2)return 0;const p=t<G?0:1,q=t%G;if(k!==p)return 0;return q<G-3.6?2:q<G-1.6?1:0} // then everyone stops and people walk

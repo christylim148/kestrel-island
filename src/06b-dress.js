@@ -30,7 +30,7 @@ const DRESS={ // by style. wall colours by material, shopfronts, roofs, doors, p
     st:{deck:2,flowerB:3,flowerC:2,vend:3,bench:2,column:2,flag:2}},
   mountain:{w:{timber:['#b5713a','#8f5228','#c98a4a','#7a4020'],render:['#fff4e0','#f0dcc0'],stone:['#d8d4cc'],brick:['#b0644a']},roof:['#4a5560','#6a3a30','#3f5a4a'],front:['#3c4f7a','#c0392b'],walk:['stone','#d6d4d0'],tree:[2,2,5],gable:['win','none'],
     st:{logs:6,sled:2,lantern:4,flowerA:4,bench:3,cairn:3}}};
-for(const k of['flowerA','flowerB','flowerC','cafe','stall','kiosk','column','postbox','phonebox','bikes','aboard','topiary','bush','crates','lobster','buoys','nets','surf','deck','icecart','scope','vend','spool','gear','sun','hive','scare','churn','lantern','logs','sled','cairn','boatup','anchor','books','flag','basket','lights','bunting','plaque','monbase'])PROP[k]=Object.keys(PROP).length;
+for(const k of['flowerA','flowerB','flowerC','cafe','stall','kiosk','column','postbox','phonebox','bikes','aboard','topiary','bush','crates','lobster','buoys','nets','surf','deck','icecart','scope','vend','spool','gear','sun','hive','scare','churn','lantern','logs','sled','cairn','boatup','anchor','books','flag','basket','lights','bunting','plaque','monbase','walkpole'])PROP[k]=Object.keys(PROP).length;
 for(let i=0;i<14;i++)PROP['ban'+i]=Object.keys(PROP).length;
 PROPN.length=0;PROPN.push(...Object.keys(PROP));
 const MONN=['The Hour Glass','The Anchor of the Kestrel','The Loom','The Glasshouse Fountain','The Bandstand','The Open Book','The Great Gear','The Crane Dancer','The Shell Fountain','The Fishwives','The Wheatsheaf','The Water Line','The First Flight','The Beacon'];

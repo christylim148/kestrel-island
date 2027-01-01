@@ -248,6 +248,8 @@ function scatter(rng){
       for(let k=0;k<7;k++){const q=t+k*1.6,sx=W.nx[n]+ux*q+uz*(c.hw+0.55),sz=W.nz[n]+uz*q-ux*(c.hw+0.55);if(q>E.len*0.5||onCarriageway(sx,sz,0.42))continue;P.push({k:PROP.signal,x:sx,z:sz,y:W.ny[n]+0.15,rot:Math.atan2(ux,uz),s:1,node:n,edge:e});break}}}}
   // nothing solid may stand on a road, whatever junction it ended up beside
   for(let i=P.length-1;i>=0;i--){const q=P[i];if(q.k!==PROP.signal&&!['reed','rock','umbrella','boat'].includes(PROPN[q.k])&&onCarriageway(q.x,q.z,PROPN[q.k]==='bench'||PROPN[q.k]==='busstop'?0.7:0.25))P.splice(i,1)}
+  // a second pole on the other kerb of every crossing with lights, for the red and green man
+  for(let n=0;n<W.nx.length;n++)if(W.nsig[n])for(const a of W.arms[n]){const E=a.e,c=CONFIG.roads[E.cls];if(!c.walk||E.len<=40)continue;const t=a.t+3.5,o=c.hw+.5,x=W.nx[n]+a.ux*t-a.uz*o,z=W.nz[n]+a.uz*t+a.ux*o;if(t>E.len*.5||onCarriageway(x,z,.3))continue;P.push({k:PROP.walkpole,x,z,y:W.ny[n]+.15,rot:Math.atan2(a.ux,a.uz),s:1,node:n,edge:E.id})}
   for(let i=T.length-5;i>=0;i-=5)if(onCarriageway(T[i],T[i+2],0.45))T.splice(i,5);
   { const keep=PC.filter(q=>{let n=0;for(const e of W.eGrid.at(q.x,q.z)){const E=W.edges[e],c=CONFIG.roads[E.cls];if(segDist(q.x,q.z,W.nx[E.a],W.nz[E.a],W.nx[E.b],W.nz[E.b])<c.hw+1)n++}return n<2});PC.length=0;keep.forEach((q,i)=>{q.id=i;PC.push(q)}) }
   // yards, gardens

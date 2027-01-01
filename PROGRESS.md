@@ -62,6 +62,12 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 - Remaking them: `tools/fbx_dump.mjs`, `tools/bake_people.py`, `tools/people_lods.mjs`, `tools/make_cast.py`.
 - Pictures: `person.mjs` (studio), `crowd.mjs` (busy pavement), `feet.mjs` (soles on the ground).
 
+## Pavements, crossings and lights (15a-pavements.js)
+- `footWay` builds every walk from real pavement: along the kerb, round corners (`roundCorner`), and across a road only at a crossing (`addCross`). `throughNode` picks the way round a junction that crosses the least road.
+- Lights have three stages (`SIGT`): one pair of roads, the other pair, then all traffic stops and people walk. `mayCross` lets someone off the kerb only with enough time left and nothing coming. Without lights they wait for a gap, and after a few seconds drivers let them over.
+- Red and green men stand on both kerbs (`walkpole`, `walkHead`). Cars stop behind the line and watch for people along the road they are about to take.
+- `walkers.mjs part minutes` counts people in the road and near misses. Before: 26% to 31% of people near a junction were in the road. After: none outside a crossing in six places. `crossing.mjs` and `above.mjs` take pictures.
+
 ## Resident stories (stories/done)
 - 3,773 of 6,000 residents are written, 377 with a three-part personal story. Blocks 36 and 37 are partly done, 38 to 59 are open. `tales.mjs from to` tells every line and plays every personal story in the game.
 
