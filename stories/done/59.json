@@ -1,0 +1,1447 @@
+[
+ {
+  "id": 5941,
+  "bio": "Amit checks the mountain beacon path before dawn and argues with the weather forecast as if it were a person. Neighbours say he once carried a lost walker's boot down in his teeth because his hands were full of rope.",
+  "life": [
+    "My boots dry by the station heater, one red, one black, and visitors think it is a pair of missing boots.",
+    "Eight years at the Ranger Station and I can smell snow coming before the radio says it.",
+    "Leila laughs at my patched mittens. She sewed the patches, so she is laughing at her own work.",
+    "A borrowed van needed new tyres this spring. That is all I will say about money."
+  ],
+  "island": [
+    "Highcairn snow finds every crack in a house. You learn the cracks of your own home by February.",
+    "The beacon light looks close from our street. It is not. My legs know the difference."
+  ],
+  "friend": [
+    "I keep a spare key to the bothy under a stone shaped exactly like a potato. Nobody suspects.",
+    "When my father taught me knots he used my shoelaces. I was seven and very proud and tied to a chair by accident."
+  ],
+  "secret": "I told Leila the van tyres were a bargain. They were not, and I sold my grandfather's compass to pay half.",
+  "ties": [
+    {"id": 5942, "line": "Leila can fix a phone screen and a mood in the same afternoon. She picks the mood first."},
+    {"id": 5999, "line": "Bilal Ekman tells every lost walker the beacon is north. He is wrong so often it must be kindness."}
+  ]
+ },
+ {
+  "id": 5942,
+  "bio": "Leila repairs phones at Beacon Phones and drives half the neighbourhood to the station when their visit is due. She waves at the police because her brother once walked her home from a night shift in the snow.",
+  "life": [
+    "People hand me cracked screens and apologise. I tell them I have seen worse. I have. Today.",
+    "My car starts on the third try. The second try is for optimism.",
+    "Amit dries his gloves on our radiator and then forgets them. We have a glove coast along the skirting.",
+    "I learned phones from my uncle, who taught by taking things apart faster than I could object."
+  ],
+  "island": [
+    "In Highcairn a phone battery dies faster than a torch does. Cold eats charge for breakfast.",
+    "Pilot Close gets the wind straight off the mountain. Hats have left this street and started new lives."
+  ],
+  "friend": [
+    "I keep the music from my brother's old phone on mine. One song, missing its last minute forever.",
+    "Once I fetched Mrs Ivers at midnight because her son's flight was delayed and she refused to worry alone."
+  ],
+  "secret": "Part of our debt is from a phone I replaced for a customer who never came back. I paid it quietly.",
+  "ties": [
+    {"id": 5941, "line": "Amit leaves wet maps on our table. I love him and I have bought a second table."},
+    {"id": 5999, "line": "Bilal Ekman brings me phones wrapped in socks. He means well. Socks help nothing."}
+  ]
+ },
+ {
+  "id": 5943,
+  "bio": "Dov fixes phones too, then argues with the customers about the price of fixing them. His temper is famous, but he once stayed up all night rebuilding a lost child's toy phone so it only played farm noises.",
+  "life": [
+    "Tell me the screen cracked by itself and watch my face do the rest.",
+    "I drive too fast down empty Highcairn roads. I know. My mother-in-law has told the road as well.",
+    "Bilal and I divided the chores when we moved in. He cooks. I eat. A fair system took three arguments.",
+    "My hands shake a bit when I am angry, so I count screws until it passes."
+  ],
+  "island": [
+    "Snow sounds this high up. You can hear boots squeak on Pilot Avenue from indoors.",
+    "The beacon flashes through our bedroom curtain. Bilal says it is a neighbour winking. We do not live that close."
+  ],
+  "friend": [
+    "I shouted at a man and then bought his screen myself. He still does not know. Do not tell him.",
+    "I keep my first broken phone in a drawer. It belonged to a woman who cried when I fixed it. That is why I stayed."
+  ],
+  "secret": "My temper cost me a job on the mainland. I came home and pretended I chose the view.",
+  "ties": [
+    {"id": 5944, "line": "Bilal Halloran burns toast and calls it charcoal flavour. I eat it anyway. Mostly."},
+    {"id": 5988, "line": "Kaya Kowal once weighed my toolbox and said I carry anger in metal form. He was not wrong."}
+  ]
+ },
+ {
+  "id": 5944,
+  "bio": "Bilal Halloran has no fixed job, which he describes as between plans. Neighbours know him for feeding the street cats before anyone is awake and for remembering every birthday on Pilot Avenue except his own.",
+  "life": [
+    "Dov says I am between plans. I say plans are just lists that have not happened yet.",
+    "I feed three cats. One of them is everybody's cat, according to everybody.",
+    "My toast was black today. I scraped it and called it mountain style.",
+    "I can carry four chairs at once. This has never once been useful, except at parties."
+  ],
+  "island": [
+    "Highcairn cats get snow on their whiskers and look offended by the sky.",
+    "From Pilot Avenue the beacon sits above the roofs like a neighbour who never sleeps."
+  ],
+  "friend": [
+    "I wrote down my own birthday on the kitchen calendar with a star. Dov removed the star. I redrew it.",
+    "Once I walked a stranger's dog home because it recognised my street better than I did."
+  ],
+  "secret": "I turned down a good job in Ferrow Hill because Dov's shifts ended too late for him to cook alone. I cannot cook either.",
+  "ties": [
+    {"id": 5943, "line": "Dov Halloran counts screws when cross. I hide one screw sometimes. It restores peace badly."},
+    {"id": 5954, "line": "Wes Reyes lent me a record with no cover. I played it eleven times before asking who it was."},
+    {"id": 5999, "line": "Bilal Ekman pays me to stack his firewood. He pays in stories, which stack better."}
+  ]
+ },
+ {
+  "id": 5945,
+  "bio": "Yusuf Pell sells phones and believes every customer really needs the expensive case. He drives deliveries himself and knows which Highcairn driveways will swallow a van if you turn too wide.",
+  "life": [
+    "A case is not an accessory. It is the difference between a drop and a disaster. I have the scars to prove it.",
+    "Freya taught me to check a parcel twice. She checks me checking. We are very thorough people.",
+    "I once drove a phone to Saltwick because a fisherman phoned from a boat. His boat had better signal than my house.",
+    "My van smells of cardboard and the mint pastilles Freya stocks for dramatic customers."
+  ],
+  "island": [
+    "Highcairn roads in January are a negotiation. The mountain always wins the first round.",
+    "Pilot Close has a driveway that eats mirrors. We all know it. We all do it once."
+  ],
+  "friend": [
+    "I returned a parcel three streets wrong because the house number looked lonely. The owner cried laughing.",
+    "Freya sings while she parcels boxes. Customers think the shop has a radio. It does not."
+  ],
+  "secret": "I kept a customer's old phone for a week because it played a lullaby when it rang. I gave it back when mine learned it.",
+  "ties": [
+    {"id": 5946, "line": "Freya Pell wraps parcels like gifts for strangers she likes. She likes most strangers."},
+    {"id": 5834, "line": "I last argued with a harbour man about who carries parcels. He won by carrying mine home."}
+  ]
+ },
+ {
+  "id": 5946,
+  "bio": "Freya Pell runs the back room at Beacon Phones, wrapping, labelling, and humming to the parcel tape. She knows every box that leaves the shop and worries about the one that never arrived in 1994.",
+  "life": [
+    "Yusuf says tape, I say string. We have compromised on tape with better corners.",
+    "I still think about a parcel addressed to this street in 1994. It had a feather drawn on it. I wonder who needed feathers.",
+    "My parcels go out square. Life is crooked enough without my help.",
+    "Children watch me wrap. I let them choose the colour of the label and never regret it."
+  ],
+  "island": [
+    "Snow makes Highcairn quiet in a way the town below never manages. Parcels seem louder then.",
+    "Union Close used to have a postbox that swallowed letters for a week. Everyone pretended surprise."
+  ],
+  "friend": [
+    "I kept the feather parcel story for thirty years. Last month a woman asked if anyone remembered feathers. I nearly dropped the tape.",
+    "Yusuf does not know I oil the shop hinge every Sunday. He thinks it fixed itself and calls it morale."
+  ],
+  "secret": "I once opened a mislabelled parcel, saw a baby blanket inside, and resealed it so carefully nobody ever knew.",
+  "ties": [
+    {"id": 5945, "line": "Yusuf Pell drives too carefully past schools and too proudly past our house. I ride anyway."},
+    {"id": 5947, "line": "Wes Lind ate three chips from a customer's parcel lunch. I wrapped a replacement and told no one."},
+    {"id": 5999, "line": "Bilal Ekman asked me to wrap his boots for a joke. I did. He wore them out of the shop."}
+  ],
+  "arc": [
+    {"lines": ["That feather parcel from 1994 came back. A woman just phoned the shop asking about it.", "She drew a feather on it, she said. She was seven then. Her grandmother sent a christening blanket."]},
+    {"lines": ["She wants to know if it ever arrived. I have thought about this box for thirty years. Now I must answer a person."],
+     "choices": [
+      {"say": "You kept the drawer note about it, didn't you? Show her.", "reply": ["I kept everything. That is the problem and the gift.", "Come in Thursday. Bring the feather drawing if you still have it."], "fx": {"trust": 0.04}},
+      {"say": "Thirty years is a long time to carry a parcel. Go gently.", "reply": ["Gently is all I know how. I wrapped a stranger's blanket like a christening gift.", "Thursday, then. I will make tea and be brave in the back room."], "fx": {"stress": -4}}
+     ]},
+    {"lines": ["She came Thursday with the drawing, feather and all. It was crooked. So was my handwriting finding her name again.", "The blanket never reached her, but she hugged the empty box anyway. Some parcels are just excuses to meet."]}
+   ]
+ },
+ {
+  "id": 5947,
+  "bio": "Wes Lind fries fish at Gannet Fish Bar and takes chips personally when people complain. He has strong views on salt, vinegar order, and which gulls are organised crime.",
+  "life": [
+    "Salt first, vinegar after, and no, I will not discuss it during service.",
+    "A man said my chips were soft. I gave him a fresh lot and a lecture. He ate standing up, out of respect or fear.",
+    "Gwen drives me to the early shift in winter. She puts the heater on my side. That is love, documented.",
+    "I know the regulars by their orders and their lies about being on a diet."
+  ],
+  "island": [
+    "Highcairn gets fish wrapped in double paper or the wind takes the lot.",
+    "The beacon path walkers come in hungry and red-cheeked. We feed half the mountain some Saturdays."
+  ],
+  "friend": [
+    "I learned to fry from my uncle, who tasted everything and trusted nothing, including himself.",
+    "Once I comped a lost hiker's dinner. Gwen found out by the smell of fish on my coat."
+  ],
+  "secret": "I cannot tell vinegar from picker fluid by smell. Gwen can. I have faked it for twenty years.",
+  "ties": [
+    {"id": 5948, "line": "Gwen Lind salts her own chips at home and says mine needs more. She is family, so I allow it."},
+    {"id": 5999, "line": "Bilal Ekman orders one chip and tells a story. The story is the meal. I add chips quietly."}
+  ]
+ },
+ {
+  "id": 5948,
+  "bio": "Gwen Lind walks the beacon paths with the Ranger Station and still waves at passing police cars, an old habit from giving directions at the bottom of the hill. She knows every shortcut the snow tries to hide.",
+  "life": [
+    "If a walker is lost, the answer is usually sit down, drink something warm, and wait for me to appear annoyed.",
+    "The police wave back now. That took years. I am proud of us.",
+    "Wes seasons his fish like a ceremony. I season mine to taste. We manage.",
+    "My knees complain about Highcairn. My heart does not. The knees will lose eventually."
+  ],
+  "island": [
+    "Highcairn snow powder blows off the beacon ridge and finds your collar no matter what you wear.",
+    "Pilot Close in a thaw is all dripping roofs and everyone opening doors to check."
+  ],
+  "friend": [
+    "I carried a man's map down for him because he refused to admit the wind had taken it. The wind had. I saw it go.",
+    "I keep a spare scarf in the station hut for walkers who swear they are warm. None of them are."
+  ],
+  "secret": "I once told a lost walker north was south to stop him climbing higher. He thanked me at the bottom. I still think about it.",
+  "ties": [
+    {"id": 5947, "line": "Wes Lind fries other people's dinners and brings mine home cold, then reheats it with dignity."},
+    {"id": 5999, "line": "Bilal Ekman claims the beacon path was his idea. The mountain was here first, but I let him have it."}
+  ]
+ },
+ {
+  "id": 5949,
+  "bio": "Finn Sorrel is the youngest at the Ranger Station and the first to volunteer for the cold jobs. He waves at police cars because his older brother is one, two districts away, and Finn is quietly proud.",
+  "life": [
+    "Give me the early shift. I like the mountain before it has opinions.",
+    "My brother drives a patrol car down below. I tell walkers that. They say be careful, as if I can radio him.",
+    "I learned rope work from Amit. He is patient in a way boots are not.",
+    "My coat has seven pockets. Six are for things. One is for luck, which is a bottle top."
+  ],
+  "island": [
+    "The beacon path at dawn is the best argument for getting up that anyone has.",
+    "Highcairn people wave at patrol cars all winter. We are just glad somebody else is driving."
+  ],
+  "friend": [
+    "I keep my brother's old hi-vis vest folded at home. I do not wear it. I just know where it is.",
+    "Once I led a school group up and a girl asked if mountains get cold. I said yes, and she lent me her hat."
+  ],
+  "secret": "I failed my driving test twice. My brother does not know. The Ranger Station van is driven by everyone but me.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman tells me the shortcut over the scree. There is no shortcut. There is a Bilal."},
+    {"id": 5782, "line": "I met a woman from the lower town who said Highcairn was beautiful and terrifying. Accurate."}
+  ]
+ },
+ {
+  "id": 5950,
+  "bio": "Farid Zeller is retired from fixing radiators and still gets called when one rattles. He likes the police because they once found his dog in a snowdrift and returned it apologising to the dog.",
+  "life": [
+    "A radiator speaks. Most people hear noise. I hear which valve is lying.",
+    "The police do not apologise to dogs generally. Mine got an exception and it gilded the whole street.",
+    "Maren says I fix neighbours' heating for the stories. She is right and she knows it.",
+    "I keep a wrench in my coat in winter. Not for radiators. For confidence."
+  ],
+  "island": [
+    "Highcairn houses growl in cold snaps. Ours growls in a friendly way now, mostly.",
+    "Pilot Close has protested against gritting lorries by building snowmen in the road. Peaceful. Effective."
+  ],
+  "friend": [
+    "My dog was found asleep in a drift with a policeman's glove as a pillow. I have never forgiven the glove for being warmer than ours.",
+    "I fixed a widow's radiator and she paid me in plum cake and the story of her wedding. Good trade."
+  ],
+  "secret": "I threw away my best wrench in 2019 because I swore I would retire properly. I bought it back from the scrap man in March.",
+  "ties": [
+    {"id": 5951, "line": "Maren Zeller tells customers I am retired. Then she books me anyway. We understand each other."},
+    {"id": 5999, "line": "Bilal Ekman calls whenever his pipes sing. That is a song I know by heart."}
+  ]
+ },
+ {
+  "id": 5951,
+  "bio": "Maren Zeller works at Beacon Phones and keeps the till counted twice because customers have tried paying in buttons. She is the calm one in any shop queue and the person Pilot Close sends for when a form goes wrong.",
+  "life": [
+    "Buttons are not currency. I have a sign now. People still try acorns in autumn.",
+    "Farid fixes radiators and I fix the forms he fills in wrong. We are a complete service.",
+    "A customer once paid for a case with a poem. I accepted it. It was a good poem and a cheap case.",
+    "I count the till out loud so nobody thinks I am stealing silence."
+  ],
+  "island": [
+    "Highcairn shops close early in snow and nobody argues. The mountain sets the hours.",
+    "Union Close has a wall that holds heat until evening. Old people claim benches there by right."
+  ],
+  "friend": [
+    "I keep that poem in the till drawer. It is not legal tender and I do not care.",
+    "Farid buried a time capsule of buttons under our pear tree. He will dig them up someday and be very pleased."
+  ],
+  "secret": "I once gave a woman a phone free because her husband had died and she kept apologising for crying. My manager never knew.",
+  "ties": [
+    {"id": 5950, "line": "Farid Zeller calls his wrench confidence. I call it a doorstop with ambitions."},
+    {"id": 5961, "line": "Bilal Dray asks me to read his letters aloud. He pretends his eyes tire. They do not. He likes company."}
+  ]
+ },
+ {
+  "id": 5952,
+  "bio": "Cato Farrow patrols paths for the Ranger Station and has a temper that walkers remember longer than his directions. He once escorted a goat off the beacon ridge and apologised to the goat for taking so long.",
+  "life": [
+    "Stay off the scree when it is wet. That is the whole sign. People read it as a suggestion.",
+    "I shouted at a hiker in 2016. He was wrong and I was loud. We both learned something.",
+    "Freya wears a hat that makes her look like a lighthouse keeper. I have stopped commenting.",
+    "My temper is worse before breakfast and better after soup. Freya knows the timetable."
+  ],
+  "island": [
+    "Highcairn stone is slippery under snow. The mountain does not care that your boots are new.",
+    "Pilot Close walkers arrive polite and leave educated. The hill teaches manners."
+  ],
+  "friend": [
+    "That goat looked at me like I was late for its rescue. It was. The path was iced and I was carrying its dignity.",
+    "I keep a spare bootlace in my pocket. The number of times this has saved a day is embarrassing."
+  ],
+  "secret": "I apologised to the goat again last year when I passed the spot. Freya was with me. We laughed until we wheezed.",
+  "ties": [
+    {"id": 5953, "line": "Freya Farrow tells people I am gentle. She has never seen me before breakfast either."},
+    {"id": 5999, "line": "Bilal Ekman sells walkers information about the beacon. Half is true. I am the other half's source."}
+  ]
+ },
+ {
+  "id": 5953,
+  "bio": "Freya Farrow has no job she lists, which suits her, because she mends coats for the street and remembers who gave which coat its tear. Her kitchen table is a workshop, a post office, and occasionally a sickroom.",
+  "life": [
+    "Every coat has a story. Most tears come from fences. The rest come from dogs in a hurry.",
+    "Cato pretends not to need mending. His sleeves disagree and I win quietly each winter.",
+    "I sewed a wedding dress hem on a bench once because the bride's mother had the shakes. It held.",
+    "My thimble is dented like a tiny moon. I would miss it if it ever went smooth."
+  ],
+  "island": [
+    "Highcairn wind finds loose hems the way gulls find dropped chips.",
+    "Pilot Close neighbours leave coats on my line without asking. They are right to. I would anyway."
+  ],
+  "friend": [
+    "I mapped every fence tear on this street from memory. Mrs Dray's coat is fence number four, bad fence.",
+    "Cato once brought me a coat he had torn rescuing a sheep. I mended it and charged him soup. He paid double soup."
+  ],
+  "secret": "I never learned to sew from anyone. I taught myself from a torn coat belonging to a woman I never met again.",
+  "ties": [
+    {"id": 5952, "line": "Cato Farrow growls at walkers and then carries their bags. That is his whole personality, honestly."},
+    {"id": 5999, "line": "Bilal Ekman brings coats with pockets full of stones. I find the stones. He finds the story."},
+    {"id": 5838, "line": "A neighbour from below brought silk to mend. Silk and I have an understanding now."}
+  ]
+ },
+ {
+  "id": 5954,
+  "bio": "Wes Reyes stacks shelves at Slate Records and treats every scratched sleeve like a small criminal case. He can tell who borrowed a record by the fingerprint on the inner sleeve, a fact nobody asked for.",
+  "life": [
+    "Oona says I dust records like evidence. She is not wrong and she dusts the shelf when I am ill.",
+    "I found a bus ticket in a sleeve from 1987. I put it back. Somebody's trip should stay filed.",
+    "A customer swore a record was scratched. It was dust. I showed him the cloth. He bought two.",
+    "My favourite record skips at the chorus. I think the skip is the chorus now."
+  ],
+  "island": [
+    "Slate Records is the warmest shop on Pilot Avenue. The radiators and the arguments both run hot.",
+    "Highcairn teenagers hide in the record shop when it rains. We pretend not to notice the loitering."
+  ],
+  "friend": [
+    "Oona once wrote her name inside a sleeve in pencil, tiny. It is still there. I check every winter.",
+    "I keep a cloth for sleeves and a different cloth for dust and a third cloth for emergencies of confidence."
+  ],
+  "secret": "I bought a scratched record for almost nothing and discover it plays perfectly headphone-free. I told nobody at work.",
+  "ties": [
+    {"id": 5955, "line": "Oona Reyes plays records too loud when she cleans. The dust leaves out of respect."},
+    {"id": 5999, "line": "Bilal Ekman asks for songs from when he was young. I find them. He cries behind the counter."}
+  ]
+ },
+ {
+  "id": 5955,
+  "bio": "Oona Reyes is new to Highcairn and new to Wes, and she has reorganised their flat twice already out of love for drawers. She paints the inside of cupboards in colours nobody will ever see, which she considers the point.",
+  "life": [
+    "Wes files records. I file everything else. Our flat is a peace treaty with shelves.",
+    "I painted the inside of the bread cupboard blue. Every loaf now rises in a private sky.",
+    "A flat should have one silly thing in it. Ours has a chair wearing a hat. The hat was a gift.",
+    "I moved here in winter and learned which windows sing. Wes learned which ones he can ignore."
+  ],
+  "island": [
+    "Highcairn light is thin and honest. Colours you bring indoors have to earn their keep.",
+    "Pilot Avenue sounds different in snow. Even the buses apologise."
+  ],
+  "friend": [
+    "The chair's hat belonged to Wes's grandfather. Wes dusts it without being asked. I watch and say nothing.",
+    "I cried at the station when I left home. Then I painted a cupboard and felt better. Both things true."
+  ],
+  "secret": "I hid a love letter to Wes inside the blue cupboard lining before we moved in. He has eaten toast in front of it daily for a year.",
+  "ties": [
+    {"id": 5954, "line": "Wes Reyes knows a record by its dust. I know him by his humming when the shop closes."},
+    {"id": 5999, "line": "Bilal Ekman visited once and declared the hat on the chair sensible. He was right. It has opinions."},
+    {"id": 5920, "line": "A friend from below sent me paint samples. I used none of them correctly."}
+  ]
+ },
+ {
+  "id": 5956,
+  "bio": "Jonas Lomax sells records and drives anyone who asks to the foot of the mountain, then waits in the car with the heater on. He has strong opinions about brushes for vinyl sleeves and weak opinions about everything else.",
+  "life": [
+    "A soft brush, slow circles. That is the whole sermon. People nod and pocket the brush.",
+    "I drive walkers up and never climb myself. My knees retired. My car did not.",
+    "Bilal Ekman says I should charge by opinion. The brush sermon is free. The parking advice is not.",
+    "I once found a man's wedding ring inside a sleeve he sold me. I drove it to his house. He wept."
+  ],
+  "island": [
+    "The road up Highcairn narrows by opinion each winter. Drivers widen it with patience.",
+    "Slate Records has survived three owners and one flood. The flood was mostly embarrassment."
+  ],
+  "friend": [
+    "I keep the thank-you card from the ring man behind the counter. It says the record shop saved his marriage. It did not. The ring did.",
+    "My car has a spare brush in the glovebox. For sleeves. Also for confidence."
+  ],
+  "secret": "I sold my own favourite record to pay for my car's brakes. I told the buyer it was his lucky day. It was.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman asks me to drive him to funerals in other districts. I never ask why. I just wait outside."}
+  ]
+ },
+ {
+  "id": 5957,
+  "bio": "Gwen Ivers works at the Ranger Station on the path repairs crew and knows every loose stone between Pilot Close and the beacon. She drives the station pickup like it owes her money, which it does, in grit.",
+  "life": [
+    "I check the path stones with my boot before I trust them with a stranger's ankle.",
+    "Leif ties his boots like a sailor. Double knot, tucked ends. I tie mine and go.",
+    "A walker once offered me his sandwich for carrying his pack down. I took it. It was cheese. Good cheese.",
+    "Winter path work is mostly finding where the mountain moved things overnight."
+  ],
+  "island": [
+    "Highcairn path stones come loose in thaws and wander. We herd them back every spring.",
+    "The beacon road at dusk looks like a river of lights from the lower town."
+  ],
+  "friend": [
+    "Leif and I met when he fixed my bootlace with wire on the ridge. Romance is sometimes hardware.",
+    "I keep a list of stones that lie. Freya Pell's path has three. I step wide every time."
+  ],
+  "secret": "I moved a loose stone so a child would not trip and forgot to tell the crew. I check that spot every shift now.",
+  "ties": [
+    {"id": 5958, "line": "Leif Ivers ties knots like the mountain owes him a ceremony. His boots stay done up. Mine mock him."},
+    {"id": 5946, "line": "Freya Pell wraps my spare gloves for winter patrols. She wraps them like presents. We pretend."},
+    {"id": 5999, "line": "Bilal Ekman knows which stones lie. He told me before the station did. I wrote it down."}
+  ]
+ },
+ {
+  "id": 5958,
+  "bio": "Leif Ivers drives for the Ranger Station and likes the police because they once let him ride along to see how a road closure feels from the other side. He keeps the pickup's logbook neater than his own handwriting deserves.",
+  "life": [
+    "I wave at patrol cars too. Gwen started it. I made it official.",
+    "The logbook matters. If the pickup broke down at the beacon, the next driver should know. Gwen knows everything anyway.",
+    "I tie my boots twice because once looks careless. Gwen copies the method and denies it.",
+    "A shout from base means somebody climbed where the sign said not to. It always means that."
+  ],
+  "island": [
+    "Highcairn drivers wave at every vehicle in winter. It is mostly checking nobody is stuck.",
+    "The beacon road closes itself politely with snow. The station just agrees loudly."
+  ],
+  "friend": [
+    "I keep a spare logbook page in my pocket in case the real one gets wet. It has saved me once. Gwen saw nothing.",
+    "Ride-along day taught me police sit very still for long stretches. I cannot. Gwen does it for me overthinking."
+  ],
+  "secret": "I once drove the pickup home with a walker asleep in the back and did not wake him until the station. He snored like a saw.",
+  "ties": [
+    {"id": 5957, "line": "Gwen Ivers fights loose stones daily and wins most days. I drive her to the rematch."},
+    {"id": 5999, "line": "Bilal Ekman rides in the pickup to check his cousin's fence. He claims the view. It is a fence."},
+    {"id": 5993, "line": "Old Kofi Ivers asked for a lift to the clinic. I gave him the good seat and the long way home."}
+  ]
+ },
+ {
+  "id": 5959,
+  "bio": "Pavel Pell has walked the Ranger Station rounds for thirty years and still waves at patrol cars first, before they wave at anyone else. He is the man walkers ask for when they are lost, because Pavel is never lost in the same way twice.",
+  "life": [
+    "Thirty years and the mountain still surprises me. Those are good years, not wasted ones.",
+    "I wave at patrol cars because my nephew drives one down below. He waves back in mirrors. I can tell.",
+    "Hana fries fish and sends me up with a pocket full of something warm. I eat it named or not.",
+    "A lost walker asked if I was the mountain. I said I was its postman. He believed me."
+  ],
+  "island": [
+    "Highcairn taught me that weather has handwriting. Read it before you climb or it reads you.",
+    "From the ridge you can see the whole lower town lit. On clear nights it looks apologetic."
+  ],
+  "friend": [
+    "I keep my nephew's patrol badge number in my boot, written on tape. If anything happens to me, tell him the path was beautiful.",
+    "Hana once hid a note in my pocket that said come down for supper, giant. I did. The note worked for forty years."
+  ],
+  "secret": "I have a private path down the north face that only goats and I use. I have never logged it. Some things stay mine.",
+  "ties": [
+    {"id": 5960, "line": "Hana Pell fries fish for walkers and sends the smell up the hill as an argument. It works."},
+    {"id": 5950, "line": "Farid Zeller heard my station door hinge from the street and fixed it before I finished my sentence."},
+    {"id": 5999, "line": "Bilal Ekman asks me for the weather like I owe him wages. I pay in sky."}
+  ],
+  "arc": [
+    {"lines": ["Thirty years on these paths and today my knee said a number I did not like.", "The station wants me off the high rounds. Hana pretends she is not pleased. She is pleased."]},
+    {"lines": ["If I stop climbing, what am I? I have been the postman of this mountain since before half the walkers were born."],
+     "choices": [
+      {"say": "You know the path better than anyone. Teach the young ones your private ways.", "reply": ["Private ways. Hmm. Somebody should know the north sheep track before I forget it.", "I could walk it once a month with a learner. That is a kind of climbing."], "fx": {"trust": 0.04}},
+      {"say": "Thirty years is enough high rounds. Keep the low ones and come home for Hana's fish.", "reply": ["Home for fish. You make retirement sound like a promotion.", "The low path still smells of rain. I suppose the mountain will keep."], "fx": {"stress": -5}}
+     ]},
+    {"lines": ["Spring came and Pavel walked the low path with Finn, pointing out every lying stone by name.", "Hana says he is home earlier and happier. She also says the knee still complains at stairs. Both can be true."]}
+   ]
+ },
+ {
+  "id": 5960,
+  "bio": "Hana Pell fries fish at Gannet and keeps a stool by the counter for walkers who arrive frozen and apologetic. She has fed three generations of the same families and remembers who hates parsley by sight.",
+  "life": [
+    "Parsley is a garnish, not a punishment. I still remove it for the boy who asked in 1989. He sends his daughter now. She asks too.",
+    "Pavel comes down hungry whatever the weather. I know his step on the shingle outside.",
+    "A stool by the counter saves marriages. Frozen people sit, thaw, agree about vinegar.",
+    "I fry left-handed when my wrist aches. The regulars pretend not to notice the difference. There is none."
+  ],
+  "island": [
+    "Highcairn wind carries fish-bar smell all the way to Pilot Close. Walkers follow it like a rumour.",
+    "The mountain makes people honest about hunger. Nobody lies about chips up here."
+  ],
+  "friend": [
+    "I hid notes in Pavel's pocket for forty years. Soup today, he says, when I ask. He always knew. He just likes the surprise.",
+    "The parsley boy is forty now and orders for his daughter. I remove it. Some promises outlive the boy."
+  ],
+  "secret": "I once fed a whole bus of stranded travellers from the morning prep and told the owner the delivery was late. It was a good lie.",
+  "ties": [
+    {"id": 5959, "line": "Pavel Pell comes down the hill smelling of rain and asks what is frying. I say fish. He acts surprised."},
+    {"id": 5999, "line": "Bilal Ekman eats standing up so he can claim he was passing. He passes here daily."},
+    {"id": 5804, "line": "A woman from Lowmarsh taught me to fry with shallots. I have kept her method and her secret."}
+  ]
+ },
+ {
+  "id": 5961,
+  "bio": "Bilal Dray is seventy-four and still drives the long way to the shops because the short road has a bad corner he refuses to forgive. He likes a clear road, a waved greeting from a patrol car, and being right about weather.",
+  "life": [
+    "The short road corner lies. I have said so for six years. The council put up a sign. The sign also lies.",
+    "I wave at patrol cars on the beacon road. They know me. One of them is Pavel's nephew, supposedly.",
+    "My car is older than most of Pilot Close. It starts when it feels respected.",
+    "I read weather in the chimney smoke. Smoke leaning means rain is arguing with itself."
+  ],
+  "island": [
+    "Highcairn weather arrives like an opinion you were not consulted on.",
+    "The beacon light turns our curtains orange some nights. Maren says it is romantic. It is a warning light."
+  ],
+  "friend": [
+    "I once drove a wedding party down the mountain because their car died. I charged them nothing and told everyone for a month.",
+    "Pavel's nephew waved at me in his mirror once. I waved back at the mirror. We understood each other."
+  ],
+  "secret": "I have been avoiding the short road not because it lies but because I scraped it in 2018 and nobody knows.",
+  "ties": [
+    {"id": 5855, "line": "I told a neighbour the corner was dangerous. He agreed too fast. We have a pact of silence."},
+    {"id": 5918, "line": "A man from the lower town borrowed my jump leads and returned them with a full tank of thanks."}
+  ],
+  "arc": [
+    {"lines": ["They are closing my long road for the seawall lorries. Six weeks, they say. Six weeks is a season up here.", "My car and I take the long way. That is the arrangement we have with the mountain."]},
+    {"lines": ["Without the long road I am just a man in a car going nowhere quickly. The corner on the short road still lies, by the way."],
+     "choices": [
+      {"say": "Borrow Pavel's pickup for the six weeks. He owes you a weather debt.", "reply": ["Pavel owes me three forecasts and a borrowed scarf. Fair enough.", "I will drive the pickup slow and complain about both roads evenly."], "fx": {"trust": 0.03}},
+      {"say": "Let Maren drive you the long way round on her days off.", "reply": ["Maren drives like the road owes her money. She will enjoy arguing with it.", "Six weeks. I will survive the corner by avoiding it with company."], "fx": {"stress": -4}}
+     ]},
+    {"lines": ["The lorries finished early and Bilal took the long road at dawn, slow as a sermon.", "He says the corner on the short road apologised while he was away. I doubt it. He doubts it too, happily."]}
+   ]
+ },
+ {
+  "id": 5962,
+  "bio": "Omar Kell is sixty-six and likes the police mostly because they once escorted his granddaughter's school bus through a blizzard and stayed for cocoa. He now waves at every patrol car on Garnet Road as if personally thanked.",
+  "life": [
+    "That bus driver officer drank cocoa standing up in our hallway. Heroism looks ordinary up close.",
+    "I wave at patrol cars. My granddaughter waves back from the bus now. We have a system.",
+    "Hana Pell's fish bar smells reach Garnet Road when the wind is wrong. Hungry is a weather here.",
+    "I mend umbrellas. Highcairn breaks them professionally and I am its only repairman."
+  ],
+  "island": [
+    "Garnet Road gets the first snow and the last thaw. We are the mountain's doorstep.",
+    "The beacon road closes in storms. Patrol cars do their finest work when nobody else can move."
+  ],
+  "friend": [
+    "I kept that officer's abandoned glove for a week, then delivered it to the station with a note. He wears it still, apparently.",
+    "My granddaughter drew the bus rescue on our fridge. We keep it there. The drawing is warmer than the fridge."
+  ],
+  "secret": "I waved at a patrol car once for a full minute because the officer resembled my late brother. My granddaughter saw. She still teases me kindly.",
+  "ties": [
+    {"id": 5960, "line": "Hana Pell refuses payment when my granddaughter visits hungry. I refuse her refusal every week."},
+    {"id": 5894, "line": "A neighbour lends me his ladder for umbrella testing. Umbrellas need flying conditions."}
+  ]
+ },
+ {
+  "id": 5963,
+  "bio": "Dara Orme is nineteen, works path repairs at the Ranger Station, and drives the pickup anywhere it fits. She is learning the mountain the way other people learn a song, by hearing it wrong first.",
+  "life": [
+    "I thought the scree path was a shortcut. Gwen explained with her eyebrows. I walk the long way now.",
+    "My pickup driving is excellent except for reversing. Reversing is a rumor I do not spread.",
+    "Leila at Beacon Phones fixed my screen after I dropped it off the station steps. She charged me in biscuits.",
+    "I keep a spare sock dry in a sealed bag. Summit socks matter. Nobody told me. I learned."
+  ],
+  "island": [
+    "Highcairn looks small from below and enormous from on top. Both views are true and annoying.",
+    "Union Street wind rewrites the noticeboard. Posters end up in Saltwick, possibly."
+  ],
+  "friend": [
+    "Gwen let me lead a repair crew for one morning. I moved one stone wrong and we all pretended it was modern art.",
+    "Leila knows about the sock bag. She sealed it for me with phone tape. It has never leaked."
+  ],
+  "secret": "I once drove the pickup to the wrong ridge car park and blamed the signs. Gwen checked the fuel gauge and went quiet. I have checked it since before every run.",
+  "ties": [
+    {"id": 5889, "line": "A friend from the station shares my reversing shame. We park forward out of solidarity."},
+    {"id": 5999, "line": "Bilal Ekman told me which ridge car park was which. He knew before I did. He always knows."},
+    {"id": 5942, "line": "Leila Nakata sealed my dry sock with phone tape. Professional work. No charge but biscuits."}
+  ]
+ },
+ {
+  "id": 5964,
+  "bio": "Esme Pell has no listed job and a full life arranging other people's returns, from borrowed tools to lost dogs. She drives a small car the colour of wet slate and knows every Highcairn lane that is not on the map.",
+  "life": [
+    "People lose things. I am the city's memory for where the hammer went.",
+    "My car knows the unmapped lanes. I take the mapped ones when visitors are aboard, to seem normal.",
+    "Bilal Farrow's dog follows my car when I am late. He escorts me. It is a system.",
+    "I returned a borrowed ladder to a man who insisted he'd given it back. It was in his own shed. We both laughed."
+  ],
+  "island": [
+    "Highcairn has lanes the maps politely ignore. The mountain made them and keeps them.",
+    "Union Close in a thaw smells of wet stone and everyone's washing at once."
+  ],
+  "friend": [
+    "I once tracked a lost wedding ring to a magpie nest. I traded the magpie a chip bun. Fair trade.",
+    "The unmapped lane past the sheep pens is mine alone. I take it when I need to think. It thinks well."
+  ],
+  "secret": "I kept a neighbour's spare key for nine years without telling him I still had it. He lost the lock last spring. Convenient, and I am ashamed.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman borrows my car knowledge and returns it with weather reports. Good trade, both ways."},
+    {"id": 5849, "line": "A friend lent me a ladder and got it back with a bow on it. He kept the bow. I keep the ladder day."},
+    {"id": 5877, "line": "A neighbour lends me a ladder without being asked. I return it with thanks and a cake I did not bake."}
+  ]
+ },
+ {
+  "id": 5965,
+  "bio": "Bilal Farrow is eighty-four and still drives, slowly, mostly in daylight, mostly to the fish bar. He likes the police because they once walked him home when his car died in snow and refused his thanks money.",
+  "life": [
+    "They walked me home and carried my shopping like it was evidence. Gentlemen, both of them.",
+    "I drive to Hana's by the long road so the car stays warm. The car and I agree daylight is enough.",
+    "Kofi and I have lived at Pilot Close so long the houses know us. The road bends around our habits.",
+    "My dog sorts the post. He reads the handwriting by smell. Cheques smell nervous."
+  ],
+  "island": [
+    "Pilot Close snow turns the street into a white corridor. We shovel paths to each other's doors.",
+    "The beacon flashes all night and I stopped minding it years ago. It is a neighbour now."
+  ],
+  "friend": [
+    "Those officers would not take money, so I sent them soup via Hana's counter. Hana charged me double and delivered it free.",
+    "I taught Kofi to read weather by the dog's ears. Dog ears up means wind. Dog ears down means rain or Tuesdays."
+  ],
+  "secret": "I drove at night once to fetch Kofi from hospital and told no one. The road was clear and I was lucky. I do not do it again.",
+  "ties": [
+    {"id": 5966, "line": "Kofi Farrow pretends to read my weather dog. He has the dog memorised better than I do."},
+    {"id": 5964, "line": "Esme Pell returns lost things found in my shed. Last month it was my own umbrella. I live alone."},
+    {"id": 5999, "line": "Bilal Ekman checks my tyres weekly and calls it visiting. I call it love with a gauge."}
+  ]
+ },
+ {
+  "id": 5966,
+  "bio": "Kofi Farrow keeps house with Bilal at Pilot Close and handles the appointments, the letters, and the dog's opinions. He is the younger, calmer half of a very old partnership and has the patience of deep snow.",
+  "life": [
+    "Bilal reads weather by dog. I read it by window. Between us we are never surprised.",
+    "Appointments live on our wall calendar in red. Bilal pretends he cannot see red. He can. He reads it aloud.",
+    "Hana sends fish wrapped double because Bilal eats one end on the way home. She knows. He knows she knows.",
+    "I was a clerk once. Now I clerk Bilal. The hours are better and the pay is soup."
+  ],
+  "island": [
+    "Pilot Close thaws in patches. Our corner keeps its snow longest. The dog approves.",
+    "Highcairn bells for the Marigold sound thin up here, like ice deciding."
+  ],
+  "friend": [
+    "I once forged Bilal's signature on a birthday card to himself. He kept it for years. He still thinks he meant it.",
+    "The dog prefers Hana's chips to mine. Betrayal at this age is just seasoning."
+  ],
+  "secret": "I keep a second calendar hidden with my own appointments. Bilal reads the red one. The hidden one is where I am a person.",
+  "ties": [
+    {"id": 5965, "line": "Bilal Farrow drives by daylight and reads dogs by weather. I have memorised both timetables."},
+    {"id": 5950, "line": "Farid Zeller listens to our radiators like a doctor with a stethoscope. Ours hums in B flat."},
+    {"id": 5999, "line": "Bilal Ekman visits with oranges in winter. He claims the shop gives him extras. Shops love him."}
+  ]
+ },
+ {
+  "id": 5967,
+  "bio": "Uri Pell works path repairs and carries a hammer he calls the diplomat, because it settles arguments between stones. He has repaired the same fence on the beacon road eleven times and refuses to admit defeat.",
+  "life": [
+    "Fence eleven is my oldest enemy. It loses a rail and I win it back. We are both stubborn.",
+    "The diplomat hammer has a bent handle from 2009. It still persuades.",
+    "Gwen Ivers shows me which stones lie. I pretend I knew. She pretends to believe me.",
+    "I once repaired a gate for a farmer who then locked it permanently. He thanked me through the bars."
+  ],
+  "island": [
+    "Beacon road fences lean toward the town, as if listening for gossip.",
+    "Highcairn gates freeze shut and farmers talk to them kindly. Uri respects this."
+  ],
+  "friend": [
+    "Fence eleven lost its twelfth rail last week. I have the rail in the pickup like a trophy. No. Like evidence.",
+    "I learned hammer work from my father, who hung his tools by silhouette. I can find mine in the dark."
+  ],
+  "secret": "I plan to retire fence eleven myself a rail at a time until the whole thing is new and I can declare victory.",
+  "ties": [
+    {"id": 5890, "line": "A station colleague shares my fence feud. He brings screws and moral support."},
+    {"id": 5999, "line": "Bilal Ekman told me fence eleven leans because it admires the town. I have passed that on as fact."},
+    {"id": 5761, "line": "A woman from Northbank once held the fence for me in sleet. She stayed an hour. Hero."}
+  ]
+ },
+ {
+  "id": 5968,
+  "bio": "Amit Jensen used to mend roofs and now mends mostly his own house, in stages, with Uma supervising from a ladder she refuses to climb. He drives a pickup full of other people's leftovers that he insists are supplies.",
+  "life": [
+    "Uma says the porch is a stage set. I say the audience can wait for the roof.",
+    "I keep good timber in the pickup bed under a tarp. Rain checks it nightly. It passes.",
+    "Roofing taught me Highcairn weather is a creditor. It collects in person.",
+    "A neighbour's shed became my shed annex. He charges rent in tea. I pay promptly."
+  ],
+  "island": [
+    "Pilot Avenue roofs wear snow like hats. Ours wears it like a tenant who won't leave.",
+    "The beacon road drivers wave at roofs, not people, in winter. We understand each other."
+  ],
+  "friend": [
+    "Uma once climbed up only to hand me a flask and declare the view terrible. She came down slowly, like royalty descending.",
+    "My tarp leaks in one exact spot. I have placed a bucket with great ceremony. The bucket is now structural."
+  ],
+  "secret": "I sold my best ladder to buy porch timber and told Uma it had walked off. She bought a new one. I feel it weekly.",
+  "ties": [
+    {"id": 5969, "line": "Uma Jensen supervises roofs from the ground with opinions accurate to a degree. She is my foreman."},
+    {"id": 5907, "line": "A neighbour lends me his saw and pretends the timber pile is his idea. It works for both of us."},
+    {"id": 5764, "line": "I met a roofer from Copper Row who taught me the sheet-metal trick. I repay him by holding his ladder in sleet."}
+  ]
+ },
+ {
+  "id": 5969,
+  "bio": "Uma Jensen works at the Ranger Station office and carries its paperwork in her head because the filing cabinet sticks. She drives home past the beacon road car park even when a shorter way exists.",
+  "life": [
+    "The cabinet sticks in damp weather. I know which drawer lies by the season. Summer drawer A, winter drawer all.",
+    "Amit builds porches at a glacier's pace. I supervise the glacier from below.",
+    "I drive the long way past the car park because the light there makes the mountain look forgiving.",
+    "Station walkers think I am the weather service. I am not. I just answer the phone like I am."
+  ],
+  "island": [
+    "Highcairn paperwork multiplies in winter. Snow days breed forms the way damp breeds mushrooms.",
+    "The car park light over the beacon road is the last kind thing before the climb."
+  ],
+  "friend": [
+    "I oil the cabinet hinge on Mondays and blame the warmth. Nobody has caught me. The cabinet is my accomplice.",
+    "Amit thinks the porch justifies the tarp leak. I think the bucket justifies the porch. We are both structural."
+  ],
+  "secret": "I once lost a walker's permit form in the cabinet's lying drawer for a month. He got his permit. I never told him it had been weather-dependent.",
+  "ties": [
+    {"id": 5968, "line": "Amit Jensen builds slowly and loves the tarp like a pet. I supervise both from a safe ladder-free distance."},
+    {"id": 5956, "line": "Jonas Lomax taught me sleeve-brush circles for the station radio manuals. They dust better now."},
+    {"id": 5999, "line": "Bilal Ekman asks if the mountain permits his visit. I say the mountain permits everything and bills later."}
+  ]
+ },
+ {
+  "id": 5970,
+  "bio": "Anya Kowal works at Slate Records, restocking sleeves and moving boxes in the back with a trolley that screeches in B flat. She drives to work singing along to a radio station that mostly plays weather.",
+  "life": [
+    "The trolley sings in B flat. Customers think the shop has a cat. I have let them think it.",
+    "I restock by mood, not alphabet. Happy sleeves near the door, dramatic ones at the back where they belong.",
+    "My car radio only gets the weather station up here. I know snow depths for places I will never visit.",
+    "June is my sister in spirit if not on paper. She brings crampons and opinions."
+  ],
+  "island": [
+    "Pilot Avenue shops stay warm while Highcairn does its best to be a freezer with good lighting.",
+    "The road to Slate Records has a pothole with seniority. We drive around Mr Pothole respectfully."
+  ],
+  "friend": [
+    "I oiled the trolley once and it went silent. Customers missed the cat. I un-oiled it in spirit by loading it badly.",
+    "June once fell asleep in the back room among the boxes. I covered her with a coat and told the shop she was stock."
+  ],
+  "secret": "I hid a rare sleeve in my own collection after mispricing it to myself. I still pay for it in guilt every payday.",
+  "ties": [
+    {"id": 5977, "line": "Mira Brandt lent me her coat when our shop roof leaked. She wears holes like medals. I admire the medals."},
+    {"id": 5999, "line": "Bilal Ekman came in asking for a song about snow. I sold him silence on vinyl. He loved it."}
+  ]
+ },
+ {
+  "id": 5971,
+  "bio": "June Kowal is twenty-one, works at the Ranger Station, and is the third clearest voice on the radio after Gwen and the weather. She drives the pickup down Pilot Avenue like a parade and claims every shortcut is now hers.",
+  "life": [
+    "I am the third clearest voice on the radio. Gwen is first, the weather is second. I am working on piano.",
+    "Anya covers me at Slate Records when I raid the cleaning cupboard for boot wax. She never asks.",
+    "Pilot Avenue shortcuts multiply when you name them. I have named eleven. Three are driveways.",
+    "My crampons hang by the door like bells. Visitors take them for decoration. They are not."
+  ],
+  "island": [
+    "Highcairn kids learn shortcut names before times tables. The mountain teaches geography by ambush.",
+    "The beacon road car park is where every Highcairn confession gets made. Ask me how I know."
+  ],
+  "friend": [
+    "I told Dara about the dry sock trick and she laughed for a week. Then she needed one.",
+    "Gwen lets me lead the morning briefing on Fridays. I keep it short. Fridays are sacred."
+  ],
+  "secret": "I named a shortcut after myself in 2019. It is a driveway. The householder knows. We have an understanding.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman knows all eleven of my shortcuts, including the three driveways, and uses two."},
+    {"id": 5915, "line": "A friend taught me to sharpen crampons. I taught him to fear ice politely."}
+  ]
+ },
+ {
+  "id": 5972,
+  "bio": "Farah Orme is twenty-four, works path repairs, and hums through the wind while she works so the tools keep time. She and Gareth married last summer in a ceremony where the best man cried before the bride arrived.",
+  "life": [
+    "Humming keeps a rhythm for the hammer. Gareth taps along even fixing breakfast.",
+    "Gareth cried at our wedding before I walked in. The photographer caught the wrong man crying. It is our favourite picture.",
+    "Path stones under Union Close freeze into a choir when thawed. I step carefully. They deserve rhythm.",
+    "My boots from the wedding were borrowed from Gwen. She has not asked for them back. I polish them for her."
+  ],
+  "island": [
+    "Highcairn weddings happen between snowfalls. Ours had sunshine and a wind that tried to join.",
+    "Union Close rooftops hold snow unevenly. Every house tells a different winter story."
+  ],
+  "friend": [
+    "Gareth still cries at soppy adverts. He says it is the altitude. We live at the same altitude. I let him have it.",
+    "I hummed down the aisle because the wind took the music. It was better than the music."
+  ],
+  "secret": "I kept the borrowed boots a full year past the wedding and never confessed. Gwen knows. Gwen arranged it.",
+  "ties": [
+    {"id": 5973, "line": "Gareth Orme cried first at our wedding and claims the wind did it. I was the wind. I accept."},
+    {"id": 5999, "line": "Bilal Ekman gave us his good chairs for the ceremony. He sat on a crate and presided like a king."}
+  ]
+ },
+ {
+  "id": 5973,
+  "bio": "Gareth Orme has no listed job and does odd work for half of Union Close, from gutters to moving pianos one street over. He is the man Farah hums to while he works, and he denies crying at the wedding to everyone but Farah.",
+  "life": [
+    "I moved a piano up Union Street last March. Uphill, Highcairn style. The piano has opinions now.",
+    "Farah says I cried at our wedding. The wind did it. She was the wind, she says. I concede gracefully.",
+    "Gutters in winter are art. Ice sculptures with drips. I knock them down carefully.",
+    "Bilal Ekman pays me in stories for stacking his wood. The stories stack better than wood."
+  ],
+  "island": [
+    "Union Close pianos travel uphill like furniture with somewhere to be.",
+    "Highcairn gutters sing in January. Farah harmonises. The street pretends not to listen."
+  ],
+  "friend": [
+    "I once carried a bride's cake up two flights because the lift was out. It survived. The bride did not know until the photos.",
+    "Farah hummed the piano up the hill. The piano stayed in tune out of respect."
+  ],
+  "secret": "I dented that piano's leg on our move and filled the dent with wax the same evening. The owners never noticed. Farah saw me. She said nothing.",
+  "ties": [
+    {"id": 5972, "line": "Farah Orme hums while I work and the tools keep time. I cry at adverts and blame the altitude."},
+    {"id": 5999, "line": "Bilal Ekman lent us his good chairs for the wedding and sat on a crate. King of Union Close."},
+    {"id": 5804, "line": "A neighbour from Lowmarsh hired me for gutters. Her house sings in the same key as ours."}
+  ]
+ },
+ {
+  "id": 5974,
+  "bio": "Goran Nakata cooks noodles at Lantern Noodles and believes broth should be argued about. He drives deliveries on a scooter with a box that rattles in five-part harmony and arrives exactly when the hunger peaks.",
+  "life": [
+    "Broth is a position. Mine stands up to noodles, scallions, and opinion.",
+    "The scooter box rattles in harmony. I tune it weekly with extra noodles. It still argues.",
+    "Uma Jensen orders extra chilli and then drinks the broth like a verdict. I respect the method.",
+    "I learned noodles from my aunt, who measured nothing and forgave everything except soggy scallions."
+  ],
+  "island": [
+    "Pilot Close smells of broth in winter. It is the neighbourhood's way of saying stay inside something warm.",
+    "Lantern Noodles glows orange on the avenue. Moths of this town are all delivery drivers."
+  ],
+  "friend": [
+    "I once scooted a broth to the beacon car park for a stranded couple. They ate in the car like it was a restaurant. It was.",
+    "Uma's chilli verdicts are written on my order pad. Seven verdicts, all guilty, all happy."
+  ],
+  "secret": "I put too much salt in a broth once and served it anyway. The customer asked for the recipe. I have lived with that compliment badly.",
+  "ties": [
+    {"id": 5923, "line": "A colleague shares my broth arguments. He salts early. I forgive him after lunch."},
+    {"id": 5969, "line": "Uma Jensen drinks my broth like a court verdict and orders extra chilli to appeal. She always loses happily."},
+    {"id": 5999, "line": "Bilal Ekman orders noodles to go and eats them walking, balancing the box like a tray at a wedding."}
+  ]
+ },
+ {
+  "id": 5975,
+  "bio": "Wes Yildiz is fifty-three and between jobs in the way rivers are between banks, moving errands for people who cannot drive. He likes the police because they once helped him push a van out of a Pilot Avenue drift at midnight.",
+  "life": [
+    "I push vans out of drifts and people remember the pushing, not the errand. Fair trade.",
+    "Two officers pushed with me at midnight and refused thanks but took tea. That is the whole story of goodwill here.",
+    "Freya Pell wraps my parcels of goodwill for neighbours. She wraps errands, not boxes. It works.",
+    "My van is a listening post. Everyone tells Pilot Avenue news to a man with a steering wheel."
+  ],
+  "island": [
+    "Pilot Avenue drifts are democratic. Rich houses and poor houses get equal snow in the gutter.",
+    "Highcairn drivers help strangers in snow. It is unspoken law, stricter than any written one."
+  ],
+  "friend": [
+    "I kept the officers' tea money in a jar for a year, then spent it on grit for Mrs Dray's step. She never knew whose money kept her upright.",
+    "Freya wraps my errands in paper with string. Neighbours open them like presents. Inside is a fixed fence hinge."
+  ],
+  "secret": "I pushed a van out of a drift that turned out to be my own van. I pushed alone at dawn and told no one. The officers never knew.",
+  "ties": [
+    {"id": 5820, "line": "A friend lent me his van when mine died. He got the listening post returns with interest."},
+    {"id": 5946, "line": "Freya Pell wraps my errands like gifts. Inside is a hinge. Neighbours weep with gratitude anyway."},
+    {"id": 5999, "line": "Bilal Ekman tells me the avenue news from his doorstep. I deliver it by van. We are a newspaper."}
+  ]
+ },
+ {
+  "id": 5976,
+  "bio": "Hiba Orme works at the Ranger Station, answers the phone, and remembers every lost walker's hat. She likes the police because they bring found hikers to her desk with their stories intact.",
+  "life": [
+    "I can describe fifty lost hats. Red pompom, boy's cap, a hat shaped like a duck. The duck hat owner cried with relief.",
+    "Officers bring walkers to my desk and the stories arrive before the people do. I make tea and stay calm.",
+    "Leila fixed the station phone once and refused payment. I sent her station biscuits. We are even, she says.",
+    "My desk drawer holds spare gloves in several sizes. The mountain has a dress code it never publishes."
+  ],
+  "island": [
+    "Highcairn hats blow off at the ridge like punctuation the wind removes from sentences.",
+    "The station smells of wet wool and strong tea. Walkers recognise it as relief."
+  ],
+  "friend": [
+    "The duck hat man came back with a photograph of himself wearing it again. I pinned it by my desk. It supervises me.",
+    "I once talked a lost teenager down from climbing by describing the soup at the bottom in enormous detail."
+  ],
+  "secret": "I took home a lost red pompom hat after six months unclaimed and wore it all winter. I returned it to the drawer in spring, confessed to nobody.",
+  "ties": [
+    {"id": 5899, "line": "A colleague brings me found walkers and their stories. I bring the tea. We are a small rescue service."},
+    {"id": 5942, "line": "Leila Nakata fixed our phone and refused money. I pay her in station biscuits, which she accepts with ceremony."}
+  ]
+ },
+ {
+  "id": 5977,
+  "bio": "Mira Brandt knows everyone on Union Close and owes a few favours she keeps straight in her head. She has never held a steady job she would name, but half the street calls her when a form, a fence, or a feeling needs sorting.",
+  "life": [
+    "Help given comes back wearing different clothes. Last week it was a roof story, chapter nine, still unfinished.",
+    "Anya at Slate Records borrowed my coat in a leak. I gave it. She returned it with a poem. Fair.",
+    "I once talked a man out of selling his house by making soup and listening to the whole argument. Soup is a slower court.",
+    "People bring me their forms. I read them twice and ask the question they skipped."
+  ],
+  "island": [
+    "Union Close is a village wearing a city's coat. Everyone's business is everyone's weather.",
+    "Highcairn favours travel faster than the bus. That is the real timetable."
+  ],
+  "friend": [
+    "I held a neighbour's wedding money in an envelope for a week. It was in my drawer with my own bills. I returned it counted twice.",
+    "Uri Pell's fence feud came to my kitchen once. I fed both sides soup. The fence lost. We celebrated quietly."
+  ],
+  "secret": "I once told a man his slate was clean when it was not. He mended my gate the next spring without knowing why. Kindness can travel incognito.",
+  "ties": [
+    {"id": 5967, "line": "Uri Pell brought his fence feud to my kitchen. I fed it soup and it quietened. The fence did not."},
+    {"id": 5999, "line": "Bilal Ekman is my longest favour account. He owes me oranges. I owe him decades. We call it even."},
+    {"id": 5858, "line": "A neighbour's forms come to me first. I read twice. She trusts the twice."}
+  ]
+ },
+ {
+  "id": 5978,
+  "bio": "Oona Halloran is twenty-one and shares 71 Union Street with her brother Bilal, dividing a small kitchen by the width of a chipped blue mug. She drives the family car with the confidence of someone who sat in the passenger seat too long.",
+  "life": [
+    "Bilal and I share a mug neither will wash first. It is a treaty cup. We take turns losing.",
+    "I learned to drive in this car listening to my brother correct my mirror use. Both mirrors were fine.",
+    "The blue mug chip fits my thumb exactly. Bilal says that proves ownership. I say it proves luck.",
+    "Our kitchen is the size of a corridor and holds every important conversation on the island."
+  ],
+  "island": [
+    "Union Street houses lean a little together in wind. Ours lean like old friends at a bar.",
+    "Highcairn snow makes our street a single white room. We visit each other by shovelling."
+  ],
+  "friend": [
+    "Bilal once drove me to an exam at dawn and waited in the car park rehearsing my answers wrong on purpose. I passed.",
+    "The mug treaty began when we were nine and eleven. Whoever washes first chooses the music. We have had silence for years."
+  ],
+  "secret": "I chipped the treaty mug myself at twelve and blamed the sink. Bilal knows now. He found the matching sound in the drawer years later.",
+  "ties": [
+    {"id": 5979, "line": "Bilal Halloran corrects my mirrors and loses mug treaty trials. He drove me to my exam and rehearsed answers wrong."},
+    {"id": 5999, "line": "Bilal Ekman lent us his good plates when we broke ours at a party. We returned them washed and confessed."}
+  ],
+  "arc": [
+    {"lines": ["Our car is being taken for the winter by the station, Bilal says, because the heater died.", "He needs it for odd jobs. I need it to get to my course. The treaty mug is not going to settle this one."]},
+    {"lines": ["We have shared a kitchen, a mug, and a car my whole life. Now the car breaks and so does the arrangement."],
+     "choices": [
+      {"say": "Ask Bilal if the car can split weeks, heater or no heater.", "reply": ["Weeks. He will take the cold weeks and give me the mild ones. That is his whole personality.", "I will wrap up like a parcel and freeze with dignity. Fair is fair."]},
+      {"say": "The mug treaty worked. Negotiate the car the same way.", "reply": ["Loser washes up. Loser freezes. Hmm. The cupboard is bare except that mug.", "We will write it on the kitchen wall. Where all our treaties live."]}
+     ]},
+    {"lines": ["The car heater got fixed by a cousin for the price of two dinners and Bilal's dignity.", "Oona drove to her course in January warmth and Bilal washed the treaty mug first, voluntarily. A new era."]}
+   ]
+ },
+ {
+  "id": 5979,
+  "bio": "Bilal Halloran is twenty-six, lives with his sister Oona at 71 Union Street, and holds the family's unofficial post of driver, fixer, and mirror corrector. His pride is the old family car, heater troubles and all.",
+  "life": [
+    "I correct Oona's mirrors because the passenger seat taught me charger duties and I never resigned.",
+    "The car heater dies in January and revives in March. We schedule around its moods like a third sibling.",
+    "I drove Oona to her exam and whispered wrong answers in the car park. She passed anyway. Talent.",
+    "Union Street neighbours borrow the car boot for luggage. It is a communal boot. We like it that way."
+  ],
+  "island": [
+    "Union Street cars freeze in a row and thaw in no order. Ours thaws with commentary.",
+    "Highcairn argues about heaters the way the lower town argues about rent. Passionately, with data."
+  ],
+  "friend": [
+    "Oona chipped the treaty mug at twelve and blamed the sink. I found the sound years later. I said nothing for a week, then everything.",
+    "I rehearse wrong answers for her exams. It is my love language. She passes in spite of me, every time."
+  ],
+  "secret": "I dread the day the car finally dies because it is the last thing Dad maintained before he moved away. I fix the heater in secret each autumn.",
+  "ties": [
+    {"id": 5978, "line": "Oona Halloran chipped the treaty mug and blamed the sink. I keep the sound in my pamiÄ™Ä‡ and the mug in the treaty."},
+    {"id": 5993, "line": "Old Kofi Ivers tells me the car once carried his wedding flowers. I believe him. The car smells faintly of roses."}
+  ]
+ },
+ {
+  "id": 5980,
+  "bio": "Zane Fontane is sixty-one, retired from the port cranes, and now quarrels with his garden on Pilot Close. He drives Willa to the shops at a speed that makes the tomatoes nervous and stops for every neighbour's story.",
+  "life": [
+    "The garden fence leans. Willa says it is listening. I say it is tired. We prop it up together.",
+    "I drive Willa to the shops slow enough that the tomatoes in the back stay calm. She packs them like passengers.",
+    "Omar Kell mends my umbrella. I lend him my good coat. We are an old exchange with no paperwork.",
+    "Retirement is stopping properly. I stop at every story on Pilot Close. Willa times me."
+  ],
+  "island": [
+    "Pilot Close gardens grow cabbages the size of grudges. Ours forgives the fence yearly.",
+    "Highcairn retirement means the mountain watches you garden and judges your knees."
+  ],
+  "friend": [
+    "Willa packed tomatoes like passengers in 1998. I have driven them that gently since. Habit is a kind of love.",
+    "I once stopped for a neighbour's whole life story and Willa joined in from the passenger seat. We were late and happy."
+  ],
+  "secret": "I let the fence lean on purpose one autumn because a bird nested in the tilt. Willa pretends she props it against my wishes. It is our best secret.",
+  "ties": [
+    {"id": 5981, "line": "Willa Fontane packs tomatoes like passengers and times my story-stops. She wins both contests."},
+    {"id": 5949, "line": "Finn Sorrel helped me lift a fallen branch off the fence. He is the mountain's politest argument."},
+    {"id": 5962, "line": "Omar Kell mends my umbrella. I mend his garden gate. We have each other's weather now."}
+  ]
+ },
+ {
+  "id": 5981,
+  "bio": "Willa Fontane keeps the Pilot Close garden straight and the Fontane stories straighter. She drives less than Zane talks and packs the shopping boot with the care of a woman loading a lifeboat.",
+  "life": [
+    "Tomatoes sit upright in the boot. Zane drives like they are passengers because once they were.",
+    "The leaning fence has a bird tenant. Zane props it and pretends reluctance. I prop it and tell the truth.",
+    "I keep seeds in envelopes labelled by year and gossip. The 1998 envelopes are the honest ones.",
+    "Pilot Close neighbours bring seeds and leave with advice whether they wanted it or not."
+  ],
+  "island": [
+    "Highcairn soil is thin and opinionated. Cabbages here grow like they have something to prove.",
+    "Our street argues about fences in spring and forgives them by summer. Zane forgives on Zane time."
+  ],
+  "friend": [
+    "In 1998 we drove a stranded neighbour home with my tomatoes buckled in the back. She sat between them like royalty.",
+    "Zane's reluctance about the fence is theatre. He checks the bird's tilt weekly with his hat off."
+  ],
+  "secret": "I planted the roses the fence leans toward. The bird chose my roses. I chose them first. We have an arrangement.",
+  "ties": [
+    {"id": 5980, "line": "Zane Fontane stops for every story on Pilot Close. I time him and join in anyway."},
+    {"id": 5999, "line": "Bilal Ekman trades seeds for weather news. His seeds never sprout. Mine forgive him."},
+    {"id": 5916, "line": "A neighbour shares my seed envelopes. Hers are labelled by year only. Hers are the cautious ones."}
+  ]
+ },
+ {
+  "id": 5982,
+  "bio": "Petra Laird is eighty-one and lives at 57 Ivy Close with Ruth, dividing chores by a system neither will explain. She likes the police because they once returned her cat in a patrol car, reviewing it like a colleague.",
+  "life": [
+    "The cat rode in front like staff. Ruth says he enjoyed it. He has expected a uniform since.",
+    "Ruth and I split chores by coin and calendar. She wins the coin. I win the calendar. It is justice.",
+    "My roses climb where they like. Ruth calls it trespass. I call it aspiration.",
+    "The police brought the cat home with a report. I framed the report. He frames nothing. Cat."
+  ],
+  "island": [
+    "Ivy Close cats own the street in shifts. Ours takes the morning patrol and naps the rest.",
+    "Highcairn snow buries gardens and Ruth still finds the rose canes by memory and grumbling."
+  ],
+  "friend": [
+    "That patrol cat report is in our hallway. Visitors think it is a compliment to the cat. It is. He earned it.",
+    "Ruth once hid my pruning shears to win a chore argument. I found them in her coat. We split the difference and danced."
+  ],
+  "secret": "I let the cat out at night during the blizzard of 2011 because he insisted. The patrol found him. I have never told Ruth the door was mine.",
+  "ties": [
+    {"id": 5983, "line": "Ruth Laird wins the coin toss and loses the calendar war. I keep both trophies polished."},
+    {"id": 5994, "line": "Tess Ivers trades rose cuttings with me. Hers climb. Mine aspire. We know the difference."},
+    {"id": 5999, "line": "Bilal Ekman claims our cat inspected his patrol stories. The cat did. He approved them all."}
+  ],
+  "arc": [
+    {"lines": ["Ruth wants the roses cut back this winter. She says they climb the drainpipe. I say they aspire.", "Eighty-one years and my roses have seniority over her plumbing opinions."]},
+    {"lines": ["If the roses go, the wall goes bare. If they stay, the drain complains. Something in this house must yield."],
+     "choices": [
+      {"say": "Take the roses down to the fence line and let them start again lower.", "reply": ["Lower. Aspiration with a haircut. Ruth will love that more than I do.", "I will keep one cane climbing. For morale. Morale needs a drainpipe."]},
+      {"say": "Let Ruth have the drainpipe and plant new roses by the fence together.", "reply": ["Together. She will label them by year and gossip like Willa.", "New roses. I am eighty-one, not dead. Let them climb something new."]}
+     ]},
+    {"lines": ["Spring came and two new rose canes leaned politely toward the fence, one climbing spitefully higher.", "Ruth says the old roses miss the drainpipe. Petra says the fence is honoured. The cat patrols both."]}
+   ]
+ },
+ {
+  "id": 5983,
+  "bio": "Ruth Laird keeps the Ivy Close house to a schedule she invented after she retired, with the drainpipe as her longest-running argument. She likes the police for the cat report and says so whenever a patrol car passes.",
+  "life": [
+    "I wave at patrol cars and thank them for the cat report. Petra says I thank them too often. The cat disagrees.",
+    "The roses climb the drainpipe. I have a schedule for losing that argument gracefully each spring.",
+    "Petra hides my pruning shears in my own coat. I find them. We dance. It is a whole ceremony.",
+    "My calendar beats her coin every time. She knows it. She keeps flipping anyway."
+  ],
+  "island": [
+    "Ivy Close drains sing in thaw. Ours sings about the roses. We charge the roses rent in petals.",
+    "Highcairn patrol cars pass our door most weeks. I thank them by name of cat."
+  ],
+  "friend": [
+    "I framed that cat report in the hallway. Petra pretends it was her idea. Fine. The cat knows.",
+    "The shears dance began in 1994 after a chore row. We have performed it after every row since. It works."
+  ],
+  "secret": "I once cut a climbing cane myself at dawn before Petra woke, then tied it back by breakfast and apologised to a plant. I have never repeated it.",
+  "ties": [
+    {"id": 5982, "line": "Petra Laird lets roses aspire up the drainpipe and hides my shears. I lose gracefully on a schedule."},
+    {"id": 5945, "line": "Yusuf Pell delivers our parcels and asks after the cat report. He has read it more than visitors have."},
+    {"id": 5992, "line": "Idris Rowe sold Ruth a frame for the cat report. He charged fairly and asked after the cat by name."}
+  ]
+ },
+ {
+  "id": 5984,
+  "bio": "Oren Ekman drives anything with wheels and owes money on a van he uses to move furniture for people who pay slowly. He is Bilal Ekman's namesake neighbour in spirit and keeps Union Close moving one sofa at a time.",
+  "life": [
+    "Furniture moving is geometry with swearing. I measure twice and swear once, quietly.",
+    "The van debt is a monthly appointment with a bank. I arrive with biscuits. They accept biscuits and money.",
+    "Bilal Ekman at Union Close tells me which stairs lie. Every house has one lying stair. He maps them.",
+    "I once moved a piano for Gareth Orme. It had opinions. The piano won a little. We compromised."
+  ],
+  "island": [
+    "Union Close staircases were built by optimists. Sofas in Highcairn learn humility at doorframes.",
+    "Vans in winter here are ships. Ours sinks only in paperwork."
+  ],
+  "friend": [
+    "Bilal Ekman drew me a map of lying stairs. Three houses, four lies, one staircase that apologises.",
+    "I paid the bank with biscuits once on top of the money. The clerk laughed and stamped twice. Progress."
+  ],
+  "secret": "I scratch the van's new dents myself when I reverse into the tight bays, so the bank thinks the van is ageing honestly.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman maps the lying stairs of Union Close for me. He has never carried a sofa. He knows anyway."},
+    {"id": 5787, "line": "Petra Kell once helped me carry a wardrobe up a narrow stair. She directed from below like a harbour master."},
+    {"id": 5886, "line": "A friend borrows my van Saturdays and returns it with a full tank and gossip. Good tenancy."}
+  ]
+ },
+ {
+  "id": 5985,
+  "bio": "Zane Farrow is eighty-six, walks Pilot Close daily with a stick he carved from a fallen branch, and likes the police because they escort the street's children across the icy crossing each winter morning.",
+  "life": [
+    "I walk the crossing with the children in snow. The officers do the formal part. I do the grumbling part.",
+    "My stick was a branch that fell in 2009. We retired together. It leans only when I do.",
+    "Petra Laird's roses wave at me by the wall. I wave back. Ruth pretends not to see the ceremony.",
+    "I have outlived three cars, two knees, and one winter I do not discuss."
+  ],
+  "island": [
+    "Pilot Close crossing freezes first. Children learn ice manners there before school does.",
+    "Highcairn winters used to be longer. The stick remembers. I walk anyway."
+  ],
+  "friend": [
+    "I carved initials into my stick the year I turned eighty. They are tiny now. The branch is proud.",
+    "The crossing officers know my hat. They salute it, not me. I have decided to accept."
+  ],
+  "secret": "I walk the long way past the crossing even in summer because the children now wave at my stick. Eighty-six and still a landmark.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman walks beside me when the crossing ices. We are a slow patrol. The children lead."},
+    {"id": 5788, "line": "A neighbour from below once carried my stick over the ice. I carried his dignity. Fair swap."}
+  ]
+ },
+ {
+  "id": 5986,
+  "bio": "Dov Jarrow works at the Ranger Station and owes money on tools he bought to be taken seriously by older walkers. He drives the station pickup beautifully and reverses it like it has applied for a grant.",
+  "life": [
+    "The tools were better than my boots. That is a sentence a young man should not say twice.",
+    "Reversing the pickup is a negotiation. I win slowly. The mountainside pretends not to notice.",
+    "June Kowal leads briefings on Fridays and out-shortcuts me by eleven. Three are driveways. I know them now.",
+    "Esme Pell returns my lost tools from wherever tools go in people. She has a map of loss I envy."
+  ],
+  "island": [
+    "Highcairn car parks shrink in snow. Reversing becomes a contact sport with apologies.",
+    "Pilot Close tools vanish into sheds the way socks vanish in lower-town flats. Mystery is local."
+  ],
+  "friend": [
+    "Esme returned my hammer from a shed three houses away. She knew the shed, the hammer, and the owner. Talent.",
+    "June's driveway shortcuts are now my shortcuts. We share three driveways and one secret. No. Two secrets."
+  ],
+  "secret": "I still owe for the tools and tell the crew the boots were the investment. The boots pinch. The tools shine.",
+  "ties": [
+    {"id": 5964, "line": "Esme Pell returns tools lost to sheds across Pilot Close. She has a map of loss I did not know existed."},
+    {"id": 5999, "line": "Bilal Ekman watched me reverse the pickup for ten minutes and applauded. The mountain applauded too, quietly."},
+    {"id": 5996, "line": "Devi Zeller lent me her good spanner for a fence job and got it back cleaner than it left."}
+  ]
+ },
+ {
+  "id": 5987,
+  "bio": "Farah Kowal cooks at Lantern Noodles and keeps the broth argument alive with Goran, her colleague, by adding scallions at dramatic moments. She drives the delivery scooter on market days and arrives smelling of ginger.",
+  "life": [
+    "Scallions at the last moment. That is my whole philosophy and it has never failed me at the stove.",
+    "Goran salts early. I add ginger late. The broth judges us both and forgives us nightly.",
+    "Kaya counts the takeaway boxes like a treasurer. I cook. He counts. Harmony.",
+    "I once delivered broth to the beacon car park for a stranded driver. He ate it like soup in a chapel."
+  ],
+  "island": [
+    "Pilot Close winter smells of ginger and wet wool. Our shop contributes both halves.",
+    "Lantern Noodles is where Highcairn celebrates small things. Birthdays, paydays, and good snow."
+  ],
+  "friend": [
+    "Kaya pretends to count boxes and really counts my scallion timings. He judges with a spoon. Fair court.",
+    "The beacon car park broth delivery man now sends a card every year. Ginger is a language."
+  ],
+  "secret": "I added scallions early once, in a rush, and told Goran the broth forgave me. It did not. I have never told the customer.",
+  "ties": [
+    {"id": 5988, "line": "Kaya Kowal counts boxes and judges my scallions with a spoon. He is my favourite court."},
+    {"id": 5999, "line": "Bilal Ekman orders broth to go and drinks it walking. The ginger keeps his steps honest."},
+    {"id": 5855, "line": "A neighbour brings me ginger from the market. I repay her in broth and gossip, accurately measured."}
+  ]
+ },
+ {
+  "id": 5988,
+  "bio": "Kaya Kowal is thirty-four, owes money after helping his sister with a deposit, and likes the police because they once directed traffic outside his flat while he moved a sofa. He counts boxes at Lantern Noodles and drives Farah's scooter when hers stalls.",
+  "life": [
+    "I count boxes for Farah and carry the heavy ones before she asks. She pretends not to notice. We both know.",
+    "The police directed my sofa move once. Drivers obeyed people with batons. I have used that story at every party since.",
+    "My sister's deposit is mostly repaid. She sends ginger. I send broth. Siblings are accounting with feelings.",
+    "The scooter stalls at the same corner monthly. I push it with Farah's ginger smell guiding me home."
+  ],
+  "island": [
+    "Pilot Close corners stall scooters with seasonal reliability. Ours chooses the coldest day yearly.",
+    "Highcairn sofas move through doorways at glacial speeds. Neighbours become a crew by necessity."
+  ],
+  "friend": [
+    "That baton sofa day is my best story. Farah adds details I do not remember. She was the crew captain.",
+    "My sister's ginger arrives by post from the lower town. It smells like repayment and winter."
+  ],
+  "secret": "I lent my sister the deposit money and told Farah it was a loan from the bank. Farah knew. She brought broth and said nothing. That is love.",
+  "ties": [
+    {"id": 5987, "line": "Farah Kowal adds scallions at dramatic moments and captained my sofa move. She knows about the bank story."},
+    {"id": 5863, "line": "A friend helped carry that sofa and still tells the baton story better than I do. I let him."}
+  ]
+ },
+ {
+  "id": 5989,
+  "bio": "Anya Lomax lives at 126 Ivy Close with Soren and keeps the house's accounts, the garden's feuds, and the neighbourhood's news in three piles she refuses to merge. She likes the police, mostly for the crossing patrol in winter.",
+  "life": [
+    "Three piles. Accounts, garden, news. Soren mixes them. I unmix them. It is our marriage, summarised.",
+    "The crossing patrol in winter is the best argument for living at 126. Children arrive dry because of those officers.",
+    "Yildiz brings me Lantern Noodles gossip. I file it under news, subfolder broth.",
+    "My garden feud is with a fence that leans two degrees yearly. I measure the lean. It is winning."
+  ],
+  "island": [
+    "Ivy Close crossing gets an officer in storms. He knows every child's name and hat.",
+    "126 Ivy Close keeps its snowline longest. The fence feud is seasonal sport here."
+  ],
+  "friend": [
+    "I have watched that fence lean for eleven years. Every spring it leans a fraction more. Soren calls it growth. I call it weather with ambition.",
+    "Mira Yildiz files broth gossip with me on Thursdays. We are the street's honest newspaper."
+  ],
+  "secret": "I once paid a neighbour's fence repair from the accounts pile and filed it under garden. Soren found the receipt. We laughed for a week at my categories.",
+  "ties": [
+    {"id": 5990, "line": "Soren Lomax mixes my three piles and wins my heart anyway. He measures the fence lean with me now. It is a team sport."},
+    {"id": 5999, "line": "Bilal Ekman brings me crossing news every storm. He is my fastest correspondent and my slowest reader."},
+    {"id": 5885, "line": "A neighbour trades garden news with me Thursdays. We file together. Accuracy improves with company."}
+  ]
+ },
+ {
+  "id": 5990,
+  "bio": "Soren Lomax works at the Ranger Station, maintains paths, and mixes his wife's three piles whenever the house needs a system crash. He drives to work early enough that the beacon road is still blue.",
+  "life": [
+    "Anya's piles are accounts, garden, news. I mix them and she unmixes. It keeps us both employed.",
+    "I leave at dawn so the road is blue. Gwen calls that a personality. She is not wrong.",
+    "The fence lean at 126 is two degrees. I have measured it with Anya. It is a team sport now.",
+    "Path work taught me stones lie seasonally. Summer stones are honest. Winter stones aspire to move."
+  ],
+  "island": [
+    "The beacon road at dawn is blue and empty and entirely mine for ten minutes. A fine wage.",
+    "Ivy Close fences lean in formation. Ours leads."
+  ],
+  "friend": [
+    "I found Anya's secret fence payment receipt in the garden pile. She filed our marriage under garden. I laughed a week.",
+    "Dawn driving is my private choir practice. The pickup heater sings B flat. We harmonise badly."
+  ],
+  "secret": "I once straightened our fence lean by two degrees while Anya was away. It leaned back by spring. I have told no one. The fence won.",
+  "ties": [
+    {"id": 5989, "line": "Anya Lomax files our life in three piles. I mix them. She measures the fence lean beside me and calls that proof."},
+    {"id": 5999, "line": "Bilal Ekman rides with me at dawn sometimes to watch the road go blue. He says nothing. Perfect passenger."},
+    {"id": 5795, "line": "A colleague shares my dawn shift and my heater choir. We sing badly in B flat together."}
+  ]
+ },
+ {
+  "id": 5991,
+  "bio": "Mira Yildiz cooks at Lantern Noodles beside Farah and Goran, and runs a second kitchen in her head for her grandchildren's visits. She drives the evening deliveries because the avenue is emptier and kinder after eight.",
+  "life": [
+    "I cook for the shop by day and for grandchildren in my head by night. Both dinners are always nearly ready.",
+    "Farah adds scallions late like punctuation. I add ginger early like a greeting. Goran argues with both and eats with Port.",
+    "Evening deliveries are kind. The avenue empties and the broth arrives like a rumour of warmth.",
+    "My grandchildren ask for noodles twice before the bowls are empty. That is the only review I trust."
+  ],
+  "island": [
+    "Pilot Avenue at night smells of broth and radiator steam. It is the town's evening blanket.",
+    "Highcairn evenings are early in winter. The lanterns at the noodle shop go first."
+  ],
+  "friend": [
+    "I once delivered to a house where a piano lesson was happening. The broth went in to applause. Music and noodles forgive each other.",
+    "Farah's late scallions are punctuation. Mine are greetings. Goran is the argument between them."
+  ],
+  "secret": "I put a spare key to the noodle shop under the third lantern pot in case any of us gets locked out. Goran still has not found it. Farah has.",
+  "ties": [
+    {"id": 5875, "line": "A colleague shares my evening route. We race the broth fairly and lose to hunger equally."},
+    {"id": 5999, "line": "Bilal Ekman orders evening broth and pays with weather. I accept both currencies nightly."}
+  ]
+ },
+ {
+  "id": 5992,
+  "bio": "Idris Rowe buys and sells other people's treasures at Tern Antiques and owes money on one beautiful clock he cannot bear to sell. He likes the police, who once returned a stolen brooch he had catalogued by its smell.",
+  "life": [
+    "That brooch smelled of lavender and rain. I catalogued it twice. The police found it in a coat pocket. Justice has pockets.",
+    "The clock I cannot sell ticks in half beats, like a heart deciding. I wind it daily and apologise to the case.",
+    "Ruth Laird bought a frame from me for a cat report. I gave her a discount and asked after the cat. Standard practice.",
+    "Treasures come to me smelling of other lives. I can tell a wedding vase from a funeral one by weight alone."
+  ],
+  "island": [
+    "Highcairn antiques arrive dusty and leave argued about. That is the shop's whole economy.",
+    "Pilot Close attics hold more history than the museum. I say that kindly, to the museum."
+  ],
+  "friend": [
+    "I wound that unsellable clock every day for a year before admitting I loved it. Ruth's cat report frame paid its rent that month.",
+    "The brooch owner cried when the police returned it. I cried too. Lavender does that."
+  ],
+  "secret": "I bought the clock knowing I could not afford it, because its tick sounded like my father's metronome. I have never told a customer that sound has a price.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman brings me objects to value. He values the stories. I value both and charge him nothing."},
+    {"id": 5970, "line": "Anya Kowal trades me sleeves for frames. She restocks by mood. My frames follow her moods home."},
+    {"id": 5947, "line": "Wes Lind ate three chips from a customer's lunch in my shop once. I paid for the replacement. He seasoned it better."}
+  ]
+ },
+ {
+  "id": 5993,
+  "bio": "Kofi Ivers is eighty-two, lives at 80 Ivy Close with Tess, and still drives on bright afternoons to the shops with a list laid out by colour. He owes a small debt he calls his last adventurous purchase, a boat he never sails.",
+  "life": [
+    "The boat sits on blocks behind the house. Tess paints its hull yearly. I watch the paint dry like television.",
+    "My shopping lists are by colour. Blue items first. Tess reads them aloud and pretends confusion.",
+    "Leif Ivers drove me to the clinic once by the long way. We discussed boats the whole ride. Time well spent.",
+    "A patrol car waved at me last spring. I waved back with the colour list. Solidarity of the road."
+  ],
+  "island": [
+    "Ivy Close in summer smells of Tess's roses and my boat paint. The street pretends not to notice either.",
+    "Highcairn bright afternoons are short gold. I drive them like they are borrowed."
+  ],
+  "friend": [
+    "Tess painted the hull in 2011 and again in 2016 and again last year because she likes the colour name. The boat is a work of art with a debt attached.",
+    "Leif's long way to the clinic took forty minutes. We saw two deer. The clinic was also fine."
+  ],
+  "secret": "I once tried to launch the boat alone at Saltwick and got it six feet into the water before the tide had opinions. Tess has the photograph. I burn brighter knowing.",
+  "ties": [
+    {"id": 5994, "line": "Tess Ivers reads my colour lists aloud and pretends confusion. She paints the boat because she likes its name."},
+    {"id": 5999, "line": "Bilal Ekman checks the boat's paint yearly and declares it seaworthy. It is not. His loyalty is."},
+    {"id": 5868, "line": "A neighbour helped me push the boat back from the tide. He has carried that story like a plank ever since."}
+  ]
+ },
+ {
+  "id": 5994,
+  "bio": "Tess Ivers keeps the Ivy Close garden and reads Kofi's colour-coded lists like weather bulletins. She drives the afternoon shop run and paints anything that stands still long enough, including, once, a neighbour's fence.",
+  "life": [
+    "Kofi lists in colours. I read aloud in any weather. Blue first, then the brave yellows.",
+    "I painted a neighbour's fence pistachio in 2019 after he asked. He keeps it. The street has opinions in attending.",
+    "The boat hull is my canvas. I repaint it when the colour name pleases me. Seaworthy is Kofi's department.",
+    "Ruth Laird trades cuttings with me. Her roses aspire. Mine behave, mostly, on trellis."
+  ],
+  "island": [
+    "Ivy Close gardens argue in colour all summer. Ours wins on yellows.",
+    "Highcairn paint dries fast in wind. The boat hull has opinions about patience."
+  ],
+  "friend": [
+    "That pistachio fence still stands. The neighbour waters it in drought. Paint can be a pet if you let it.",
+    "I read Kofi's lists by colour for thirty years. Blue means biscuits. He pretends I do not know. I know."
+  ],
+  "secret": "I painted the boat's name on the hull last spring, then painted over it because I liked the old name better. Nobody photographed the new one. I hope.",
+  "ties": [
+    {"id": 5993, "line": "Kofi Ivers owes money on a boat he never sails. I paint it yearly. The debt and the hull are both dry."},
+    {"id": 5999, "line": "Bilal Ekman declares the boat seaworthy every spring. He is an optimist with a paintbrush license."},
+    {"id": 5805, "line": "A neighbour from Shanwick trades cuttings with me weekly. Hers climb. Mine behave. We judge both kindly."}
+  ]
+ },
+ {
+  "id": 5995,
+  "bio": "Kofi Mbeki is thirty-three and between the things he has been: a courier last year, a repairman this year, a storyteller always. He drives a car with a cracked mirror and a back seat full of other people's errands.",
+  "life": [
+    "The cracked mirror shows half the road. I drive the other half by memory and optimism.",
+    "My back seat is a lending library of errands. Hammer, roses, a wedding cake once. All returned, except the metaphor.",
+    "Bilal Ekman flags me down for weather news. I trade it for oranges. Both currencies spoil well.",
+    "Farah Kowal feeds me broth when I fix the shop scooter. I fix it badly and she feeds me anyway."
+  ],
+  "island": [
+    "Pilot Avenue courier work teaches every shortcut except the ones June named. Hers are sacred.",
+    "Highcairn errands travel in back seats like small citizens. Mine supervises."
+  ],
+  "friend": [
+    "That wedding cake rode in my back seat upright like a passenger. I drove it to the hall with the heater off. Butter was my co-driver.",
+    "Bilal Ekman's oranges are always slightly green. He calls it anticipation. I call it breakfast tomorrow."
+  ],
+  "secret": "I cracked the mirror myself backing into a lamppost in my first courier week and have driven half-blind with pride ever since.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman trades weather for oranges at my window. His oranges are green and his forecasts are accurate."},
+    {"id": 5987, "line": "Farah Kowal feeds me broth for scooter repairs. I repair badly. The broth forgives me nightly."},
+    {"id": 5835, "line": "A neighbour borrowed my back seat for a houseplant move. The plant now rules his hallway."}
+  ]
+ },
+ {
+  "id": 5996,
+  "bio": "Devi Zeller is forty-three, lives alone on Falcon Avenue, and keeps a row of hooks by her door for neighbours' spare keys, each on a coloured tag. She has no listed job and is up and useful before most of the street is awake.",
+  "life": [
+    "The hooks hold keys, twine, and one honest button on its own nail. Keys are the heaviest responsibility I own.",
+    "People knock before dawn for spare keys. I answer in a dressing gown and find the right tag by touch.",
+    "Bilal Ekman locked himself out in 2018 and still taps my doorframe twice before he knocks. Fair play.",
+    "I paint a new tag whenever a neighbour moves. Green for Falcon Avenue, red for the ones who forget on purpose."
+  ],
+  "island": [
+    "Falcon Avenue wind takes hats straight to Saltwick if the story is true. Mine has a bell on it now.",
+    "Highcairn neighbours trust tins more than locks. The tin has earned its seniority."
+  ],
+  "friend": [
+    "Bilal Ekman once locked out at midnight in snow. I found his key third try and handed it over with cocoa. He has never lived it down, kindly.",
+    "The honest button belonged to a coat I mended for a bride. She never claimed it. It watches the hooks."
+  ],
+  "secret": "I labelled every key in the tin except one. The unlabelled key opens a door I have never found. I keep it polished like a rumour.",
+  "ties": [
+    {"id": 5999, "line": "Bilal Ekman used my key hooks in the snow of 2018. He repaid the cocoa with decades of oranges."},
+    {"id": 5829, "line": "A friend from Falcon Avenue brings me spare keys to label. Her handwriting is better than mine. I let her."}
+  ],
+  "arc": [
+    {"lines": ["The tagless key on my hooks opened something. A man knocked today holding a door-shaped absence.", "He said his grandfather's shed key went missing in 2003. I have kept a tagless key for longer than that seems possible."]},
+    {"lines": ["Twenty years I kept that key polished like a rumour. Now a rumour has come to collect it."],
+     "choices": [
+      {"say": "Try it on the shed before you hand it over. Dockside honesty.", "reply": ["Dockside. My street is Falcon Avenue. Fine. We will humour the shed.", "If it opens, the tin keeps one last secret a little longer."]},
+      {"say": "Give him the key. Some rumours are just doors waiting.", "reply": ["Doors waiting. I polished it for twenty years to be ready for a man with no shed story prepared.", "He brought a photograph of the shed. That decided me. Ready or not."]}
+     ]},
+    {"lines": ["It opened the shed. Inside was a bicycle with his grandfather's name still chalked on the frame.", "That evening Devi painted a green tag for the shed and hung it empty. Hooks can retire too."]}
+   ]
+ },
+ {
+  "id": 5997,
+  "bio": "Maren Corley lives at 6 Cooper Avenue with Viktor and keeps the neighbourhood's birthdays in her head, including the ones people would rather forget. She has no listed job and is the first call when anyone's washing blows onto the road.",
+  "life": [
+    "I remember birthdays nobody mentions. Viktor pretends his is a surprise every year. He plans it himself.",
+    "Washing on Cooper Avenue lands in my garden weekly. I return it folded and describe the weather as evidence.",
+    "Amit Nakata owes me a roof story and brings it in instalments. I accept instalments. Stories are patient.",
+    "My head is a calendar with opinions. Viktor's head is a shed full of hinges. We balance."
+  ],
+  "island": [
+    "Cooper Avenue wind is a laundry thief with excellent taste. Silk goes first.",
+    "Highcairn birthdays hide in winter. I keep them warm by remembering loudly."
+  ],
+  "friend": [
+    "Viktor's surprise birthday is planned by Viktor every year and attended by everyone in on it. We gasp on cue. Acting is love.",
+    "Amit's roof instalments are up to chapter nine. He is at the tarp. I wait by the washing line."
+  ],
+  "secret": "I forgot my own mother's birthday in 2015 and remembered it a week late with flowers. I have remembered everyone else ever since, defensively.",
+  "ties": [
+    {"id": 5998, "line": "Viktor Corley plans his own surprise birthday and gasps on cue. I have acted surprised for thirty years. I mean it every time."},
+    {"id": 5941, "line": "Amit Nakata pays his roof story in instalments. He reached the tarp last week. I await the bucket chapter."},
+    {"id": 5858, "line": "A neighbour's washing lands with me weekly. I fold it and narrate the wind. She brings tea in exchange."}
+  ]
+ },
+ {
+  "id": 5998,
+  "bio": "Viktor Corley does odd repairs around Cooper Avenue and plans his own surprise birthdays with military precision. He keeps the shed door open for anyone carrying news, which on this street is everyone.",
+  "life": [
+    "My surprise birthday is planned by me. Maren gasps. I gasp. Thirty years of theatre. It holds.",
+    "The shed chair is for news carriers. Maren says it is for gossip. Both get a seat and a hearing.",
+    "Amit's roof is chapter and verse in our kitchen. I have opinions and a tarp of my own.",
+    "I fix hinges, fences, and Maren's calendar when it sticks. Hinges are easier."
+  ],
+  "island": [
+    "Cooper Avenue sheds hold more neighbourhood news than the shops. Ours has the best chair.",
+    "Highcairn birthdays in winter get remembered by Maren at twice the volume. We all benefit."
+  ],
+  "friend": [
+    "I once fixed a gate for a man who then locked it forever. Uri Pell had the same experience. We compared hinges like veterans.",
+    "Maren's gasp at my surprise birthday is genuine theatre. She deserves an award and a bigger cake."
+  ],
+  "secret": "I plan the surprise birthday on the back of a hinge receipt I hide behind the paint tins. Maren has found it twice. She puts it back. That is our whole marriage, tenderly.",
+  "ties": [
+    {"id": 5997, "line": "Maren Corley remembers every birthday, including the ones I plan for myself. Her gasp is award-worthy theatre."},
+    {"id": 5918, "line": "A man I lent tools to returned them with a cake. I fixed his hinge and kept the friendship oiled."},
+    {"id": 5999, "line": "Bilal Ekman checks my shed chair is free before telling news. He is a gentleman of the old bench."}
+  ]
+ },
+ {
+  "id": 5999,
+  "bio": "Bilal Ekman is seventy-six, lives on Union Close, and knows every neighbour in Highcairn by their errand, their hat, or their dog. People wave at him first and tell him second, and he passes both along like weather.",
+  "life": [
+    "I know people by their errands. Farah's is broth, Pavel's is weather, Petra's is cat patrol. Names come later, kindly.",
+    "I wave first. The island taught me that. Patrol cars, neighbours, dogs. Waving is how a street says I see you.",
+    "My oranges go to whoever looks thinnest that week. Shops give me extras. Shops know.",
+    "I once told a lost walker north was toward the beacon. He found the town. North and beacon argue still."
+  ],
+  "island": [
+    "Union Close is my harbour. Everyone docks here with news and leaves with an orange.",
+    "Highcairn weather is Bilal Dray's subject and mine. We disagree professionally since 1988."
+  ],
+  "friend": [
+    "I directed a lost walker by beacon logic for forty years before Gwen corrected me kindly. I kept the method. It works uphill.",
+    "Those green oranges are anticipation, Kofi Mbeki says. He eats them tomorrow. That is the whole town in one fruit."
+  ],
+  "secret": "I wave at patrol cars on Garnet Road because one of them carried my brother's coffin escort in 1974. The wave is a salute I never explained to anyone.",
+  "ties": [
+    {"id": 5946, "line": "Freya Pell wrapped my boots for a joke once. I wore them out of the shop. She is a gift wrapper with a heart of string."},
+    {"id": 5800, "line": "A neighbour shares my Union Close bench and my oranges. We divide both with a fairness the council envies."},
+    {"id": 5893, "line": "A neighbour on Union Close shares my bench in all weathers. We divide oranges and silence fairly."}
+  ]
+ }
+]

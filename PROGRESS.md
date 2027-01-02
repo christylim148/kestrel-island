@@ -69,7 +69,7 @@ Speech: 796 lines in `audio/voice/`, made ahead of time with the open Kokoro tex
 - `walkers.mjs part minutes` counts people in the road and near misses. Before: 26% to 31% of people near a junction were in the road. After: none outside a crossing in six places. `crossing.mjs` and `above.mjs` take pictures.
 
 ## Resident stories (stories/done)
-- 3,773 of 6,000 residents are written, 377 with a three-part personal story. Blocks 36 and 37 are partly done, 38 to 59 are open. `tales.mjs from to` tells every line and plays every personal story in the game.
+- All 6,000 residents are written, 600 with a three-part personal story. `tales.mjs from to` tells every line and plays every personal story in the game. Block 40 arrived with filler words stuck on about 500 lines; they were cut, and the checker now refuses them.
 
 ## Known misses
 - Triangles, worst of 8 directions at busy spots, shadows included: high about 2.5M before the new grass, medium about 890k, low about 450k. The spec's limits (1.6M, 600k, 300k) were passed on purpose for the richer streets.

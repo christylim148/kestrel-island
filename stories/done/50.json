@@ -1,0 +1,2479 @@
+[
+{
+"id": 5035,
+"bio": "Nils Ekman knows every fault in the Stonecrop boats without looking at the engines. He taps a hull the way a doctor taps a chest, and he is usually right about which one is lying.",
+"life": [
+"He paints out the old name on a boat and leaves one pale patch showing. That was her first name. He says a hull should remember.",
+"My hands shake a little before tea. After tea they settle. Nobody says anything about it, which I appreciate.",
+"I taught half of Saltwick to splice rope. The other half taught me to accept their knots.",
+"Greta Ekman can tell from my voice on the harbour wall whether the sea has been kind. She has never once been wrong."
+],
+"island": [
+"Saltwick men repair their boats in their heads all winter. By spring the boats are perfect and the real ones surprise them."
+],
+"friend": [
+"My father sold his dinghy for less than the timber was worth because a man he liked asked nicely. I found it three streets away, rotting behind a shed.",
+"I have been buying back pieces of her for two years. A rib here, the stern there. My wife thinks I am building a boat. I am. Slowly.",
+"I never told my father. He died thinking she had gone to be firewood, which in a way suited him."
+],
+"secret": "One rib I bought last month is not from her at all. It is too good. I have kept it under the bench rather than fit a stranger into the family.",
+"ties": [
+{"id": 5008, "line": "Chloe Kell once paid for a whole weekend of harbour fees when I was short, and pretended it was a mistake in my favour. It was kind and clumsy at once."},
+{"id": 4876, "line": "Oren Eskil argues with me about rope the way brothers argue, loudly and about nothing that matters."},
+{"id": 4868, "line": "Amit Corley sold me back my own stern board and charged me for the nails in it. I paid. He is welcome."}
+],
+"arc": [
+{"lines": ["I found the rest of my father's dinghy under a tarpaulin at the back of the fish market.", "Whole. The name patch white. Somebody kept her dry for twenty years and never said a word."]},
+{"lines": ["The owner wants two hundred for her and a promise she will be used, not displayed like a trophy in a garden.", "Half Saltwick has opinions. My wife says a boat wants water, not visitors."],
+"choices": [
+{"say": "I will help you carry her down and launch her properly.", "reply": ["You would? Then bring gloves. She is heavier than she looks and prouder."], "fx": {"trust": 0.04}},
+{"say": "Take your time deciding what she is for now.", "reply": ["Time is what I have run short of, truth be told. But thank you for not rushing me."], "fx": {"stress": -4}}
+]},
+{"lines": ["She floats. Badly, then better, as if remembering. Nils took her out past the harbour mouth at dawn with both hands steady after his tea."]}
+]
+},
+{
+"id": 5036,
+"bio": "Kenji Corley runs the Saltbox shop like a small harbour, everything in its place and nothing where a stranger expects. Bea's husband, he can find a single screw in the dark.",
+"life": [
+"A customer who only came to sit down once bought a whole shelf. Now the stool by the counter is unofficially his, and buying is optional.",
+"I drive the little car because Bea refuses to push a bicycle up Falcon Street with the shopping. She is right about the hill.",
+"Pavel Moreau comes in for one sweet and stays to rearranges the counter display. I let him. It looks better his way.",
+"I learned the shop from a man who wrote every price on his wrist. In summer he ran out of wrist and started on his forearms."
+],
+"island": [
+"Falcon Street gets the shop twice. Once in the morning when folk need things, once at dusk when they remember."
+],
+"friend": [
+"Bea and I met because she asked for a map and I gave her a timetable upside down. We have been correcting each other ever since.",
+"I keep a torch in the drawer for when the lights go in the back room. It has one job and it does it well."
+],
+"secret": "I once gave a man the shop's last packet of nails for free because his boat was sinking in the harbour that afternoon. I told Bea we sold them. I still feel fine about it.",
+"ties": [
+{"id": 5037, "line": "Bea Corley corrects my prices in pencil before the customers arrive. She says pencil is kindness, because mistakes can be rubbed out."},
+{"id": 4932, "line": "Nikhil Weir asks excellent questions about batteries and then buys nothing. I answer him properly anyway."},
+{"id": 5041, "line": "Pavel Moreau rearranged my sweet jars by colour. Sales went up. The boy has a future in retail or sabotage."},
+{"id": 5225, "line": "Marek Zeller argues about ladders as if they were political. He wants one that reaches everywhere and apologises to nobody."}
+]
+},
+{
+"id": 5037,
+"bio": "Bea Corley teaches at Greenmarch School and carries the classroom out into the street with her. Children straighten up when they see her, then relax when she waves first.",
+"life": [
+"I teach twelve-year-olds to read a map of Saltwick with the harbour at the top, because they live there and it should look important.",
+"Willa Jensen sends me cuttings from the paper. Half are about weather. I pin the storm ones above the door.",
+"I like the police because Yusuf Moreau once came to school and let the children try his hat. It ruined hats for solemn men everywhere.",
+"Kenji and I bought the car between us on a loan neither of us understood. The car understood perfectly and has been smug ever since."
+],
+"island": [
+"Greenmarch children think Saltwick is the edge of the world. From Cannon Hill at dusk, they may be right."
+],
+"friend": [
+"I keep one desk at the back for any child who would rather draw than talk that day. Drawing is talking with the volume down.",
+"My mother mapped our kitchen by where the arguments happened. I still know the island that way, corner by corner."
+],
+"secret": "I failed my driving test twice for the same junction. Kenji knows. The children must never know, because I told them junctions respect confidence.",
+"ties": [
+{"id": 5036, "line": "Kenji Corley wraps every parcel as if it were a small boat launch. Nothing he posts has ever arrived damaged, or on time."},
+{"id": 5108, "line": "Willa Jensen cuts out weather reports for my classroom wall and underlines the storms in red, as if warning me personally."},
+{"id": 5091, "line": "Ruth Weir was in my class years ago and still apologises for a frog she brought indoors. The frog has forgiven her. I have not entirely."},
+{"id": 4864, "line": "Kenji Achebe once fixed our school projector by hitting it exactly once. The whole staff applauded the wrong man for weeks."}
+]
+},
+{
+"id": 5038,
+"bio": "Emeka Moreau fishes out of Tideway Boats and comes home smelling of diesel and salt. Father to Pavel and Soren, he is patient with weather and impatient with tangled nets.",
+"life": [
+"Pavel identifies gulls by how they complain. He is five and already better at it than half the harbour.",
+"Soren says no to every food except the one already on his plate, at which point he wants two plates.",
+"I mend nets at the kitchen table while Priya sews buttons. We pretend this is a system. It is a pile.",
+"My father fished until his knees refused. Mine refuse earlier on wet days, which feels like an insult to the weather."
+],
+"island": [
+"Saltwick children learn the harbour before they learn the alphabet. B for buoy comes before B for book, whatever the school says."
+],
+"friend": [
+"I took Pavel out once wrapped in so many coats he looked like a parcel. He slept through the whole trip and declared he had been a captain.",
+"Priya measures children's feet all day and still cannot get Soren to wear the shoes he picks himself."
+],
+"secret": "I once threw a good net back because a seal was asleep on it and I did not have the heart. I told the skipper it was torn. It was not torn, it was occupied.",
+"ties": [
+{"id": 5039, "line": "Priya Moreau can tell by the door slam whether I have caught anything. She does not ask. She puts the kettle on the right way, whichever that is."},
+{"id": 5040, "line": "Soren Moreau has opinions about the sea at three years old, mostly that it is wet and doing it on purpose."},
+{"id": 5041, "line": "Pavel Moreau promised me a smooth stone for luck and brought a brick painted grey. I carry it. It works."},
+{"id": 5121, "line": "Greta Ekman sold me mackerel for the boys and refused payment because Pavel had complimented her boat. Fair trade."}
+]
+},
+{
+"id": 5039,
+"bio": "Priya Moreau fits shoes at Pebble Shoes in the University Quarter and remembers more feet than names. Mother of Pavel and Soren, she measures twice because small heels grow overnight.",
+"life": [
+"A child's foot at nine in the morning is honest. By evening it has been everywhere and grown an inch in confidence.",
+"I like the police when I see them because Yusuf Moreau once helped me carry a fallen display back upright and bowed to it.",
+"Emeka mends nets at our table and calls it relaxing. I call it fish spread over my clean cloth.",
+"I can tell a good harbour shoe by the scuff on the toe. The scuff is the review."
+],
+"island": [
+"University students buy shoes for looking educated and wear them out dancing. Pebble Shoes has seen whole degrees walked away."
+],
+"friend": [
+"Soren walked first our friend's hallway, then ours, then announced he owned shoes. He has three pairs and one opinion: mine.",
+"Pavel chooses his own clothes now. Striped socks with everything. He looks like a deckchair and he struts."
+],
+"secret": "I gave a woman a free pair because her boy's soles had split in the rain and she was too proud to say. I wrote it down as damaged stock. Faulty child, I wrote.",
+"ties": [
+{"id": 5038, "line": "Emeka Moreau comes home with salt in his cuffs and apologises to the washing. I have married a harbour, not a man."},
+{"id": 5040, "line": "Soren Moreau kicks off any shoe I bought and then cries because his feet are bare. This is his whole philosophy."},
+{"id": 5041, "line": "Pavel Moreau told me exactly which shoe sings. He is right, the left one does, and now I check every pair."},
+{"id": 5034, "line": "Wes Vance came in grey-faced from the boats and bought boots standing up without sitting down. I let him. Some days are like that."}
+]
+},
+{
+"id": 5040,
+"bio": "Soren Moreau is three and extremely sure about things. He lives with Emeka, Priya and Pavel in Saltwick, where his red boots are the law unless someone finds biscuits.",
+"life": [
+"My boots. Mine mine mine.",
+"Pavel took my stone. Pavel heavy boots.",
+"No bed. Sea loud outside.",
+"Boots on. Blue boots. Mine."
+],
+"island": [
+"Sea. Big splash. Mine all day."
+],
+"friend": [
+"Mummy shoe shop. I kick shoes off.",
+"Daddy boat. No sleep. Too loud."
+],
+"secret": "I hide the good stone under the pillow. Pavel will never find it. Pavel is looking at the pillow.",
+"ties": [
+{"id": 5038, "line": "Daddy boat loud. I shout louder."},
+{"id": 5039, "line": "Mummy shoes tight. I kick them."},
+{"id": 5041, "line": "Pavel big. My stone. No no no."},
+{"id": 4997, "line": "Imani Thorne gives me bread crusts like a king. Good lady."}
+]
+},
+{
+"id": 5041,
+"bio": "Pavel Moreau is five, serious, and in charge of smooth stones on Barley Road. Big brother to Soren, he inspects every harbour wall find as if he were signing for it.",
+"life": [
+"I found a stone shaped like a boat. I am keeping it until the sea needs it back.",
+"Soren shouts mine at everything, even the clouds. I told him clouds are spare.",
+"Kenji lets me move the sweet jars. Red ones high so they look like flags.",
+"When I grow up I will drive the car and the boat. Not at the same time. Dad checked."
+],
+"island": [
+"Saltwick is where the boats wait. On winter days the harbour wall has more people than the shops."
+],
+"friend": [
+"I gave Dad a grey stone for luck. It is a brick but he carries it and it has not run out yet.",
+"My class drew the lighthouse wrong. Mr Yusuf says lighthouses are allowed to lean in drawings."
+],
+"secret": "I hid Soren's best stone, then felt bad, then hid it better so sorry would count. It is in the plant pot, not under the pillow.",
+"ties": [
+{"id": 5038, "line": "Dad pretends the brick is a stone. He is a good liar about lucky things."},
+{"id": 5039, "line": "Mum makes shoes sing to check them. She taught me to listen to the left one first."},
+{"id": 5040, "line": "Soren Moreau says mine about the whole street. I let him have the puddle. Puddles are shared."},
+{"id": 5184, "line": "Brisa Mbeki let me sort her smooth pebbles by roundness. Roundest won. It lives in my sleeve."}
+]
+},
+{
+"id": 5042,
+"bio": "Kenji Quist is twenty, out of work, and living above the Wick Laundry where the heat comes up through the floorboards. Quick tempered and quick to apologise afterwards, usually in the wrong order.",
+"life": [
+"I can fold a fitted sheet properly. Put that on no application so far.",
+"Yusuf Rowe in Kiln Street gives me odd jobs and pays me in talk mostly. The talk is good. The jobs are better.",
+"People hear no job and stop listening. I hear it too, some mornings, and then I get cross with the kettle.",
+"I was sacked from a boatyard for arguing about how a winch was loaded. I was right about the winch. That did not help."
+],
+"island": [
+"Saltwick will give a lad work carrying things before it gives him work with his name on it. I am still at the carrying things stage."
+],
+"friend": [
+"Mira Tarrant left me a book of knots with her name inside the cover in pencil, very small, as if she might store it.",
+"I broke a mug at Leif Marsh's yard and glued it back better than before. I use it for screws now. Manship, he calls it."
+],
+"secret": "I have been offered night work cleaning boats and turned it down twice because I did not want my mates to see me with a bucket. I am ashamed of both refusals.",
+"ties": [
+{"id": 5127, "line": "Soren Reyes owes me for a lift to the yard and repays me in advice nobody asked for. Mostly sound advice, annoyingly."},
+{"id": 5018, "line": "Farid Orme is three and thinks my toolbox is a castle. I let him defend it from the sofa."},
+{"id": 4848, "line": "Nils Halloran and I argued about a gate hinge so long the gate fixed itself in our minds."},
+{"id": 5094, "line": "Leif Marsh watched me glue his mug and said nothing for a full minute. That silence was the review."}
+],
+"arc": [
+{"lines": ["The Wick Laundry needs a night man. Brisa Quist asked me herself because I fold sheets like I mean it.", "The money is plain. The hours are not. My pride has opinions about buckets."]},
+{"lines": ["First night I scrubbed a hull with a toothbrush Ulf the skipper gave me as a joke. It worked, which annoyed us both.", "Then someone left a note saying the yards pay better to lads who show up. Ulf wrote it. Ulf cannot spell yard."],
+"choices": [
+{"say": "Take the night work. The bucket is just a tool until payday.", "reply": ["You are right and I hate how right. I will take it and stop hiding the bucket under the bench."], "fx": {"trust": 0.04}},
+{"say": "Hold out for work you want, but keep showing up at the yard.", "reply": ["Showing up is half of it, they say. I will show up early and argue less about winches."], "fx": {"stress": -3}}
+]},
+{"lines": ["Three weeks on, Kenji has a wage packet and a bucket he no longer hides. He fixed the winch at the yard without being asked. Nobody fired him for it."]}
+]
+},
+{
+"id": 5043,
+"bio": "Yusuf Moreau has served at Saltwick Station for years and still writes his first notes in pencil. Drivers, skippers and shopkeepers all know he will knock twice before he knocks hard.",
+"life": [
+"I drive the station car because someone has to, and because Greta Ekman once waved me past her jam jars like a parade.",
+"Oona Fontane deals with me politely and calls me sir in a tone that means equal. I have learned to accept that as promotion.",
+"Nikhil Weir asks me how arrests work. I tell him they mostly involve paperwork and waiting. He is disappointed in an educational way.",
+"At sixty-two I have outlived three sergeants and most of my certainties. The pencil remains."
+],
+"island": [
+"Saltwick folk will tell a constable everything except which boat they were on. The harbour has its own courtesy."
+],
+"friend": [
+"I changed a statement once because my first word was unfair to a frightened boy. Pencil saved me from that sentence.",
+"Maren Kell brings soup to the station when the boats are late. Officially against regulations. Unofficially, soup.",
+"I keep the hat the schoolchildren tried on. It sits on the hook looking pleased with itself."
+],
+"secret": "I once let a lad off for taking apples because his mother's tree had dropped half on the road anyway. I wrote it up as windfall. I still believe it was.",
+"ties": [
+{"id": 5121, "line": "Greta Ekman flags me down about drains, dogs and one memorable seagull that knew the law. She is usually right about the drains."},
+{"id": 5103, "line": "Oona Fontane argues calmly, which is harder to answer than shouting, and I respect her for it."},
+{"id": 4932, "line": "Nikhil Weir asked if being a constable means never being surprised. I said it means pretending less."},
+{"id": 5191, "line": "Marek Patel once returned a wallet with everything in it except the string. He kept the string. I did not ask."}
+]
+},
+{
+"id": 5044,
+"bio": "Clara Lomax feeds Sandpiper Beach at the Harrow Kebab and raises three seventeen-year-olds who all answer to the wrong name at home. Neighbours say she can tell the triplets apart by their shoes.",
+"life": [
+"Yusuf wears trainers with the laces knotted twice. Joy ties once and leaves the ends. Leila refuses laces entirely. It is science.",
+"I like the police because an officer once helped my queue move along when the grill caught. He bought his kebab afterwards like nobody special.",
+"Three seventeen-year-olds eat like the grill is theirs. It nearly is. They wash up between shifts and steal fries with surgical precision.",
+"People ask who is cleverest. I say whichever one is holding the tray."
+],
+"island": [
+"Sandpiper Beach fills with trippers who think Saltwick smells of fish on purpose. It does. We keep it that way."
+],
+"friend": [
+"Joy once swapped shoes with Leila to fool me. She forgot Leila hates her own left shoe. Caught in four seconds.",
+"When the triplets were small I marked their socks with stitches. One stitch, two, three. Yusuf still has his blue sock drawer of honour."
+],
+"secret": "I once misidentified which triplet had broken the window, punished the wrong one, and kept the truth for years because the apology was already made.",
+"ties": [
+{"id": 5045, "line": "Yusuf Lomax knots his laces twice and forgets his coat three times a week. He is a good lad with a weather problem."},
+{"id": 5046, "line": "Joy Lomax is the quickest of the three to the grill and the slowest to admit the fries are gone."},
+{"id": 5047, "line": "Leila Lomax refuses laces on principle she cannot explain. She is my quietest spy at the till."}
+]
+},
+{
+"id": 5045,
+"bio": "Yusuf Lomax is seventeen, one of Clara's triplets, and the one who knots his trainers twice. At school he is careful about looking careful, which takes more effort than the work itself.",
+"life": [
+"My sisters swap my school books to annoy me. Joy reads the margins. Leila reads the books.",
+"Mum can tell us apart by shoes. We have tried harder shoes. She still catches us.",
+"Hiba Wray asked me to carry shopping and paid me in exact change and a story about a goat. Fair deal.",
+"I am not trouble. I am just first in the queue for fries."
+],
+"island": [
+"Saltwick school trips go to the harbour first and the museum if the rain is bad enough to shame the teachers."
+],
+"friend": [
+"I once wore Joy's jacket all day because the sleeves were longer. Nobody noticed except Mum, who noticed by lunchtime.",
+"Sana Corley thinks I am the sensible one. I have not corrected her. Sensible is useful cover."
+],
+"secret": "I failed a maths test on purpose so Joy would not feel bad about hers. She guessed anyway and passed. I have been carrying that test in my bag ever since as evidence.",
+"ties": [
+{"id": 5044, "line": "Mum knows my shoes. There is no disguise left in this house, only laces."},
+{"id": 5046, "line": "Joy Lomax reads my margins and writes rude answers in pencil. She is clever and criminal about it."},
+{"id": 5047, "line": "Leila Lomax steals my sensible lines and uses them better than me. Annoying triplet power."},
+{"id": 5252, "line": "Hiba Wray pays in stories. Her goat story is long and I would carry her bags again for the ending alone."}
+]
+},
+{
+"id": 5046,
+"bio": "Joy Lomax, seventeen, is the quickest triplet to the kebab grill and the loudest about being underestimated. Clara's middle child by minutes, she treats the order as a ranking to be argued.",
+"life": [
+"I am not the middle. I am surrounding. Yusuf on one side being sensible, Leila on the other being silent. I do the talking for the set.",
+"Uri Sato lent me a book about knots and I have tied every shoe in Saltwick differently since. Sorry, Yusuf. Not sorry.",
+"My temper is fast. My apologies are faster, which confuses people who were ready for a fight.",
+"Sana Haddad says I argue like I am being graded. I am. By myself. Harsh marker."
+],
+"island": [
+"Saltwick has one good chip shop queue and everyone pretends it is a surprise when it forms."
+],
+"friend": [
+"I swapped shoes with Leila for a whole school day. Mum caught us at the door by the laces. Shoe science beats us every time.",
+"Once I hid Yusuf's books under the grill counter. He found them by smell alone. He respects me now."
+],
+"secret": "I once took the blame for a broken window at school to protect Leila, then got grounded for a week for a crime I did not commit. Worth it. Annoyingly heroic.",
+"ties": [
+{"id": 5044, "line": "Mum marks our socks in her head like a register. One stitch, two, three. Try fooling that."},
+{"id": 5045, "line": "Yusuf Lomax has a double knot and a single brain cell for trousers. He left them inside out again today."},
+{"id": 5047, "line": "Leila Lomax wins every silence contest and then tells Mum everything. The spy who loves us."},
+{"id": 5254, "line": "Sana Haddad lent me that knot book and a lecture about patience. I kept the knots, returned the lecture used."}
+]
+},
+{
+"id": 5047,
+"bio": "Leila Lomax is the quietest of Clara's seventeen-year-old triplets, a taker of tills and keeper of family timings. She says less than her siblings and notices more.",
+"life": [
+"Joy talks. Yusuf knots. I watch the queue and know when the grill needs help before Mum calls.",
+"I do not tie my shoes. It saves time for tying other things, like bin bags during a rush.",
+"School is fine. I prefer subjects where the answer fits on the page without performing itself.",
+"People think quiet means shy. Quiet means I have already decided."
+],
+"island": [
+"Saltwick harbour at half six is all bells and buckets. Sandpiper takes over after that, louder and shinier."
+],
+"friend": [
+"I once ran the whole kebab queue silently for ten minutes while Mum was on the phone. Nobody complained. I think about that a lot.",
+"Yusuf thinks I steal his lines. I use them because they are good lines and he was not using them."
+],
+"secret": "I keep a spare pair of socks for Yusuf in my bag because he forgets wet ones at school. He pretends not to know. I pretend not to know he knows.",
+"ties": [
+{"id": 5044, "line": "Mum put a stitch in our socks when we were small. Yusuf kept his. Some systems deserve respect."},
+{"id": 5045, "line": "Yusuf Lomax forgot his coat again. I lent him Joy's. He looked like a parade float."},
+{"id": 5046, "line": "Joy Lomax broke a window with a netball once and blamed the wind. I knew. I said nothing. That is twin law."}
+]
+},
+{
+"id": 5048,
+"bio": "Ivo Sato fishes for Oxbow Boats and owes money on a net he bought secondhand. Maren's partner, he fixes other people's gear at the harbour wall for tea and never charges neighbours.",
+"life": [
+"The net was cheap because it had a story. The story turned out to be payable in installments.",
+"Tess Farrow brought me a boat hook she found and refused to be thanked. I thanked her anyway, quietly, in the direction of her gate.",
+"Ruth Vance asked about harbour wages like a journalist. I told her the truth carefully, which is a kind of fishing.",
+"Maren mends sails better than I mend nets. We keep the house in stitches, literally."
+],
+"island": [
+"Saltwick gear is borrowed, sold and inherited so often that a net may have four owners before it catches its first fish."
+],
+"friend": [
+"I once paid a man back in mackerel for a month because the bank paperwork defeated me. He ate well and forgave slowly.",
+"Emeka Corley told me how to ask for time without sounding begging. It worked. I owe him thanks more than money."
+],
+"secret": "Half the net I am still paying for never arrived. I keep paying the wrong half because the paperwork for the right half disappeared in my brother in law's van.",
+"ties": [
+{"id": 5049, "line": "Maren Sato can sew a sail in wind that would take my hat. She does it anyway and laughs at my face."},
+{"id": 5053, "line": "Tess Farrow returned a boat hook and a whole afternoon of gossip. The hook I needed. The gossip I kept."},
+{"id": 5079, "line": "Ruth Vance asks harbour questions like she is taking notes for the future. She is taking notes. I can tell."},
+{"id": 5144, "line": "Amara Achebe once lent me twine when my spool snapped mid repair. She has a harbour heart under a shopkeeper manners."}
+]
+},
+{
+"id": 5049,
+"bio": "Maren Sato sails on Marram Boats and sews with buoy-bright thread so her stitches show in dark water. Ivo's partner, she trusts a seam she can see.",
+"life": [
+"I use bright thread on dark sailcloth. If it is going to fail, I want to watch it fail honestly.",
+"Cyrus Vance brought me a torn jacket and a story about a wave that sounded rehearsed. I fixed the jacket. The wave I doubted.",
+"Brisa Jarrow asked if sailors get tired of fish. I said we get tired of saying yes to questions about fish.",
+"Dara Eskil taught me a sailmaker's knot my grandfather swore was illegal. It is not illegal. It is just better."
+],
+"island": [
+"Saltwick sails were patched in every colour the war left behind. The harbour still looks like a flag nobody designed."
+],
+"friend": [
+"Ivo snores through storms at home and says it is the house settling. The house is settling loudly, I tell him.",
+"I once sewed a man's trousers while he was standing in them at the harbour. He paid in fish and dignity, mostly fish."
+],
+"secret": "I kept a bright red patch off a sail that had been everywhere, including bad weather I do not talk about. It is in my apron pocket. I touch it when the barometer drops.",
+"ties": [
+{"id": 5048, "line": "Ivo Sato mends nets at the wall and apologises to the gulls. I married a gentle man with tangled hands."},
+{"id": 4967, "line": "Cyrus Vance told a wave story with hand gestures. I fixed his jacket and his credibility separately."},
+{"id": 4950, "line": "Brisa Jarrow asks the harbour questions adults are too polite to ask. I answer the polite half."},
+{"id": 4856, "line": "Dara Eskil knows a knot my grandfather claimed was forbidden. It was only unfashionable. Still, I use it."}
+]
+},
+{
+"id": 5050,
+"bio": "Vera Lomax fishes with Fennel Boats and keeps her own counsel like a locked cabin. Saltwick knows her by the blue paint on her boots and her refusal to be hurried at the quay.",
+"life": [
+"Omar Marsh once carried my crate without asking and I sulked for a day. Carrying without asking is a kind of theft, even helpful.",
+"Nikhil Laird tells me harbour news from a bench he has occupied since the lighthouse paint changed. His bench, his news.",
+"Soren Vance tried to fix my winch with a spoon. A spoon. I admired the confidence and fired the spoon.",
+"Viktor Orme asked if the sea frightens me. I said only opinionated passengers do."
+],
+"island": [
+"Saltwick quay runs on favours nobody records. The man who forgets owes in fish, which is accepted currency at every age."
+],
+"friend": [
+"I learned navigation by sailing with a skipper who navigated by memory of weddings. We arrived every time, usually dressed wrong.",
+"Once I refused a lift ashore in a storm because the boat needed me more than the harbour did. I was young and the boat won."
+],
+"secret": "My blue boots are not mine. They belonged to a woman who sold me her boat and her boots because her knees gave out. I have worn both ever since and told nobody the boots are hers.",
+"ties": [
+{"id": 5195, "line": "Nikhil Laird has sat on that bench through three harbour masters. His news is slow and accurate as tide tables."},
+{"id": 4965, "line": "Soren Vance offered a spoon as a tool. I keep the spoon story for bad days. It still works."},
+{"id": 5095, "line": "Omar Marsh carried my crate unasked. I sulked, then thanked him a week later, which he accepted like a man."},
+{"id": 5257, "line": "Viktor Orme asked if the sea frightens me. I told him passengers do. He wrote that down somewhere, I suspect."}
+]
+},
+{
+"id": 5051,
+"bio": "Sana Corley is eighty-two, retired, still drives, and still speaks of money owed as if it were weather. Emeka's partner of fifty years, she punctuates Saltwick stories with names nobody else remembers.",
+"life": [
+"I owe the grocer for a winter of pride. He carried my bags and I carried the debt like a second parcel.",
+"Oona Fontane visits and tells me everything happening in town, then asks me what happened in the town that was. Fair exchange.",
+"Oren Eskil complains about his knees at my age. I tell him knees are just weather inside the body. He hates that.",
+"Emeka and I married in a coat borrowed from my sister. It rained. We were damp and determined."
+],
+"island": [
+"Saltwick was smaller when the ferry queue included goats. The regularity of that queue comforts me more than it should."
+],
+"friend": [
+"Yusuf Lomax carries my shopping and pretends it is nothing. I pay him in plum cake and exact advice. He takes both.",
+"I once drove Emeka to hospital at dawn because he refused the ambulance on principle and principle rode in the back seat sulking.",
+"My sister and I stopped speaking over a dress in 1969. She still sends me a card. We both pretend it is from the postman."
+],
+"secret": "The money I owe is not large. The shame is. I have refused Emeka's help for six months because I said I had it handled, and handling it has become my whole personality.",
+"ties": [
+{"id": 5052, "line": "Emeka Corley snores in the key of a foghorn and dreams he is mending nets. I mend his dreams with tea."},
+{"id": 5103, "line": "Oona Fontane brings me town news hot from the kebab grill. She is quicker than the paper and kinder than gossip."},
+{"id": 4876, "line": "Oren Eskil complains about his knees. I am three years older and still beat him to the harbour wall."},
+{"id": 4975, "line": "Willa Farrow once drove me home in rain she called soft. It was not soft. She is a liar with a good heart."}
+],
+"arc": [
+{"lines": ["I owe forty on a coat I wore once and did not love. The shop writes me notes in kind handwriting.", "Emeka knows nothing of the amount. He knows I am avoiding the high street, which is amount enough."]},
+{"lines": ["The grocer offered to forget the winter debt if I stop carrying my own parcel. I told him my arms are the only honest part of me left.", "Yusuf Lomax carried it anyway last Tuesday and pretended the pavement was his idea."],
+"choices": [
+{"say": "Let us settle this together, plainly, today.", "reply": ["Plainly is your generation's way. Mine would rather carry it and complain beautifully. But come, we will settle it."], "fx": {"trust": 0.04}},
+{"say": "Tell me what you need carried, and I will carry it without a speech.", "reply": ["A speech is how you know I am still me. But yes. Carry the parcel. Not the pride."], "fx": {"stress": -5}}
+]},
+{"lines": ["By month's end the coat was paid for, the parcel was shared, and Sana had complained about both all the way home, which means she is entirely herself again."]}
+]
+},
+{
+"id": 5052,
+"bio": "Emeka Corley is seventy-nine, retired, married to Sana for fifty years, and a man who measures his days by whether the harbour wall is sunny. He knows every bench in Saltwick by its view.",
+"life": [
+"Tess Farrow checks on us Tuesdays and pretends it is for exercise. She walks the long way round to the good bench.",
+"Ivo Sato carries my radio down when the batteries die. He says it is nothing. Radios are company, which is never nothing.",
+"Sana and I argue about the weather forecast like it owes us money. Sometimes it does. She is usually right about rain.",
+"My knees advise retirement daily. My back outvotes them by lunch."
+],
+"island": [
+"Saltwick benches face the water for a reason. The town was built by people who wanted to watch themselves come home."
+],
+"friend": [
+"I once fell asleep on the harbour wall and woke to a gull sitting on my shoe like it owned me. I let it. It had seniority.",
+"Sana wore a borrowed coat to our wedding and got damp through it. I married the damp. Best decision in the parish records."
+],
+"secret": "I keep Sana's winter debt money in a shoe box she thinks holds old photographs. It holds no photographs. It has held that money, counted monthly, for a year.",
+"ties": [
+{"id": 5051, "line": "Sana Corley out-argues the forecast and wins. I married a woman who is right about rain like other people are right about names."},
+{"id": 5053, "line": "Tess Farrow walks the long bench route on Tuesdays and counts us awake. She is our harbour clock in human form."},
+{"id": 5048, "line": "Ivo Sato carried my radio and refused thanks. A man like that is why Saltwick still works without a manual."}
+]
+},
+{
+"id": 5053,
+"bio": "Tess Farrow works at the Birch Hotel on Sandpiper Beach and checks on half of Saltwick on her way home. Sixty, widowed, she carries a flask she will lend but never give.",
+"life": [
+"Jonas Iqbal asked me where the moon goes at noon. I said to work. He believed me for a minute, which at twenty-three is progress.",
+"The Birch guests want the sea loud and the breakfast early. Saltwick folk want the opposite. I please everybody by being tired.",
+"Hugo Reyes knows every tide by smell. I know every guest by the lie they tell about their arrival time.",
+"Leif Ivers once fixed my hotel key box with a hairpin. I have respected ambition ever since."
+],
+"island": [
+"Sandpiper hotels sell quiet by the night and Saltwick supplies it by the century. Guests pay for both and thank neither."
+],
+"friend": [
+"I keep my flask for anyone cold on the harbour wall. Lending it out is how I know I am still useful.",
+"Once I delivered a lost umbrella to a guest who had left on the morning ferry. It rained. He still talks about that umbrella."
+],
+"secret": "I write thank-you notes to guests who were rude in a small way, then burn them in the hotel yard. The ash does the forgiving. I keep the manners.",
+"ties": [
+{"id": 4936, "line": "Jonas Iqbal asked where the moon spends noon. I sent it to work. He is twenty-three and passed that test."},
+{"id": 5093, "line": "Hugo Reyes can smell tide change in laundry steam. He is the human barometer of the Wick without ever being paid for it."},
+{"id": 4878, "line": "Leif Ivers opened a stuck key box with a hairpin and ruined my respect for locks generally."}
+]
+},
+{
+"id": 5054,
+"bio": "Quinn Ekman fishes Saltwind Boats and keeps a harbour cat neither of them admits to owning. Emeka Ekman's partner, he argues about rope ends the way other men argue about football.",
+"life": [
+"Goran Marsh, who is five and serious, inspected my knots and declared two of them rude. He was not wrong.",
+"Viktor Orme asked why the cat sleeps on my net roll. I said warmth. He said ownership. We are both right.",
+"Adan Corley lent me a winch handle in a gale and accepted a story as interest. Saltwind likes stories with handles.",
+"Emeka and I have two boats between us, one at sea and one in the garden being patient."
+],
+"island": [
+"Saltwick cats own the harbour in shifts. Quinn's sleeps days, the fish market's own nights, and nobody pays rent."
+],
+"friend": [
+"I once tied a knot so badly the skipper made me untie it with my teeth as penance. The teeth won. The knot lost its pride.",
+"The garden boat has been waiting three summers. Emeka waters it. I pretend not to notice."
+],
+"secret": "The garden boat is not seaworthy and never will be. I keep it because Emeka built the stern himself the year his father died, and throwing it away would be throwing him away.",
+"ties": [
+{"id": 5055, "line": "Emeka Ekman waters a boat that cannot float and calls it garden. I call him kind and say nothing else."},
+{"id": 4943, "line": "Goran Marsh judged my knots rude at five years old. The boy has a future in harbour inspection."},
+{"id": 5257, "line": "Viktor Orme says my cat owns my net roll. The cat has not disputed the paperwork."},
+{"id": 5210, "line": "Adan Corley lent a winch handle in a gale and took a story for interest. That is harbour banking."}
+]
+},
+{
+"id": 5055,
+"bio": "Emeka Ekman fishes Stonecrop Boats, owes money on engine parts, and waters a boat in his garden as if plants were a kind of sea. Quinn's partner, he is the harbour's most patient invalid boat keeper.",
+"life": [
+"Hiba Wray brought me tea when the engine seized and stayed to watch me swear at bolts. Tea first, swearing second, that is our arrangement.",
+"Keiko Lomax asked why the garden boat gets watered. I said momentum. She nodded like a priest.",
+"Elias Hask sold me a gasket at a harbour price, which means fair and slightly insulting to both of us.",
+"Mira Orme heard the engine cough from two streets away and diagnosed it before I arrived. Saltwick ears are a public service."
+],
+"island": [
+"Saltwick engines are christened louder than boats. A good cough carries further than a horn and means more."
+],
+"friend": [
+"Quinn built the garden boat's stern the year his father died. I water her because some boats are kept, not sailed.",
+"I once paid a man in mackerel for a month for parts. He still eats better than I do and reminds me."
+],
+"secret": "The engine money is smaller than I tell people. I add a little to the story because a man with a large debt gets sympathy, and a man with a small one gets advice.",
+"ties": [
+{"id": 5054, "line": "Quinn Ekman calls the garden boat patient. I call it ours and keep watering. Some marriages are irrigation."},
+{"id": 5252, "line": "Hiba Wray brings tea to seized engines and stays for the swearing. She is harbour hospitality with a flask."},
+{"id": 4938, "line": "Keiko Lomax asked why I water a boat. Momentum, I said. She understood instantly, which is Keiko."},
+{"id": 5236, "line": "Elias Hask sold me a gasket fairly and insulted the price gently. I have forgiven both."}
+]
+},
+{
+"id": 5056,
+"bio": "Imani Jarrow fishes Longshore Boats and drives a car she parks with great ceremony. Leif's partner, she is known for checking the harbour barometer twice and blaming it once.",
+"life": [
+"Uma Varga at the Blue Door once sent me home with a warming drink because my hands shook from cold. I drank it and pretended I had not wanted it.",
+"Keiko Gant mends my gloves with thread she dyes to match. Matching gloves are a harbour luxury I did not earn.",
+"Nils Kell watches me park and applauds with his whole face. He is the only audience my parking deserves.",
+"Tess Weir asked if fish sleep. I said the good ones do, which is a lie I tell sixteen-year-old philosophers kindly."
+],
+"island": [
+"Saltwick barometers are read like scripture and quoted like gossip. Both are usually about the same storm."
+],
+"friend": [
+"Leif once sold a man the wrong book on purpose, a better book, and the man returned grateful. Shop ethics are complicated at Second Page.",
+"I check the barometer twice a day and blame it once. The blaming is ritual. It keeps the weather polite."
+],
+"secret": "I am afraid of the harbour mouth in a following sea and have never told the crew. I hum engine notes to keep my counting steady until we are through.",
+"ties": [
+{"id": 5057, "line": "Leif Jarrow sells people better books than they asked for. At Second Page that counts as honesty in a taller hat."},
+{"id": 5113, "line": "Uma Varga at the Blue Door once warmed my hands with a drink and a lecture about rest. Both worked."},
+{"id": 4887, "line": "Keiko Gant dyes my glove thread to match. Luxury is somebody noticing your hands."},
+{"id": 5216, "line": "Nils Kell applauds my parking with his whole face. A man needs an audience for reverse gear."}
+]
+},
+{
+"id": 5057,
+"bio": "Leif Jarrow runs Second Page in Sandpiper Beach, a bookshop that smells of paper and other people's holidays. Imani's partner, he presses flowers in returned novels and calls it customer service.",
+"life": [
+"Yusuf Moreau, forty-nine, bought a fishing manual and returned it with fish marks on every page. That is the review I wanted.",
+"Odette Rowe, eighty, reads only chapter ones and judges books by their openings like a harbour judge.",
+"Uma Varga, fifty-seven, asked for a romance with no boat in it. I found her one set entirely in a library basement. She wept happily.",
+"Petra Fontane borrows the display ladder to reach poetry. I pretend the ladder is structural. It is poetry."
+],
+"island": [
+"Sandpiper bookshops sell summer stories to people who came for the pier. Saltwick folk buy them back in winter, annotated."
+],
+"friend": [
+"I once put a pressed flower in a returned novel and the next buyer wrote to thank the ghost. I printed her letter and kept it.",
+"Imani checks the barometer twice. I check the returns shelf twice. Both are weather systems."
+],
+"secret": "I buy back my own recommendations when readers return them disappointed, quietly, so they never learn I misjudged them. The shelf of almosts is mine.",
+"ties": [
+{"id": 5056, "line": "Imani Jarrow reads the barometer like a second newspaper and blames it once a day for luck."},
+{"id": 5193, "line": "Yusuf Moreau returned a manual marked all over with fish. Best review Second Page ever got, and it was in pencil."},
+{"id": 5222, "line": "Odette Rowe judges books by chapter one alone and has never once been wrong in public."},
+{"id": 4963, "line": "Uma Varga wanted a boatless romance and got a library basement instead. She wept. Success."}
+]
+},
+{
+"id": 5058,
+"bio": "Viktor Ivers fishes Greyline Boats and keeps a harbour notebook of other people's knots. Fifty-two is no age to be frightened of weather, he says, and Saltwick believes him until November.",
+"life": [
+"Cato Dray lent me a knife and got it back sharper with a story about his youth attached. That was the interest.",
+"Pavel Lomax thinks Greyline is a colour, not a company. I let him keep the error, it suits the paint.",
+"Zofia Vance, seventy-nine, inspects my ropes from her window with opera glasses. She can see a fray at fifty paces.",
+"Noor Yildiz once told me the sea was bored of my complaints. She talks to weather like an auntie. It listens better to her."
+],
+"island": [
+"Saltwick windows all face someone else's boat. Zofia's opera glasses are just honesty with lenses."
+],
+"friend": [
+"I keep other men's knots in my notebook because a good knot is a signature. Mine are the ones with smudges.",
+"Once I catalogued a skipper's entire rope locker by colour to prove a point. It proved nothing and delighted me."
+],
+"secret": "My knot notebook has one page I never show: my grandfather's reef knot tied backwards, which saved a boat in fog. I have copied it forty times and still cannot tie it.",
+"ties": [
+{"id": 4989, "line": "Cato Dray lent me a knife and received it back sharper, plus a story. He calls that harbour interest."},
+{"id": 4937, "line": "Pavel Lomax thinks Greyline is only a colour. I let the error ride, it improves the paintwork discussion."},
+{"id": 4969, "line": "Zofia Vance inspects my ropes through opera glasses. A fray has no chance in this street."},
+{"id": 5080, "line": "Noor Yildiz tells the sea it is bored of my complaints. The sea listens to her. It should."}
+]
+},
+{
+"id": 5059,
+"bio": "Brisa Quist runs the Wick Laundry in Saltwick and knows every shirt in town by its stains. She folds hope into other people's linen and charges by weight, not by optimism.",
+"life": [
+"Esme Corley brings her husband's shirts in a basket with a note apologising for the state of them. The shirts apologise too, in their way.",
+"Soren Grieve pays in exact change and complains about the change being exact. Ritual is civilisation.",
+"Farah Laird once left a love letter in a pocket. I returned the shirt and pretended the pocket was sealed. It was not. I have standards.",
+"Dara Jensen, thirty-four, trusts me with her father's fishing jumpers. I fold them like relics."
+],
+"island": [
+"Saltwick laundry steam has its own forecast. On wash days the whole street smells of other people's Sundays."
+],
+"friend": [
+"Kenji Quist folds sheets above my shop better than staff I pay. I offer him night work and he argues with the bucket.",
+"I once washed a wedding dress in a hurry and pressed it while the bride watched through the window. She cried into the steam."
+],
+"secret": "I keep one unloved shirt in the back, belonging to nobody who has asked for it in six years. I wash it monthly. Somebody's grandfather wore that shirt like a banner and I cannot throw a banner away.",
+"ties": [
+{"id": 5150, "line": "Esme Corley apologises in notes for her husband's shirts. The shirts have their own apology, in gravy down the front."},
+{"id": 4940, "line": "Soren Grieve complains that his change is exact. Ritual complaint is how Saltwick says thank you."},
+{"id": 5278, "line": "Farah Laird left a love letter in a pocket once. I returned the shirt sealed in every way that matters."},
+{"id": 4844, "line": "Dara Jensen trusts me with her father's jumpers. I fold them like altar linen."}
+]
+},
+{
+"id": 5060,
+"bio": "Anya Novak fishes Copper Row Boats and arrives at the harbour before the gulls have finished arguing. Twenty-six and exact, she keeps other people's watches honest by being on time herself.",
+"life": [
+"Esme Kowal, seventeen, asked me if the sea keeps a diary. I said it keeps the boats, which is better bookkeeping.",
+"Devi Lind once lent me oilskins in a squall and refused them back washed. I returned them anyway, twice washed.",
+"Mateo Osei thinks I am always calm. Calm is just punctuality at sea level.",
+"Quinn Jensen charted my harbour route once as a joke. It was accurate. I framed the joke."
+],
+"island": [
+"Copper Row boats work the grey water where the harbour meets the open sea. Saltwick watches them go like a kettle watches a cup."
+],
+"friend": [
+"I learned Copper Row work from a man who navigated by the smell of the smelter ruins. The smell was gone by my second year. His nose was not.",
+"Joy Lomax asked me about tides for school. I taught her by drawing waves in flour on a table. She got an A and flour everywhere."
+],
+"secret": "I keep a harbour watch that is four minutes fast, bought on purpose. Being early has saved me twice and embarrassed me daily, which is a fair exchange I would make again.",
+"ties": [
+{"id": 5028, "line": "Esme Kowal asked if the sea keeps a diary. I told her it keeps the boats. She wrote that down, I hope."},
+{"id": 5140, "line": "Devi Lind lent me oilskins in a squall and refused thanks. I washed them twice and left them warmer."},
+{"id": 5173, "line": "Mateo Osei thinks I am calm. Calm is punctuality that has been to sea."},
+{"id": 5046, "line": "Joy Lomax learned tides from flour on my table. She got the A. The kitchen got the tide."}
+]
+},
+{
+"id": 5061,
+"bio": "Priya Farrow works at Saltwind Foods packing fish for people who will never know her name. Forty-eight, Saltwick born, she judges a working morning by how little talk the machinery needs.",
+"life": [
+"Nils Fontane asked if the packing line ever speeds up by itself. I told him it speeds up when nobody is counting. He counted anyway.",
+"Bea Dray, sixty-three, brings me the harbour gossip in a bag she will not label. I open it carefully. It is always fish.",
+"Anya Novak from Copper Row brings me harbour news with the salt still on it. My lunch break has weather now.",
+"Priya Zeller, twenty-three, packs beside me and hums the radio under her breath. The line goes better with her humming. Do not tell management."
+],
+"island": [
+"Saltwind Foods feeds Sandpiper hotels and half the mainland by lorry. Saltwick eats last and complains first, proudly."
+],
+"friend": [
+"I once kept a mackerel that missed the line and took it home for supper because waste offends me more than rules do.",
+"Keiko Fontane, eighteen, asked if machines dream. I said ours dream of being boats. She believed me, which is why she is liked."
+],
+"secret": "I pack the best fish on Fridays into boxes labelled ordinary, for neighbours I know are short that week. The foreman suspects and lets it pass, which is Saltwind mercy.",
+"ties": [
+{"id": 5206, "line": "Nils Fontane counts the packing line to see if it speeds up. It speeds up when he stops. He never stops."},
+{"id": 5032, "line": "Bea Dray brings harbour gossip in an unlabelled bag. I open it like a parcel from a kind smuggler."},
+{"id": 5060, "line": "Anya Novak brings harbour news still salted. My breaks have weather because of her."},
+{"id": 5135, "line": "Priya Zeller hums beside me on the line. The fish pack better to her radio. Management must never know."}
+]
+},
+{
+"id": 5062,
+"bio": "Mira Zeller fishes Copper Row Boats, owes money on a car that mostly works, and drives it anyway with cheerful defiance. Twenty-five, Pilot Street, she treats punctuality as a rumour.",
+"life": [
+"Willa Jensen, eighty-four, told me my car coughs apologetically. I said it was clearing its throat to lie. She laughed for a minute. Good.",
+"Rafi Marsh, four, rode in my car once in a cardboard box imitation. My real car was worse. He upgraded it.",
+"Kenji Reyes, sixty-seven, offered to teach my car manners. It refused. He respects that.",
+"Jamal Ekman keeps borrowing my jack. I keep lending it under protest that keeps the friendship fed."
+],
+"island": [
+"Pilot Street cars all cough in the same key. Saltwick mechanics can diagnose a street by ear from a window."
+],
+"friend": [
+"I like the police when they wave rather than stop me. Yusuf Moreau waved once at my coughing car and it behaved for a week out of embarrassment.",
+"I owe money and yet I drive to the harbour like the debt is a passenger who pays in silence. It does not. It sings."
+],
+"secret": "The car owes me more than I owe for it. I keep it because my grandfather taught me to drive in it badly, in a field, singing. Badly is the heritage.",
+"ties": [
+{"id": 5108, "line": "Willa Jensen diagnosed my car's cough from her doorway. She was right, as usual, which is her whole character."},
+{"id": 4942, "line": "Rafi Marsh drove a cardboard version of my car better than the real one. Imagination has my vehicle beat."},
+{"id": 5163, "line": "Kenji Reyes offered my car lessons in manners. It refused politely through a backfire."},
+{"id": 5120, "line": "Jamal Ekman borrows my jack and returns it with thanks and a story. Fair harbour exchange."}
+]
+},
+{
+"id": 5063,
+"bio": "Adan Tarrant carries bags at the Kittiwake Hotel on Sandpiper Beach and can name every room by its view of the pier lights. Twenty, he treats the hotel like a ship he is learning to sail.",
+"life": [
+"Hugo Achebe taught me to carry a case without looking down at the stairs. Looking down is how cases fall and tips vanish.",
+"Dario Corley asked which room guests never leave. The one with two beds and a kettle we do not advertise. It is haunted by tidiness.",
+"Hana Vance, fifty, told me which guests tip in coins and which in apologies. Both spend the same at the harbour cafe.",
+"Oona Laird left a glove in room four again. Third glove this season. The room has a collection policy now."
+],
+"island": [
+"Sandpiper hotels were built for people who wanted the sea framed. Saltwick provides the sea and tries not to charge for the framing."
+],
+"friend": [
+"Cato my brother works at Quill Stationers and lends me pens for the guest book. I write too fancy for a bag carrier. Blame the pens.",
+"I once carried a bride's case up three floors in a blackout by counting carpet patterns. The pattern after the corner always squeaks."
+],
+"secret": "I read the guest book comments before the manager does and answer the sad ones with extra towels. Not in writing. In towel form, which is our hotel's poetry.",
+"ties": [
+{"id": 5064, "line": "Cato Tarrant lends me pens and corrects my fancy handwriting in pencil. Brothers are a stationery supply."},
+{"id": 5067, "line": "Hugo Achebe taught me to carry cases without looking down. The stairs respect confidence."},
+{"id": 5221, "line": "Dario Corley asks which hotel room guests never leave. The tidy haunted one. He visits it like a shrine."},
+{"id": 5132, "line": "Hana Vance told me which guests tip in apologies. They spend the same in the end."}
+]
+},
+{
+"id": 5064,
+"bio": "Cato Tarrant serves at Quill Stationers in Saltwick and keeps pens in the order they arrived, oldest at the front like a queue of elders. Adan's brother, he sells patience by the sheet.",
+"life": [
+"Omar Lind, sixty-one, buys one envelope a week and writes one letter a month. The other envelopes are for courage.",
+"Finn Patel asked for a pen that makes handwriting honest. I sold him a pencil and told him honesty squeaks.",
+"Soren Corley tests every notebook by reading the first sentence aloud in a serious voice. Some sentences fail the voice test.",
+"Nils Corley buys wrapping paper for fish he will eat himself. Gift wrap for supper is Saltwick optimism."
+],
+"island": [
+"Quill Stationers has sold the same notebooks to the harbour school for thirty years. The notes change. The covers do not."
+],
+"friend": [
+"I lend Adan pens for the hotel guest book. His handwriting goes fancy with them. He blames the pens. The pens accept.",
+"Once a woman bought a whole ream to paper her kitchen because the colour matched her kettle. I let her. Colour is a reason."
+],
+"secret": "I keep the oldest pen in the drawer wrapped in tissue. It belonged to the founder and writes in a scratchy hand. I would sell the shop before I sold that pen, and I have told nobody.",
+"ties": [
+{"id": 5063, "line": "Adan Tarrant borrows pens for the Kittiwake guest book and writes fancy. I lend them and take the credit quietly."},
+{"id": 4850, "line": "Omar Lind buys courage by the envelope, one a week. He writes the letter monthly. Progress is progress."},
+{"id": 5190, "line": "Finn Patel wanted an honest pen. I sold him a pencil. Honesty squeaks, and he squeaks beautifully now."},
+{"id": 5151, "line": "Soren Corley voice-tests first sentences. Some fail in his serious voice and get shelved. Fair trial."}
+]
+},
+{
+"id": 5065,
+"bio": "Goran Hask fishes Tern Boats and tells harbour stories with a straight face that nobody trusts. Elif's partner, he keeps a coat in the wheelhouse for guests and a grudge against February.",
+"life": [
+"Maren Laird, seventeen, fact-checks my fish stories with a notebook she keeps from casework at school. The stories improve under audit.",
+"Sana Pell at Fennel Boats can mend a net faster than I can make excuses about it. She does both for me weekly.",
+"Viktor Ivers keeps other men's knots. I keep other men's stories, which weigh less in the wet.",
+"Sana Yildiz, ten, drew my boat from memory and put a flag on it I never had. The flag stays in the drawing. It is the best part."
+],
+"island": [
+"Tern Boats work the winter water beyond the pier. Saltwick calls them brave in summer and sensible cousins in February."
+],
+"friend": [
+"I once told the harbour master my engine had made a new noise. It had. It was a gull in the bilge. He laughed for a week at my expense and a gull's.",
+"Elif packs my food in tins she labels with sailing directions. North-east is cheese. South-west is regret."
+],
+"secret": "My straightest fish story is true and I have stopped telling it because nobody believes true things said straight. I save it for grandchildren and bad weather.",
+"ties": [
+{"id": 5066, "line": "Elif Hask labels my tins by compass. North-east is cheese. South-west is whatever she packed last in anger."},
+{"id": 5249, "line": "Maren Laird audits my fish stories with a notebook. Under audit, they grow shorter and truer."},
+{"id": 5077, "line": "Sana Pell mends my nets faster than my excuses. She does both and charges for neither loudly."},
+{"id": 5058, "line": "Viktor Ivers keeps other men's knots. I keep their stories. Between us the harbour is documented."}
+]
+},
+{
+"id": 5066,
+"bio": "Elif Hask packs at Saltwind Foods and keeps Goran's lunch tins labelled like sailing directions. Forty-five, exact, she believes a label can prevent most household storms.",
+"life": [
+"Sana Fontane asked if I label at work too. I said work labels itself. At home I apply discipline.",
+"Adan Thorne once ate the wrong tin because northeast cheese looked like southwest regret. He survived. Goran did not forgive the geography.",
+"Elias Hask, thirty-three, is no relation who shares the name and half my patience. He borrows labels for his jars.",
+"At the plant I pack fish. At home I pack meaning. Both go out in tins to people I love."
+],
+"island": [
+"Saltwind Foods tins travel further than Saltwick boats some winters. Labels are the passports, and Elif stamps hers twice."
+],
+"friend": [
+"I once labelled Goran's spare socks north and south so he would stop wearing damp ones in winter. North stayed dry. South is a warning.",
+"My sister thinks labels are control. My sister also finds her keys because of my labels. We do not discuss it."
+],
+"secret": "One tin in our cupboard has no label and I will not open it. It is from the winter Goran's boat was late and I packed food I never sent. Opening it feels like admitting the worry was pointless. It was not.",
+"ties": [
+{"id": 5065, "line": "Goran Hask eats southwest regret when northeast cheese runs out. Geography is flavour in our house."},
+{"id": 5242, "line": "Sana Fontane asked if I label at work. Work labels itself. Home is where discipline lives."},
+{"id": 5002, "line": "Adan Thorne ate the wrong tin once. Cheese northeast, regret southwest. He survived both."},
+{"id": 4870, "line": "Elias Hask borrows my labels for his jars. Namesakes share stationery, apparently and patience."}
+],
+"arc": [
+{"lines": ["The unlabelled tin has been in our cupboard three winters. Goran noticed it while reaching for cheese northeast.", "I said it was nothing. Nothing does not sit heavy on a shelf."]},
+{"lines": ["He asked once, quietly, if it was food for the winter he was late home. I said it was food for my worry, which was also late.", "Elif, he said, food is food. Open it or label it. Those are the rules in this house. He was right, blast him."],
+"choices": [
+{"say": "Open it together tonight, and cook whatever is inside.", "reply": ["Together. Yes. You bring a pan. I will bring the courage that comes in tins."], "fx": {"trust": 0.04}},
+{"say": "Label it properly at last. Worry, winter three years ago.", "reply": ["A label is a kind of opening. I will write it in my best hand and stop pretending shelves forget."], "fx": {"stress": -4}}
+]},
+{"lines": ["The tin held peaches, of all things, bought ready for a welcome home and never used. Elif labelled the empty tin APOLOGIES, and they ate the peaches with a spoon each, laughing."]}
+]
+},
+{
+"id": 5067,
+"bio": "Hugo Achebe fishes Tern Boats and gives harbour advice in a voice that makes beginners stand straighter. Chloe's partner, he believes most knots confess if you wait.",
+"life": [
+"Pavel Sato argued with me about a bowline for an hour. He tied it wrong beautifully, which is still wrong.",
+"Keiko Gant dyes my glove thread. She says hands deserve colour even in grey weather. I wear them to the wheelhouse like flags.",
+"Idris Kell fishes beside me and sings under his breath when the sea is flat. Flat seas make honest music.",
+"Brisa Rowe asked if storms apologise. I said they repeat themselves, which is saltier."
+],
+"island": [
+"Tern Boats leave before the bakery. Saltwick wakes to their engines the way other towns wake to church bells."
+],
+"friend": [
+"I once waited out a rope confession for twenty minutes while a beginner sweated. The knot gave in. So did the beginner, into learning.",
+"Chloe mends sails with thread so bright the crew call our repairs signal flags. She calls it safety. We both win."
+],
+"secret": "I once cut a rope I had tied wrong in front of a whole crew rather than let a mistake travel. Nobody mentioned it. I think about it whenever my hands shake.",
+"ties": [
+{"id": 5068, "line": "Chloe Achebe sews signal flags into my sails. Safety in bright colours, she says, and she is never wrong at sea."},
+{"id": 4861, "line": "Pavel Sato tied a bowline wrong beautifully for an hour. Beauty is not seaworthiness. He learned."},
+{"id": 4887, "line": "Keiko Gant dyes my glove thread bright. Hands deserve colour, she says, even over grey water."},
+{"id": 5217, "line": "Idris Kell sings under his breath on flat seas. Honest music, no audience required and none given."}
+]
+},
+{
+"id": 5068,
+"bio": "Chloe Achebe sails Copper Row Boats and sews with thread the colour of harbour buoys. Hugo's partner, she believes a repair should announce itself so the next pair of eyes can learn.",
+"life": [
+"Ivo Nakata brought me a sail with a patch so neat he apologised for the tear. I told him tears are how cloth talks.",
+"Amara Patel asked if bright thread was showing off. I said showing is the job. Hiding is how sails fail at night.",
+"Nikhil Weir, fifteen, watched me sew and asked if seams get tired. I said seams get replaced, like crews, with ceremony.",
+"I drive the car Hugo refuses to reverse park. He calls it navigation. I call it arriving."
+],
+"island": [
+"Copper Row sails carry patches in every colour the harbour owns. From Cannon Hill, Saltwick looks like a quilt that goes fishing."
+],
+"friend": [
+"I once sewed a flag Hugo had torn at a regatta and stitched Hugo in tiny letters along the hem. He flies it still. It embarrasses him correctly.",
+"My grandmother patched sails for the lifeboat crews and signed them inside the seam. I sign mine in thread only I can read. Family."
+],
+"secret": "One bright patch on my own sail covers a tear from the worst winter of my marriage. Hugo thinks I patched it for strength. I patched it for luck, and luck has opinions about honesty.",
+"ties": [
+{"id": 5067, "line": "Hugo Achebe waits for ropes to confess. I make sails confess in daylight, bright thread, no secrets."},
+{"id": 5281, "line": "Ivo Nakata apologised for a neat tear. I told him cloth talks through tears. He believed me, bless him."},
+{"id": 5276, "line": "Amara Patel asked if bright thread was showing off. Showing is the job. Hiding fails at night."},
+{"id": 4932, "line": "Nikhil Weir asked if seams get tired. They get replaced with ceremony. He took notes in his head."}
+]
+},
+{
+"id": 5069,
+"bio": "Hana Venn teaches at Saltwick School and keeps a register of questions children ask that the curriculum cannot answer. Wes's partner, she believes curiosity is a form of good manners.",
+"life": [
+"Bram Gant, seventy-four, brought my class a compass older than the school. They weighed it like gold. It stopped being about north for a while.",
+"Tomas Mbeki explained tides to my class with two buckets and a heroic lie about the moon. The buckets forgave him.",
+"Wes and I measure our evenings by whether the questions from school have stopped following me home. They have not. I answer them at the sink.",
+"One child asked where the sea ends. I said at the harbour wall for us, and we checked."
+],
+"island": [
+"Saltwick School trips go down to the quay to watch boats be ordinary. Ordinary is the hardest thing to teach sea air."
+],
+"friend": [
+"I keep a book of unanswered questions by the door. Where the sea ends is page one, still open.",
+"Bram's compass pointed at the harbour master for a whole lesson. Geography in Saltwick is personal."
+],
+"secret": "I once told a class the moon follows the school bus home at night because it was raining and I was tired. Three children believed me for a year. I still feel a tug of pride and shame.",
+"ties": [
+{"id": 5070, "line": "Wes Venn listens to school questions at our sink like they are harbour news. He answers half, invents the rest kindly."},
+{"id": 4961, "line": "Bram Gant brought an ancient compass that pointed at people. Geography here is personal, he proved it."},
+{"id": 4925, "line": "Tomas Mbeki taught tides with two buckets and a moon lie. The buckets were witnesses and forgave him."}
+]
+},
+{
+"id": 5070,
+"bio": "Wes Venn fishes Stonecrop Boats, owes money on a replaced gearbox, and drives a car with a gearbox like his opinions, loud in reverse. Hana's partner, he listens to school questions at the sink.",
+"life": [
+"Chloe Achebe sews my oilskin with buoy-coloured thread. I arrive at the harbour dressed like a warning.",
+"Priya Moreau fits my boots at Pebble Shoes by memory. My feet changed size once and she noticed before I did.",
+"Bea Jarrow lent me a spanner and got from me a gearbox story that lasted the whole bus ride to Greenmarch.",
+"Hana's pupils ask me sea questions at the sink. I answer the ones about boats and invent the rest with confidence."
+],
+"island": [
+"Stonecrop gearboxes complain in reverse all over Saltwick. Mechanics there can name a boat by its whine."
+],
+"friend": [
+"I once paid a debt in fish for a month and ate better than the man who owed me favours in return. Fish debts settle warmly.",
+"Hana keeps a book of questions children ask. I read it like a logbook. The sea ends is still open on page one."
+],
+"secret": "The gearbox money was mostly mine to pay and I have let Hana think the garage overcharged. It did not. I broke it reversing into a bollard while showing off. Pride is expensive parking.",
+"ties": [
+{"id": 5069, "line": "Hana Venn keeps a book of questions that will not fit the curriculum. I read it like a logbook at the sink."},
+{"id": 4956, "line": "Chloe Achebe sews my oilskin in buoy colours. I dress like a warning and she calls it safety."},
+{"id": 5039, "line": "Priya Moreau remembered my foot size changed. She notices feet the way I notice weather."},
+{"id": 5270, "line": "Bea Jarrow lent a spanner and received a gearbox lecture. She returned both, the spanner polished."}
+]
+},
+{
+"id": 5071,
+"bio": "Keiko Grieve serves at Saltwick Station and is the youngest person there by a distance she enjoys. Sister to Bea, she asks questions at the counter that make older constables sit up.",
+"life": [
+"Viktor Orme asked me if the police get bored. I said paperwork is boredom with consequences, and he looked satisfied.",
+"Rafi Jensen, seventy, brings the station a cake on Tuesdays and leaves before we can thank him properly. Cake is his statement.",
+"Kaya Okoro told me she trusts any officer who knocks twice. I knock twice now, always, even at the station door.",
+"Willa Orme watched me direct traffic once and applauded the wrong car. I waved at her anyway. Morale matters."
+],
+"island": [
+"Saltwick expects the station to know which boat is late before the harbour does. Keiko runs the knowing desk unofficially."
+],
+"friend": [
+"Bea my sister drives boats and thinks my job is mostly standing. I let her think it. Standing badly is harder than it looks.",
+"I once solved a missing bicycle by asking the hedge. The hedge was right. Investigation is listening in odd places."
+],
+"secret": "I joined up partly because Yusuf Moreau let schoolchildren try his hat and I decided hats should be earned in public like that. I have never told him. It would go to his head, which is where hats live.",
+"ties": [
+{"id": 5072, "line": "Bea Grieve thinks my job is standing. Standing correctly is a skill she has never had to invoice."},
+{"id": 5257, "line": "Viktor Orme asked if police get bored. Paperwork is boredom with consequences. He accepted that."},
+{"id": 5107, "line": "Rafi Jensen brings cake Tuesdays and vanishes before thanks. His statement is sponge."},
+{"id": 5115, "line": "Kaya Okoro trusts officers who knock twice. I knock twice at everything now, including excuses."}
+]
+},
+{
+"id": 5072,
+"bio": "Bea Grieve fishes Stonecrop Boats and drives with the window down whatever the weather. Keiko's older sister, she believes a boat tells you more than a person if you stand still long enough.",
+"life": [
+"Willa Vance asked me to describe a wave properly for her grandson. I described three. He chose the rude one.",
+"Hana Venn, twenty-six, taught my niece letters by writing them in foam on the harbour steps. Foam teaching sticks.",
+"Yara Eskil knows my engine by its cough and waves me in before I dock like a signaler. Harbours need Yaras.",
+"Bilal Weir, five, declares my boat the loudest vehicle in Saltwick. He is nearly right and entirely confident."
+],
+"island": [
+"Stonecrop boats sound different each. Harbour folk can ride home by engine alone with their eyes shut, and do, drunk or sober, to bed."
+],
+"friend": [
+"I once let Keiko steer round the station car park as practice and she parked it straighter than Yusuf. We framed nothing. She framed everything in her head.",
+"My sister knocks twice at doors. I knock once at hulls. Both are asking permission."
+],
+"secret": "I wave back at harbour walls even when nobody waves, because Soren Moreau, three, once waved so hard at my boat that I have answered every wall since, just in case it is him.",
+"ties": [
+{"id": 5071, "line": "Keiko Grieve knocks twice like Yusuf taught his station. I knock hulls once. Both are asking permission."},
+{"id": 5178, "line": "Willa Vance asked me to describe a wave for her grandson. I gave him three. He kept the rudest."},
+{"id": 5069, "line": "Hana Venn writes letters in foam for children. Foam teaching sticks better than chalk."},
+{"id": 5106, "line": "Yara Eskil signals me in by engine cough. Harbours run on people like her."}
+]
+},
+{
+"id": 5073,
+"bio": "Cyrus Mbeki is thirty-two, out of work, and owed money by three people who avoid his end of the street. He keeps a careful face and a notebook of who promised what and when.",
+"life": [
+"Bea Lomax knows my debts better than I do because she has stopped lending me optimism. Optimism was my main collateral.",
+"Marek Zeller owes me for a lift in April. He repays in harbour gossip at a ruinous exchange rate I accept.",
+"Nadia Iqbal, seventeen, asked if being owed money makes you angry. I said it makes you punctual about disappointment.",
+"Bea Patel lent me bus fare with a note saying spend it on courage. I spent it on a bus to an interview I bombed. Still, courage arrived."
+],
+"island": [
+"Saltwick runs on owing each other small things precisely. Cyrus is learning the courtesy of exact disappointment."
+],
+"friend": [
+"Clara Lomax feeds me at the kebab when I look thin and refuses to discuss it. Feeding without discussion is Saltwick grace.",
+"I once forgave a debt over a shared umbrella in rain. The man still owes me the umbrella. I owe him nothing. Balance."
+],
+"secret": "I keep the notebook not to chase people but to remember who was kind when kindness was a loan. Half the names are paid up in food, gossip or lifts. The money column lies kindly.",
+"ties": [
+{"id": 4891, "line": "Bea Lomax stopped lending me optimism. It was my best collateral and she was right to call it in."},
+{"id": 5225, "line": "Marek Zeller repays a lift debt in harbour gossip. The exchange rate ruins me and feeds me."},
+{"id": 4882, "line": "Nadia Iqbal asked if being owed money angers a man. Punctual disappointment, I told her. She believed me."},
+{"id": 5044, "line": "Clara Lomax feeds me without discussion when I look thin. Saltwick grace has fries on the side."}
+]
+},
+{
+"id": 5074,
+"bio": "Ines Yildiz fishes Oxbow Boats and keeps a harbour diary in weather shorthand nobody else can read. Vera's partner, she trusts a forecast she has argued with personally.",
+"life": [
+"Jamal Usman, twenty, asked me to teach him my shorthand. I taught him the storm sign only. Some languages are for keeping.",
+"Ivo Usman told me Oxbow pay is late by exactly the time it takes to complain formally. I complained poetically. It arrived.",
+"Wes Dhillon mends my gloves with thread the colour of dusk. Hands at sea should not vanish against the light.",
+"Zofia Vance inspects weather from her window like a harbour master emeritus. Her umbrella is a barometer with opinions."
+],
+"island": [
+"Oxbow boats read the sky west of the pier. Saltwick folk dress by Ines's shorthand even when they pretend not to."
+],
+"friend": [
+"Vera and I argue about forecasts like other couples argue about holidays. She wins the practical ones. I win the dramatic.",
+"I once sailed into weather my shorthand had warned me about just to prove the shorthand could be wrong. It was not wrong. Lesson kept."
+],
+"secret": "My diary's earliest page is in my father's hand, not mine. He taught me three signs and died before the fourth. I have added the rest myself and kept his three untouched at the front like elders.",
+"ties": [
+{"id": 5075, "line": "Vera Yildiz argues forecasts with me like holidays. She wins practical, I win dramatic. The house stays dry."},
+{"id": 5196, "line": "Jamal Usman wanted my shorthand. I taught him the storm sign only. Some languages are for keeping."},
+{"id": 5241, "line": "Ivo Usman explained Oxbow pay arrives after formal complaint. I complained poetically and was paid in punctuality."},
+{"id": 5172, "line": "Wes Dhillon mends my gloves in dusk thread. Hands should not vanish against evening light."}
+]
+},
+{
+"id": 5075,
+"bio": "Vera Yildiz is thirty-eight, out of work at the moment, and the keeper of Ines's weather diary for the days Ines is at sea. She drives and translates shorthand into household instructions.",
+"life": [
+"Tomas Dray sends me harbour rumours by postcard, unsigned, like a nervous committee. I file them under Y for yet unproven.",
+"Sana Corley, eighty-two, told me the secret to long marriage is separate barometers. Ines and I took that seriously.",
+"Ines's shorthand means I hang washing by symbols. Cloud swirl, no washing. Sun tick, all of it. The neighbours think I am signalling.",
+"I drive because the car forgives my directions better than the sea forgives Ines's optimism."
+],
+"island": [
+"Saltwick washing lines are a weather service with pegs. Vera reads Ines's sky and answers the whole street without speaking."
+],
+"friend": [
+"I once translated a storm sign wrong and took Ines's good boots ashore in rain. She wore them anyway and forgave the sky.",
+"Sana Corley says a landscape of arguments is how a house stays standing. Ours is mostly about clouds."
+],
+"secret": "I add one sign of my own to Ines's diary when I am worried and she is at sea. It means come home rude and soon. She has never asked what it means. She always comes home.",
+"ties": [
+{"id": 5074, "line": "Ines Yildiz writes weather I translate into washing. Cloud swirl means no pegs. The street benefits silently."},
+{"id": 4988, "line": "Tomas Dray sends unsigned rumour postcards. I file them under Y for yet unproven, which keeps me honest."},
+{"id": 5051, "line": "Sana Corley says separate barometers save a marriage. Ines and I took that as architecture."}
+]
+},
+{
+"id": 5076,
+"bio": "Nils Pell farms at Kittiwake Farm in Greenmarch and lives in Saltwick where the bus cannot quite reach and everyone pretends walking is his choice. Sana's partner, he is a man of early mornings.",
+"life": [
+"Uma Farrow asked if farm mornings are lonely. I said the crows have opinions and the kettle keeps hours, so loneliness waits its turn.",
+"Goran Osei brings me parts for the tractor in a bag marked urgent, which at the farm means before lambing.",
+"Uma Varga at the Blue Door sends me harvest notes in the form of a man who owes her a dance. I paid in potatoes.",
+"Mira Tarrant lends me books about soil that read like weather reports. Soil, she says, is just slow sky."
+],
+"island": [
+"Greenmarch feeds Saltwick and Saltwick feeds Greenmarch gossip. Nils carries both directions in one bus ride."
+],
+"friend": [
+"Sana and I met over a broken fence in a gale. She held the wire. I held the post. We have been holding things for each other since.",
+"Pavel Sato fixed my gate with a hinge he made from a horseshoe. Gates here acquire biography."
+],
+"secret": "I keep a field diary of first frosts going back thirty years, in the margins of old almanacs at home. Sana thinks they are clutter. They are my autobiography winning slowly.",
+"ties": [
+{"id": 5077, "line": "Sana Pell held a fence wire in a gale and married me by weather. Still holding, still in fences."},
+{"id": 4890, "line": "Uma Farrow asks if farm mornings are lonely. Crows have opinions. Loneliness waits its turn here."},
+{"id": 4944, "line": "Goran Osei delivers tractor parts marked urgent. At lambing, urgent means now, in capital letters."},
+{"id": 5113, "line": "Uma Varga sent harvest notes via a man who owed her a dance. I paid him in potatoes and dignity."}
+]
+},
+{
+"id": 5077,
+"bio": "Sana Pell fishes Fennel Boats, sixty-four, and mends other people's nets with the speed of a rumour. Nils's partner, she is Saltwick's unpaid harbour nurse for gear.",
+"life": [
+"Jonas Eskil brings me nets torn in ways that have personalities. I mend the personality out, mostly.",
+"Greta Halloran tells harbour news while I work, which means my stitches hear everything twice and remember once.",
+"Keiko Grieve at the station once asked if mending is ever boring. Mending is listening with your hands. It is never boring if you listen.",
+"Nils farms early. I fish late. Our kitchen meets in the middle smelling of everything honest."
+],
+"island": [
+"Fennel Boats land the fish Saltwick eats on Fridays. Sana mends the nets before breakfast so Friday can happen on time."
+],
+"friend": [
+"I met Nils holding a fence in a gale. He held the post, I held the wire, and we decided that was a marriage. It has mostly been true.",
+"Once I mended a net while asleep upright at the harbour table. The crew let me. The stitches were fine. Pride took a nap."
+],
+"secret": "I keep one torn net square in a drawer, never mended, from the year my brother's boat came home light. Unholed memory. Some repairs would be a kind of lying.",
+"ties": [
+{"id": 5076, "line": "Nils Pell met me in a gale holding a fence. We have been holding things against weather ever since."},
+{"id": 5147, "line": "Jonas Eskil brings nets with personalities in their tears. I mend the personality out, mostly."},
+{"id": 5297, "line": "Greta Halloran tells news while I mend. My stitches hear it twice and remember once."},
+{"id": 5071, "line": "Keiko Grieve asked if mending bores me. Mending is listening with hands. It never bores me."}
+]
+},
+{
+"id": 5078,
+"bio": "Omar Vance teaches at Saltwick School, twenty-five, and lives at 92 Yew Row in the thick of other people's children. Ruth's partner, he is trying to start a harbour reading table for teenagers who claim not to read.",
+"life": [
+"Ines Yildiz lends my class her tide shorthand and the children decode it like spies. Weather is the best homework in Saltwick.",
+"Sana Haddad runs the reading table rota with me and brings biscuits that look like punctuation. The commas are very popular.",
+"Kenji Lind fixed our table leg with a wedge carved from a boat rib. The table now leans seaward, which the children respect.",
+"Quinn Vance, seventeen, pretends not to attend and leaves marginal notes crueller and funnier than mine. I keep them."
+],
+"island": [
+"Saltwick teenagers read harbour notices like scripture when the boats are late. Omar's table just gives them somewhere honest to sit."
+],
+"friend": [
+"Ruth and I met because she corrected my harbour pronunciation in a queue. She has corrected my life kindly ever since.",
+"I once ran a lesson entirely by asking children to describe our street to a stranger. They described it better than the guidebook."
+],
+"secret": "The reading table was my brother's idea before he moved to the mainland. I run it now and take the credit in silence because the silence was part of the arrangement. I miss him in every session.",
+"ties": [
+{"id": 5079, "line": "Ruth Vance corrected my harbour words in a queue. She corrects my life kindly and in the right order."},
+{"id": 5074, "line": "Ines Yildiz lends tide shorthand to my class. Weather decoding has hooks more children than worksheets."},
+{"id": 5254, "line": "Sana Haddad runs the table rota and bakes punctuation. Commas are the most fought-over biscuit in Saltwick."},
+{"id": 5141, "line": "Kenji Lind wedged our table with a boat rib. It leans seaward. The children respect the lean."}
+],
+"arc": [
+{"lines": ["The reading table is losing its room. The hall wants it for storage, which is a kind way of saying fishing nets with opinions.", "Quinn Vance, who pretends not to come, left a note under a chair saying do not let the nets win. That hurt in the correct place."]},
+{"lines": ["I took the note to the hall committee and read it aloud, voice and all. A storage man offered the cupboard instead, which still counts as a room if teenagers forgive it.", "Ruth said a cupboard with books is a harbour with one boat. Start there."],
+"choices": [
+{"say": "Fight for the hall room properly, with the children present.", "reply": ["Present. Yes. If they come, it is theirs. If they pretend not to, it is still theirs. I will bring the note."], "fx": {"trust": 0.03}},
+{"say": "Take the cupboard and make it so good nobody misses the hall.", "reply": ["A harbour with one boat, Ruth calls it. Very well. The cupboard gets a flag and strict biscuit law."], "fx": {"trust": 0.03}}
+]},
+{"lines": ["By the next month the table sat in whichever room survived, with Quinn Vance pretending loudly in the doorway and the nets defeated in the cupboard."]}
+]
+},
+{
+"id": 5079,
+"bio": "Ruth Vance fishes Greyline Boats, twenty-two, and is the harbour's youngest serious knot checker. Omar's partner, she corrects his pronunciation and other people's rope work with the same gentle finality.",
+"life": [
+"Oren Eskil ties a bowline my grandfather called decorative. I retie it decorative and sea-safe, which takes longer and matters.",
+"Amit Corley lent me an oilskin in a squall and then charged me a story for its return. The story was about his youth. Long sleeves.",
+"Farah Usman teaches me harbour songs while we mend. Saltwick songs are mostly about waiting, which is accurate.",
+"Nils Fontane, eighteen, asks Greyline questions like a quizmaster. I answer between hauling, which keeps both honest."
+],
+"island": [
+"Greyline boats carry the young crews Saltwick argues about. Ruth is proof the argument is mostly pride wearing concern."
+],
+"friend": [
+"Omar and I met in a queue where he mispronounced the harbour name he teaches beside. I corrected him. He married the correction.",
+"I once retied a whole boat's ropes at dawn before anyone woke, because decorative knots worry me more than weather does."
+],
+"secret": "I keep a list of knots I have secretly improved on other people's boats. It is not arrogance. It is harbour insurance with my name filed under quiet.",
+"ties": [
+{"id": 5078, "line": "Omar Vance mispronounced the harbour in my queue. I corrected him and married the correction."},
+{"id": 4876, "line": "Oren Eskil ties decorative bowlines. I retie them sea-safe before dawn. He has never once thanked the night."},
+{"id": 4868, "line": "Amit Corley lent an oilskin and charged a story. His youth has long sleeves and no ending."},
+{"id": 5176, "line": "Farah Usman sings harbour waiting songs while we mend. Saltwick music is patience with a tune."}
+]
+},
+{
+"id": 5080,
+"bio": "Noor Yildiz is fifty-five, out of work by choice more than by luck, and known for telling the harbour exactly what it needs to hear. Imani's partner, she has a temper like a squall, brief and clearing.",
+"life": [
+"Maren Laird, seventeen, asked me what work I do now I do less of it. I said I supervise the street. She took notes. Good girl.",
+"Devi Thorne asks my advice and then does the opposite with better results. I applaud the opposite. That is supervision.",
+"Elias Hask fixed my gate and my opinion of gates in one visit. Gates here are biography, and mine now opens.",
+"Uma Halloran, twenty-one, says my temper clears air. I said air was never the problem, furniture was. She laughed too loud."
+],
+"island": [
+"Saltwick folk lower their voices about the crews and raise them about drains. Noor does the drains loudly and skips the rest."
+],
+"friend": [
+"Imani fries fish at Sandpiper and brings home the smell of everybody else's holiday. I love that smell more than holidays.",
+"I once told a harbour master his new paint made the boats look shy. He repainted. The town noticed. So did he."
+],
+"secret": "My temper once cost a man a job he wanted, because I told the foreman he frightened the boats. He did frighten them. I still hear about that sentence in the year it happened.",
+"ties": [
+{"id": 5081, "line": "Imani Yildiz brings Sandpiper holiday smells home in her coat. I love the coat more than the holiday."},
+{"id": 5249, "line": "Maren Laird took street supervision notes. A seventeen-year-old auditor is a blessing with a pencil."},
+{"id": 5001, "line": "Devi Thorne asks my advice and improves on it by ignoring it. She is my favourite management failure."},
+{"id": 4870, "line": "Elias Hask fixed my gate and my temper about gates in one visit. The gate opens now. So do I, sometimes."}
+]
+},
+{
+"id": 5081,
+"bio": "Imani Yildiz fries fish at the Gannet Fish Bar on Sandpiper Beach and comes home with other people's holidays in her coat. Noor's partner, sixty-two, she has views on batter that border on theology.",
+"life": [
+"Uma Varga once ate at the Gannet and sent the cook a note saying perfect. I was the cook. The note is framed where the oil cannot reach.",
+"Kenji Vance, seventeen, asks about batter ratios like a chemist. I tell him one part flour, one part patience, no secrets.",
+"Pavel Sato collects our fish boxes for his boat repairs and returns them smelling of enterprise.",
+"Keiko Reyes asked if tourists ever tip in shells. Once. A conch. I kept it by the till for a season of luck."
+],
+"island": [
+"Sandpiper fish bars feed the pier crowds, and Saltwick supplies both the fish and the opinions. Imani supplies the standard."
+],
+"friend": [
+"Noor says my coat smells of holidays. I say holidays smell of other people's conclusions. We eat the fish anyway.",
+"I once served a man who had walked from Saltwick for our batter and cried into his chips happily. That is the review I keep."
+],
+"secret": "The batter recipe is my mother's with one change I will never confess: a spoon of sugar in the summer mix. Tourists call it secret ingredient. Mother calls it betrayal, from beyond the good furniture of heaven.",
+"ties": [
+{"id": 5080, "line": "Noor Yildiz loves my fish-bar coat smell. I love that she calls it holiday and means home."},
+{"id": 4963, "line": "Uma Varga sent the cook a perfect note once. I framed it out of oil reach. It is still the best review."},
+{"id": 4966, "line": "Kenji Vance asks batter chemistry like a scientist. One part flour, one part patience. He writes it down."},
+{"id": 4861, "line": "Pavel Sato returns our fish boxes smelling of enterprise. Harbour recycling with ambition."}
+],
+"arc": [
+{"lines": ["A travel writer came to the Gannet and asked for my secret. The whole bar went quiet in the way Saltwick bars do.", "Noor was in the queue. She mouthed do not tell and then, traitor, mouthed maybe tell a little."]},
+{"lines": ["I told the writer the batter was flour, water and being proud of Saltwick. She wrote proud of Saltwick in her notebook and underlined it twice.", "Mother would have wanted the sugar confessed. Mother also wanted royalties."],
+"choices": [
+{"say": "Tell her about the spoon of sugar. Fame is just telling.", "reply": ["Tell? Never in my life. But I will tell you, officer, because you look like a man who keeps a good secret badly."], "fx": {"trust": 0.05}},
+{"say": "Keep the recipe family business. Proud of Saltwick is enough.", "reply": ["Enough and true, which is more than most secrets manage. You have a cook's heart for a constable."], "fx": {"stress": -3}}
+]},
+{"lines": ["The review ran with proud of Saltwick underlined once and a photograph of Imani refusing to smile. Queues doubled. The sugar stayed secret and the batter stayed perfect."]}
+]
+},
+{
+"id": 5082,
+"bio": "Rafi Yildiz is twenty-two, at Saltwick Station, and the officer most likely to be sent for the harbour keys because he runs fastest. He owes money on a car he drives too proudly for its age.",
+"life": [
+"Nadia Iqbal, seventeen, asked if the station lends umbrellas. I gave her mine and we have both been damp and honest since.",
+"Pavel Moreau, five, inspects the station car like a customs man. He approved the horn. Nothing else has passed his inspection.",
+"Nadia Osei studies law and corrects my spelling in reports with a red pen borrowed from the school. My reports are pink with learning now.",
+"Bea Grieve fishes and waves from boats. I wave back from the quay with the station hat on, which feels official enough."
+],
+"island": [
+"Saltwick Station sits where the harbour road bends. Rafi runs the bend more than he walks it, and the town has timed him kindly."
+],
+"friend": [
+"I once chased a shopping bag across Barley Road for a lady and returned it bowed. She paid me in plums and a lecture about pace.",
+"My car owes me nothing because I owe for it monthly and it reminds me at every gear change like a conscience with wheels."
+],
+"secret": "I bought the car to impress a cousin on the mainland and tell everyone it is practical. It is not practical. It is red. That was the whole business plan.",
+"ties": [
+{"id": 4882, "line": "Nadia Iqbal borrowed my umbrella and returned it honest and damp. We take turns being weather."},
+{"id": 5041, "line": "Pavel Moreau approved the station horn and nothing else. A five-year-old customs man with standards."},
+{"id": 4922, "line": "Nadia Osei corrects my reports in red pen. They are pink with learning and better for it."},
+{"id": 5072, "line": "Bea Grieve waves from Stonecrop boats. I wave from the quay hat-on. Harbour courtesy, both ways."}
+]
+},
+{
+"id": 5083,
+"bio": "Mira Farrow is twenty-one, at Saltwick Station, and owed a small debt to a harbour chandler she will pay on Friday like a promise she keeps to herself. She writes reports with margins for jokes she never sends.",
+"life": [
+"Greta Ekman flags me down about a drain that sings. I logged the singing drain. It still sings. Greta was right to flag it.",
+"Kaya Marsh, three, calls my radio a bee that talks. I have not corrected her. Bees have excellent manners in her account.",
+"Bram Laird once returned a lost boat hook to the station like evidence in a trial. The hook was acquitted and returned to its owner.",
+"Tomas Marsh asked if constables get tired of the same street. I said streets get tired of us first. He nodded like a philosopher."
+],
+"island": [
+"Saltwick Station knows the harbour by gossip before the wireless knows it by weather. Mira runs the gossip-to-log translation."
+],
+"friend": [
+"I owe the chandler three pounds of pride and pay it every Friday in coin and apology. He accepts both as legal tender since last winter.",
+"Jonas Iqbal asked where the moon goes at noon once. Tess Farrow sent it to work. I checked. She was right to be funny."
+],
+"secret": "My report margins contain a joke each Friday that I hope Yusuf Moreau finds before the sergeant does. He found the herring one and laughed aloud at the desk. That was better than promotion.",
+"ties": [
+{"id": 5121, "line": "Greta Ekman reported a singing drain. I logged it. The drain still sings and she was right to flag it."},
+{"id": 5301, "line": "Kaya Marsh calls my radio a talking bee. Bees have manners in her account. I do not correct her."},
+{"id": 5248, "line": "Bram Laird surrendered a boat hook like trial evidence. The hook was acquitted. Justice, Saltwick style."},
+{"id": 5090, "line": "Tomas Marsh asked if streets tire of constables. I said streets tire first. He nodded wisely."}
+]
+},
+{
+"id": 5084,
+"bio": "Yara Sato fishes Fennel Boats and keeps the harbour's early gossip in a tin by the till of her own head. Odette's partner, she can name a boat by its engine from the shore with her eyes shut.",
+"life": [
+"Brisa Mbeki brings me harbour tea in a flask that has been to more launches than I have. The flask knows the boats better than the crews.",
+"Jamal Usman asked me to identify boats by sound blindfolded, as a game. I named six and his uncle's cough was seventh.",
+"Zane Hask at the Blue Door once sent me a drink by a boy because my throat was salt. I drank it and sent back the glass polished.",
+"Uma Castellan asks Fennel questions like a harbour quiz. I answer while hauling. Both of us pretend this is a system."
+],
+"island": [
+"Fennel Boats launch before Sandpiper wakes. Yara's engine ear is the town alarm clock nobody admits to using."
+],
+"friend": [
+"Odette and I met because she corrected my knot in front of the whole quay. I married the correction, harbour style.",
+"I once identified my own boat wrongly by engine in fog and laughed so hard the fog seemed to listen. It did not improve."
+],
+"secret": "My engine ear fails completely on one boat, the Blue Door owner's little runabout, presumably because Zane Hask once put a musical horn near it as a jest. I pretend I know it. I guess it beautifully every time.",
+"ties": [
+{"id": 5085, "line": "Odette Sato corrected my knot before the quay. I married the correction. Harbour courtship is public."},
+{"id": 5184, "line": "Brisa Mbeki brings harbour tea in a travelled flask. The flask has attended more launches than I have."},
+{"id": 5196, "line": "Jamal Usman blindfolded my engine ear and I named six boats plus his coughing uncle."},
+{"id": 5109, "line": "Zane Hask sent a drink by boy for my salt throat. I returned the glass polished like a medal."}
+]
+},
+{
+"id": 5085,
+"bio": "Odette Sato fishes Longshore Boats and inherited her father's harbour opinions along with his oilskin. Yara's partner, she corrects knots in public and apologises in private, in that order.",
+"life": [
+"Kenji Iqbal asked me to check a knot at dawn. It was wrong in three places and confident. I fixed it and the confidence.",
+"Elias Hask lends me harbour gossip pre-chewed, which is Saltwick kindness in a hurry.",
+"Amit Rowe owes me a spanner since spring and repays interest in mackerel stories. Stories now outnumber spanners.",
+"Nils Ekman keeps white patches on hulls where names were. I told him patches are harbour memory doing its job. He agreed too fast."
+],
+"island": [
+"Longshore boats work the long shore, hence the name that amuses nobody except the people who named it, in 1911."
+],
+"friend": [
+"Yara and I met over my public knot correction. She let me finish, which in Saltwick is a kind of yes.",
+"My father corrected ropes the same way I do, publicly. I apologise to grown men in private now. Progress wore his oilskin."
+],
+"secret": "I keep my father's oilskin patched a hundred times and will not replace it even though the repairs now outweigh the original cloth. Yara says I am wearing a quilt of opinions. She is right. I wear it to sea anyway.",
+"ties": [
+{"id": 5084, "line": "Yara Sato let me finish correcting her knot before the quay. In Saltwick that patience is a kind of yes."},
+{"id": 5228, "line": "Kenji Iqbal showed me a dawn knot wrong in three places. Confidence is not a splice."},
+{"id": 4870, "line": "Elias Hask pre-chews harbour gossip for me. Kindness, hurried to the point of genius."},
+{"id": 4898, "line": "Amit Rowe owes a spanner since spring and pays in mackerel stories. The stories now outnumber tools."}
+]
+},
+{
+"id": 5086,
+"bio": "Imani Iqbal is sixty-one, out of work, and the unofficial weather desk of Vicar Street. She drives a careful car and remembers who borrowed what down to the spoon.",
+"life": [
+"Devi Sato brings me harbour news before breakfast in a voice that rattles my windows. I allow the rattling. News is food here.",
+"Keiko Sato asked if I keep a weather book. I keep the street's weather in my head and the street keeps returning the favour.",
+"Jonas Eskil tells me the tide times wrong on purpose to test me. I correct him. He fails happily every week.",
+"Kaya Rowe once borrowed a ladder and returned it with a cake on top. Ladder-as-cake-stand is peak Saltwick."
+],
+"island": [
+"Vicar Street weather gets reported by grandsires first. Imani is the desk they all answer to, whether they admit it or not."
+],
+"friend": [
+"Bram Gant taught me to read a barometer by tapping it once and listening to the glass complain. He taps weather like a drum.",
+"I once lent a spoon to the harbour cafe and got it back in a procession with a story attached. The spoon has seniority now."
+],
+"secret": "I remember every borrowed spoon because my mother was robbed by a polite neighbour of all her good cutlery in 1978. I lend the plain ones freely. The good set has never left the drawer. She was right about people exactly once.",
+"ties": [
+{"id": 4990, "line": "Devi Sato rattles my windows with dawn harbour news. I allow it. News is breakfast in this street."},
+{"id": 4958, "line": "Keiko Sato asked about my weather book. The street is the book and I am its desk."},
+{"id": 5147, "line": "Jonas Eskil tells tide times wrong to test me. I correct him weekly. He fails happily."},
+{"id": 4885, "line": "Kaya Rowe returned a ladder with cake balanced on top. Peak Saltwick is ladder as cake stand."}
+]
+},
+{
+"id": 5087,
+"bio": "June Zeller teaches at Greenmarch School and keeps a class aquarium of questions from children who read harbour signs upside down. Twenty-nine, Barley Road, she believes weather is a subject before it is a forecast.",
+"life": [
+"Nikhil Mbeki, twenty, corrected my tide chart by the harbour method: by looking. He was right, the chart apologised.",
+"Maren Sorrel sends me harbour clippings with the storms underlined. My classroom wall is a weather museum.",
+"Soren Vance once brought my class a frayed rope and a story about the Nine of Kiln Street. The children handled it like evidence.",
+"Bea Usman teaches me songs for rainy break that are not about rain. Greenmarch corridors have a repertoire now."
+],
+"island": [
+"Greenmarch School children learn Saltwick by tide table before they learn it by map. June prefers it that way and says so in meetings."
+],
+"friend": [
+"I keep one lesson a term for harbour people to come and be experts. Bram Gant brought a compass older than the school and stole the term.",
+"Pavel Jensen asked if teachers dream in registers. We dream in weather. Close enough to wince."
+],
+"secret": "I once marked a child's answer wrong about the harbour bank because I had used the mainland textbook. The child was right and I corrected the book in red pen in front of the class. It remains my proudest teaching moment.",
+"ties": [
+{"id": 5117, "line": "Nikhil Mbeki corrected my tide chart by looking at the harbour. The chart apologised. He was the mainland textbook's undoing."},
+{"id": 4995, "line": "Maren Sorrel underlines storms for my classroom wall. The wall is a museum of weather she curates freely."},
+{"id": 4965, "line": "Soren Vance brought a frayed rope and Kiln Street history. Children handled it like court evidence."},
+{"id": 5015, "line": "Bea Usman supplies corridor songs for rainy days. Greenmarch now sings better than it queues."}
+]
+},
+{
+"id": 5088,
+"bio": "Chloe Orme runs Quill Stationers' counter and can tell a pen's character by the nib alone. Ruth's partner, she wraps parcels like small launches and refuses to apologise for the ribbon.",
+"life": [
+"Sana Hask buys one notebook a season and fills it by winter. The notebooks are her diary and her alibi.",
+"Elias Quist asks for ink the colour of harbour water at dusk. I have mixed it three times. He has never once paid compliments. He pays cash.",
+"Tess Thorne, seventeen, tests pens by writing her name fiercely. Fierce names tell the truth about nibs.",
+"Kofi Brandt bought a diary to record apologies he owes. The diary is full. He says that is progress."
+],
+"island": [
+"Stationers in Saltwick are minor harbours. Chloe launches paper daily and watches it sail to kitchen tables."
+],
+"friend": [
+"Ruth and I met over a mislabelled jar of ink. She blamed gravity. I blamed her. We have been correcting gravity together since.",
+"Cato Tarrant serves ink beside me and keeps his oldest pen wrapped like a relic. I respect a man with a relic system."
+],
+"secret": "I keep a drawer of pens returned as faulty that were only unfashionable. I lend them to schoolchildren who write better with ugly pens because nobody is watching. The drawer is my secret charity and my best sellers' graveyard.",
+"ties": [
+{"id": 5089, "line": "Ruth Orme blamed a spilt ink jar on gravity. I blamed her. We have corrected gravity together since."},
+{"id": 4871, "line": "Sana Hask fills a notebook a season. It is her diary and her alibi, both in her own hand."},
+{"id": 5285, "line": "Elias Quist wants ink the colour of dusk water. I mix it. He pays cash and no compliments. Fair trade."},
+{"id": 4910, "line": "Kofi Brandt records apologies in a diary now full. He calls that progress. Chloe calls it inventory."}
+]
+},
+{
+"id": 5089,
+"bio": "Ruth Orme teaches at Saltwick School and keeps classroom plants watered by a rota invisible to everyone except the plants. Chloe's partner, she believes a tidy desk is a harbour with no ships.",
+"life": [
+"Bilal Achebe, seven, waters the classroom fern daily and reports its mood. The fern is thriving under his management and our neglect.",
+"Elias Orme, fifty-two, drops off harbour stones for the science table. They accumulate like opinions.",
+"Nils Rowe fixed our classroom clock by taking it home for a week and returning it smug and punctual. Clocks have neighbours too.",
+"Freya Jarrow lends my class harbour picture books with the boats still wearing their working paint. Detail is teaching."
+],
+"island": [
+"Saltwick School sits close enough to the harbour that lessons pause for foghorns. Ruth builds the pauses into the timetable. Officially, now."
+],
+"friend": [
+"Chloe and I met over spilt ink and gravity. I still claim gravity owed us an apology. She still wraps the apology in ribbon.",
+"I once taught a whole afternoon by the harbour window because the boats were doing something unusual and unusual is curriculum."
+],
+"secret": "The classroom fern was a cutting from my mother's funeral flowers. Bilal waters a grief he knows nothing about and keeps it alive. I have never told him. He would only become more serious, which would break my heart correctly.",
+"ties": [
+{"id": 5088, "line": "Chloe Orme wraps my apologies in ribbon after ink disasters. Gravity took the blame and we took the day."},
+{"id": 5022, "line": "Bilal Achebe reports the fern's mood daily. Seven years old and managing a plant like a harbour."},
+{"id": 5292, "line": "Elias Orme supplies science-table stones that accumulate like opinions. Welcome accumulation."},
+{"id": 4999, "line": "Nils Rowe returned our clock smug and punctual after a week away. Clocks improve with neighbours."}
+]
+},
+{
+"id": 5090,
+"bio": "Tomas Marsh packs fish at Saltwind Foods and keeps the line's rhythm by tapping the crate twice before each lift. Forty-five, Vicar Street, he is the plant's metronome and its least sentimental philosopher.",
+"life": [
+"Jonas Iqbal, twenty-three, asked if the line ever dreams. I said we dream in crates. He nodded like a man confirmed in religion.",
+"Joy Ivers packs beside me and corrects my crate tapping with her own syncopation. The line goes funky on purpose now.",
+"Greta Halloran brings harbour gossip to the plant gate like a lunch she forgot to eat. We eat it at break, carefully salted.",
+"My car drives itself to Saltwind by habit. I supervise. The car supervises my coffee."
+],
+"island": [
+"Saltwind Foods runs on crate rhythms the harbour set a century ago. Tomas kept the beat when the machines got ideas."
+],
+"friend": [
+"I once stopped the line for twenty seconds because a crate tapped back. The foreman laughed and restarted us himself. Rhythm is safety here.",
+"Mira Farrow at the station asked if streets tire of constables. I told her streets tire first. She logged it somewhere wise."
+],
+"secret": "My crate tapping started the week my daughter was born, to keep my hands awake for the night feedings. The plant took it as skill. It was love with a beat, and I have never corrected the record.",
+"ties": [
+{"id": 4936, "line": "Jonas Iqbal asked if the packing line dreams. We dream in crates. He accepted that like scripture."},
+{"id": 4880, "line": "Joy Ivers syncopates my crate tapping. The line goes funky now, on purpose, which management tolerates."},
+{"id": 5297, "line": "Greta Halloran delivers harbour gossip to the plant gate like an uneaten lunch. We eat it salted at break."}
+]
+},
+{
+"id": 5091,
+"bio": "Ruth Weir is twenty-four, fishes Tern Boats, and once brought a frog into Bea Corley's classroom and never lived it down. She ties knots she learned from ferry men and tells weather by her knees.",
+"life": [
+"Uri Zeller, twenty-one, asks me harbour questions with a notebook he hides when I answer. I answer louder.",
+"Ines Marsh, fifty-nine, is no relation and all harbour. She taught me to read a squall by the gulls going quiet. She was right.",
+"Brisa Nakata asks about Tern work like she is interviewing the sea. I give her the sea's answers, edited for kindness.",
+"My knees forecast rain Saltwick trusts more than the wireless. They are old knees in a young body, grandmother's gift."
+],
+"island": [
+"Tern Boats run winter routes Saltwick watches like a kettle. Ruth's knees are part of the harbour weather service, unpaid and accurate."
+],
+"friend": [
+"Bea Corley kept my frog in a jar by the classroom window for a week before the release ceremony. The frog had a curriculum.",
+"I once tied a ferry man's knot so well he demanded to inspect my hands. Inspection passed. So did the knot, into family legend."
+],
+"secret": "The frog's name was Commodore and he lived eleven years in a pond behind our house. I attend his pond every spring and report to Bea in my head. Some debts to childhood are paid in visits.",
+"ties": [
+{"id": 5160, "line": "Uri Zeller hides a notebook while asking harbour questions. I answer louder. Curiosity deserves volume."},
+{"id": 4914, "line": "Ines Marsh taught me squalls by silent gulls. No relation, all harbour, entirely right."},
+{"id": 5183, "line": "Brisa Nakata interviews the sea through me. I edit its answers for kindness and accuracy."}
+]
+},
+{
+"id": 5092,
+"bio": "Hiba Reyes works at the Stonecrop Hotel on Sandpiper Beach, sixty, and knows which guests will ask for Saltwick at checkout. Hugo's partner, she owes money on a roof repair she describes as weather internalised.",
+"life": [
+"Adan Tarrant carries my trays when the lift sulks. I pay him in extra toast and hotel gossip, which he values in that order.",
+"Kofi Brandt, twenty-two, returns lost property to the hotel with a formality that suggests ceremony. I accept the ceremony weekly.",
+"Kenji Laird, three, insists the hotel lobby fountain is a harbour for his toy boats. The manager allows tiny harbours. I supervise.",
+"Lena Vance, seventeen, folds napkins into boats guests steal for souvenirs. My napkin fleet has sailed to the mainland repeatedly."
+],
+"island": [
+"Sandpiper hotels run on Saltwick hands and mainland weather opinions. Hiba translates both at reception with the same smile."
+],
+"friend": [
+"Hugo and I met because he washed a shirt of mine at the Wick and returned it with a compliment folded inside. We married the compliment.",
+"I once kept a guest's lost glove for six months in case its owner returned. He did, from the mainland. The glove got a welcome."
+],
+"secret": "The roof money is nearly paid. I tell Hugo it is more because a man needs a project and mine is teasing him about leaks. When it is paid I will invent a drip. Our house needs a small weather problem to argue about.",
+"ties": [
+{"id": 5093, "line": "Hugo Reyes returned my shirt with a compliment folded inside. We married the compliment and kept the shirt."},
+{"id": 5063, "line": "Adan Tarrant carries trays when the lift sulks. Paid in toast and gossip, in that order."},
+{"id": 4910, "line": "Kofi Brandt returns lost property like ceremony. I accept the ceremony weekly, it keeps the desk human."},
+{"id": 5025, "line": "Kenji Laird sails toy boats in the lobby fountain. Tiny harbours are allowed. I supervise his fleet."}
+]
+},
+{
+"id": 5093,
+"bio": "Hugo Reyes works the Wick Laundry on Sandpiper Beach and can smell a tide change in laundry steam. Hiba's partner, sixty-two, he treats every shirt like a small harbour with weather inside.",
+"life": [
+"Elias Gant brings hotel linen in a van he drives like a hymn, slow and certain. The linen arrives calm. So does he.",
+"Brisa Nakata asked if laundry has gossip. Laundry is gossip, pressed. She nodded and brought me hers to read folded.",
+"Bilal Weir, five, hides in the warm linen baskets and declares embargoes on socks. I negotiate. Socks win sometimes.",
+"Yara Sato waves from Fennel Boats past the laundry window on good mornings. Steam waves back. Morning complete."
+],
+"island": [
+"Wick Laundry steam rolls over Sandpiper like a private weather. Hugo reads it the way Saltwick reads the sky, professionally and at home."
+],
+"friend": [
+"I met Hiba by returning her shirt with a compliment folded inside the sleeve. She kept both. We have been folded that way since.",
+"Once I pressed a wedding dress while the bride watched through the window and cried into the steam. Brisa at our shop taught me that trick."
+],
+"secret": "I keep one shirt from a guest who left via the morning ferry years ago, washed monthly, in case he returns for it in a hurry. He has not. I wash it anyway. Hope is just laundry you refuse to fold away.",
+"ties": [
+{"id": 5092, "line": "Hiba Reyes kept my compliment and married me with the shirt. Folding is our founding story."},
+{"id": 5167, "line": "Elias Gant drives linen like a hymn, slow and certain. Calm cargo arrives calm."},
+{"id": 5183, "line": "Brisa Nakata brought her laundry to be read folded. Laundry is gossip, pressed. She knows."},
+{"id": 5084, "line": "Yara Sato waves past the laundry window from Fennel. Steam waves back. Mornings complete themselves."}
+]
+},
+{
+"id": 5094,
+"bio": "Leif Marsh fishes Copper Row Boats and is partner to Omar Marsh of the station, a harbour rota that makes tea at unusual hours. Fifty-one, he judges weather by varnish smell and knees.",
+"life": [
+"Imani Orme, seventeen, asked me what Copper Row pays in. I said respect and fish, wages in coins on Fridays.",
+"Soren Reyes taught me a knot that undoes itself if tied tired. I tie it awake now, which is a lesson in ageing.",
+"Tomas Yoon fishes Greyline and asks me about varnish like a recipe. Varnish is patience you can sand.",
+"Devi Lind showed me a sail repair that glowed faintly after dark. Thread from Chloe Achebe, I suspect. Harbour magic."
+],
+"island": [
+"Copper Row boats smell of varnish and old smelters. Leif reads both like a newspaper the town forgot to cancel."
+],
+"friend": [
+"Omar and I keep a rota for tea because our shifts argue. Somebody is always arriving hungry at the wrong hour. That is marriage in Saltwick.",
+"Kenji Quist glued my mug and named it manship. The mug has seniority over most of my tools now."
+],
+"secret": "I keep a varnish tin from the smelter's last year, unopened, because opening it would be the last smell of something my father worked on. Omar knows. He dusts it without comment, which is his theology.",
+"ties": [
+{"id": 5095, "line": "Omar Marsh keeps station hours against my boat hours. Our tea rota is the real shift system in this house."},
+{"id": 5258, "line": "Imani Orme asked what Copper Row pays in. Respect, fish, and wages on Fridays. She wrote it down."},
+{"id": 5127, "line": "Soren Reyes showed me a self-untying knot. I tie it awake since. Ageing is a knot lesson."},
+{"id": 5097, "line": "Tomas Yoon asks varnish questions like recipes. Varnish is patience you can sand, and he sands nightly."}
+]
+},
+{
+"id": 5095,
+"bio": "Omar Marsh serves at Saltwick Station and lives on boat hours because Leif Marsh does. Fifty-two, he knocks before entering his own house out of habit, and Leif knocks back.",
+"life": [
+"Keiko Reyes asked if station work teaches patience. It teaches waiting with a notebook. Patience is what you call it on Sundays.",
+"Zofia Reyes, twenty-three, brings the station harbour rumours she has already checked twice. She is our unpaid verification desk.",
+"Yusuf Moreau at the station writes in pencil first. I write in ink and envy him weekly. Pencil is humility with a rubber.",
+"Leif and I argue shifts like weather. Somebody is always arriving hungry. Tea is our treaty."
+],
+"island": [
+"Saltwick Station officers live tangled with the harbour by marriage, debt and dog-walking. Omar is tangled three ways and content."
+],
+"friend": [
+"I once knocked at my own door after a night shift and Leif answered with tea before I finished the second knock. Marriage is knowing the rhythm.",
+"Keiko Grieve is the youngest at the station and asks the best questions. Yusuf lets her. So do I, more loudly."
+],
+"secret": "I keep a pencil in my pocket now, borrowed off Yusuf, for the first draft of any hard conversation at home. Leif spots it and softens. Pencil is our household stationery of mercy.",
+"ties": [
+{"id": 5094, "line": "Leif Marsh answers my door knock with tea before the second knock lands. That is our whole shift system."},
+{"id": 5128, "line": "Keiko Reyes asks if the station teaches patience. Waiting with a notebook, I told her. She wrote that down."},
+{"id": 5260, "line": "Zofia Reyes verifies harbour rumours twice before bringing them. Our unpaid desk has better standards than the wired news."}
+]
+},
+{
+"id": 5096,
+"bio": "Leif Yoon fishes Oxbow Boats and is partner to Tomas Yoon, a harbour couple whose surnames confused the school register for years. Thirty-one, he tattoos tide times on his forearm in pencil that keeps fading.",
+"life": [
+"Vera Osei fixed my oilskin with a patch shaped like a harbour. I wear the harbour on my shoulder all winter.",
+"Freya Vance calls my forearm tide table a sundial for sailors. It fades by August. I re-pencil it monthly, solemn as ceremony.",
+"Tomas and I argue whether Greyline or Oxbow leaves first. The harbour decides by engine noise and we bet fish.",
+"I once navigated home by a pencil tide table faded to ghosts. The ghosts were accurate. Pencil remembers."
+],
+"island": [
+"Oxbow boats leave in the dark with tide tables on arms, wrists and the inside of caps. Saltwick reads the sea off its people."
+],
+"friend": [
+"Tomas married me partly because I re-pencil the tides without complaint. Weather proofing a marriage is mostly small renewals.",
+"Vera's harbour patch has a lighthouse. I point at it when lost on land, which annoys Tomas deliciously."
+],
+"secret": "The pencil tide table is illegible by midsummer and I redraw it from memory every month. Memory is my real table. Pencil is the ceremony that keeps the memory honest.",
+"ties": [
+{"id": 5097, "line": "Tomas Yoon bets fish on which boat leaves first. Oxbow honesty versus Greyline noise. The harbour settles it nightly."},
+{"id": 4920, "line": "Vera Osei patched my shoulder with a harbour and lighthouse. I navigate social events by it now."},
+{"id": 5033, "line": "Freya Vance calls my arm a sailors sundial. It fades monthly. I re-pencil like liturgy."}
+]
+},
+{
+"id": 5097,
+"bio": "Tomas Yoon fishes Greyline Boats, partner to Leif Yoon, and sandpaper fanatic whose varnished tables are smoother than company. Thirty-one, he believes patience you can sand is the harbour's true motto.",
+"life": [
+"Nikhil Corley asked if Greyline boats are faster sanded. I said smoother, which is faster with dignity.",
+"Marek Lind borrows my sandpaper and returns it with the grit worn to compliments. Tools travel and improve in Saltwick.",
+"Kaya Halloran, sixteen, asked if wood remembers hands. I said wood is hand memory with grain. She wrote that down somewhere serious.",
+"Cato Okoro argues that varnish is showing off. I varnish anyway. Showing off carefully is craft."
+],
+"island": [
+"Greyline hulls in Saltwick get sanded like arguments, layer by layer, until somebody admits the original point was sound."
+],
+"friend": [
+"Leif re-pencils tide times on his arm monthly. I sand tables. We maintain each other in good weather and bad.",
+"Tess Laird once sat at my table and traced a knot in the grain with her finger for a full minute. That is attention, Saltwick grade."
+],
+"secret": "I keep a board I varnished the year my father stopped working, with his thumbprint under the gloss near one corner. Visitors never notice. I notice every time I dust. Craft is where grief goes to be useful.",
+"ties": [
+{"id": 5096, "line": "Leif Yoon re-pencils his tide arm monthly. I sand. We maintain each other in all weathers."},
+{"id": 5267, "line": "Nikhil Corley asked if sanded boats are faster. Smoother, I said, with dignity attached."},
+{"id": 5138, "line": "Marek Lind returns sandpaper worn to compliments. Tools improve in Saltwick by travelling."},
+{"id": 4978, "line": "Kaya Halloran wrote down that wood is hand memory. Sixteen and already archiving us correctly."}
+],
+"arc": [
+{"lines": ["Leif Yoon bet me a crate of fish that Oxbow leaves first on spring tides. I took the bet because Greyline pride is a harbour religion.", "Then his pencil tides faded early this year and he could not read the week right."]},
+{"lines": ["I sanded him a tide board to carry in the wheelhouse, oak offcut, times burnt in with a poker I borrowed off Marek Lind.", "He cried laughing and said a board cannot fall off an arm. He pinned it by the wheel like a saint."],
+"choices": [
+{"say": "Burn next month's tides in too, before the pencil fades again.", "reply": ["Done, and I re-burned April while I was at it. Leif says the board smells of his wedding. That is varnish and pride."], "fx": {"trust": 0.04}},
+{"say": "Teach the crew to read his arm before it fades, board or no board.", "reply": ["They read it now, all Oxbow. A tide table on a man becomes a harbour language. I may be unemployed by Friday."], "fx": {"stress": -4}}
+]},
+{"lines": ["Spring came, Oxbow left first by a gull's length, and Tomas paid the fish bet in full, sanding the board's edge smoother while Leif Yoon toasted him with tea."]}
+]
+},
+{
+"id": 5098,
+"bio": "Yusuf Rowe is sixty-three, no longer working, and living in Kiln Street where everyone knows his chair by the harbour wall. He hires out memories of the old Saltwick like a man with a stall.",
+"life": [
+"Kenji Quist does odd jobs for me and gets paid in talk and occasional coin. The talk is the wage he actually wants.",
+"Oona Weir asked about the old ferry queue of goats. I was nine and took tickets. Goats rode free. Dignity cost extra.",
+"Nikhil Mbeki asks the harbour questions his generation skipped. I answer slowly, which is how the old times actually went.",
+"Goran Iqbal wants glory stories. I give him the queue stories instead. Queues made this town."
+],
+"island": [
+"Kiln Street remembers the strike families by name and gate. Yusuf is gate one through five in one man's memory."
+],
+"friend": [
+"I once carried a bride over a flooded doorway at the harbour because the ferry was at the wrong tide. She threw her bouquet at a gull. The gull kept it.",
+"Bilal Yoon on Tanner Road sends me farm news by boy. Boys carry news faster than any wireless grown in Saltwick."
+],
+"secret": "I keep the old ferry ticket punch in a drawer and punch air whenever the harbour fog comes in thick. Nine years old, a goat, a punch. That summer made me. I have never said it plainly until now.",
+"ties": [
+{"id": 5042, "line": "Kenji Quist works odd jobs for talk wages. He wants the work more than the coin, which suits us both."},
+{"id": 5006, "line": "Oona Weir asked about the goat queue. I took tickets at nine. Goats free, dignity extra."},
+{"id": 5117, "line": "Nikhil Mbeki asks skipped generation questions. I answer in old time, slowly, on purpose."},
+{"id": 4935, "line": "Goran Iqbal wants glory. I give him queue stories. Queues built the town, and he knows it by the end."}
+]
+},
+{
+"id": 5099,
+"bio": "Lena Osei tends Tideway Farm in Greenmarch and lives in Saltwick where nobody can quite believe a farm girl commutes by bus. Idris's partner, she judges soil the way others judge weather, by smell first.",
+"life": [
+"Chloe Achebe asked if farm soil has moods. Soil has memory. Rain is how it talks in its sleep.",
+"Uma Varga once brought me a story from the Blue Door about a spoiled harvest of opinions. I tasted both. Mine were fresher.",
+"Nils Usman, eighty-one, taught me to read a field by the weeds' confidence. Confident weeds mean neglected kindness.",
+"Idris fishes early. I farm early. Our bus timetable is the real marriage certificate."
+],
+"island": [
+"Greenmarch soil feeds Saltwick tables by Friday. Lena carries the week's dirt colour back into town like news."
+],
+"friend": [
+"Idris and I met because he asked where the farm road ended. I said at the harbour, eventually, if you love fish enough. He stayed to check.",
+"I once planted a row of beans shaped like a harbour wall so the farm would feel looked after. It yielded. Sentiment is fertiliser here."
+],
+"secret": "I keep soil from five fields in jars on the kitchen shelf, labelled by mood. Guests think it is decoration. Idris knows it is the farm checking in on me, and that I check back by sniffing the jars like letters.",
+"ties": [
+{"id": 5100, "line": "Idris Osei asked where the farm road ended. I said at the harbour eventually. He stayed to check the route."},
+{"id": 5068, "line": "Chloe Achebe asks if soil has moods. Soil has memory. Rain is how it talks in sleep."},
+{"id": 4963, "line": "Uma Varga tasted spoiled opinion soup at the Blue Door and brought me the recipe. Farm news, bar flavour."},
+{"id": 5238, "line": "Nils Usman taught me weeds by confidence. Eighty-one and still reading fields like newspapers."}
+]
+},
+{
+"id": 5100,
+"bio": "Idris Osei fishes Tern Boats and wakes before the bakery by habit and tide. Lena's partner, he believes a harbour marriage runs on shared alarms and separate buckets.",
+"life": [
+"Yusuf Achebe, fifty, taught me to mend a net by singing the mend. Rhythm holds knots better than instructions, he says. He is right.",
+"Chloe Lomax sends me harbour gossip polished like glass. I read it slow. Gossip dulls if rushed.",
+"Vera Lomax refuses help carrying crates and then accepts tea as treaty. We have a crate-and-tea diplomacy on the quay.",
+"Tomas Dray tells me weather the way priests tell confession, secretly and with concern. I carry both harbour sins."
+],
+"island": [
+"Tern boats leave while Saltwick sleeps and return while it argues about lunch. Idris lives on the hinge between those hours."
+],
+"friend": [
+"Lena and I run on shared alarms and separate buckets. She farms early, I fish early, the bus timetable marries us daily.",
+"I once sang a net mend in front of a harbour inspector. He joined the chorus and passed the net. Yusuf was right about rhythm."
+],
+"secret": "I keep a second alarm clock set ten minutes late so Lena thinks I am always nearly on time for feelings. She knows. She lets the fiction stand because it lets me arrive softer.",
+"ties": [
+{"id": 5099, "line": "Lena Osei planted beans in a harbour wall shape. Sentiment yielded well. Our marriage is fertilised by such nonsense."},
+{"id": 4955, "line": "Yusuf Achebe taught net mending by song. Rhythm holds knots. Inspectors join in."},
+{"id": 5313, "line": "Chloe Lomax polishes gossip like glass. Read slow or it dulls. Harbour journalism, Saltwick method."},
+{"id": 5050, "line": "Vera Lomax refuses crate help and accepts tea treaty. Quay diplomacy works at tea temperature."}
+]
+},
+{
+"id": 5101,
+"bio": "Cato Sorrel fishes Saltwind Boats and keeps a harbour feud about a bench seat that has outlasted two harbour masters. Forty-eight, Yew Street, he is Saltwick's chief sitter and occasional talker.",
+"life": [
+"Bea Dray keeps the bench feud alive by bringing harbour news to the disputed seat. I sit anyway. News requires a throne.",
+"Emeka Kell asks in the bookshop voice whether the seat is taken. It is always taken. That is the feud's whole point.",
+"Nadia Eskil at the station once mediated the bench by declaring it public. We ignored her professionally and sat harder.",
+"Farah Jensen, five, paints the bench legs with harbour colours in chalk. Occupation by art is harder to evict."
+],
+"island": [
+"Saltwick benches face the water and the argument. Slow seats are the town's true parliament, and Cato holds the chair."
+],
+"friend": [
+"Tess Farrow walks the bench route Tuesdays checking the old pair awake. I am frequently awake and frequently checked. Service standards.",
+"I once held the bench through a storm with a flask of tea and sheer harbour stubbornness. Willa Vance applauded from her doorway."
+],
+"secret": "The bench feud began because I lent my seat to a tired widow in 2009 and a man took it as precedent. Precedent is how Saltwick starts wars. I have never told the widow. She remembers the kindness, which is why the seat still matters to me.",
+"ties": [
+{"id": 5032, "line": "Bea Dray brings harbour news to the disputed bench. I sit anyway. She supplies the throne room gossip."},
+{"id": 5009, "line": "Emeka Kell asks if the bench is taken in his bookshop voice. It is always taken. That is the feud."},
+{"id": 5133, "line": "Nadia Eskil declared the bench public once. We ignored a constable professionally and sat harder."},
+{"id": 4973, "line": "Farah Jensen chalks bench legs in harbour colours. Art occupation is the hardest eviction in Saltwick."}
+]
+},
+{
+"id": 5102,
+"bio": "Gareth Zeller is seventy-two, retired, and the keeper of Yew Row's longest memory. He lives alone by choice and fills his days mending other people's sentences at the harbour wall.",
+"life": [
+"Greta Quist, twenty, reads my harbour stories back to me improved. She edits a legend into weather. I let her.",
+"Bilal Haddad argues about the old smelter closure like he was poured in it. He was nine. Memory grows its own roots.",
+"Uri Osei brings me harbour news pre-weeded. We drink tea and remove the adjectives. Saltwick truth needs thinning.",
+"I retired from a desk and took up a bench. The bench has better hours and worse pay, which is to say honest."
+],
+"island": [
+"Yew Row remembers when the harbour road was mud and opinion. Gareth is the road's record, annotated by every passer-by."
+],
+"friend": [
+"I once corrected a harbour master's speech in pencil before he delivered it. He kept half my corrections and all my dignity. We remain friends.",
+"My mother mended sentences the way I mend nets now, publicly and with tea. The bench is her kitchen moved outdoors."
+],
+"secret": "I write my memoirs on the backs of old tide tables and keep them in a tea tin nobody is invited to open. Greta Quist has seen one page and pretends otherwise, out of generosity. That pretence is the kindest edit I ever got.",
+"ties": [
+{"id": 4959, "line": "Greta Quist edits my harbour legends into weather. She improves me and pretends otherwise, generously."},
+{"id": 5214, "line": "Bilal Haddad argues the smelter closure like he was poured in it. Memory roots where it pleases."},
+{"id": 4919, "line": "Uri Osei brings news pre-weeded for our tea. We thin the adjectives together. Saltwick truth needs less salt."}
+]
+},
+{
+"id": 5103,
+"bio": "Oona Fontane is twenty-seven, quick tempered, drives a dented car and serves kebabs on Sandpiper Beach with a foreman's standards. Amara's partner at Orchard Row, she runs the grill like a harbour with excellent discipline.",
+"life": [
+"Emeka Moreau, thirty-six, eats at my grill after Tideway shifts and calls the seasoning a tide. I call it salt. He calls it poetry illegally.",
+"Adan Thorne once queued behind his own brother and pretended not to know him. Sandpiper queues make liars of us all.",
+"Clara Lomax at Harrow taught me temper management is mostly timing the fries. I took her note. The fries improved and so did I.",
+"Yusuf Moreau at the station calls me sir in a tone that means equal. I accept the promotion and the dented car it came with."
+],
+"island": [
+"Sandpiper grills feed the pier and Saltwick judges both by the queue. Oona's queue is a weather system of its own."
+],
+"friend": [
+"Amara paints boats and I burn toast at home on purpose so she can rescue it nobly. Domestic harbour, docks division.",
+"I once timed a grill fire by singing the harbour song backwards. The fire respected the effort and went out."
+],
+"secret": "My temper is fast because my father was all loud weather and I swore to be precise instead. Precision at a grill can look like anger. I have learned to soften the voice and keep the timing, which is the whole improvement.",
+"ties": [
+{"id": 5104, "line": "Amara Fontane rescues my toast nobly at home. Grills are mine, kitchen is hers. Domestic harbour works."},
+{"id": 5038, "line": "Emeka Moreau calls my seasoning a tide. I call it salt and take the compliment anyway."},
+{"id": 5002, "line": "Adan Thorne queued behind his brother and pretended stranger. Sandpiper makes liars of brothers twice a day."}
+]
+},
+{
+"id": 5104,
+"bio": "Amara Fontane paints Copper Row Boats and comes home smelling of turps and harbour varnish. Oona's partner, thirty, she believes a hull should look loved from a distance of two streets.",
+"life": [
+"Zane Hask at the Blue Door commissioned a sign painting so cheerful the bar's regulars started smiling on arrival. Turps cheer is a real trade.",
+"Brisa Nakata asks me to paint rocks for her garden harbour. I paint them boat-coloured. Garden boats also need paint honesty.",
+"Freya Jarrow lent me harbour photographs from the smelter years. I paint from them like letters from ancestors.",
+"Nils Kell watches me work and critiques colours like a harbour judge. His verdicts are brief and mostly about green."
+],
+"island": [
+"Copper Row paint smells form the harbour's second weather. Amara reads both skies, watercolour and actual, without squinting."
+],
+"friend": [
+"Oona burns toast at home so I can rescue it. I paint hulls so she can critique them. That is our domestic shipyard.",
+"I once painted a boat so loved-looking that its owner wept at the launch. Paint is cheaper than miracles and travels better."
+],
+"secret": "One hull had a name I painted over silently, because it was a wife who had left. He noticed the absence before the colour and said nothing. Next day I painted it in properly, a pale patch like memory.",
+"ties": [
+{"id": 5103, "line": "Oona Fontane times fries like weather. I rescue her toast and paint hulls she critiques from the grill."},
+{"id": 5109, "line": "Zane Hask commissioned a cheerful sign. Bar regulars smile on arrival now. Turps cheer works."},
+{"id": 5183, "line": "Brisa Nakata wants garden rocks boat-coloured. I oblige. Garden harbours deserve paint honesty."},
+{"id": 5305, "line": "Freya Jarrow lent smelter-year photographs. I paint from them like ancestor letters."}
+]
+},
+{
+"id": 5105,
+"bio": "Nadia Eskil is fifty-eight, out of work now, and Yara Eskil's partner of years. She drives neighbours to appointments and remembers every harbour bench feud by who sat where in 1998.",
+"life": [
+"Viktor Orme, seventeen, calls me map lady because I navigate Saltwick by bench and grudge. He is not wrong.",
+"Nikhil Corley asked me where Kiln Street begins. I said at the argument about the bench. He is now orientated for life.",
+"Elif Tarrant, fifty-five, trades harbour clippings with me like currency. We are both rich in obsolete weather.",
+"June Lomax sends replies to my questions before I ask them by postcard. Postal telepathy exists in this family of neighbours."
+],
+"island": [
+"Saltwick orientation is by bench, boat and grudge, in that order. Nadia insists the order matters and navigates accordingly."
+],
+"friend": [
+"Yara and I met because she waved me into a parking space with harbour signals. I married the signaler. Parking is our romance language.",
+"I drove a neighbour to hospital so many times the nurses gave me a chair with my name taped on. I keep the tape. It is a medal."
+],
+"secret": "I took the bench feud map off Cato Sorrel once and returned it corrected. He framed the correction. My handwriting is now harbour history with his permission, which is how you know the feud is real and also solved, quietly, in pencil.",
+"ties": [
+{"id": 5106, "line": "Yara Eskil waved me into a parking space in harbour signals. I married the signaler. Romance, Saltwick style."},
+{"id": 5257, "line": "Viktor Orme calls me map lady for navigating by bench and grudge. He is not wrong, which annoys us both."},
+{"id": 5267, "line": "Nikhil Corley learned where Kiln Street begins at the bench argument. Properly oriented for life now."},
+{"id": 4953, "line": "Elif Tarrant trades harbour clippings with me like currency. We are rich in obsolete weather."}
+],
+"arc": [
+{"lines": ["Cato Sorrel's bench feud has its own painting now, in a shop window, with me holding the map. I look sterner than I feel.", "Yara says fame is just other people drawing you accurately. I said I look like a harbour notice."]},
+{"lines": ["The painter offered to fix my expression. I told him stern is accurate and the map matters more than the face.", "Cato came to see it and approved the seat, which in the feud is a treaty with upholstery."],
+"choices": [
+{"say": "Sit for a proper portrait with the map, bench and all.", "reply": ["Bench and all. Very well. But he paints the grudge limits too, or I walk to Kiln Street the long way."], "fx": {"trust": 0.03}},
+{"say": "Leave the window painting. Fame needs no retouching.", "reply": ["Accurate and stern is a fair monument. I will threaten the painter with a bench if he improves me."], "fx": {"stress": -3}}
+]},
+{"lines": ["The painting stayed stern in the window all winter. Cato sat in front of it daily, which the painter counted as part of the exhibit and charged nobody for."]}
+]
+},
+{
+"id": 5106,
+"bio": "Yara Eskil fishes Stonecrop Boats and signals cars into parking spaces like a harbour pilot at Yew Street. Nadia's partner, fifty-four, she knows every engine cough between the quay and the school.",
+"life": [
+"Bram Laird asks me to identify boats by engine from his doorway. I name them before the foghorn finishes. Bram applauds the foghorn, not me.",
+"Maren Kell, twenty, drives my mother home Tuesdays and refuses payment in the currency of stories. I pay in harbour gossip at a premium.",
+"I waved Nadia into a space with harbour signals and married her over it. Parking is the Saltwick love language nobody translates.",
+"My own parking is terrible. Nadia drives. Signals are for other people's benefit. This is true of most harbour skills."
+],
+"island": [
+"Stonecrop engines cough in pitches the quay knows by heart. Yara reads them like a choir she has conducted for decades."
+],
+"friend": [
+"Bram once timed my engine identifications against a stopwatch and lost money to himself. Harbour wagers are mostly self-taxation.",
+"Nadia navigates by bench and grudge. I navigate by engine. Between us we can find any street in Saltwick including the ones that moved."
+],
+"secret": "I signalled Nadia into that space on purpose, having seen her circling for ten minutes, and calculated the marriage in advance. It worked, which I confess to nobody because harbour romance should look like weather, not arithmetic.",
+"ties": [
+{"id": 5105, "line": "Nadia Eskil married my parking signals. I navigated by engine, she by bench, we found each other anyway."},
+{"id": 5248, "line": "Bram Laird times my engine calls against a stopwatch and loses to himself. Self-taxation, harbour style."},
+{"id": 5199, "line": "Maren Kell drives my mother home Tuesdays for story payment she refuses. I pay premium gossip regardless."}
+]
+},
+{
+"id": 5107,
+"bio": "Rafi Jensen is seventy, retired, and brings cake to Saltwick Station on Tuesdays with a soldier's timing. Willa's relative at Barley Road, he keeps a harbour chair that faces the weather coming.",
+"life": [
+"Imani Osei, sixteen, asks me about the old boats with a recorder she hides. I speak slower for the recorder. History likes slower.",
+"Mira Orme brings me harbour news I already knew and adds the smell of the news. Smell is the edition I trust.",
+"Willa and I keep house like a harbour crew, two old hands and one kettle with seniority. The kettle is charge hand.",
+"I drove a car until last year and parked it by the harbour wall like a retired boat. It watches. So do I, with less rust."
+],
+"island": [
+"Barley Road grandfathers face the weather incoming from the sea. Rafi is their harbourmaster emeritus, unpaid and exact."
+],
+"friend": [
+"Keiko at the station receives my Tuesday cake and pretends surprise. We maintain the fiction like a lighthouse maintains its light.",
+"I once drove Willa to a hospital appointment in rain so hard the wipers unionised. She arrived dry by spite. That is age."
+],
+"secret": "My Tuesday cake started the week I retired because the house went quiet at ten o'clock, which was station time. Cake gave the quiet a job. I have carried it for eleven years. The station knows. Willa knows best and says nothing.",
+"ties": [
+{"id": 5108, "line": "Willa Jensen runs our house like a harbour crew with a senior kettle. I face weather, she faces everything else."},
+{"id": 4945, "line": "Imani Osei records my harbour history slower than I speak it. History likes a slower teller."},
+{"id": 5149, "line": "Mira Orme adds the smell to harbour news she brings me. That edition is the one I trust."}
+]
+},
+{
+"id": 5108,
+"bio": "Willa Jensen is eighty-four, retired, quick tempered and the sharpest tongue on Barley Road. Rafi's relative, she cuts weather reports for school walls and underlines storms like personal insults.",
+"life": [
+"Anya Varga visits and lets me win arguments about 1962 on purpose. I know. I win anyway, which is the correct arrangement.",
+"Noor Yildiz brings me harbour news and receives weather law in return. Exchange rate is fair and loudly negotiated.",
+"Viktor Orme, seventeen, runs my errands at a run. I pay in exact change and compliments he refuses, which he accepts.",
+"Ivo Nakata fixed my gate hinge and my opinion of him in one visit. Gates here open now. Opinions too, slowly."
+],
+"island": [
+"Barley Road weather is governed by Willa's red underlining. Storms she marks arrive with better manners, the town believes."
+],
+"friend": [
+"Rafi faces the incoming weather from his chair. I face the rest of the house. Between us the street is covered in all directions.",
+"I once told a harbour master his paint made boats look shy. Noor told him the same, louder. He repainted. Age has volume."
+],
+"secret": "I underline storms in red because my brother drowned in weather nobody underlined in 1941. Red is how a woman of eighty-four says pay attention and live. The schoolchildren think it is enthusiasm. It is memorial with classroom duties.",
+"ties": [
+{"id": 5107, "line": "Rafi Jensen faces incoming weather from his chair. I face the house. The street is covered between us."},
+{"id": 4962, "line": "Anya Varga lets me win 1962 arguments on purpose. I win anyway. That is the arrangement and it works."},
+{"id": 5080, "line": "Noor Yildiz trades harbour news for my weather law at fair exchange. Loudly negotiated, both satisfied."},
+{"id": 5257, "line": "Viktor Orme runs my errands at speed and refuses compliments by accepting them. Seventeen, learning harbour manners."}
+]
+},
+{
+"id": 5109,
+"bio": "Zane Hask tends bar at the Blue Door on Sandpiper Beach and paints signs that make regulars smile before they sit. Dov's partner, forty-six, he treats the till like a tide gauge for the evening.",
+"life": [
+"Dario Jensen asks me which bar stool hears best. The one nearest the door hears arrivals first. Listening is seating chart science.",
+"Wes Jensen, twenty-three, once polished my glasses while I was wearing them and apologised to the lenses. I kept him on polishing duty for a month.",
+"Brisa Rowe orders by pointing at the board like a harbour pilot. I steer drinks to her table without touching the till. Service is signals.",
+"Luca Wray, fifty-eight, argues about harbour songs until the Blue Door joins in. A bar that sings backwards is a bar that stays."
+],
+"island": [
+"Blue Door regulars judge an evening by who tells the second story. Zane runs the telling like a harbour queue, fairly and with refills."
+],
+"friend": [
+"Oona Fontane's grill queue drains into my bar like a tide. We pass hungry people between us like a bucket line at a fire.",
+"I once painted a sign so cheerful a regular smiled at the door. Amara Fontane did the painting. I take the till credit shiftly."
+],
+"secret": "I keep a stool by the bar that hears best reserved informally for widows who like arrivals news. The regulars know. Nobody sits there without asking the room. A bar stool can be a harbour light if you let it.",
+"ties": [
+{"id": 5110, "line": "Dov Hask eats at the Blue Door after his shift and corrects my till rhythm with a spoon. Domestic metronome."},
+{"id": 5119, "line": "Dario Jensen asked which stool hears best. Near the door, I said. Listening is seating science."},
+{"id": 5188, "line": "Wes Jensen polished my glasses while I wore them. Apologised to the lenses. Kept the duty a month."},
+{"id": 5103, "line": "Oona Fontane passes me hungry pier crowds like a bucket line. We are one harbour, two counters."}
+]
+},
+{
+"id": 5110,
+"bio": "Dov Hask packs at Saltwind Foods and comes home to Zane's bar stories like a second shift of weather. Fifty-three, Vicar Row, he taps crates in time with Tomas Marsh whether they work together or not.",
+"life": [
+"Omar Marsh of the station interviews me about harbour news I pretended not to hear at the Blue Door. We both maintain the fiction politely.",
+"Yara Sato waves past my plant window on Fennel mornings. I wave with a fish hand and she accepts the salt salute.",
+"Omar Fontane, twenty, packs beside me and syncopates my crate tapping. The line at Saltwind has a rhythm section now, unofficially.",
+"Zane's bar stools hear arrivals first. I come home hearing the day's second story before the first. Marriage is an echo with benefits."
+],
+"island": [
+"Saltwind Foods night smells travel home in sleeves. Dov reads his own day by the fish on his cuffs, Saltwick perfume, unavoidable."
+],
+"friend": [
+"Tomas Marsh taps crates twice before lifting. I tap once. Between us the plant learned a metre. Joy Ivers syncopates the rest, which is jazz now.",
+"I once carried a crate wrong-handed for a week because my shoulder complained in poetry. Zane rhymed the pain away with bar news."
+],
+"secret": "I tap crates once out of respect for Tomas's twice, and because my father tapped once and drowned anyway. Repetition is not protection, but it is company. I tap for company, and the line has adopted my honesty as tempo.",
+"ties": [
+{"id": 5109, "line": "Zane Hask tells bar arrivals like weather. I come home to the second story before the first. Echo benefits."},
+{"id": 5095, "line": "Omar Marsh interviews me about Blue Door news I heard professionally. We maintain the fiction with tea."},
+{"id": 5084, "line": "Yara Sato accepts my fish-hand wave past the plant window. Salt salute, harbour recognised."},
+{"id": 5263, "line": "Omar Fontane syncopates crate tapping beside me. Saltwind now has a rhythm section, unofficial."}
+]
+},
+{
+"id": 5111,
+"bio": "Marek Yoon fishes Marram Boats and is partner to Bilal Yoon of Marram Farm, a harbour and field marriage run on shouted weather reports across Tanner Road. Forty-six, he keeps a farm gate he oils like a boat hinge.",
+"life": [
+"Ines Laird, seventeen, asks me about Marram rotations like a quiz. I answer between hauling and she marks me down for pauses.",
+"Mateo Osei fishes beside me and argues that farms are just slow harbours. Bilal shouts agreement from the field whenever the wind takes it.",
+"Kenji Laird, three, oils his toy gate with butter and declares it seaworthy. Bilal approves the method and confiscates the butter.",
+"Yusuf Moreau at the station once mediated our gate argument by oiling the hinge himself. Authority, Saltwick grade, is practical."
+],
+"island": [
+"Tanner Road runs between harbour and farm in one breath. Marek and Bilal shout the weather across it like ferry signals."
+],
+"friend": [
+"Bilal and I met over a gate he was oiling and I was leaning on. We have oiled and leaned in turns for years. Romance is maintenance.",
+"I once brought Bilal a boat light for his tractor because fields need harbour manners too. He mounted it backwards. It worked better."
+],
+"secret": "I oil the farm gate even in months it does not squeak, because the sound carries to Bilal in the field and tells him I am home. He pretends the oil is for the gate. We both know the hinge is a doorbell that loves us.",
+"ties": [
+{"id": 5112, "line": "Bilal Yoon shouts weather across Tanner Road and I shout harbour back. The gate hinge is our doorbell."},
+{"id": 5250, "line": "Ines Laird quizzes me on Marram rotations between hauls. She marks pauses. Seventeen and merciless."},
+{"id": 5173, "line": "Mateo Osei says farms are slow harbours. Bilal agrees from the field. Wind-assisted agreement."},
+{"id": 5043, "line": "Yusuf Moreau mediated our gate by oiling it himself. Practical authority ends most Saltwick arguments."}
+]
+},
+{
+"id": 5112,
+"bio": "Bilal Yoon works Marram Farm in Greenmarch and shouts weather reports across Tanner Road to Marek at the harbour. Thirty-nine, he believes soil and sea are the same patience at different speeds.",
+"life": [
+"Cato Okoro asked if farm mornings are lonely. The crows hold opinions and the gate hinge reports Marek. Loneliness has a queue here.",
+"Ines Yildiz translates harbour weather for my field notes in shorthand I am learning slowly. Storm sign first, then the rest.",
+"Farah Marsh sends me plant gossip in a voice that rattles fences. I tell her the fences are listening. They are. So am I.",
+"Jamal Lind lends me his tractor tyre pump and receives thanks in potatoes at an exchange rate that embarrasses both accountants.",
+"Emeka Moreau, fifty-eight, a namesake in all but blood, brings me harbour salt pork stories. Farm and boat agree on pork."
+],
+"island": [
+"Marram Farm feeds Saltwick while pretending it only feeds itself. Marek's boats take the surplus seaward and sell the story back."
+],
+"friend": [
+"Marek oils our gate monthly so its squeak tells me he is home. I shout the field weather back across Tanner Road. That is our telegraph.",
+"I once planted Marek's name in beans facing the harbour so he could read it coming in. He read it. The beans yielded a marriage."
+],
+"secret": "I keep the first bean row seeds from that year in a tin, unplanted, because planting them again would spend the luck. Marek thinks the tin holds prizewinners. It holds a first summer. Some seeds are relics with germination issues.",
+"ties": [
+{"id": 5111, "line": "Marek Yoon oils our gate so the hinge tells me he is home. I shout field weather back. Telegraph, Tanner Road."},
+{"id": 5220, "line": "Cato Okoro asks if farm mornings are lonely. Crows have opinions and the gate reports. Queue stands empty here."},
+{"id": 5074, "line": "Ines Yildiz is teaching me her storm shorthand for field notes. Slowly. Weather is a second language."},
+{"id": 4941, "line": "Farah Marsh rattles plant gossip over fences. The fences listen. So do I, and file it under rain forecast."}
+],
+"arc": [
+{"lines": ["Marek's gate hinge squeaked wrong this spring, a dry complaint in the key of neglect. He oiled it himself, offended, in the rain.", "I told him a hinge that rests is a hinge that reports. He said a hinge is not a husband. We shouted that across Tanner Road for a week."]},
+{"lines": ["Then Yusuf Moreau arrived with oil and a lecture about farm gates remembering hands. Marek oiled it again, slower, like apologising to weather.", "Bilal, he shouted, hinge sounds happy now. I shouted back that happy hinges make good marriages and bad telegrams."],
+"choices": [
+{"say": "Oil it together on Sunday, ceremonially.", "reply": ["Ceremonially. Yes. Bring the good oil. We will oil the gate and drink to telegraphs that squeak with love."], "fx": {"trust": 0.04}},
+{"say": "Let the hinge rest a month. Silence is also a report.", "reply": ["A month of silence from a gate I love? You are cruel and right. I will oil the spare hinge and pretend progress."], "fx": {"stress": -3}}
+]},
+{"lines": ["By harvest the gate sang clean both ways. Marek shouted weather, Bilal shouted field, and the hinge kept time like a harbour bell that had forgiven everybody."]}
+]
+},
+{
+"id": 5113,
+"bio": "Uma Varga tends the Blue Door Bar on Sandpiper Beach and keeps a harbour of regulars whose stories she shelves by stool. Pavel's partner, thirty-five, she believes listening is the first drink served.",
+"life": [
+"Dara Iqbal argues about harbour songs until the bar joins in backwards. I let her conduct. A singing bar is a staying bar.",
+"Cato Dray, sixty-four, tells the same harbour story monthly and improves it by one detail each time. We applaud the detail. He knows.",
+"Mira Orme sends me harbour news in the form of a man who owes her a dance. I pay the dancer in potatoes and questions.",
+"I once sold a romance set in a library basement to a woman who wanted no boats. Leif at Second Page found it. I sold it with both hands."
+],
+"island": [
+"Sandpiper bars compete on views. The Blue Door competes on memory, and Uma keeps the archive by stool number and story."
+],
+"friend": [
+"Pavel and I met because he sat on the stool that hears arrivals first and stayed for three stories. I served him the fourth in a lecture about patience.",
+"I once remembered a regular's wife's birthday from a story told at a different stool. Listening compounds like interest here."
+],
+"secret": "I keep a notebook of regulars' second stories, the ones they tell after the first drink, because those are the true harbour and I am its unpaid archivist. Pavel thinks it is a rota. It is a tide table of people.",
+"ties": [
+{"id": 5114, "line": "Pavel Varga sat on the hearing stool and stayed for fourth stories. I married the listener. Archive approved."},
+{"id": 5227, "line": "Dara Iqbal conducts backward harbour songs until the bar joins. I let her. Staying bars sing."},
+{"id": 4989, "line": "Cato Dray improves one detail monthly in his harbour story. We applaud the detail. He accepts the canon."},
+{"id": 5149, "line": "Mira Orme pays harbour news by dancing man. I accept potatoes and questions in settlement."}
+]
+},
+{
+"id": 5114,
+"bio": "Pavel Varga packs at Saltwind Foods beside Tomas Marsh and keeps the crate rhythm honest by tapping exactly once, in homage and disagreement. Uma's partner, forty, he is the plant's quiet second metronome.",
+"life": [
+"Noor Jarrow, seventeen, asked if packing fish is boring. I said boredom is just rhythm nobody clapped for. She clapped the crates once, gently.",
+"Nils Fontane counts the line to catch it speeding. I count to catch Nils slowing, which is most days and entirely fair.",
+"Marek Brandt borrows my gloves and returns them smelling of his own plant opinions. Gloves absorb harbour philosophy, apparently.",
+"Esme Kowal, seventeen, asks about Tideway boats while I tap. I answer in crate rhythm. She keeps time with her pencil."
+],
+"island": [
+"Saltwind Foods runs on tapped crates the way harbours run on tides. Pavel and Tomas keep two times and the plant dances between."
+],
+"friend": [
+"Uma's bar archive by stool is really a tide table of people. I sit on the hearing stool and lend her my Fridays as drinking time. She calls it research.",
+"I once tapped a crate back at Tomas during a stoppage and the foreman restarted us laughing. Rhythm is safety, he shouted. He was right."
+],
+"secret": "I tap once because my father tapped twice and lost a finger anyway. Once is my protest against bargains with luck. Tomas knows. He taps twice and respects my arithmetic, which is how friendship sounds at a packing line.",
+"ties": [
+{"id": 5113, "line": "Uma Varga archives regulars by stool. I lend Fridays to her research and sit on the hearing stool like a buoy."},
+{"id": 5307, "line": "Noor Jarrow clapped my crates gently. Boredom is rhythm nobody clapped for. She fixed a shift."},
+{"id": 5206, "line": "Nils Fontane counts the line for speed. I count him slowing. Fair harbour arithmetic."},
+{"id": 5204, "line": "Marek Brandt returns borrowed gloves smelling of opinions. Gloves absorb philosophy here."}
+]
+},
+{
+"id": 5115,
+"bio": "Kaya Okoro fishes Greyline Boats and keeps a harbour knock of her own invention that crews recognise in fog. Nils's partner, forty-six, she trusts officers who knock twice because she taught the habit round Saltwick.",
+"life": [
+"Rafi Thorne cuts my hair at Juniper and asks about Greyline pay in a voice like a quiz. I answer while he snips. Information travels trimmed.",
+"Bram Dray, fifty-four, keeps trying to learn my harbour knock and keeps knocking like a woodpecker with opinions. Crews forgive the attempt.",
+"Bram Marsh, twenty-three, films my knock for his friends and gets it wrong theatrically. I let him. Fog will sort us.",
+"Uma Varga at the Blue Door once sent me a drink for teaching the station to knock twice. Keiko Grieve took the lesson. Credit travels."
+],
+"island": [
+"A Saltwick knock is a harbour language. Kaya's two-tap question gets answered before the door decides who it is."
+],
+"friend": [
+"Nils and I knock at our own door in rhythm during arguments, which stops us arguing seriously. Signalling is our marriage counselling, free at the quay.",
+"I once knocked a boat back into harbour in fog, three taps on the hull for turn. The crew obeyed a noise. That is harbour trust."
+],
+"secret": "I invented the knock so my father, deaf after the smelter, could feel which boat was ours through the floorboards. Two taps, pause, two. He knew us by it. I have knocked that rhythm since, without saying why until now.",
+"ties": [
+{"id": 5116, "line": "Nils Okoro and I knock rhythms at our own door to stop arguments. Signalling is free marriage counselling here."},
+{"id": 5134, "line": "Rafi Thorne quizzes Greyline pay while snipping. Information arrives trimmed and accurate."},
+{"id": 5010, "line": "Bram Dray knocks like a woodpecker with opinions. Crews forgive the attempt at my rhythm."},
+{"id": 4963, "line": "Uma Varga sent a drink after I taught the station to knock twice. Keiko took the lesson. Credit travels."}
+]
+},
+{
+"id": 5116,
+"bio": "Nils Okoro fishes Saltwind Boats and learns every harbour knock in Saltwick the way other men learn songs. Kaya's partner, forty-eight, he answers doors by rhythm before he answers by name.",
+"life": [
+"Ruth Weir brings me Greyline news in a voice that arrives before she does. I keep the kettle ready for her echo.",
+"Soren Moreau, three, declares my boat the loudest in Saltwick and his opinion law. I let the law stand. It is honest noise.",
+"Freya Laird, three, knocks my door two taps and hides. I answer by knock. Toddlers founded our whole signalling service.",
+"Bilal Weir, five, collects my harbour stories in a bucket he calls the sea. I fill it weekly. It leaks wisdom and water."
+],
+"island": [
+"Saltwind boats return by knock as much as by horn in fog. Nils reads doors the way Kaya reads hulls, fluently."
+],
+"friend": [
+"Kaya and I knock our arguments into rhythm at our own door. It stops serious quarrels. Signalling is cheaper than pride.",
+"I once answered a stranger's knock correctly by rhythm, a harbour cousin from the mainland. The knock knew him before I did."
+],
+"secret": "I answered a cousin's knock wrong once in a gale and sent him to the wrong house for the night. He forgave me. I answer by rhythm and name ever since, slower and kinder.",
+"ties": [
+{"id": 5115, "line": "Kaya Okoro knocks our door into rhythm to end arguments. I answer by rhythm first, name second, love always."},
+{"id": 5091, "line": "Ruth Weir arrives by echo before voice. Kettle ready is harbour hospitality, Saltwind grade."},
+{"id": 5040, "line": "Soren Moreau declares my boat loudest by toddler law. I accept the ruling. Honest noise deserves it."},
+{"id": 5026, "line": "Freya Laird knocks two taps and hides. I answer by knock. Toddlers taught our door its manners."}
+]
+},
+{
+"id": 5117,
+"bio": "Nikhil Mbeki fishes Tideway Boats, twenty, and asks Saltwick's older generation the questions textbooks skip. Clara's younger brother, he keeps a harbour notebook of answers given slowly, on benches.",
+"life": [
+"Elias Hask, seventy-five, told me the smelter queue story starting with the weather. I wrote starting with weather. That is how history loads.",
+"Yusuf Rowe remembers ferry goats I never saw. I record him at bench pace. Goats rode free. I have put that in ink now.",
+"Wes Rowe, sixty, corrects my knot history while I tie. Correction is the harbour's footnote system.",
+"Rafi Jensen at Barley Road gives me cake Tuesdays and a war story Wednesdays if the cake was good. It is always good."
+],
+"island": [
+"Saltwick history is kept by benches, not books. Nikhil is apprenticing himself to the benches before they retire."
+],
+"friend": [
+"Clara my sister drives the rescue boat at Sandpiper. I fish Tideway. Our sibling rivalry is a timetable argument settled by foghorn.",
+"I once asked Yusuf Rowe where Kiln Street begins and he said at a bench argument. Nadia Eskil's map agreed. Saltwick agrees with itself rarely and correctly."
+],
+"secret": "My notebook has one page copied from Gareth Zeller's memoirs, written on tide-table backs. Greta Quist saw a page and pretends not to. I write mine with the same pretence, a Saltwick archival method passed hand to hand like a kind secret.",
+"ties": [
+{"id": 5118, "line": "Clara Mbeki drives rescue at Sandpiper while I fish Tideway. Sibling rivalry is foghorn-settled, weekly."},
+{"id": 5236, "line": "Elias Hask starts smelter queue stories with weather. I write that first. History loads correctly."},
+{"id": 5098, "line": "Yusuf Rowe took ferry tickets at nine for goats. I record at bench pace so the goats get their due."},
+{"id": 5202, "line": "Wes Rowe footnotes my knot history while I tie. Correction is Saltwick's footnote system."}
+]
+},
+{
+"id": 5118,
+"bio": "Clara Mbeki crews Sandpiper Rescue, the fire and rescue boat, and is called out more often for harbour nonsense than for fire. Nikhil's sister, twenty-one, she treats every launch like a first dance with weather.",
+"life": [
+"Nadia Eskil, fifty-eight, sends me rescue-worthy gossip before the wireless does. I log it under neighbour, which is a category.",
+"Quinn Zeller, twenty, asks if rescue boats get bored. We polish brass and egos at the station in equal measure on dull days.",
+"I once launched for a wedding ring dropped off the pier and found it in a crab pot by luck and ceremony. The groom wept into the pot. Romance, Saltwick division.",
+"My brother Nikhil fishes Tideway and pretends rescue is taxi work. His boat has towed more nonsense than mine has launched."
+],
+"island": [
+"Sandpiper Rescue answers more harbour silliness than fires. Clara keeps a log of launches that reads like a comedy with a serious crew."
+],
+"friend": [
+"Nikhil and I settle sibling arguments by foghorn timetable. Whoever hears it first wins the harbour. He wins often, which I report honestly.",
+"I owe money on boots I bought for rescue and polish them anyway like medals. Debt looks better shined."
+],
+"secret": "The wedding ring launch was not luck. Bram Laird had seen it glint and waited until the bride cried, then produced it. I took the credit at the station and never corrected the log, because harbours run on who gets thanked when.",
+"ties": [
+{"id": 5117, "line": "Nikhil Mbeki calls rescue taxi work. His Tideway boat tows more nonsense than I launch. Sibling honesty."},
+{"id": 5105, "line": "Nadia Eskil sends rescue gossip before the wireless. I log it under neighbour, our proudest category."},
+{"id": 5142, "line": "Quinn Zeller asks if we get bored. We polish brass and egos equally. Dull days are maintenance days."}
+]
+},
+{
+"id": 5119,
+"bio": "Dario Jensen fishes Greyline Boats and is Saltwick's unofficial bar stool geographer. Thirty-four, Kiln Row, he knows which seat hears arrivals and which seat hears confessions, and he uses both correctly.",
+"life": [
+"Bea Jarrow asked me to find her a harbour seat with a view of nothing but boats. I gave her the confession stool. She heard three proposals and a resignation. She stayed.",
+"Cato Dray tells me the Kittiwake Hotel room guests never leave. The tidy haunted one. I visit it like a shrine when Sandpiper shifts allow.",
+"Priya Quist argues about bar stools like politics. She wants a seat with a harbour view and no history. I told her history is the view.",
+"Goran Jensen, thirty-one, no relation I claim, asks for my knot opinions in a voice like a quiz. I answer between hauls."
+],
+"island": [
+"Greyline crews judge a bar by its stools before its drinks. Dario's geography is Saltwick's most useful unpublished chart."
+],
+"friend": [
+"Zane Hask at the Blue Door keeps the hearing stool honest. I defer to his chart and claim my own in Saltwick proper.",
+"I once sat a stranger on the confession stool at the wrong bar and he confessed to a lamp about a boat. The lamp was kind. So was I, afterwards."
+],
+"secret": "My stool geography began because my father was a barman who placed grief strategically. I learned the chart at his knee and never published it because a chart everyone owns is a chart nobody hears.",
+"ties": [
+{"id": 5270, "line": "Bea Jarrow wanted boats view only. I seated her by confessions. She heard three proposals and stayed for the fourth."},
+{"id": 4989, "line": "Cato Dray names the hotel room guests never leave. Tidy haunted. I visit when shifts allow."},
+{"id": 5029, "line": "Priya Quist wants a history-free harbour seat. I told her history is the view. She sits anyway, happily."},
+{"id": 4923, "line": "Goran Jensen quizzes my knots like an exam. I answer between hauls, which sharpens both."}
+]
+},
+{
+"id": 5120,
+"bio": "Jamal Ekman fishes Stonecrop Boats and borrows Mira Zeller's jack with a regularity that has become custom. Greta's partner, thirty-nine, he is Saltwick's cheerful debtor in small tools.",
+"life": [
+"Dov Dray, seventy, lent me a harbour story about the old crane and charged interest in listening. I paid in full, twice, because the crane story has a second act.",
+"Willa Achebe, seventy, sends her grandson questions through me about modern boats. I answer with respect and hide the parts about computers.",
+"Brisa Nakata asks me about Stonecrop rotations like a harbour quiz with prizes. I answer and she awards me imaginary ribbons.",
+"Maren Laird, seventeen, fact-checks my fish stories with Mira Zeller's jack borrowed as a pointer. Tools evaluate tools here."
+],
+"island": [
+"Stonecrop jack lending is a Saltwick institution. Jamal's standing is measured by returns, which are punctual and narrated."
+],
+"friend": [
+"Greta and I met because she returned my borrowed spanner before I noticed it missing. Honesty with timing is our whole romance timetable.",
+"I once borrowed a jack from Mira Zeller and returned it with a cake on top, Kaya Rowe style. Custom is contagious in the best direction."
+],
+"secret": "I borrow the jack partly because returning it gives me a reason to knock at Mira's and hear Pilot Street news. Tool lending is my subscription to the street. She knows. The cake knows. Greta knows best and keeps the kettle on for my return.",
+"ties": [
+{"id": 5121, "line": "Greta Ekman returned my spanner before I missed it. Honesty with timing is our romance timetable."},
+{"id": 4917, "line": "Dov Dray charged a crane story interest in listening. I paid twice. The second act is worth it."},
+{"id": 5123, "line": "Willa Achebe sends grandson boat questions through me. I hide the computer parts respectfully."},
+{"id": 4998, "line": "Brisa Nakata quizzes Stonecrop rotations for imaginary ribbons. I collect them gravely."}
+]
+},
+{
+"id": 5121,
+"bio": "Greta Ekman fishes Greyline Boats, owes money on a harbour repair she rates as weather damage, and flags down constables about drains with the confidence of a harbourmaster. Jamal's partner, thirty-seven.",
+"life": [
+"Uri Osei asked me to identify a drain gurgle at the station. I diagnosed leaves and a bottle cap. Yusuf Moreau confirmed the bottle cap by letter.",
+"Keiko Reyes asked if Greyline pays better than honesty. I said Greyline pays in fish and honesty in harbour gossip. Both spend.",
+"Ivo Sato sold me mackerel for Pavel Moreau's compliment about my boat. Children pay in praise. Adults pay in fish. Fair harbour exchange.",
+"Hiba Gant asked me to describe a wave properly. I gave her three waves and a harbour verdict. She chose the honest one."
+],
+"island": [
+"Saltwick drains sing in F major according to Greta, who has flagged them officially. The station logs her hydrological opinions with respect."
+],
+"friend": [
+"Jamal borrows Mira's jack and returns it with cake. I keep the customs house of that ritual and charge tea tolls.",
+"I once flagged Yusuf Moreau down about a singing drain and he investigated with a torch and a bottle cap. Saltwick policing at its finest."
+],
+"secret": "The harbour repair debt is mine alone and smaller than I tell Jamal, because a shared debt makes a couple into accountants. I keep the amounts separate. He suspects. He waters garden boats like mine.",
+"ties": [
+{"id": 5120, "line": "Jamal Ekman returns borrowed jacks with cake on top. I charge tea tolls at that customs house."},
+{"id": 4919, "line": "Uri Osei routed my singing drain verdict through the station. Yusuf confirmed by bottle cap. Harbour hydrology."},
+{"id": 5128, "line": "Keiko Reyes asked if Greyline pays better than honesty. Fish and gossip, both spendable. I told her both."},
+{"id": 5048, "line": "Ivo Sato sold mackerel against Pavel's compliment. Children pay praise, adults pay fish. Fair."}
+]
+},
+{
+"id": 5122,
+"bio": "Elif Achebe is eighty-five, retired, and Willa Achebe's elder relative who still out-argues the younger by a head start of fifteen years. Yew Street's memory lives in her kitchen chair.",
+"life": [
+"Omar Dray asks me about the old ferry queues with a recorder he pretends is a phone. I speak to the phone like a person. It listens better.",
+"Sana Haddad brings me harbour news pre-salted. I add the weather ruling and return both improved.",
+"Freya Vance borrows my kitchen chair stories for her grandchildren and returns them with interest in questions. Family lending, narrative division.",
+"Willa and I disagree about the harbour paint colours of 1968 with the energy of harbourmasters. Saltwick watches. Saltwick learns."
+],
+"island": [
+"Yew Street memory is Elif's kitchen chair, where paint disputes from 1968 resume weekly. The harbour below arbitrates by foghorn."
+],
+"friend": [
+"Willa waters my plants when I visit my sister on the mainland. Plants report back. So does Willa, in detail and with opinions.",
+"I once misremembered a ferry queue length by ten goats and Omar Dray corrected me with his phone-grandchild. Age accepts correction from technology, gracefully, by ignoring it next week."
+],
+"secret": "My 1968 paint memory is wrong and Willa is right, and I have kept the argument alive for fifty years because arguing with her is how I say I am still here. She knows. She argues back like a harbour bell. We are both ringing correctly.",
+"ties": [
+{"id": 5123, "line": "Willa Achebe argues 1968 harbour paint with me weekly. She is right and I keep her arguing. That is the point."},
+{"id": 5031, "line": "Omar Dray records my ferry queues on a phone pretending to be a grandchild. I speak to it like a person."},
+{"id": 5254, "line": "Sana Haddad brings pre-salted harbour news. I add the weather ruling. Exchange improves both."},
+{"id": 5033, "line": "Freya Vance returns my chair stories with grandchild interest. Narrative lending, compounded kindly."}
+]
+},
+{
+"id": 5123,
+"bio": "Willa Achebe is seventy, retired, Elif's younger relative by fifteen years and her equal in harbour argument. She drives a small car and keeps Elif's plants alive with a reporting regime.",
+"life": [
+"Kaya Marsh, three, declares my car a boat because it leaks at the same corner. I accept the refit and park it like a harbour.",
+"Goran Marsh, five, inspects my knots and calls two rude. He has inherited the family inspection gene from somewhere. I retie politely.",
+"Nikhil Mbeki asks me bench history questions with a notebook hidden under his arm. I answer with the notebook visible. Honesty helps.",
+"Soren Halloran fixed my car leak with sealant and a lecture about corners. Cars here leak by address, he says. Mine is harbour-facing."
+],
+"island": [
+"Elif and Willa's paint argument of 1968 is Yew Street's longest-running harbour notice. Tourists ask about it. Neither woman corrects them."
+],
+"friend": [
+"Elif waters nothing, I water everything, and the plants thrive on the division. Arguments are our irrigation system, by which I mean attention.",
+"I once drove Elif to the mainland to see her sister and took the harbour road on purpose so she could wave at boats. She pretended not to notice. She noticed for nine miles."
+],
+"secret": "I am right about the 1968 paint and Elif knows it, and the argument is how we proved, across fifteen years, that we belong to each other. If I win outright the bell stops. I choose the long argument.",
+"ties": [
+{"id": 5122, "line": "Elif Achebe keeps 1968 paint alive with me weekly. She is wrong beautifully and I argue back like a bell."},
+{"id": 5301, "line": "Kaya Marsh reclassified my leaking car as a boat. I park it harbour-facing now, like family."},
+{"id": 4943, "line": "Goran Marsh called my knots rude at five. Inspection gene, family-wide. I retie politely."},
+{"id": 5117, "line": "Nikhil Mbeki hides his history notebook. I answer visibly. Honesty is the bench method."}
+]
+},
+{
+"id": 5124,
+"bio": "Leila Iqbal serves coffee at the Tideline Cafe on Sandpiper Beach and remembers every regular's order by the story attached to it. Nils's partner, twenty-three, she runs the counter like a listening harbour.",
+"life": [
+"Omar Laird asks me where the moon goes at noon in a serious voice. I said to work, like Tess Farrow did to Jonas. Some answers are heritage.",
+"Leif Marsh is the harbour regular who orders by weather. Fog means soup orders and gossip. I read his mug like a barometer.",
+"Jonas Usman, eighty-four, tells Tideline stories starting with the weather in 1947. I keep his mug warm and his grammar intact.",
+"Sana Weir, three, declares my cafe a harbour for toy boats. I let her sail sugar cubes. Health regulations bend for admirals aged three."
+],
+"island": [
+"Sandpiper cafes run on orders remembered by story. Leila's counter is the pier's unofficial harbour office for regulars."
+],
+"friend": [
+"Nils works hospital nights and I work cafe mornings. Our kitchen meets at the hinge of sleep like a ferry crossing. Tea is the timetable.",
+"I once served a man the drink his late wife ordered, by his description of her laugh. He cried into the foam happily. Listening is the house special."
+],
+"secret": "I remember orders by story because my mother kept a cafe book of debts in kindness, never coin. I inherited the book and the method. The Tideline smiles when I write beside a mug ORDERED BY LAUGH. That ledger balances better than money.",
+"ties": [
+{"id": 5125, "line": "Nils Iqbal works hospital nights against my cafe mornings. Our kitchen is a ferry crossing with tea timetables."},
+{"id": 5247, "line": "Omar Laird asks moon noon questions seriously. To work, I answer, heritage style. Tess started that genre."},
+{"id": 5094, "line": "Leif Marsh orders by weather. Fog means soup and gossip. His mug is a barometer I read daily."},
+{"id": 5239, "line": "Jonas Usman starts Tideline stories in 1947 weather. I keep his mug warm and grammar intact."}
+]
+},
+{
+"id": 5125,
+"bio": "Nils Iqbal works nights at Kestrel General Hospital in the University Quarter and sleeps against Leila's cafe mornings. Twenty-seven, Orchard Row, he treats tired people like weather that needs a harbour.",
+"life": [
+"Hugo Marsh, three, calls the hospital a boat for sick people and wants a tour. I gave him a sticker shaped like a ship. Admissions approves.",
+"Wes Venn asked if night shifts make you nocturnal in friendships. Friends here answer by knock, quietly, at my door. Harbour etiquette survives hospitals.",
+"Vera Yildiz sends me harbour news by postcard she signs with a drawing of a gull. Unsigned rumours are Tomas Dray's genre. Vera signs hers like art.",
+"Bilal Yoon on Tanner Road sends farm news by boy. Night nurses trade in boy-borne bulletins at a rate that keeps us informed and indebted."
+],
+"island": [
+"Hospital nights in the University Quarter run on cafe mornings from Sandpiper. Nils crosses between them like a ferry with a stethoscope."
+],
+"friend": [
+"Leila and I meet at the hinge hour with tea, she leaving for the Tideline, me returning from nights. That fifteen minutes is our whole harbour, and it is enough.",
+"I once stayed awake after a shift to watch a harbour sunrise with a patient who could not sleep. Sunrise is a medication nobody charts."
+],
+"secret": "I keep a spare hospital blanket in our hall cupboard for neighbours who arrive between my shifts needing quiet. It is not regulations. It is harbour duty. Leila knows. She leaves tea by it like a signal lamp.",
+"ties": [
+{"id": 5124, "line": "Leila Iqbal meets me at the hinge hour with tea. Fifteen minutes, whole harbour, enough and exact."},
+{"id": 5300, "line": "Hugo Marsh calls the hospital a boat for sick people. I gave him a ship sticker. Admissions approved."},
+{"id": 5070, "line": "Wes Venn knocks quietly at night-shift doors. Harbour etiquette where hospital quiet needs it most."},
+{"id": 5075, "line": "Vera Yildiz signs harbour news with a gull drawing. Posted art, read at night with gratitude."}
+]
+},
+{
+"id": 5126,
+"bio": "Nils Corley fishes Longshore Boats and keeps every harbour knock in Saltwick catalogued by rhythm in his head. Thirty-seven, Pilot Street, he answers doors like a signal code nobody taught.",
+"life": [
+"Mira Jarrow knocks my door in weather code she invented. Rain is three taps. Gossip is two and a pause. I answer at the speed of meteorology.",
+"Clara Marsh, seventeen, tests her knock against mine and judges fluency. I fail her senior exam weekly. Teaching is humbling at the door.",
+"Idris Kell fishes beside me and knocks hulls to say morning. Hull knocking is Longshore shorthand for everything except trouble.",
+"Hiba Sorrel brings harbour news to my door by knock before she knocks. Door-first journalism is Pilot Street standard."
+],
+"island": [
+"Pilot Street doors speak weather. Nils Corley is fluent in three knocks and proud in a fourth he is inventing."
+],
+"friend": [
+"Keiko Grieve at the station knocks twice like Yusuf taught. Pilot Street knocks weather. Between us the town sounds like rain learning manners.",
+"I once answered a knock in rhythm and found a child hiding from a game. I knocked back. She emerged delighted. Doors here are playgrounds with hinges."
+],
+"secret": "My knock catalogue began because my father, deaf in one ear after the smelter, needed a door code to know family from strangers. Two taps meant son. Three meant priest with a casserole. I still knock two for anyone I love.",
+"ties": [
+{"id": 4948, "line": "Mira Jarrow knocks weather at my door. Rain three taps, gossip two and a pause. I answer meteorologically."},
+{"id": 4916, "line": "Clara Marsh grades my knock fluency weekly and fails me kindly. Door exams are Pilot Street curriculum."},
+{"id": 5217, "line": "Idris Kell knocks hulls for morning. Longshore shorthand for everything except trouble, he says."},
+{"id": 4908, "line": "Hiba Sorrel arrives by knock before she arrives. Door-first news is our street standard."}
+]
+},
+{
+"id": 5127,
+"bio": "Soren Reyes is thirty-one, out of work, owes money on a car, and drives it to job interviews with a cleaned shirt and a rehearsed apology about the car. Keiko's partner at Tanner Road.",
+"life": [
+"Zofia Reyes is my sister in spirit if not in register and lends me her ironing board with lectures attached. The lectures press better than the shirts.",
+"Keiko Lomax asked if the car apology helps. I said honesty sounds better with a polished bonnet. She disagreed professionally, being Keiko.",
+"Cato Usman gave me a harbour job lead by the harbour wall and took payment in my attention. Attention is the coin there.",
+"Tomas Corley, nineteen, lends me his good shoes for interviews and receives them back polished with thanks. Shoe diplomacy opens doors."
+],
+"island": [
+"Tanner Road job hunts start with a car that coughs apologies. Soren polishes both the car and the apology before every harbour interview."
+],
+"friend": [
+"Keiko Reyes my partner irons my shirts with a harbour patience and tells the car to behave in a voice that works on engines and husbands.",
+"I once drove to an interview in a borrowed jacket that smelled of another man's success. I wore it like armour. The interviewer hired the jacket's confidence."
+],
+"secret": "The car apology is rehearsed because the car is older than the debt and twice as loud. I apologise to it most mornings for asking it to carry my ambitions on a pension. It coughs back. We are even, harbour style.",
+"ties": [
+{"id": 5128, "line": "Keiko Reyes irons my shirts and tells my car to behave. Both obey her more than me, which is marriage data."},
+{"id": 5260, "line": "Zofia Reyes lends an ironing board with lectures attached. The lectures press better than any shirt."},
+{"id": 4938, "line": "Keiko Lomax says the car apology does not help. Honesty with a polished bonnet, I insist. We argue kindly."},
+{"id": 5016, "line": "Cato Usman trades harbour job leads for attention at the wall. Coin of that street, spent gladly."}
+]
+},
+{
+"id": 5128,
+"bio": "Keiko Reyes fishes Fennel Boats and irons Soren's shirts at dawn before her own shift, because a cared-for man gets second chances. His partner at Tanner Road, she believes ballast is love that keeps a boat upright.",
+"life": [
+"Pavel Varga syncopates my harbour knock at the packing plant by tapping crates back. Rhythm answers rhythm across Saltwick industry.",
+"Jonas Jarrow asks me Fennel questions like a quiz with a harbour prize. I answer accurately and keep the prize, which is fish.",
+"Viktor Ivers keeps other men's knots. I keep Soren's shirts pressed and his excuses folded. Domestic harbour, laundry division.",
+"I drive Soren to interviews in my mind's eye at alarming regularity. The rehearsal works his nerves down. His car helps by coughing on cue."
+],
+"island": [
+"Fennel Boats launch to a knock Tomas and Pavel keep at the plant. Saltwick industry has a rhythm section it pretends not to employ."
+],
+"friend": [
+"Soren rehearses a car apology before interviews. I polish the bonnet and tell the car to behave. It does, mostly, out of respect for ironing.",
+"I once pressed a shirt so well a harbour foreman hired its owner on sight. The owner was Soren. The shirt did the talking. I took a bow at home."
+],
+"secret": "Soren's shirts get pressed at dawn before my own shift because a harbour man who looks cared for gets second chances other men only dream of. He thinks I iron for tidiness. I iron for ballast, and ballast is love that keeps a boat upright.",
+"ties": [
+{"id": 5127, "line": "Soren Reyes rehearses car apologies. I polish the bonnet and press the shirt. Harbour ballast, domestic grade."},
+{"id": 5114, "line": "Pavel Varga taps crates back at my harbour knock. Rhythm answers rhythm across the plant. Music, unpaid."},
+{"id": 5331, "line": "Jonas Jarrow quizzes me on Fennel with a fish prize attached. I keep the prize and the accuracy."},
+{"id": 5058, "line": "Viktor Ivers catalogues knots. I catalogue Soren's pressed shirts. Domestic harbour archives, both kept."}
+]
+},
+{
+"id": 5129,
+"bio": "Dara Patel is seventy-three, retired, and Lena's partner at Yew Street, where their kitchen table arbitrates the street's weather disputes. She keeps harbour clippings in a sewing tin she will not label.",
+"life": [
+"Kenji Orme asks me what the harbour was like before the wireless. I tell him it was argued about more accurately then. He writes accurately now.",
+"Quinn Zeller, twenty, brings me station gossip she has already corrected. I add the weather ruling. Exchange rate between generations is fair here.",
+"Goran Marsh, five, inspects my sewing tin and declares the clippings a harbour. I let the harbour stand. Five-year-old geography is honest here.",
+"Clara Marsh, seventeen, borrows my clippings for a school project about Saltwick memory. She returns them annotated, which improves history."
+],
+"island": [
+"Yew Street weather disputes are settled at Dara and Lena's table, which is Saltwick's smallest court with the longest memory."
+],
+"friend": [
+"Lena and I have arbitrated rain since before the radio forecast existed. Our table is forty years of rulings in teacups.",
+"I once filed a harbour clipping about my own wedding under weather. It rained that day and the clipping proves it. Justice, archived by me."
+],
+"secret": "The sewing tin holds clippings nobody else wants, about small harbour kindnesses the papers missed. I keep them because Lena reads them aloud on wet Sundays like scripture. A town is its small mercies, filed under S for sewing.",
+"ties": [
+{"id": 5130, "line": "Lena Patel arbitrates rain with me over teacups. Forty years of rulings, no appeals, occasional rain."},
+{"id": 4991, "line": "Kenji Orme asked what harbour was pre-wireless. Argued about more accurately. He writes that down now."},
+{"id": 5142, "line": "Quinn Zeller brings corrected station gossip. I add the weather ruling. Generations exchange fairly here."},
+{"id": 4943, "line": "Goran Marsh declared my sewing tin a harbour at five. Honest geography gets a ruling in its favour."}
+],
+"arc": [
+{"lines": ["Lena found my sewing tin open to the rain that came through the kitchen window. The clippings survived. My pride took the weather instead.", "We dried the kindnesses on the table like fish. Lena said mending is also archiving, and she dried the edges herself."]},
+{"lines": ["Clara Marsh asked to borrow the tin for her school memory project. I said clippings are returned with annotations or not at all.", "She returned them with questions in the margins so good I have started answering the tin like a postcard from the town."],
+"choices": [
+{"say": "Lend the tin to Clara's project, annotations and all.", "reply": ["Annotations and all, with my weather rulings in pencil. The town can argue with history in the margins where it belongs."], "fx": {"trust": 0.04}},
+{"say": "Keep the tin home and write Clara a letter of clippings instead.", "reply": ["A letter travels where a tin cannot. I will write it like a harbour report and dry any damp edges myself."], "fx": {"stress": -4}}
+]},
+{"lines": ["The tin, or its letter, toured Yew Street thatterm and came back annotated by half the neighbours. Dara filed the arguments under S for sewing, next to the pool of mercies."]}
+]
+},
+{
+"id": 5130,
+"bio": "Lena Patel is seventy-two, retired, Dara's partner, and the second judge at their Yew Street kitchen table. She dries wet archives, waters street disputes down to size, and keeps the kettle as chief clerk.",
+"life": [
+"Ines Dhillon asks me about old harbour weather with a school notebook. I answer in rain units she can use. Teaching is watering other people's questions.",
+"Hugo Weir, thirty-eight, brings me harbour news wrapped in apologies for being late. I accept the news and the lateness at the same exchange rate.",
+"Rafi Venn, eight, declares our table a harbour court and fines the rain. I let the fine stand. Weather owes this street money anyway.",
+"Ivo Tarrant, seventy-six, trades me harbour clippings for rulings. Dara arbitrates the trades at our table. The tin is court archive."
+],
+"island": [
+"Yew Street rains are arbitrated at two kitchen tables, Dara's and Lena's, which is the same table with two clerks and one kettle."
+],
+"friend": [
+"Dara files small mercies under S for sewing. I dry them when the window leaks. Archiving a marriage is mostly drying each other's papers.",
+"I once ruled in a dispute about whose rain it was. Both families got half the wet. Saltwick justice, teacup grade, still binding."
+],
+"secret": "I dry Dara's clippings with more care than my own letters because her archive is the town's memory and mine is only our house. She pretends the tin is hers alone. It is our joint harbour, and I am its lighthouse keeper with a towel.",
+"ties": [
+{"id": 5129, "line": "Dara Patel files mercies under S for sewing. I dry the pages when the window leaks. Joint harbour, shared towel."},
+{"id": 5171, "line": "Ines Dhillon takes harbour weather in rain units for school. Teaching is watering questions, I tell her."},
+{"id": 4930, "line": "Hugo Weir wraps harbour news in late apologies. I accept both at the same rate. Fair table currency."},
+{"id": 5311, "line": "Rafi Venn fines the rain from our table court. I let the fine stand. Weather owes this street."}
+]
+},
+{
+"id": 5131,
+"bio": "Hana Vance is fifty-seven, works at Saltwind Foods, quick tempered, and is partner to the other Hana Vance at Juniper Hair. Same name, same house on Ropewalk Road, a distinction the postman handles by knock rhythm.",
+"life": [
+"Bram Laird, forty-nine, sends me harbour news he insists is for Hana-that-is-the-hairdresser. I correct him twice a week and keep the news anyway.",
+"Maren Osei asks me about plant shifts like a harbour timetable. I answer in crate units. Time at Saltwind is measured in lifts.",
+"Odette Rowe, eighty, knows which Hana is which by knock. Two taps is food plant. Three is hair. The postman learned by optimism.",
+"Ines Achebe cuts hair at my partner's shop and tells me plant gossip trimmed. Gossip travels well between scissors and crates."
+],
+"island": [
+"Ropewalk Road has two Hanas and one postman who knocks in code. Saltwick calls it the twin system and delivers accordingly."
+],
+"friend": [
+"My Hana and I met because a parcel for the hairdresser arrived at the plant with my name on it. She claimed it with a joke about my work shirts. We kept the joke and the parcel, in that order.",
+"I once answered to my partner's name at the plant for a whole shift and nobody noticed until my temper arrived. Temper is my signature, the other Hana says."
+],
+"secret": "I envy my namesake her lightness and tell her so in the kitchen. She cuts my hair in a chair kept for family and charges me in harbour news. Being two Hanas is a harbour with twin lights. Ships navigate by both.",
+"ties": [
+{"id": 5132, "line": "The other Hana Vance claims my parcels with jokes. Two taps means plant, three means hair. Postman fluent."},
+{"id": 5277, "line": "Bram Laird sends hairdresser news to the wrong Hana twice weekly. I keep it anyway and correct him kindly."},
+{"id": 5218, "line": "Maren Osei takes plant time in crate units from me. Time at Saltwind lifts, she says. Accurate."},
+{"id": 5222, "line": "Odette Rowe distinguishes Hanas by knock rhythm. Eighty years old and fluent in our code, which shames the postman."}
+]
+},
+{
+"id": 5132,
+"bio": "Hana Vance is fifty, runs Juniper Hair in Saltwick, and answers to the other Hana's name in the street with a hairdresser's patience. Partner to the food plant Hana, she keeps Ropewalk lively by scissors.",
+"life": [
+"Omar Mbeki, fifty-one, sits in my chair and discusses harbour weather like fish. I trim both. Hair grows back. Weather insists.",
+"Farid Orme, three, declares my salon a harbour for toy boats and sails them in the basin. I supervise the fleet and sweep the harbour weekly.",
+"Kaya Jensen, sixty-three, brings me harbour gossip to be trimmed of adjectives. I cut adjectives kindly. She leaves lighter.",
+"Idris Osei fishes Tern and gets his hair cut by the tide timetable. I fit him between boats. Saltwick appointments listen for foghorns."
+],
+"island": [
+"Juniper Hair sits where Ropewalk meets the harbour smell. Hana-that-cuts knows every head in Saltwick by its weather story, not its name."
+],
+"friend": [
+"My other Hana turned up about a parcel joke involving fish scales. We kept the joke, claimed the parcel, and built a house on Ropewalk out of the confusion.",
+"I once cut a bride's hair while she watched the boats through the window for the groom's return by ferry. He arrived mid-trim. Harbour romance, salon grade."
+],
+"secret": "I keep a chair by the window for the other Hana on her days off, though she prefers the kitchen. Family chairs are harbour lights. She sits there when her temper needs trimming and leaves lighter.",
+"ties": [
+{"id": 5131, "line": "Hana Vance of the plant answered to my name a whole shift. Her temper is her signature. Mine is the scissors."},
+{"id": 5259, "line": "Omar Mbeki discusses weather like fish in my chair. I trim both. Hair returns. Weather insists."},
+{"id": 5018, "line": "Farid Orme sails toy boats in my salon basin. I supervise the fleet and sweep the harbour weekly."},
+{"id": 5332, "line": "Kaya Jensen brings gossip to be trimmed of adjectives. I cut kindly. She leaves lighter every time."}
+]
+},
+{
+"id": 5133,
+"bio": "Nadia Eskil is forty-five, at Saltwick Station, quick tempered, and owes money on a bicycle she rides to the quay with a notebook in the basket. She mediates bench feuds badly and harbour queues excellently.",
+"life": [
+"Marek Yoon asked me about station queues in a voice that suggests quiz. I answered correctly and he marked me down for confidence. Harbour people grade constables harshly.",
+"Odette Sato showed me a knot wrong in three confident places. I have since checked knots on the quay like a woman possessed. Governance by rope.",
+"Brisa Osei, seventeen, studies law and borrows my station reports to copy the form. Her margins contain better jokes than mine. Justice redacts nothing."
+],
+"island": [
+"Station bicycle patrols in Saltwick are Nadia on a borrowed bike with a notebook. The quay knows her by squeak and stays orderly."
+],
+"friend": [
+"Cato Sorrel's bench feud reaches my desk weekly despite my ruling it public. Public benches attract private wars. I mediate by sitting there myself, which ends arguments by occupation.",
+"I once owed a chandler money and paid him in harbour knots inspected. He accepted knots as currency for a month. Debt has many harbours."
+],
+"secret": "My temper mediates queues because I say the unfair thing first, loudly, and then correct it in pencil at the desk. Yusuf Moreau taught me pencil at the station. I have never thanked Yusuf in ink. Pencil thanks him weekly.",
+"ties": [
+{"id": 5111, "line": "Marek Yoon graded my queue answers down for confidence. Harbour people mark constables like schoolwork."},
+{"id": 5085, "line": "Odette Sato taught me to check confident knots on the quay. I inspect ropes now like governance."},
+{"id": 4946, "line": "Brisa Osei copies my report forms with better margin jokes. Justice is learning, seventeen and red-penned."}
+]
+},
+{
+"id": 5134,
+"bio": "Rafi Thorne cuts hair at Juniper Hair and asks harbour questions while he snips, which keeps both his clients and the tide honest. Forty-eight, Kiln Row, he trims gossip as carefully as a fringe.",
+"life": [
+"Brisa Achebe sits in my chair and reports harbour weather like a shipping forecast. I trim the adjectives. She leaves lighter and better informed.",
+"Chloe Achebe brings me sail repair news in thread colours. I listen in snip rhythm. Salon and harbour share a beat in Saltwick.",
+"Soren Moreau, three, declares my salon a harbour and sails a toy boat in the basin. I measure his fleet before cutting anyone's hair.",
+"Kaya Marsh, three, calls my scissors crabs that eat hair politely. I let the crabs work. Politeness is a Saltwick haircut principle.",
+"Amit Gant asks about Kiln Row rosters while I trim. I answer in chair units. Time in a salon is measured in guests."
+],
+"island": [
+"Juniper Hair runs on harbour time. Rafi cuts by foghorn pauses, and Kiln Row appointments bend politely around the tide."
+],
+"friend": [
+"Hana Vance runs the salon and adjudicates my chair philosophy. Scissors crabs, she rules, are allowed if polite. I obey the ruling weekly.",
+"I once trimmed a man's hair while he told me the harbour's worst gossip and laughed so hard the fringe went brave. Brave fringes happen. Hana fixed it with a story."
+],
+"secret": "I ask harbour questions while snipping because my father learned weather by listening to heads. Heads know harbours before radios do. I inherited the listening. The scissors keep time.",
+"ties": [
+{"id": 5020, "line": "Brisa Achebe brings shipping-forecast weather to my chair. I trim adjectives. She leaves informed and lighter."},
+{"id": 5068, "line": "Chloe Achebe reports sail repairs in thread colours. I listen in snip rhythm. Shared beat, Saltwick wide."},
+{"id": 5040, "line": "Soren Moreau sails toy boats in my basin. I measure his fleet before any cutting begins. Admiral's privileges."},
+{"id": 5301, "line": "Kaya Marsh renamed my scissors polite crabs. I let them work. Politeness is the house principle."}
+]
+}
+]

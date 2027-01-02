@@ -1,0 +1,3519 @@
+[
+  {
+    "id": 4530,
+    "bio": "Quinn drives guests around Sandpiper in a Halyard Hotel car with a velvet seat in back and a bell he rings once, never twice. Guests think the bell means they are special. Quinn thinks it means hurry up and tip.",
+    "life": [
+      "I learned every pier entrance and which hotels hide their bins behind the hydrangeas.",
+      "My father drove a taxi before me, so I can reverse a car with one hand and a ham sandwich.",
+      "Mateo counts the lamp posts on Ember Street and tells me when I miss one.",
+      "Devi says I polish the bonnet when I am avoiding a conversation. She is not wrong."
+    ],
+    "island": [
+      "Sandpiper Beach looks best at six in the morning, before the hens from the hotels take over the promenade."
+    ],
+    "friend": [
+      "I keep a spare child's coat in the boot. Twice I have lent it and twice it came back smelling of chips.",
+      "I once drove a guest to the airport with an ice cream melting on the dashboard. I did not offer her a spoon."
+    ],
+    "secret": "I want my own car, painted the colour of a post box, and I am saving for it in a biscuit tin Devi thinks is empty.",
+    "ties": [
+      {
+        "id": 4531,
+        "line": "Devi can tell if I am stuck in traffic by the face I make getting out."
+      },
+      {
+        "id": 4532,
+        "line": "Mateo shouts directions at me. We are usually lost together."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Do you know the Halyard Hotel car? I am Quinn. I drive people round the beach for them.",
+          "A guest left something in my car yesterday. A small wooden box. No name on it anywhere."
+        ]
+      },
+      {
+        "lines": [
+          "If the hotel owns it, management will want it logged before lunch.",
+          "If I open it, I may find an address and do the kind thing straight away."
+        ],
+        "choices": [
+          {
+            "say": "Take it to the hotel desk.",
+            "reply": [
+              "That is the safe road. I will do that. I just wanted to hope it was something simpler."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          },
+          {
+            "say": "Look for an address first.",
+            "reply": [
+              "You would say that. Open it with me then, and we will see who I was right to worry about."
+            ],
+            "fx": {
+              "stress": -3
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "It held one thing only, a key for a beach hut that was sold years ago.",
+          "I handed it in. If its owner comes looking, at least the key will be waiting in a drawer with my name on the label."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4531,
+    "bio": "Devi moves containers at the port with the patience of a woman threading a needle the size of a house. At home she hums while she folds Mateo's clothes into tiny, furious squares.",
+    "life": [
+      "I drive a straddle carrier. Slow is not the same as cautious, whatever the men at the port say.",
+      "Quinn taught me to reverse a car, then wished he had not.",
+      "I fold wash because unfolded corners itch my brain. Mateo finds this hilarious.",
+      "Longshore Freight has a crane with my initials scratched under the seat by the last driver."
+    ],
+    "island": [
+      "From Container Port you can watch the cranes line up like a row of herons waiting for fish that never come.",
+      "Sandpiper Beach hotels keep their good towels locked away. I know because my neighbour told the cleaner."
+    ],
+    "friend": [
+      "I once balanced a container through a sideways wind and my hands shook for an hour after.",
+      "I keep my driving gloves tucked in my boot because Quinn steals them to polish."
+    ],
+    "secret": "I am frightened of heights over water, so I never look down from the carrier when we are over the berth.",
+    "ties": [
+      {
+        "id": 4530,
+        "line": "Quinn polishes the car when he is nervous. I polish my boots when I am."
+      },
+      {
+        "id": 4532,
+        "line": "Mateo hides my gloves in the toy pram. I have stopped asking why."
+      }
+    ]
+  },
+  {
+    "id": 4532,
+    "bio": "Mateo is six, furious often, and certain he is in charge of Ember Street. He has worn one red sock for a week because he cannot find its partner and refuses to surrender.",
+    "life": [
+      "I can count to forty but not when the numbers are looking.",
+      "That is Daddy taxi car. Mine is the red one. It breaks every day.",
+      "Mum folds my socks too small. I unfold them with my teeth.",
+      "I am not lost. The road moved."
+    ],
+    "island": [
+      "The beach smells of old chips and wet dogs. I like it best near the first green bin."
+    ],
+    "friend": [
+      "I buried a spoon near the front step. It is treasure now. Do not dig.",
+      "When I am cross I slam the door very quietly so nobody knows."
+    ],
+    "secret": "I cry when the lamp outside goes off before my dad gets home, but only in the hall.",
+    "ties": [
+      {
+        "id": 4530,
+        "line": "Dad drives too slow past the ice cream van. On purpose."
+      },
+      {
+        "id": 4531,
+        "line": "Mum is stronger than the crane. She told me so herself."
+      }
+    ]
+  },
+  {
+    "id": 4533,
+    "bio": "Amara serves at Penny Row Grocer and knows which neighbours take the bruised bananas home because they are cheaper. She owes money she would rather repay in person, face to face, than through any app.",
+    "life": [
+      "I worked the grocer counter since Willa and Cato were ideas, so customers watch them grow up in the window.",
+      "Willa hides under my apron when the bell over the door rings too loud.",
+      "Cato arranges the tins of peas by how sad the peas look. I let him.",
+      "I am paying back what I borrowed a bit at a time, and I say the name of the person owed out loud each week."
+    ],
+    "island": [
+      "Nettle Street gets the beach wind first, so our awning flaps like it wants to leave.",
+      "People in Sandpiper queue even when there is only one person ahead. It is a local sport."
+    ],
+    "friend": [
+      "I remember every regular's tea order, including the man who insists on warm milk in a cold cup.",
+      "I once gave a woman the last ripe melon and charged her for a bruised one. She still does not know."
+    ],
+    "secret": "I borrowed from my sister and have not told her the whole amount, because I am ashamed of how much the car repairs came to.",
+    "ties": [
+      {
+        "id": 4534,
+        "line": "Willa calls the grocer bell a cow. She is not entirely wrong."
+      },
+      {
+        "id": 4535,
+        "line": "Cato polices the pea tins. Nobody touches them without his permission."
+      }
+    ]
+  },
+  {
+    "id": 4534,
+    "bio": "Willa is three and treats Nettle Street as a small country she partly governs. Her favourite possession is a bottle top she found under the grocer counter and named Captain.",
+    "life": [
+      "I am Willa. I am not three at night. At night I am seven.",
+      "Captain bottle top is my brother. He is older.",
+      "Mummy apron is a tent. I go in the tent.",
+      "The bell says ding. I say ding back louder."
+    ],
+    "island": [
+      "The sea is loud near the bins. I cover my ears and sing over it."
+    ],
+    "friend": [
+      "I hide biscuits in my wellies for later. Later is five minutes.",
+      "Cato is my brother, not my friend. Friends get more cake."
+    ],
+    "secret": "I am scared of the drain by the grocer. It makes the noise I make when I laugh.",
+    "ties": [
+      {
+        "id": 4533,
+        "line": "Mummy says Captain is not a person. Captain says otherwise."
+      },
+      {
+        "id": 4535,
+        "line": "Cato took Captain for a whole minute. I counted."
+      }
+    ]
+  },
+  {
+    "id": 4535,
+    "bio": "Cato is three, Willa's twin, and solemn about small jobs. He salutes passing police cars, not from obedience but because he likes being noticed back, and he beams if anyone waves.",
+    "life": [
+      "I am Cato. Willa is the small one. We are both small but she is smaller.",
+      "I put the peas straight. Straight peas are happy peas.",
+      "The police car goes woo woo. I go woo woo too.",
+      "I found Captain. Wait. Willa found Captain. I found letting her keep him."
+    ],
+    "island": [
+      "The beach near Nettle Street has one good stone. I know which it is."
+    ],
+    "friend": [
+      "I am saving my shouting for when Willa takes the blue cup.",
+      "If a police officer waves, I will wave all day."
+    ],
+    "secret": "I practise saying thank you in the mirror so it does not come out like sorry.",
+    "ties": [
+      {
+        "id": 4533,
+        "line": "Mummy lets me press the till buttons when nobody is counting."
+      },
+      {
+        "id": 4534,
+        "line": "Willa says Captain is older. I say Captain is a lid."
+      }
+    ]
+  },
+  {
+    "id": 4536,
+    "bio": "Joy is seventy-five, still drives her small car to the shops, and owes the library two pounds for a cookery book she claims the sea wind blew out of her bag. Clara says Joy has never returned anything on time in fifty years.",
+    "life": [
+      "I drive to the shops because a walk there is not the same as getting home again uphill.",
+      "I borrowed a cookery book and the wind took it on the pier. The library does not believe in wind.",
+      "Clara and I met over a fallen shelf of paint tins in 1971. She blamed me for the mess.",
+      "I keep my car keys on a green ribbon so I can find them in my coat without my glasses."
+    ],
+    "island": [
+      "Sandpiper Beach in winter empties out and the hotels look like ships that forgot to sail.",
+      "The pier lights come on too early now. Clara says it is members trying to save electricity."
+    ],
+    "friend": [
+      "I once filled Clara's kettle with seawater as a joke. She found out at the first sip and has not forgiven me entirely.",
+      "I still owe the library. I will pay next week, and the week after that if necessary."
+    ],
+    "secret": "I did not lose the cookery book to wind. I gave it to a girl at the bus stop who said she wanted to learn to bake.",
+    "ties": [
+      {
+        "id": 4537,
+        "line": "Clara drives our marriage like a bus with no mirrors. I would not have it otherwise."
+      }
+    ]
+  },
+  {
+    "id": 4537,
+    "bio": "Clara is seventy-eight and quick as a struck match. She and Joy have shared a house on Hawthorn Street for decades, and Clara keeps a spare key under a stone shaped exactly like a potato.",
+    "life": [
+      "I was not born cross. I grew into it the way ivy grows into a wall.",
+      "Joy blames the wind for everything. I blame Joy, which is more accurate.",
+      "I keep a potato shaped stone by the door. Anyone can see it is a key stone if they are stupid.",
+      "I like a police officer who says please. Most do, here."
+    ],
+    "island": [
+      "Sandpiper Beach promenade was built for strollers, and now it is full of scooters with opinions.",
+      "The old Shell Ballroom had a floor that sang. Nobody believes me unless they danced there."
+    ],
+    "friend": [
+      "I once told Joy her hat was underneath a seagull. It was. She wore it anyway.",
+      "I practise my angry face in the bathroom mirror. It is very good now. Do not test it."
+    ],
+    "secret": "I voted for Joy's party once by mistake in 1994 and have never told her. She still thinks I share her views.",
+    "ties": [
+      {
+        "id": 4536,
+        "line": "Joy owes the library money and dignity. She has none of either."
+      }
+    ]
+  },
+  {
+    "id": 4538,
+    "bio": "Mateo fries fish at the Gannet and lives above the noodle shop with Amit, where the flat smells of chilli oil at midnight. He judges a chip by whether it can stand up on its own.",
+    "life": [
+      "I fry fish at Gannet Fish Bar. A chip that flops is a chip that failed.",
+      "Amit cooks noodles downstairs and sends up proof of life in a bowl at closing.",
+      "People wave at the police van outside and I wave back. Habit from my uncle, who drove a bus.",
+      "My hair smells of fryer whatever I do. Amit says it is my cologne now."
+    ],
+    "island": [
+      "Sandpiper Beach fries smell carries to the pier and back, like a rumour with salt.",
+      "The gulls here have learned which chip shop throws leftovers at six. They queue."
+    ],
+    "friend": [
+      "I once dropped a whole tray of cod and served it anyway after checking nobody saw. One customer said best ever.",
+      "I want to learn Amit's noodle broth. He will only teach me in increments I cannot afford."
+    ],
+    "secret": "I cannot swim, and I work forty metres from the sea. I have never told Amit.",
+    "ties": [
+      {
+        "id": 4539,
+        "line": "Amit sends noodles up at midnight and pretends it was leftovers."
+      }
+    ]
+  },
+  {
+    "id": 4539,
+    "bio": "Amit runs noodles at Lantern Noodles and times his broth by the second hand of the kitchen clock he trusts more than his phone. He waves at patrol officers because his grandfather did, and because it makes his day.",
+    "life": [
+      "My broth takes eleven minutes. Not ten. Not twelve. The clock over the stove decides.",
+      "Mateo brings guests their fish and brings himself my noodles. Fair trade.",
+      "I wave at the police when they pass. Grandfather waved at everyone in uniform, even postmen.",
+      "I can tell a good egg noodle by how it fights the chopsticks."
+    ],
+    "island": [
+      "Sandpiper Beach in August is all sunburn and queues, and my till rings like a small festival.",
+      "The pier at night is the best seat in town if you have nowhere to be."
+    ],
+    "friend": [
+      "I once served a police officer for free during the blackout drill and he still brings me his newspaper.",
+      "I want a second stove. I also want customers to stop asking for chips with their noodles."
+    ],
+    "secret": "My broth recipe is my grandmother's, adjusted by me, and I have lied to three hopeful chefs about the missing ingredient. It is patience.",
+    "ties": [
+      {
+        "id": 4538,
+        "line": "Mateo says his chips are architecture. I say his chips are short."
+      }
+    ]
+  },
+  {
+    "id": 4540,
+    "bio": "June rides the fire appliance for Sandpiper Rescue and has a temper that vanishes the second a job starts. She keeps a cracked helmet on her kitchen shelf because it got her home once.",
+    "life": [
+      "I drive the appliance and shout less than I used to. Less is doing a lot of work there.",
+      "Gwen reads to me from the bookshop returns because my eyes are tired after night calls.",
+      "My helmet cracked on a lintel in a kitchen fire. I kept it. It earned retirement.",
+      "I brake like a grandmother and reverse like a dockworker. Both true."
+    ],
+    "island": [
+      "Sandpiper Beach has more false alarms from burnt toast than anywhere in the city. I have counted.",
+      "The sea mist makes the station lights look doubled, which confuses new drivers."
+    ],
+    "friend": [
+      "I once fell asleep in the crew room wearing my boots and woke up apologising to a chair.",
+      "I want Gwen to stop lending my good coat to people who smell of smoke."
+    ],
+    "secret": "On my first rescue I froze for ten seconds in a doorway and have never told anyone, not even Gwen.",
+    "ties": [
+      {
+        "id": 4541,
+        "line": "Gwen shelves books by the spine colour when my shift runs long. It calms her."
+      }
+    ]
+  },
+  {
+    "id": 4541,
+    "bio": "Gwen shelves books at Tolland Books and borrowed from the shop emergency tin without quite asking, a debt she repays in small, ashamed instalments. She knows Mateo Halloran by his habit of hiding between the atlas stand.",
+    "life": [
+      "I shelve by feel as much as by letter. A book leans, you listen.",
+      "June comes home smelling of smoke and I put her coat outside. Romance.",
+      "Mateo Halloran hides in the atlases. I leave him alone until his mother calls.",
+      "I owe money I borrowed badly. I am paying it back and saying so plainly, which helps."
+    ],
+    "island": [
+      "Bookshops on Sandpiper Beach live off holiday readers who buy one book and read it in three days.",
+      "The sea air swells our paperbacks until they will not close. We call it weather binding."
+    ],
+    "friend": [
+      "I once sold a man his own story back to him from the returns shelf. He cried.",
+      "I want June to retire before her luck does. I have not found the words that are not nagging."
+    ],
+    "secret": "I borrowed from the shop emergency tin and replaced most of it, but there is a gap I think about every Sunday.",
+    "ties": [
+      {
+        "id": 4540,
+        "line": "June keeps the cracked helmet. I keep the mending needle for when she pretends not to limp."
+      },
+      {
+        "id": 4532,
+        "line": "Mateo knows where the big atlases live. I know where he hides."
+      },
+      {
+        "id": 4531,
+        "line": "Devi borrowed a holiday novel from me and returned it with the ending underlined in pencil."
+      }
+    ]
+  },
+  {
+    "id": 4542,
+    "bio": "Noor is twenty and drives to shifts at Kestrel General Hospital in a car whose passenger door only opens from the inside. She left Sandpiper Beach for training and comes back smelling of antiseptic and train heat.",
+    "life": [
+      "I drive to the hospital because the bus change eats my sleep.",
+      "On the ward I learned to make tea for fourteen people with two hands and no panic.",
+      "Jamal thinks I have forgotten Saltwick. I have not. I have just learned a new coastline.",
+      "My car door sticks. Passengers escape through the other side like thieves."
+    ],
+    "island": [
+      "Sandpiper Beach is beautiful from a train window and exhausting at ground level in August.",
+      "Hospitals run on the goodwill of people who pretend one more hour is fine."
+    ],
+    "friend": [
+      "I once fell asleep standing at a sink and a nurse caught me by the sleeve like laundry.",
+      "I want a door that opens properly. I want more small things than sense."
+    ],
+    "secret": "I failed my first hospital placement interview and told Jamal I had smashed it. He believed me for a year.",
+    "ties": [
+      {
+        "id": 4543,
+        "line": "Jamal checks my car's tyres when I forget. He forgets nothing about engines."
+      },
+      {
+        "id": 4552,
+        "line": "Willa Gant once brought me oranges at the hospital gate. I still think about it."
+      }
+    ]
+  },
+  {
+    "id": 4543,
+    "bio": "Jamal works the boats at Greyline in Saltwick and can hear a misfiring engine through a harbour wall. His sister Noor drives a car he maintains like a family member, because to him it is one.",
+    "life": [
+      "Engines talk. Most people just hear noise and call it broken.",
+      "I service Noor's car better than my own boat. She knows. I know.",
+      "Saltwick wakes before Sandpiper even thinks about it. I like being awake first.",
+      "I can mend a fuel line with a spoon and strong feelings."
+    ],
+    "island": [
+      "Saltwick boats point their noses at Sandpiper Beach when the wind turns. Even boats gossip.",
+      "The lighthouse at Saltwick blinks twice for harbour and once for trouble, say the old men."
+    ],
+    "friend": [
+      "Once I rowed Noor's shoes to her when she walked home barefoot from the beach. She cried laughing.",
+      "I want a boat with my name stencilled right. Spelling matters at sea."
+    ],
+    "secret": "I am terrified of the engine room going quiet. That silence means something expensive.",
+    "ties": [
+      {
+        "id": 4542,
+        "line": "Noor drives like the car owes her money. I check anyway."
+      }
+    ]
+  },
+  {
+    "id": 4544,
+    "bio": "Haru fits shoes at Pebble Shoes on Sandpiper Beach and measures feet with a devotion other men reserve for hymns. His twins Rafi and Maren were born in the same hour and have argued ever since.",
+    "life": [
+      "A foot tells you how a person stands in the world. I just sell the shoes.",
+      "Rafi and Maren arrived together and have never stopped correcting each other since.",
+      "I wave at patrol cars because one once helped me carry a stock delivery in the rain.",
+      "My car knows the way to Pebble Shoes better than I do, some mornings."
+    ],
+    "island": [
+      "Sandpiper Beach feet are sandy feet for ten weeks a year. We keep a brush by the door.",
+      "Holiday shoes walk home alone more often than you would think."
+    ],
+    "friend": [
+      "I gave a bride shoes two sizes apart because she insisted the dress liked it that way. It limped beautifully.",
+      "I want the twins to pick a college without turning it into a demolition derby."
+    ],
+    "secret": "I measure my own feet wrong every time, on purpose, because I like a shoe that argues back.",
+    "ties": [
+      {
+        "id": 4545,
+        "line": "Rafi borrows money and calls it a loan from his future self."
+      },
+      {
+        "id": 4546,
+        "line": "Maren writes her name inside her shoes. She says so they come home."
+      }
+    ]
+  },
+  {
+    "id": 4545,
+    "bio": "Rafi is seventeen, owes his father money for a phone screen, and affects not to care in the manner of all boys his age in Sandpiper. He waves at police because his dad does and it embarrasses him less than expected.",
+    "life": [
+      "I owe Dad for my screen. I am paying him in chores he pretends are worth more.",
+      "Maren and I share a shoe size and a brain, apparently, according to teachers.",
+      "I wave at the police van because Dad does. Do not tell anyone I enjoy it.",
+      "School is a waiting room with better chairs."
+    ],
+    "island": [
+      "Our street gets beach traffic all summer, so crossing it is a contact sport.",
+      "The pier queue for ice cream is longer than the pier."
+    ],
+    "friend": [
+      "I once fixed the school projector by turning it off and on and took credit for engineering.",
+      "I want a bike that does not squeak in the key of embarrassment."
+    ],
+    "secret": "I borrowed the money for the screen from Maren first, and she has told Dad. I have not forgiven the honesty.",
+    "ties": [
+      {
+        "id": 4544,
+        "line": "Dad measures feet like a priest. It is unsettling and accurate."
+      },
+      {
+        "id": 4546,
+        "line": "Maren tells Dad everything. Sometimes before it happens."
+      }
+    ]
+  },
+  {
+    "id": 4546,
+    "bio": "Maren is seventeen minutes younger than Rafi and considers that a seniority. She writes her name in her shoes, keeps her school bag by the door like a packed suitcase, and reads the weather faster than the forecast.",
+    "life": [
+      "Seventeen minutes makes me the elder twin. Rafi disagrees and is wrong.",
+      "I write my name in my shoes because shoes wander off to other people's houses.",
+      "My bag stands by the door packed in case. In case is a whole lifestyle.",
+      "Dad fits shoes. I fit opinions at people, mostly Rafi's."
+    ],
+    "island": [
+      "Sandpiper Beach gives us ten months of wind and two months of other people's holidays.",
+      "The gulls at the pier have a hierarchy. So do we, at the bus stop."
+    ],
+    "friend": [
+      "I once hid Rafi's phone charger inside a shoe and watched him search for an hour.",
+      "I want a room where my bag is not also a hallway obstacle."
+    ],
+    "secret": "I am not packed to leave. The bag is because I like being ready, and I let Rafi think it is drama.",
+    "ties": [
+      {
+        "id": 4544,
+        "line": "Dad says my feet are honest. I say my shoes are traitors."
+      },
+      {
+        "id": 4545,
+        "line": "Rafi owes me honesty money. He pays in snacks."
+      }
+    ]
+  },
+  {
+    "id": 4547,
+    "bio": "Odette runs the grill at Harrow Kebab and has a temper measured in seconds that frightens new staff and delights regulars. Daughter Bea has learned to bring her a drink before saying anything difficult.",
+    "life": [
+      "I run a grill, not a charity. People still try both doors.",
+      "Bea brings me water before bad news. It works. Now I wait for the water.",
+      "I shout once and then I am kind for a week. Staff prefer it that way, they say.",
+      "My knives are older than Bea. I look after both with respect and distance."
+    ],
+    "island": [
+      "Sandpiper Beach burns here first, then the grill smoke adds its opinion.",
+      "Kebab shops and the pier keep each other awake all summer."
+    ],
+    "friend": [
+      "I once refused to serve a man who shouted at my till. He came back apologising with flowers for the grill.",
+      "I want Bea to argue with me about something that is not important. She only argues about big things."
+    ],
+    "secret": "I cry at the last bus home most Fridays and call it tired. Bea knows. She brings the water.",
+    "ties": [
+      {
+        "id": 4548,
+        "line": "Bea brings water before bad news. I have raised a tactical daughter."
+      }
+    ]
+  },
+  {
+    "id": 4548,
+    "bio": "Bea is fifteen and edits her mother's kebab shop in her head like a magazine she refuses to tidy. She is serious about bus timetables and pretends not to care about anything else, loudly.",
+    "life": [
+      "I do care. I just refuse to do it in public, like normal people.",
+      "Mum runs the grill. I run the emotional weather forecast and bring water early.",
+      "Bus 12 is always late when it matters and early when it does not. I have a theory.",
+      "School thinks I am quiet. School should meet me about shoes."
+    ],
+    "island": [
+      "Sandpiper Beach smells of sugar and hot fat in the same breath, all summer.",
+      "The pier train is for tourists. Locals walk and complain about the wind."
+    ],
+    "friend": [
+      "I once timed Mum's shout from the door. Eleven seconds. A record low. She was proud.",
+      "I want a timetable that respects my life, and a mother who reads the rain before I do."
+    ],
+    "secret": "I practise my arguments out loud in the alley behind the shop so I do not cry during the real ones.",
+    "ties": [
+      {
+        "id": 4547,
+        "line": "Mum thinks water fixes arguments. Sometimes she is right, which is annoying."
+      }
+    ]
+  },
+  {
+    "id": 4549,
+    "bio": "Soren chops and sears at Lantern Noodles with a temper the regulars set their watches by. Joy Lind buys his soup to take home and he pretends not to notice she empties the bowl into her own flask.",
+    "life": [
+      "I cook noodles and I lose my temper at the pass, not at people. Mostly.",
+      "Joy Lind brings a flask bigger than my soup ladle. I fill it and say nothing.",
+      "My daughter June hides the clean cloths. I buy new ones and find the old ones in her toy pram.",
+      "Leif says I argue with the ticket printer. The printer started it."
+    ],
+    "island": [
+      "Sandpiper Beach regulars repeat like weather. Joy is a favourable front coming in at six.",
+      "Noodle steam fogs my glasses so I cook by smell, which is a gift until it is onions."
+    ],
+    "friend": [
+      "I once threw a ladle at the wall and missed the wall. Leif has kept the dent as furniture.",
+      "I want June to sit still through one meal that is not rice pudding."
+    ],
+    "secret": "I burnt my first broth so badly the whole street smelled of it. Amit downstairs knew. He said nothing for a week, which was worse.",
+    "ties": [
+      {
+        "id": 4550,
+        "line": "Leif handles the hotel people. I handle the soup people. Same grumbling."
+      },
+      {
+        "id": 4551,
+        "line": "June hides cloths and spoons. She is a small magician with a grudge against tidiness."
+      },
+      {
+        "id": 4536,
+        "line": "Joy fills that flask of hers like it is a savings account. I respect the system."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "You came for noodles or because Joy Lind sent you? She sends everybody.",
+          "My ticket printer jammed at lunch and I shouted at it in front of a school party. Now I owe them calm."
+        ]
+      },
+      {
+        "lines": [
+          "Leif says I should apologise to the printer and the children in one go. That seems excessive.",
+          "June hid my apron this morning. I cooked in a tea towel. Customers took photographs."
+        ],
+        "choices": [
+          {
+            "say": "Say sorry to the printer first.",
+            "reply": [
+              "To the machine? Fine. Sorry, machine. There. Now the children know adults are daft."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          },
+          {
+            "say": "Apologise to the children instead.",
+            "reply": [
+              "To the children? They were laughing at my tea towel apron. That is fair. I will say sorry there."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "I apologised to both, printer included, and the children applauded the apology more than the noodles.",
+          "The dent in the wall is still there. June calls it my signature. I have stopped arguing with either of them."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4550,
+    "bio": "Leif carries cases at the Stonecrop Hotel and speaks hotel to guests and plain English to Soren. He keeps June's lost cloths in his jacket pocket because returning them has become his full-time hobby.",
+    "life": [
+      "I carry bags at the Stonecrop and translate guest panic into directions.",
+      "Soren argues with machines. I argue with Soren. June argues with us both and wins.",
+      "I find June's hidden cloths in my pockets days later. She plants them like tulips.",
+      "Hotels pay me to smile at people who shout at elevators. I am good at it when fed."
+    ],
+    "island": [
+      "Sandpiper Beach hotels empty their guests onto the promenade at nine and collect the sunburnt at six.",
+      "The Stonecrop lift stops between floors so often guests take the stairs and tip me in gratitude."
+    ],
+    "friend": [
+      "I once carried a piano keyboard up three floors for a wedding and nobody believed the keyboard was the bride's.",
+      "I want a holiday where nobody asks me where the ice machine went."
+    ],
+    "secret": "I failed my hotel porter interview twice for mumbling, then got hired by the manager I had mumbled at.",
+    "ties": [
+      {
+        "id": 4549,
+        "line": "Soren cooked in a tea towel today. I told the guests it was local costume."
+      },
+      {
+        "id": 4551,
+        "line": "June plants cloths in my pockets. I have stopped emptying them at work."
+      }
+    ]
+  },
+  {
+    "id": 4551,
+    "bio": "June is three and conducts the Orme household like a small, deaf orchestra. Her favourite game is hiding cloths and spoons, and her fathers have surrendered to finding them inside cushions and coat pockets.",
+    "life": [
+      "I am June. I am three. Papa says I am three and a half. He is wrong.",
+      "Papa spoon is in the cushion. Do not sit there.",
+      "Daddy pockets have cloths. I put them there. He finds them and laughs.",
+      "Noodles are too hot until they are not. I wait by blowing."
+    ],
+    "island": [
+      "The beach is a big bath. I dig in it and find other people's buckets."
+    ],
+    "friend": [
+      "I hid Papa's apron. Now he wears a towel. It is funny every time.",
+      "Jamal has a boat sound. I make it frowny."
+    ],
+    "secret": "I hide the spoons because forks are too pointy to be friends.",
+    "ties": [
+      {
+        "id": 4549,
+        "line": "Papa shouts at the printer. The printer is shy now."
+      },
+      {
+        "id": 4550,
+        "line": "Daddy finds cloths in his pockets and says surprise. Every time."
+      }
+    ]
+  },
+  {
+    "id": 4552,
+    "bio": "Willa Gant runs the desk at Northgate Hotel and knows which guests steal towels by the extra puff in their luggage. Her sons Pavel and Jonas test every rule she makes within the hour, like cats with clipboards.",
+    "life": [
+      "I run a hotel desk. Guests lose keys they swear were never given keys.",
+      "Pavel tests rules. Jonas obeys them loudly. I supervise the collision.",
+      "Noor Yildiz got oranges from me once at the hospital gate because she looked hungry through a fence.",
+      "I can tell a stolen towel by how a suitcase sits on the scale."
+    ],
+    "island": [
+      "Sandpiper Beach hotels are factories for sunburnt people asking where the sea went at night.",
+      "Northgate guests believe the pier closes. It does not. The sea keeps its own hours."
+    ],
+    "friend": [
+      "I once returned a guest's wedding ring found in a pillow. He thought I had hidden it. He apologised.",
+      "I want one night shift where nobody asks for a room with a sea view from a landlocked floor."
+    ],
+    "secret": "I keep a drawer of lost property that never gets claimed and I have named the umbrellas after exes.",
+    "ties": [
+      {
+        "id": 4553,
+        "line": "Pavel has my temper in miniature. The hotel staff call him small management."
+      },
+      {
+        "id": 4554,
+        "line": "Jonas obeys my rules at volume. Pavel breaks his at volume. Balance."
+      },
+      {
+        "id": 4541,
+        "line": "Gwen Castellan once found me a guest's lost child in the atlas aisle. I owe her cake."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Northgate desk, Willa speaking. Yes, the towels are counted. No, I will not say how many.",
+          "A guest says her necklace was in her room and now it is not. She is calm, which frightens me."
+        ]
+      },
+      {
+        "lines": [
+          "If staff went in, I need to know before I write anything down.",
+          "If I write it down now, the hotel lawyers will want names by morning."
+        ],
+        "choices": [
+          {
+            "say": "Write it down now, exactly as told.",
+            "reply": [
+              "Exactly as told. Good discipline. I will copy it twice and keep one copy where guests cannot steal it."
+            ],
+            "fx": {
+              "trust": 0.02
+            }
+          },
+          {
+            "say": "Check the room records first.",
+            "reply": [
+              "Records first, then writing. That is slower and safer. The guest will stand with me at the desk and watch."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "The necklace turned up sewn into the hem of her coat, where she puts things on planes.",
+          "I wrote it down anyway. Pavel saluted the coat. Jonas filed the incident under solved and went to lunch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4553,
+    "bio": "Pavel is six, quick-tempered, and self-appointed inspector of his mother's hotel lobby. He has found three lost keys under plants and one wedding ring in a cushion, and treats every find as evidence.",
+    "life": [
+      "I am Pavel. I am six. The lobby is my patrol route.",
+      "I found a key under the fern. Evidence. Mum said good searching and meant it.",
+      "Jonas obeys Mum's rules. I test if they are real rules.",
+      "The towel count is a secret game and I am winning."
+    ],
+    "island": [
+      "The hotel lobby smells of polish and wet coats. I know every chair that wobbles."
+    ],
+    "friend": [
+      "I found a guest's key under a plant. Mum said good searching. I gave it back like evidence.",
+      "When I am cross I count the chairs. There are many chairs to be cross at."
+    ],
+    "secret": "I am scared of the lift making its thinking noise, so I take stairs and pretend I chose to.",
+    "ties": [
+      {
+        "id": 4552,
+        "line": "Mum counts towels. I count lost things. We are both busy looking down."
+      },
+      {
+        "id": 4554,
+        "line": "Jonas told on me to Mum. I told on him to the chairs."
+      }
+    ]
+  },
+  {
+    "id": 4554,
+    "bio": "Jonas is seven and treats his mother's hotel rules as weather: he reports them accurately and dresses for them. He owes Pavel a borrowed marble and speaks about the debt like a man at a tribunal.",
+    "life": [
+      "I am Jonas. I borrowed Pavel's marble. I will return it. Debts have dates.",
+      "Mum's rules are like rain. You do not argue with rain, you wear a coat.",
+      "I like the police because they write things down. I write things down too.",
+      "Pavel breaks rules to see if they crack. Mine do not crack. I checked."
+    ],
+    "island": [
+      "The Northgate lobby has one chair that squeaks in the key of trouble. I avoid it.",
+      "Sandpiper Beach rain makes hotel guests invent indoor games. I watch."
+    ],
+    "friend": [
+      "I keep my marbles in a tin with names scratched on. Pavel's is called Debtor.",
+      "I want a notebook for debts, but Pavel says notebooks are for spies."
+    ],
+    "secret": "I lost Pavel's marble twice and found it both times. The second time I kept a spare identical marble for emergencies.",
+    "ties": [
+      {
+        "id": 4552,
+        "line": "Mum says debts have dates. Pavel says debts have teeth."
+      },
+      {
+        "id": 4553,
+        "line": "Jonas owes me a marble and talks about it like a court case. I lent it to annoy him."
+      }
+    ]
+  },
+  {
+    "id": 4555,
+    "bio": "Omar is nineteen, washes noodles at Lantern Noodles, and owes his sister Bea money for a car he drives too fast past the pier. He waves at police because he likes being waved at back.",
+    "life": [
+      "I wash bowls at Lantern and owe Bea for petrol she bought when I was broke.",
+      "I drive fast on the coast road and slow near schools. Bea checks my speed by the door slam.",
+      "My brother people at the shop call me Omar the Second, which I hate and also enjoy.",
+      "I want a car that does not need Bea's money in its tank like a second driver."
+    ],
+    "island": [
+      "Sandpiper Beach at night is one string of lights and everyone driving too slowly to look at them.",
+      "The pier ice cream queue at midnight tells you everything about holiday logic."
+    ],
+    "friend": [
+      "I once delivered noodles to a hotel room and stayed to watch the guest eat because he looked lonely.",
+      "I am paying Bea back in bowls washed extra. She says bowls are not legal tender."
+    ],
+    "secret": "I owe Bea more than I say because the car repairs were my fault entirely, and she already suspects.",
+    "ties": [
+      {
+        "id": 4556,
+        "line": "Bea lends money and keeps the dates written down in her head like a calendar that hates me."
+      }
+    ]
+  },
+  {
+    "id": 4556,
+    "bio": "Bea works the Northgate desk and keeps her brother Omar's debts in a mental calendar she never lets him forget. She waves at officers because one once walked her home when the bus did not come.",
+    "life": [
+      "I work Northgate nights and lend Omar petrol money I should not lend.",
+      "Omar drives like the road is apologising to him. It is not.",
+      "A police officer walked me home one winter when the bus vanished. I wave ever since.",
+      "I keep guest keys sorted by the sound they make in a pocket."
+    ],
+    "island": [
+      "Sandpiper Beach hotel nights are mostly ringing phones and lost shoes.",
+      "The sea at Northgate sounds different depending on the tide boards in the lobby."
+    ],
+    "friend": [
+      "I once hid Omar's car keys in the hotel safe for his own good. He found them by asking the safe.",
+      "I want Omar to earn enough that my calendar of his debts can retire."
+    ],
+    "secret": "I lent Omar money that was earmarked for my driving test, and told him it was savings. It was not.",
+    "ties": [
+      {
+        "id": 4555,
+        "line": "Omar owes me dates I could recite. He pays in washed bowls and apologies."
+      }
+    ]
+  },
+  {
+    "id": 4557,
+    "bio": "Kenji is seventy-one, retired above the Gannet Fish Bar, and still corrects Soren Orme's knife grip from the doorway. His temper is famous, but he leaves chips for the boy who sweeps outside.",
+    "life": [
+      "I fried fish for forty years. My hands know the oil before my eyes do.",
+      "Soren cuts onions like he is angry at them. I tell him every week. He improves yearly.",
+      "Dov Hask comes by to show me his schoolwork. He pretends it is spying.",
+      "I am retired and still up at five. The sea does not retire either."
+    ],
+    "island": [
+      "Sandpiper Beach gulls retired nobody. They work harder than ever.",
+      "The Gannet smells the same as it did in 1985. That is a comfort and a warning."
+    ],
+    "friend": [
+      "I once chased a gull with a broom for stealing a customer's plaice. The customer applauded.",
+      "I want my old fryer spotless so the young ones feel watched by someone who loved it."
+    ],
+    "secret": "I cannot taste salt properly since the winter illness, so Uma seasons my food and I pretend I do not notice.",
+    "ties": [
+      {
+        "id": 4558,
+        "line": "Uma seasons my chips and my temper. One of us needed it more."
+      },
+      {
+        "id": 4549,
+        "line": "Soren grips his knife wrong. I have told him. He will learn or retire wrong."
+      }
+    ]
+  },
+  {
+    "id": 4558,
+    "bio": "Uma is seventy-three and drives the Jensens' small car only to places with parking she has surveyed in advance. She seasons Kenji's food quietly and keeps the survey notes in the glovebox like maps of a safer country.",
+    "life": [
+      "I drive to places with parking I have already looked at. That is most of my driving philosophy.",
+      "Kenji cannot taste salt since his illness. I season everything and say nothing.",
+      "Petra Castellan brings me cuttings. I bring her fried potatoes. Trade is trade.",
+      "My glovebox has parking maps going back ten years. Kenji calls them my atlas of cowardice. He is wrong."
+    ],
+    "island": [
+      "Sandpiper Beach has exactly four car parks that relax me. I will not name them.",
+      "Hotel guests park across two spaces and call it confidence."
+    ],
+    "friend": [
+      "I once drove Kenji home from hospital in second gear the whole way because first felt rude.",
+      "I want one summer where Kenji eats a chip and tastes the salt I put there."
+    ],
+    "secret": "The parking surveys are because I reversed into a fountain in 2019. I have never told Kenji the fountain part.",
+    "ties": [
+      {
+        "id": 4557,
+        "line": "Kenji pretends not to notice extra salt. I pretend not to notice him pretending."
+      }
+    ]
+  },
+  {
+    "id": 4559,
+    "bio": "Vera packs food at Greyline Foods on Copper Row and comes home with her sleeves smelling faintly of cardboard and oranges. Her three children Dov, Zane and Clara negotiate the house like treaty powers.",
+    "life": [
+      "I pack crates at Greyline. Speed is a kindness to people who eat.",
+      "Clara is seventeen and already manages us. Dov and Zane are junior ministers without portfolios.",
+      "My hands smell of cardboard at night. Bilal says it is perfume for packers.",
+      "I want one evening meal where nobody negotiates dessert like a border dispute."
+    ],
+    "island": [
+      "Copper Row food smells travel to Sandpiper and make the beach hungrier.",
+      "Winter buses from Copper Row arrive smelling of warm bread and wet wool."
+    ],
+    "friend": [
+      "I once packed a whole crate wrong and labelled it oranges. It was potatoes. Bilal ate potatoes for pride.",
+      "I want Clara to let someone else be in charge of a subject for once."
+    ],
+    "secret": "I slipped a damaged crate home once and fed the street from it for a week. Nobody asked. I think about it still.",
+    "ties": [
+      {
+        "id": 4560,
+        "line": "Bilal comes home smelling of hotel soap. I come home smelling of crates. We are balanced."
+      },
+      {
+        "id": 4561,
+        "line": "Dov salutes patrol cars and reports the weather like headquarters. He is thirteen going on admiral."
+      },
+      {
+        "id": 4562,
+        "line": "Zane salutes them too and then questions the salute. Both boys. Every evening."
+      },
+      {
+        "id": 4563,
+        "line": "Clara manages the house. I let her, then reorganise one drawer to remind everyone who pays."
+      }
+    ]
+  },
+  {
+    "id": 4560,
+    "bio": "Bilal carries bags and settles bills at the Marram Hotel, and owes money he discusses with Vera in whispers after the children sleep. He drives carefully and waves at police, which Clara finds embarrassing and Dov finds glorious.",
+    "life": [
+      "I work the Marram desk. Guests ask for the sea from rooms facing the car park.",
+      "Vera and I whisper about money after ten. The children hear through walls shaped like ears.",
+      "I drive like a chauffeur for other people's weddings. Slow is a compliment there.",
+      "Dov salutes patrol cars. I wave. Clara pretends not to know us."
+    ],
+    "island": [
+      "Marram Hotel guests believe Sandpiper Beach starts at their window. It starts further down, where the wind is.",
+      "Hotel soap theft funds half the gift shops on the promenade, I swear."
+    ],
+    "friend": [
+      "I once lent a guest my own tie for a wedding photo. He returned it three years later with a thank-you card.",
+      "I want the money whispers to become ordinary talk again, out loud, at breakfast."
+    ],
+    "secret": "The money I owe is smaller than Vera fears and larger than I admit. The truth is in the middle, where my pride lives.",
+    "ties": [
+      {
+        "id": 4559,
+        "line": "Vera smells of crates, I smell of hotel soap. The children have stopped commenting."
+      },
+      {
+        "id": 4561,
+        "line": "Dov's salutes are military. Mine are waving from a man who carries luggage."
+      }
+    ]
+  },
+  {
+    "id": 4561,
+    "bio": "Dov is thirteen and knows every dog on Nettle Lane by its bark through a wall. He runs the household weather reports like a coastguard station, and the dog census is his second, unofficial duty.",
+    "life": [
+      "I am Dov. I report patrol cars passing. Number seven today. It is a good day.",
+      "Clara manages the house. I manage the street. Zane manages snacks.",
+      "Mum packs oranges at Greyline. I aspire to pack weather forecasts.",
+      "Biscuit the spaniel barks twice at the gate. That is post. I answer reports by dog before people."
+    ],
+    "island": [
+      "Nettle Lane gets the beach wind and the patrol cars both. I track both."
+    ],
+    "friend": [
+      "I once timed a patrol car round the block. Eleven minutes. I told Dad. He timed me telling him.",
+      "I want a proper logbook with ruled pages for the street. Clara says no ruled tyranny."
+    ],
+    "secret": "I can tell Biscuit from the new greyhound two streets over without looking. I have never told Zane. Some knowledge is for lanes, not brothers.",
+    "ties": [
+      {
+        "id": 4559,
+        "line": "Mum's crates smell of oranges at the door. Dov one approves of the whole arrangement."
+      },
+      {
+        "id": 4560,
+        "line": "Dad waves. I nod. We are a very disciplined family."
+      },
+      {
+        "id": 4562,
+        "line": "Zane questions my nods. He questions everything with his mouth full."
+      },
+      {
+        "id": 4563,
+        "line": "Clara runs the house. I run the street outside it. Borders are respected."
+      }
+    ]
+  },
+  {
+    "id": 4562,
+    "bio": "Zane is twelve and the Hask family's designated doubter, questioning patrol salutes, weather reports and Clara's house rules with equal energy. He and Dov are brothers who treat the front step like a debating chamber.",
+    "life": [
+      "I am Zane. I question the nods, the salutes and the soup. Soup most of all.",
+      "Dov counts patrol cars. I count how many times Dov counts them.",
+      "Clara rules the house. I rule dessert negotiations, unofficially.",
+      "Dad waves at police. I wave too, but slower, to show thinking."
+    ],
+    "island": [
+      "Our lane gets every beach wind and every lost tourist. I direct both."
+    ],
+    "friend": [
+      "I once convinced Dov his nod was illegal. He stopped nodding for a day and Zane noticed immediately.",
+      "I want a subject Clara cannot schedule, like clouds, which nobody can manage."
+    ],
+    "secret": "I question everything because last term I agreed with Clara about a homework date and got it wrong in front of the class. Agreement has a burn pattern.",
+    "ties": [
+      {
+        "id": 4559,
+        "line": "Mum packs crates all day and still finds time to settle our arguments with oranges."
+      },
+      {
+        "id": 4561,
+        "line": "Dov nods at patrol cars. I slow-wave. We are both correct and both wrong."
+      },
+      {
+        "id": 4563,
+        "line": "Clara schedules my life. I schedule dessert. Peace talks continue nightly."
+      }
+    ]
+  },
+  {
+    "id": 4563,
+    "bio": "Clara is seventeen, eldest of the Hask children, and runs the Nettle Lane house with a clipboard energy her parents tolerate and her brothers resent. She keeps the family's evening plans in her head and pretends she does not enjoy it.",
+    "life": [
+      "I am the eldest. Management is not a choice, it is a birth order.",
+      "Dov reports the street. Zane questions it. I make sure both eat dinner inside it.",
+      "Mum packs food for a city. I pack expectations for a household. Ours is harder.",
+      "Sana Pell at Lantern Noodles slipped me extra extra. I accepted it like a diplomat."
+    ],
+    "island": [
+      "Sandpiper Beach wind rearranges our street every night like furniture.",
+      "The pier lights make our lane look tidier than it is. I approve."
+    ],
+    "friend": [
+      "I once reorganised Mum's kitchen drawers by frequency of shouting. Dad opened the wrong one for a month.",
+      "I want one week where I am not needed, to find out if I like it."
+    ],
+    "secret": "I keep the family schedule because I am scared that if I stop, the house stops too, and Mum notices I am tired.",
+    "ties": [
+      {
+        "id": 4559,
+        "line": "Mum lets me run the house, then moves one drawer. Negotiations."
+      },
+      {
+        "id": 4560,
+        "line": "Dad whispers money talk after ten. I hear it anyway and do the sums in my head."
+      },
+      {
+        "id": 4561,
+        "line": "Dov's street reports are accurate. I use them for bus timing."
+      },
+      {
+        "id": 4562,
+        "line": "Zane negotiates dessert like a treaty. I sign nothing without witnesses."
+      }
+    ]
+  },
+  {
+    "id": 4564,
+    "bio": "Oona serves at Tideline Cafe and has run the counter since before the awning had a colour. She waves at police because two of them helped her move a freezer, and she remembers debts of kindness longer than anyone.",
+    "life": [
+      "I have served coffee at Tideline since the cups were chipped in a particular way.",
+      "Police helped me haul a freezer once. I wave at their van ever since, freezer debt paid in waves.",
+      "Ines Pell comes in with her mothers and orders toast cut into soldiers. I oblige.",
+      "My knees complain about the counter height every morning. I complain back."
+    ],
+    "island": [
+      "Tideline Cafe sits where the beach wind hits first, so regulars huddle like penguins with mugs.",
+      "Sandpiper Beach mornings belong to bakers, bin men and widows with dogs."
+    ],
+    "friend": [
+      "I once gave a lost tourist a free breakfast because his map was upside down for an hour.",
+      "I want a stool behind the counter that is not also a storage shelf."
+    ],
+    "secret": "I keep the freezer-helping officers' coffee free and have never told my manager. The ledger in my head balances.",
+    "ties": [
+      {
+        "id": 4624,
+        "line": "Ines Pell wants toast soldiers. I make extra soldiers for luck."
+      }
+    ]
+  },
+  {
+    "id": 4565,
+    "bio": "Rafi carries trays at Lantern Noodles and owes money to a cousin he avoids at family lunches by hiding behind the serving hatch. He is twenty-nine going on thirty-five when rent is due.",
+    "life": [
+      "I carry trays at Lantern and run from my cousin's loan questions at lunch.",
+      "Soren shouts at the printer. I shout at the trays. Amit shouts at nobody, which is worse.",
+      "I want a bicycle that costs less than my debt and looks like it cost more.",
+      "My tray squeaks one wheel on the turn by the counter. Customers tap along before the food arrives. Timing, accidental."
+    ],
+    "island": [
+      "Lantern Noodles steam makes Ropewalk Road smell like a holiday that somebody else is having.",
+      "Sandpiper Beach tourists follow the smell of noodles like it is a lighthouse."
+    ],
+    "friend": [
+      "I once served a table their food, my cousin's food, and received praise for cooking I did not do.",
+      "I want to repay the cousin in cash, in public, so lunch can be lunch again."
+    ],
+    "secret": "I borrowed to fix a bicycle that was stolen the next week, from the rack outside the very shop I owe. The debt is for a ghost bike I still describe as nearly mine, wheel by wheel.",
+    "ties": [
+      {
+        "id": 4463,
+        "line": "Esme Halloran gets my trays when the noodle queue bends round the counter. She steadies the bend."
+      }
+    ]
+  },
+  {
+    "id": 4566,
+    "bio": "Zane pours coffee at Tideline Cafe and studies the regulars like weather systems he intends to marry into. His partner Esme at the Northgate Hotel keeps his calendar, his temper and his better opinions.",
+    "life": [
+      "I pour coffee at Tideline and remember orders nobody admits to having.",
+      "Esme keeps my week in order. I keep her coffee refills honest.",
+      "Rafi Zeller senior judges my latte art from a distance of fifty years.",
+      "I want a cafe of my own with stools that do not wobble in Morse code."
+    ],
+    "island": [
+      "Tideline regulars change with the tide boards in the window.",
+      "Sandpiper Beach cafes live on people killing time beautifully."
+    ],
+    "friend": [
+      "I once made a swan in latte foam for a child. She cried. I made a smaller, sadder swan.",
+      "I want Esme to stop lending money to people at the hotel who call it expenses."
+    ],
+    "secret": "I cannot draw a swan either. The foam swan was Esme's, and I took the credit like a villain in a small play.",
+    "ties": [
+      {
+        "id": 4567,
+        "line": "Esme runs my calendar, my temper and my cafe dreams. I run the milk steamer."
+      }
+    ]
+  },
+  {
+    "id": 4567,
+    "bio": "Esme fields guests at the Northgate Hotel with a quick temper she spends on luggage trolleys and apologetic men. She owes money she keeps in a locked drawer at work, and likes police who return lost property quickly.",
+    "life": [
+      "I am quick-tempered at the Northgate desk and slow to forgive a trolley with a grudge.",
+      "Zane pours my coffee before I ask. Romance is a refill, daily.",
+      "Gwen Castellan at Tolland Books lends me novels with the good bits marked by a ribbon.",
+      "I owe money and I will say it plainly. I borrowed badly and I am repaying monthly."
+    ],
+    "island": [
+      "Northgate guests pack the good towels first, as if the beach will check.",
+      "Sandpiper Beach hotels run on staff pretending the corridors are shorter than they are."
+    ],
+    "friend": [
+      "I once chased a guest's runaway suitcase down the promenade in hotel shoes. She applauded slowly.",
+      "I want a desk shift with no weddings, no complaints and one honest trolley."
+    ],
+    "secret": "The money I owe is to my own sister, and I keep the repayments in an envelope addressed to her in my work bag.",
+    "ties": [
+      {
+        "id": 4566,
+        "line": "Zane steams milk for my temper. It works. Do not tell the guests."
+      },
+      {
+        "id": 4541,
+        "line": "Gwen marks the good pages with ribbons. I trust her taste with my life."
+      }
+    ]
+  },
+  {
+    "id": 4568,
+    "bio": "Leila drives for the Blue Door Bar runs and has shared a name, a roof and a life with another Leila Marsh for longer than the neighbours can comfortably count. She drives the late pickups and keeps the quieter Leila's secrets in the glovebox of her memory.",
+    "life": [
+      "I drive pickups for Blue Door. People sing in my car. I let them, once only.",
+      "My Leila and I share a name and a flat above Harrow Kebab. Neighbours sort us by shoe squeak.",
+      "Zane Hask asks me about driving. I ask him about questions. We are even.",
+      "I keep a spare phone charged for stranded regulars with dead batteries and louder pride."
+    ],
+    "island": [
+      "Sandpiper Beach nights smell of rain on hot pavement and other people's holidays ending.",
+      "Blue Door regulars believe the last driver home is a public service. I am that service most Fridays."
+    ],
+    "friend": [
+      "I once drove a man home who serenaded the streetlights. I joined in for one verse and denied it after.",
+      "I want my other Leila to sleep past sunrise one morning without the factory whistle doing it for her."
+    ],
+    "secret": "When we were younger people assumed we were sisters and we let them, because sisters got fewer questions than partners.",
+    "ties": [
+      {
+        "id": 4569,
+        "line": "My Leila leaves for Greyline before I get home. We pass notes by the kettle."
+      },
+      {
+        "id": 4562,
+        "line": "Zane Hask questions everything with his mouth full. I answer with the window down."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "You want a lift or a story? Drivers here give both, badly timed.",
+          "My other Leila's factory shift changed this week. Now we miss each other by minutes at the door."
+        ]
+      },
+      {
+        "lines": [
+          "She leaves a note by the kettle. I leave one by her boots. We are dating our notes more than each other.",
+          "A regular asked me to drive him past his own house slowly, twice. I did. I say nothing about addresses."
+        ],
+        "choices": [
+          {
+            "say": "Tell her about the notes.",
+            "reply": [
+              "By the kettle? She will laugh and then she will move the notes to my pillow. That is worse and better."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          },
+          {
+            "say": "Keep the note system secret a while.",
+            "reply": [
+              "Secret a while. Fine. The boots will get the news first, then my Leila. That is our order of government."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "She moved a note to my pillow that night. It said: driving home, kiss the kettle for me.",
+          "We still miss each other by minutes some mornings. Now the minutes have drawings on them, and the drawings are terrible and kept."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4569,
+    "bio": "Leila Marsh the factory Leila packs at Greyline Works and rises before the gulls finish arguing. She and her Leila keep notes for each other by the kettle and boots, a system the neighbours have stopped trying to understand or improve.",
+    "life": [
+      "I pack at Greyline Works. My shift ends when the beach wakes up.",
+      "My Leila drives nights. We leave notes by the kettle and boots like two people furnishing a house with paper.",
+      "Zane Hask next door questions my lunch. I answer honestly: yesterday's rice, today's defiance.",
+      "I want one dawn where I watch the sea instead of the factory gate clock."
+    ],
+    "island": [
+      "Copper Row wakes at four and Sandpiper Beach pretends to wake at nine. Both are performing.",
+      "Greyline workers know which bus driver lets them nap two stops past home."
+    ],
+    "friend": [
+      "I once packed my own lunch twice by mistake and ate both. My Leila called it a promotion.",
+      "I want the note system to include drawings. Her drawings are terrible. I want them anyway."
+    ],
+    "secret": "I keep every note my Leila has left, folded in a tin, including the angry one about milk in 2019.",
+    "ties": [
+      {
+        "id": 4568,
+        "line": "My Leila drives the night home. I leave the notes. We meet in the middle at the kettle."
+      }
+    ]
+  },
+  {
+    "id": 4570,
+    "bio": "Amara packs food at Copper Row Foods and carries the Yildiz household calendar in her head, including Kofi's debts, Oona's exams and Tomas's patrol-car sightings. She keeps a spare house key in a jam jar in the fridge.",
+    "life": [
+      "I pack food at Copper Row and count other people's appetites professionally.",
+      "Kofi borrows optimism. I lend him lists. Oona does her exams. Tomas does his reports.",
+      "Clara Lind next door brings me cuttings I never plant. I keep them alive out of politeness.",
+      "The spare key lives in the fridge in a jam jar. Burglars who want jam are welcome to jail, I mean jam."
+    ],
+    "island": [
+      "Copper Row smells of warm packaging and shift endings at the same hour every day.",
+      "Sandpiper Beach is where Copper Row money goes on holiday exactly once a year."
+    ],
+    "friend": [
+      "I once labelled a crate of plums as pears to spite a supervisor. He ate them bravely.",
+      "I want Kofi to bring the money conversation to the table before Tomas brings patrol news."
+    ],
+    "secret": "The jam jar key has been duplicated by Oona, who found it opening the jar and said nothing for a week.",
+    "ties": [
+      {
+        "id": 4571,
+        "line": "Kofi owes money and optimism in about equal measure. I lend him lists instead."
+      },
+      {
+        "id": 4572,
+        "line": "Oona found the fridge key jar. She said nothing for a week, which is her way of auditing me."
+      },
+      {
+        "id": 4573,
+        "line": "Tomas reports patrol cars like weather. I report his dinner readiness like a town crier."
+      },
+      {
+        "id": 4537,
+        "line": "Clara Lind brings cuttings for a garden I do not own. I keep them in water out of respect."
+      }
+    ]
+  },
+  {
+    "id": 4571,
+    "bio": "Kofi carries luggage at the Kittiwake Hotel and owes money he borrowed for a car repair that made the car worse. Amara lends him lists, Oona audits him, and Tomas reports the police van passing as if it were taking him away for debt.",
+    "life": [
+      "I carry bags at Kittiwake. Guests tip in coins from countries I cannot pronounce.",
+      "I owe money for a car fix that made a new noise in harmony with the old one.",
+      "Amara lends me lists. Oona audits my pockets. Tomas narrates patrol cars like a thriller.",
+      "I want to repay the debt before Tomas writes a sequel about the bailiffs."
+    ],
+    "island": [
+      "Kittiwake guests leave Sandpiper Beach sand in every corridor and call it souvenir.",
+      "Hotel luggage carts have squeak patterns. I know the sad tune by heart."
+    ],
+    "friend": [
+      "I once returned a guest's false teeth found in a lobby plant. He thanked me like I had found treasure.",
+      "I want the car to make no new noises before I pay for the old ones."
+    ],
+    "secret": "I borrowed the repair money partly from Oona's savings envelope and put it back with extra, but I have not told Amara.",
+    "ties": [
+      {
+        "id": 4570,
+        "line": "Amara's lists are stricter than the bank's. I obey the lists."
+      },
+      {
+        "id": 4572,
+        "line": "Oona audits my pockets evening by evening. She is seventeen and merciless."
+      },
+      {
+        "id": 4573,
+        "line": "Tomas reports the van like it is coming for my debt. It is not. Probably."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Kittiwake desk, Kofi carrying. The luggage goes up, the debts go down, eventually.",
+          "A guest gave me a banknote to change for the taxi and then left before I could return the coins."
+        ]
+      },
+      {
+        "lines": [
+          "Amara says find the guest. The hotel says log the cash. Both cannot be the first thing.",
+          "Tomas has started reporting the hotel van like a patrol car. I have told him hotels also log things."
+        ],
+        "choices": [
+          {
+            "say": "Log the cash with the hotel first.",
+            "reply": [
+              "Logged first. That is the Kittiwake way and Amara's way, which are the same way."
+            ],
+            "fx": {
+              "trust": 0.02
+            }
+          },
+          {
+            "say": "Find the guest before logging.",
+            "reply": [
+              "Find the guest first. Amara will say I chased coins over duty. She may be right, but the guest paid for his taxi already in his own mind."
+            ],
+            "fx": {
+              "stress": -3
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "The guest came back for his coins two days later, laughing, and tipped me for the keeping of them.",
+          "I logged the tip against my debt in Amara's list book. Oona audited it and allowed it. Tomas reported the whole affair as a van-free success."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4572,
+    "bio": "Oona is seventeen, daughter of Amara and Kofi, and audits her father's pockets with the focus of a customs officer. She found the family's spare key in a fridge jam jar and kept the discovery for a week to watch her parents cope.",
+    "life": [
+      "I am Oona. I audit Dad's pockets for debt receipts and spare change honesty.",
+      "Mum's spare key is in a fridge jam jar. I knew for a week before saying. Power is quiet.",
+      "Tomas reports patrol cars. I report Dad's spending. We are a family of correspondents.",
+      "School wants me calm about exams. I am calm. I am also ready to leave this island and return loudly."
+    ],
+    "island": [
+      "Our street hears the beach before it sees it, through money talks and wind.",
+      "Sandpiper Beach holidays make school term feel like a waiting room with better wallpaper."
+    ],
+    "friend": [
+      "I once found Dad's receipt inside a shoe and returned it like evidence at a tribunal. He fined me cake.",
+      "I want a bedroom door that locks and a brother who does not narrate the lock."
+    ],
+    "secret": "I replaced the key jar's lid twice so it would look untouched. I am the burglar of my own house, in a manner of speaking.",
+    "ties": [
+      {
+        "id": 4570,
+        "line": "Mum's fridge key jar is the worst hiding place on the island. I improved it by silence."
+      },
+      {
+        "id": 4571,
+        "line": "Dad's pockets are an archive. I am its unpaid librarian."
+      },
+      {
+        "id": 4573,
+        "line": "Tomas reports patrol cars. I report his reports. Balance in the family."
+      }
+    ]
+  },
+  {
+    "id": 4573,
+    "bio": "Tomas is fourteen and reports every patrol car on his Sandpiper street as if dispatch were waiting for a boy with a notebook in his head. His father Kofi owes money, which Tomas treats as a subplot in the patrol reports.",
+    "life": [
+      "I am Tomas. Patrol car passed at 4:12. Silver. I am the street's early warning system.",
+      "Dad owes money. I report the van anyway. Fair is fair.",
+      "Oona audits Dad's pockets. I audit the street. Between us, the house is covered.",
+      "Mum packs food at Copper Row. I pack reports. We both label things."
+    ],
+    "island": [
+      "Sandpiper Beach patrol routes go past the hotels first, then our street, then the pier toilets. Order matters.",
+      "The sea wind carries sirens further than they ought to travel. Tomas knows this."
+    ],
+    "friend": [
+      "I once reported a patrol car that was actually a taxi with a roof sign. Dad still teases me.",
+      "I want a real notebook with ruled pages. Oona says ruled pages are tyranny. She is wrong about most things except pockets."
+    ],
+    "secret": "I practise my patrol reports out loud when the house is empty so my voice sounds like dispatch, not a boy.",
+    "ties": [
+      {
+        "id": 4570,
+        "line": "Mum labels crates at work and dinner at home. I label patrol cars. We understand each other."
+      },
+      {
+        "id": 4571,
+        "line": "Dad's debt is a subplot. The van is the main story. I am fair about it."
+      },
+      {
+        "id": 4608,
+        "line": "Quinn Venn at Pebble Shoes waved at me once when I reported a van. I recorded it as friendly."
+      }
+    ]
+  },
+  {
+    "id": 4574,
+    "bio": "Elif works the fishing boats at Greyline in Saltwick and drives home smelling of diesel and gulls. Her partner Cato carries cases at the Halyard Hotel, and their twins Cato and Bea argue over whose name gets said first at bath time.",
+    "life": [
+      "I work boats at Saltwick. My hands know rope burns by their first names.",
+      "Cato at the Halyard carries cases and comes home smelling of polish and tips.",
+      "The twins fight about which Cato they are. Bea settles it by shouting Bea.",
+      "I drive the coast road home and sing to stay awake, very badly, on purpose."
+    ],
+    "island": [
+      "Saltwick boats leave before Sandpiper Beach wakes up and the gulls know it.",
+      "The drive home passes hotels full of people asleep at noon in the sun."
+    ],
+    "friend": [
+      "I once brought home a lobster for a neighbour's birthday and it escaped into his bath. He kept it.",
+      "I want a bath time where both children swim in the same direction."
+    ],
+    "secret": "I sing badly on the drive to stay awake, and Bea has started singing better already from the back seat broadcasts.",
+    "ties": [
+      {
+        "id": 4575,
+        "line": "Cato carries cases all day and still lifts the twins like luggage at the door."
+      },
+      {
+        "id": 4576,
+        "line": "Small Cato claims the name Cato. Big Cato lets him, mostly."
+      },
+      {
+        "id": 4577,
+        "line": "Bea settles name disputes by volume. She is three and undefeated."
+      }
+    ]
+  },
+  {
+    "id": 4575,
+    "bio": "Cato carries cases at the Halyard Hotel and shares his name with his three-year-old son, a confusion he handles by answering all instructions twice. He likes patrol officers because one once carried a case for him when his back went.",
+    "life": [
+      "I carry cases at the Halyard. Small errors in names are my whole personality now.",
+      "My son Cato answers when guests call my name. The concierge has given up on us.",
+      "A police officer carried a case for me once when my back seized. I wave at their cars ever since.",
+      "Elif drives boats home singing. The twins conduct from car seats."
+    ],
+    "island": [
+      "Halyard Hotel guests tip in foreign coins and sand.",
+      "Sandpiper Beach lobbies fill with wet coats at the first rain, like a tide coming indoors."
+    ],
+    "friend": [
+      "I once delivered a guest's instruments to the wrong room and attended the wrong rehearsal with confidence.",
+      "I want a name tag that says Big Cato, Small Cato at Home, to prevent incidents."
+    ],
+    "secret": "I practised answering to both Catos in the mirror so the twins would think it was a game. It is a game now.",
+    "ties": [
+      {
+        "id": 4574,
+        "line": "Elif sings the coast road home. I conduct the twins from the passenger seat."
+      },
+      {
+        "id": 4576,
+        "line": "Small Cato answers for me at the hotel desk. Staff have stopped correcting him."
+      },
+      {
+        "id": 4577,
+        "line": "Bea outsings us both. She is a small brass band."
+      }
+    ]
+  },
+  {
+    "id": 4576,
+    "bio": "Cato is three, son of Elif and the other Cato, and treats bath time as a naming ceremony he usually wins. He has one sock he will not surrender and a sister who shouts Bea over every dispute.",
+    "life": [
+      "I am Cato. The other Cato is Daddy. I am the first one.",
+      "Bea shouts her name. I shout mine louder in my head.",
+      "Bath is a boat. I am captain of the boat.",
+      "Daddy carry case. I carry spoon. We are workers."
+    ],
+    "island": [
+      "The beach is a big bath with cold water. I dig until I find the tap."
+    ],
+    "friend": [
+      "I hid Mummy's boat shoe. Now she wears a boot to the bath.",
+      "Bea took my sock. I took her dignity. Even."
+    ],
+    "secret": "I am only the captain because Bea wanted to be the waves.",
+    "ties": [
+      {
+        "id": 4574,
+        "line": "Mummy sings loud in the car. I sing louder in the bath."
+      },
+      {
+        "id": 4575,
+        "line": "Daddy is also Cato. Guests call and we both come. Fun."
+      },
+      {
+        "id": 4577,
+        "line": "Bea is the waves. I am boat. Deal made."
+      }
+    ]
+  },
+  {
+    "id": 4577,
+    "bio": "Bea Hask is three and settles the twin naming dispute by announcing her own name at volume. She owes no one money in grown-up terms, but the household keeps a strict account of borrowed biscuits, which she wins by eating them.",
+    "life": [
+      "I am Bea. I shout Bea so everyone knows.",
+      "Cato is my brother. He is also Cato. Confusing house.",
+      "Biscuits borrowed are biscuits eaten. That is the rule I made.",
+      "Mummy sings. I join in with more singing."
+    ],
+    "island": [
+      "The beach has cold stones. I find the warm one by sitting on all of them."
+    ],
+    "friend": [
+      "I hid Daddy's name tag. Now he is just Cato again.",
+      "Cato took my warm stone. I took his sock. Even now."
+    ],
+    "secret": "I shout Bea first because I am shy about being second in the bath.",
+    "ties": [
+      {
+        "id": 4574,
+        "line": "Mummy's singing keeps the car awake. I am the loud part."
+      },
+      {
+        "id": 4575,
+        "line": "Daddy answers to Cato twice. I answer to Bea once and win."
+      },
+      {
+        "id": 4576,
+        "line": "Cato is captain. I am waves. Waves win in the end."
+      }
+    ]
+  },
+  {
+    "id": 4578,
+    "bio": "Tomas carries cases at the Northgate Hotel and lives with Omar, who bakes bread downstairs and steals the good chair at night. Tomas keeps a spare key for Omar in his luggage trolley and pretends it is a system.",
+    "life": [
+      "I carry cases at Northgate. Omar bakes below us and the flat always smells like morning.",
+      "Omar steals the good chair by sitting in it first and reading bread books.",
+      "My spare key for Omar lives in my trolley. He knows. The chair knows.",
+      "I want a flat where bread books do not outnumber plates."
+    ],
+    "island": [
+      "Northgate guests arrive with sand in shoes that cost more than my rent.",
+      "Sandpiper Beach promenade at dawn belongs to bakers and case carriers arguing about chairs."
+    ],
+    "friend": [
+      "I once delivered a guest's golf clubs to the wrong floor and watched a man try to putt in the corridor.",
+      "I want Omar to notice the trolley key is love, not logistics."
+    ],
+    "secret": "I put Omar's name on the good chair in tape underneath, so the stealing looks official.",
+    "ties": [
+      {
+        "id": 4579,
+        "line": "Omar bakes morning into the flat. I carry the smell up in my clothes."
+      }
+    ]
+  },
+  {
+    "id": 4579,
+    "bio": "Omar bakes at Old Mill Bread and owes money for a van he drives to deliveries, a debt he pays in loaves sent to the lender's bakery by mistake every second week. He knows Rafi Grieve from the shop queue arguments about rye.",
+    "life": [
+      "I bake bread and owe money on a van that smells permanently of warm crust.",
+      "My lender gets loaves by mistake every second week. He has stopped returning them. Bread peace.",
+      "Tomas steals back the good chair by sitting in it while I knead. Chairs have politics.",
+      "Rafi Grieve argues about rye at the counter like a man defending a small country."
+    ],
+    "island": [
+      "Old Mill Bread sends smell down Ropewalk Road before the sun is properly up.",
+      "Sandpiper Beach tourists buy bread for picnics and then eat it walking home."
+    ],
+    "friend": [
+      "I once baked a loaf shaped like a customer who complained it was plain. She kept it on her shelf for a year.",
+      "I want the van debt paid so my loaves stop being diplomacy."
+    ],
+    "secret": "The van debt is smaller after a repayment I made in cash at dawn, to a man I did not recognise, who nodded like a relative.",
+    "ties": [
+      {
+        "id": 4578,
+        "line": "Tomas puts my name in tape under the good chair. He thinks I have not seen. I have seen."
+      },
+      {
+        "id": 4545,
+        "line": "Rafi defends rye like a border. I respect the passion and sell him more."
+      }
+    ]
+  },
+  {
+    "id": 4580,
+    "bio": "Gwen runs the Eastgate Minimart Old Harbour branch and drives there across the city before dawn, leaving Chloe to build things at Fennel Builders and the girls to conduct breakfast like a parliament. Her car door squeaks in a key she recognises from two streets away.",
+    "life": [
+      "I run a minimart in Old Harbour and drive there before Sandpiper wakes properly.",
+      "Chloe builds at Fennel. I build shelves. Odette builds arguments. Vera builds towers of toast.",
+      "My car squeaks before I turn the key. Neighbours know my shift by the squeak.",
+      "I want a shop where the milk never goes behind the tall cereal by itself."
+    ],
+    "island": [
+      "Eastgate at dawn smells of other people's breakfasts being decided.",
+      "Sandpiper Beach girls think the pier planks are a drum. Every morning, a drum."
+    ],
+    "friend": [
+      "I once drove a forgotten shopping bag back to a customer two streets away because her list was in it.",
+      "I want one shift where the till queue does not include a man buying only batteries and regret."
+    ],
+    "secret": "I keep a spare till key in my glovebox because I lost the shop one in a melon display in 2021 and found it again as a memorial.",
+    "ties": [
+      {
+        "id": 4581,
+        "line": "Chloe builds walls at Fennel. I build shelves at the minimart. Odette builds cases against both."
+      },
+      {
+        "id": 4582,
+        "line": "Odette conducts breakfast parliament. Vera chairs by eating the agenda."
+      },
+      {
+        "id": 4583,
+        "line": "Vera knows the squeaky car. She squeaks back to greet me."
+      },
+      {
+        "id": 4546,
+        "line": "Maren Grieve and I once argued about melons at the till. She won on colour."
+      }
+    ]
+  },
+  {
+    "id": 4581,
+    "bio": "Chloe builds at Fennel Builders in Copper Row and comes home with sawdust in her hair like a second, lighter colour. She and Gwen trade shifts and daughters Odette and Vera trade toys, shoes and grievances in a daily rotation.",
+    "life": [
+      "I build frames at Fennel. Sawdust in my hair is my other colour.",
+      "Gwen drives to Old Harbour before dawn. I leave notes on the kettle. Odette reads them wrongly on purpose.",
+      "Maren Grieve knows my girls by their arguments. I know hers by her melon opinions.",
+      "I want a wall I built to stay put when Odette leans verdicts against it."
+    ],
+    "island": [
+      "Copper Row workshops smell of cut timber and men pretending not to enjoy it.",
+      "Sandpiper Beach is where our tools go on holiday in the backs of other people's vans."
+    ],
+    "friend": [
+      "I once built a shed for a woman who kept measuring it from inside. It is her favourite room now.",
+      "I want Vera to stop communicating with Odette exclusively through stolen socks."
+    ],
+    "secret": "I keep a spirit level in my bag because doors at home keep leaning toward whichever child is winning.",
+    "ties": [
+      {
+        "id": 4580,
+        "line": "Gwen's car squeaks my mornings awake. I answer with toast. That is our marriage."
+      },
+      {
+        "id": 4582,
+        "line": "Odette reads my kettle notes aloud wrongly. Vera applauds the errors."
+      },
+      {
+        "id": 4583,
+        "line": "Vera steals socks and returns them in towers. Architecture runs in the family."
+      }
+    ]
+  },
+  {
+    "id": 4582,
+    "bio": "Odette Yoon is five and chairs the Yoon breakfast parliament from a booster cushion that serves as a throne. She has strong views on toast shapes and patrol cars, and her sister Vera is her opposition, her cabinet and her audience.",
+    "life": [
+      "I am Odette. I am five. Breakfast parliament is now in session.",
+      "Vera eats the agenda. I rule on toast triangles.",
+      "Mummy Gwen drives squeaky car. Mummy Chloe makes sawdust rainbows.",
+      "Patrol is okay if it waves. This is law."
+    ],
+    "island": [
+      "The beach near our road has one plank that sings. I step on it twice."
+    ],
+    "friend": [
+      "I made Vera a chair from cushions. She sat in it and ate my verdict.",
+      "I will lend my throne cushion if Vera returns the blue sock."
+    ],
+    "secret": "I am scared of the singing plank, so I step on it first and loudest to show it who is in charge.",
+    "ties": [
+      {
+        "id": 4580,
+        "line": "Mummy Gwen's car squeaks. I squeak the reply from the window."
+      },
+      {
+        "id": 4581,
+        "line": "Mummy Chloe's sawdust rainbows are in her hair. I want one."
+      },
+      {
+        "id": 4583,
+        "line": "Vera is opposition. She eats toast and wins every vote."
+      }
+    ]
+  },
+  {
+    "id": 4583,
+    "bio": "Vera Yoon is three and runs the Yoon household by redistribution: socks, toast and cushions move from Odette's throne to Vera's towers on a schedule only Vera understands. She greets squeaky cars and patrol cars with the same delighted shout.",
+    "life": [
+      "I am Vera. I am three and also in charge of socks.",
+      "Odette throne is cushions. I unthrone the cushions.",
+      "Squeaky car is Mummy. Patrol car is woo. Both come home.",
+      "Toast agenda is yummy. I eat it."
+    ],
+    "island": [
+      "The singing plank is Odette's. I jump it."
+    ],
+    "friend": [
+      "I hid the blue sock in Odette's cushion throne. It is a throne secret now.",
+      "Mummy Chloe sawdust is rainbow. I want rainbow hair."
+    ],
+    "secret": "I only steal socks that are already lost. The others I borrow with my feet.",
+    "ties": [
+      {
+        "id": 4580,
+        "line": "Mummy Gwen squeaks. I squeak back louder until she laughs."
+      },
+      {
+        "id": 4581,
+        "line": "Mummy Chloe builds walls. I build sock towers. Same job."
+      },
+      {
+        "id": 4582,
+        "line": "Odette chair is cushions. I am the cushion police."
+      }
+    ]
+  },
+  {
+    "id": 4584,
+    "bio": "Sana grills at Harrow Kebab and drives a battered car whose horn sounds apologetic, which she says suits Sandpiper Beach traffic. She lives with Gwen Pell above Quarry Street and trades shifts like weather fronts.",
+    "life": [
+      "I grill at Harrow Kebab. Odette Jarrow runs the pass like a harbourmaster.",
+      "Gwen Pell and I swap shifts weekly. She drives to the Copper Kettle, I grill to Harrow.",
+      "My car horn apologises before I press it. Gwen says it is family resemblance.",
+      "Uri Varga judges my kebabs silently. I judge his silence loudly."
+    ],
+    "island": [
+      "Quarry Street smells of grill smoke and laundry steam all evening.",
+      "Sandpiper Beach kebab shops are the town clock. When we close, tourists go home."
+    ],
+    "friend": [
+      "I once fed a whole bus queue during a power cut and Odette pretended it was her idea. It was.",
+      "I want a car whose horn commits to its opinions."
+    ],
+    "secret": "I practise firing orders in the car so Odette's shouting sounds familiar, not frightening, at work.",
+    "ties": [
+      {
+        "id": 4585,
+        "line": "Gwen swaps shifts with me like weather fronts. We both arrive smelling of the other's kitchen."
+      }
+    ]
+  },
+  {
+    "id": 4585,
+    "bio": "Gwen Pell pours at the Copper Kettle and drives a tidy car she waxes on Sundays like a small religion. She and Sana trade shifts, kitchens and opinions, and Gwen is writing a story about a lighthouse keeper in her head between orders.",
+    "life": [
+      "I pour at the Copper Kettle. My car gets waxed Sundays. Neighbours witness it.",
+      "Sana grills at Harrow. We swap smells and shifts. It is a marriage of kitchens.",
+      "I am writing a lighthouse story in my head. It has four chapters and no ending I like.",
+      "Dara Jarrow comes in with bookshop news. I trade her tea for plot."
+    ],
+    "island": [
+      "The Copper Kettle regulars have opinions about the pier lights that would fill a pamphlet.",
+      "Sandpiper Beach evenings end at the kettle, whatever the hotels promise."
+    ],
+    "friend": [
+      "I once served a man who wanted his tea to taste like a day at the sea. I added salt. He wept.",
+      "I want Sana to read my lighthouse story and lie kindly about chapter four."
+    ],
+    "secret": "My lighthouse keeper story is about my grandfather, and I have changed his name in every draft because I am a coward about the ending.",
+    "ties": [
+      {
+        "id": 4584,
+        "line": "Sana's horn apologises. My car shines. Between us we cover apology and vanity."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Copper Kettle, Gwen pouring. If you are writing a story, sit where the light is bad.",
+          "Sana says I should finish the lighthouse story. My sister says I should stop rewriting chapter four."
+        ]
+      },
+      {
+        "lines": [
+          "Chapter four has the keeper going down the stairs for the last time. Every ending I try sounds false.",
+          "Sana read a page and said the sea was in it. That is the whole review so far."
+        ],
+        "choices": [
+          {
+            "say": "Read her the stair scene aloud.",
+            "reply": [
+              "Aloud? Then I will hear if it limps. Sit down, officer. The kettle can wait one verse."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          },
+          {
+            "say": "Ask Sana to read it first.",
+            "reply": [
+              "Sana read a page already and said the sea was in it. That is not nothing. I will give her the stairs next."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "I read the stairs aloud and they did not limp. The keeper goes down and the lamp goes out and that is allowed.",
+          "Sana said the sea was in that too. I am on chapter five now, which is further than panic."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4586,
+    "bio": "Jamal manages cases at the Saltwind Hotel and drives his family in a car with seatbelts he checks twice, a habit from years of airport runs. His triplets Amit, Keiko and Ines were born in one night and still arrive at breakfast in formation.",
+    "life": [
+      "I manage bags at Saltwind. Guests lose passports inside their own hats.",
+      "Sana and I raised triplets. Formation breakfast is mandatory and loudly disputed.",
+      "I check seatbelts twice. The triplets check my checks. Safety is a family conversation.",
+      "Viktor Tarrant in our building borrows my trolley and returns it with apologies and coins."
+    ],
+    "island": [
+      "Saltwind Hotel guests believe the beach starts at the lobby. The lobby disagrees with towels.",
+      "Sandpiper Beach triplets at school make every register feel like a census."
+    ],
+    "friend": [
+      "I once drove a guest's wedding cake across town in my own car because the van broke. It arrived leaning.",
+      "I want one parent evening where I am not confused with the other fathers of three."
+    ],
+    "secret": "I check seatbelts twice because I once forgot once, twenty years ago, and the triplets were in the back. Nobody was hurt. I remember anyway.",
+    "ties": [
+      {
+        "id": 4587,
+        "line": "Sana pours at Blue Door. I carry at Saltwind. We meet at dinner smelling of other people's evenings."
+      },
+      {
+        "id": 4588,
+        "line": "Amit borrows my trolley manners and returns them polished. He is a good boy with hotel in his bones."
+      },
+      {
+        "id": 4589,
+        "line": "Keiko asks Clara Lind difficult questions and brings the answers home. I pretend not to listen."
+      },
+      {
+        "id": 4590,
+        "line": "Ines says little and hears everything. Formation includes her silence."
+      }
+    ]
+  },
+  {
+    "id": 4587,
+    "bio": "Sana Gant pours at the Blue Door Bar and has raised triplets Amit, Keiko and Ines with Jamal in a flat that sounds like a small station at rush hour. She knows everyone's order, including the people who claim they are only passing through.",
+    "life": [
+      "I pour at Blue Door. Regulars have orders they deny having.",
+      "Jamal and I raised triplets. Breakfast formation is at seven and nobody is excused by teenage years.",
+      "Keiko interrogates Clara Lind. Ines observes. Amit carries. Family jobs assigned by nobody.",
+      "Viktor Tarrant borrows things and returns them with coins. I accept the coins as tribute."
+    ],
+    "island": [
+      "Blue Door evenings smell of rain coats and somebody else's holiday ending.",
+      "Saltwind and Blue Door staff trade gossip through Jamal and me like a cable."
+    ],
+    "friend": [
+      "I once remembered a customer's order after fifteen years away. He cried into his glass and paid double.",
+      "I want a quiet breakfast where formation is optional and toast is not negotiated."
+    ],
+    "secret": "I keep a private list of regulars' real orders, the ones they deny, because being known is a kindness I can pour.",
+    "ties": [
+      {
+        "id": 4586,
+        "line": "Jamal checks seatbelts twice. I check glasses twice. Safety and service, one roof."
+      },
+      {
+        "id": 4588,
+        "line": "Amit is the carrier triplet. He returns borrowed coins before I ask."
+      },
+      {
+        "id": 4589,
+        "line": "Keiko asks the questions. I pour the answers into tea."
+      },
+      {
+        "id": 4590,
+        "line": "Ines is the listener. Her silence at breakfast is a scheduled event."
+      }
+    ]
+  },
+  {
+    "id": 4588,
+    "bio": "Amit Gant is seventeen, one of three, and the family's carrier: bags, messages and borrowed trolleys move through him. He is polite to hotel guests because his father Jamal taught him the lobby, and rude only to his sisters, lovingly.",
+    "life": [
+      "I am Amit, triplet one, carrier of bags and messages for the Gant formation.",
+      "Dad checks seatbelts. Mum remembers orders. Keiko asks. Ines hears. I move things.",
+      "Cato Hask at the Halyard shares my name and my lobby instincts. We confuse people professionally.",
+      "I want a job where messages are not delivered by me at breakfast volume."
+    ],
+    "island": [
+      "Our flat hears the beach through three teenagers and a television nobody chose.",
+      "Saltwind Hotel lobby is my second classroom. Guests are the curriculum."
+    ],
+    "friend": [
+      "I once carried a message from Keiko to Ines across the flat and got both answers wrong. Formation noticed.",
+      "I want my own shoes to be the ones borrowed least."
+    ],
+    "secret": "I practise porter speeches in the mirror because one day I will run a hotel desk and Keiko will audit every word.",
+    "ties": [
+      {
+        "id": 4586,
+        "line": "Dad's seatbelt checks are a liturgy. I join in loudly now."
+      },
+      {
+        "id": 4587,
+        "line": "Mum's order memory is a superpower she uses for good and gossip."
+      },
+      {
+        "id": 4589,
+        "line": "Keiko asks questions I then have to carry answers for. Triplet labour."
+      },
+      {
+        "id": 4590,
+        "line": "Ines hears my carrier reports before I make them. Spooky, triplet thing."
+      }
+    ]
+  },
+  {
+    "id": 4589,
+    "bio": "Keiko is seventeen, a Gant triplet, and conducts interviews with neighbours the way other girls conduct choirs. Clara Lind answers her questions in full sentences she then repeats at dinner for Jamal and Sana to practise listening.",
+    "life": [
+      "I am Keiko. I ask questions. Clara Lind answers them properly, which is refreshing.",
+      "Ines listens to everything first. Amit carries everything after. I am the middle event.",
+      "Mum pours at Blue Door and hears my interviews before I finish them.",
+      "I want a tape recorder for Clara, because her answers deserve archiving."
+    ],
+    "island": [
+      "Sandpiper Beach neighbours answer teenagers more honestly than adults. I exploit this.",
+      "Our street has stairs that creak in triplet rhythm. I have timed them."
+    ],
+    "friend": [
+      "I once interviewed Clara about 1962 and she talked for an hour. Mum brought tea halfway through. It was perfect.",
+      "I want school to credit interviewing as a subject. It will not. I interview the school next."
+    ],
+    "secret": "I record Clara's answers in a notebook I hide inside a hollow book, because Amit would carry it to a guest by accident.",
+    "ties": [
+      {
+        "id": 4586,
+        "line": "Dad pretends not to listen to my Clara reports. He listens with his whole face."
+      },
+      {
+        "id": 4587,
+        "line": "Mum hears interviews through walls. She is my unofficial editor."
+      },
+      {
+        "id": 4588,
+        "line": "Amit carries my questions to people. He charges in toast."
+      },
+      {
+        "id": 4590,
+        "line": "Ines hears answers before they are spoken. Triplet advantage, unfairly used."
+      }
+    ]
+  },
+  {
+    "id": 4590,
+    "bio": "Ines is the quiet Gant triplet, and her family treats her silences as scheduled broadcasts. She finishes her siblings' sentences, dates and arguments from memory, and says least at breakfast formation, where least means most.",
+    "life": [
+      "I am Ines. I listen first. That is my job in the formation.",
+      "Keiko asks. Amit carries. I remember who said what, which is power nobody voted for.",
+      "Mum pours orders. Dad checks belts. I check the room.",
+      "I want a morning where nobody says Ines heard that, because I always heard that."
+    ],
+    "island": [
+      "Our flat hears Quarry Street through the walls like a radio left on in another language.",
+      "Beach wind brings harbour sounds to our window. I know boat hours by ear."
+    ],
+    "friend": [
+      "I once finished Keiko's interview question before Clara did. Clara laughed and answered the finished version.",
+      "I want a sentence of my own that nobody repeats at dinner."
+    ],
+    "secret": "I keep a mental transcript of our flat because writing it down would make Amit carry it somewhere, and transcripts that travel become messages.",
+    "ties": [
+      {
+        "id": 4586,
+        "line": "Dad's seatbelt liturgy includes me saying checked. We have a routine. I like routines."
+      },
+      {
+        "id": 4587,
+        "line": "Mum's regulars' real orders are known to me too. I deny knowing them at home."
+      },
+      {
+        "id": 4588,
+        "line": "Amit carries my silences like luggage. He sets them down gently."
+      },
+      {
+        "id": 4589,
+        "line": "Keiko's questions reach Clara thanks to my memory of her pauses."
+      }
+    ]
+  },
+  {
+    "id": 4591,
+    "bio": "Haru Quist is sixty-seven, retired, and copies the tide table wrong on purpose on a card he tapes inside his window, so neighbours argue with the sea using his numbers instead of his debts. Bram Wray lends him patience by the hour, and Haru repays in tide arguments.",
+    "life": [
+      "I am retired and owe money I would rather discuss with chairs than people.",
+      "Bram Wray lends me patience. His partner Dov lends me leftovers. Generosity is a Wray trait.",
+      "I watch the beach from my window chair. It changes its mind every hour.",
+      "Esme Lomax tells me off for borrowing sugar I never return. She is right about the sugar."
+    ],
+    "island": [
+      "Hawthorn Street windows face the beach wind. My chair faces the argument.",
+      "Sandpiper Beach in retirement offers more weather than company. I take both."
+    ],
+    "friend": [
+      "I once paid Bram back in full and then borrowed again the same week. He laughed and made soup. I ate soup.",
+      "I want one clear month where the money conversation is only in my head, quiet."
+    ],
+    "secret": "I borrowed from Bram originally for a funeral train ticket, and have repaid more than the ticket cost in soup and help. The tide card owes him nothing. That is why I keep it wrong: the sea cannot lend me money.",
+    "ties": [
+      {
+        "id": 4610,
+        "line": "Bram lends patience by the hour. I repay in stories he pretends to enjoy."
+      }
+    ]
+  },
+  {
+    "id": 4592,
+    "bio": "Lena oversees housekeeping direction at the Marram Hotel and drives a car whose boot contains spare towels, lost-property shoes and a flower for whoever is having the worst shift. Her triplets Devi, Amit and Mira Grieve were born in one week and still communicate in formation.",
+    "life": [
+      "I run housekeeping at the Marram. Spare towels in my boot are a professional hazard.",
+      "Idris cuts hair at Juniper. The triplets arrange themselves by mood at breakfast.",
+      "Mateo Halloran hides near our corridor. I know his sock situation better than his parents do.",
+      "I keep a flower for the worst shift. It is usually mine. I give it away anyway."
+    ],
+    "island": [
+      "Marram Hotel corridors are a city of lost shoes. I patrol them.",
+      "Sandpiper Beach housekeepers know which guests watch television facing the wall."
+    ],
+    "friend": [
+      "I once returned a wedding dress lost in a laundry chute by carrying it downstairs like a bride.",
+      "I want a shift where the flower is for someone else on purpose."
+    ],
+    "secret": "The boot flower is because my first supervisor gave me one on a terrible day in 1993. I have passed it on ever since, stem to stem.",
+    "ties": [
+      {
+        "id": 4593,
+        "line": "Idris cuts hair and opinions at Juniper. I bring home both, cleaned off."
+      },
+      {
+        "id": 4594,
+        "line": "Devi is triplet one, questions ordered by height. She audits my boot flower supplies."
+      },
+      {
+        "id": 4595,
+        "line": "Amit owes money and calls it a loan from his future self. He got that from his school friends."
+      },
+      {
+        "id": 4596,
+        "line": "Mira is triplet three and says least. I read her silences like rotas."
+      }
+    ]
+  },
+  {
+    "id": 4593,
+    "bio": "Idris cuts hair at Juniper Hair on Sandpiper Beach and drives a car full of combs, capes and other people's confessions. With Lena he raised triplets who arrived in one week and have disagreed in formation ever since.",
+    "life": [
+      "I cut hair at Juniper. People confess while looking in mirrors because mirrors cannot repeat gossip.",
+      "Lena runs housekeeping. I run hair. The triplets run us both ragged on schedule.",
+      "My car holds capes for emergency haircuts. Devi once needed one before a photo.",
+      "Tomas Quist tells me my parting is news. I tell him his hat is a decision."
+    ],
+    "island": [
+      "Juniper Hair mirrors face the beach. Clients watch sunburn happen in real time.",
+      "Sandpiper Beach hairdressers hear the weather before the forecast does."
+    ],
+    "friend": [
+      "I once gave a bride a haircut at midnight in the salon because her flight left at dawn. She cried at the mirror.",
+      "I want Tomas Quist to admit his hat is a decision. We are working on it."
+    ],
+    "secret": "I still practise cuts on a mannequin head I named after my first customer, who hated every haircut and tipped anyway.",
+    "ties": [
+      {
+        "id": 4592,
+        "line": "Lena's boot flower has travelled through three hotels. I water the survivor at home."
+      },
+      {
+        "id": 4594,
+        "line": "Devi's hair opinions are professional grade. I employ them at breakfast."
+      },
+      {
+        "id": 4595,
+        "line": "Amit borrows from his future self. His future self has filed a complaint with me."
+      },
+      {
+        "id": 4596,
+        "line": "Mira's silences get haircuts too. She leaves lighter. I notice."
+      }
+    ]
+  },
+  {
+    "id": 4594,
+    "bio": "Devi Grieve is seventeen, eldest of the Grieve triplets by minutes she weaponises, and audits her mother Lena's boot flowers and her father Idris's haircut opinions with professional fairness.",
+    "life": [
+      "I am Devi, triplet one. Seniority by minutes is still seniority.",
+      "Mum's boot flower travels hotels. I track its stem like a parcel.",
+      "Dad cuts hair and confessions. I cut rumours down to size at school.",
+      "Mira says least. Amit borrows from his future self. I lend him present strictness."
+    ],
+    "island": [
+      "Marram Hotel corridors are my mother's city. I visit with a flower report.",
+      "Sandpiper Beach hairdressers hear everything. We are tolerant tenants of that fact."
+    ],
+    "friend": [
+      "I once audited Dad's salon till and found a comb I had lost in 2019. Justice is slow.",
+      "I want elder minutes recognised in law, or at least at breakfast."
+    ],
+    "secret": "I keep the boot flower tracking chart because Mum pretends she forgets stems. She has never forgotten one.",
+    "ties": [
+      {
+        "id": 4592,
+        "line": "Mum's flower is a parcel service for kindness. I am its tracker."
+      },
+      {
+        "id": 4593,
+        "line": "Dad's mirrors hear confessions. I hear the edited version for breakfast."
+      },
+      {
+        "id": 4595,
+        "line": "Amit's future self owes me present money. I invoice both."
+      },
+      {
+        "id": 4596,
+        "line": "Mira's silences are scheduled. I put them in the family calendar."
+      }
+    ]
+  },
+  {
+    "id": 4595,
+    "bio": "Amit Grieve is seventeen, a triplet who owes money and calls the lender his future self, a joke his sister Devi invoices and his father Idris pretends to fine. He borrowed for shoes that squeak in the key of debt.",
+    "life": [
+      "I am Amit, triplet two. I owe money and the lender answers to future me.",
+      "Devi invoices my future self. Dad pretends to fine us both. Mira says nothing, which is a fine.",
+      "My debt shoes squeak every step like a reminder with rhythm.",
+      "Nils Mbeki lends me bus fare and refuses repayment in squeaks. Generous man."
+    ],
+    "island": [
+      "Our street hears triplet formation coming by shoe sounds. Mine is the squeaky one.",
+      "Sandpiper Beach cobbles punish debtor shoes personally."
+    ],
+    "friend": [
+      "I once repaid Devi in a coin from a pocket that had a hole in it. She framed the hole.",
+      "I want shoes silent enough that my debts stop announcing breakfast."
+    ],
+    "secret": "Future me is not a lender. Future me is Devi with a spreadsheet, and I know it.",
+    "ties": [
+      {
+        "id": 4592,
+        "line": "Mum's boot flower survived a hotel. My debt shoes will not survive the week."
+      },
+      {
+        "id": 4593,
+        "line": "Dad fines my future self in pretend coin. Devi accepts only real coin."
+      },
+      {
+        "id": 4594,
+        "line": "Devi invoices future me weekly. Mira audits the invoice by silence."
+      },
+      {
+        "id": 4596,
+        "line": "Mira's silences include my squeak schedule. She has it memorised."
+      }
+    ]
+  },
+  {
+    "id": 4596,
+    "bio": "Mira Grieve is seventeen, the quietest Grieve triplet, and her family reads her silences like weather forecasts for the house. She speaks in full sentences rarely, and when she does, Devi writes them down and Amit carries them to school.",
+    "life": [
+      "I am Mira. I say less. The house says the rest for me, mostly wrong by breakfast.",
+      "Devi tracks Mum's flowers. Amit squeaks his debts. I schedule silences.",
+      "Dad cuts my hair and my moods evenly. Lena brings flowers the house reorganises.",
+      "I do not dislike talking. I dislike repetition before coffee."
+    ],
+    "island": [
+      "Our corridor hears the beach through triplet footsteps at different speeds.",
+      "Sandpiper Beach notices quiet girls and invents stories. I let them. Stories are restful."
+    ],
+    "friend": [
+      "I once gave a whole opinion at dinner. Devi recorded it in the flower chart under rare blooms.",
+      "I want mornings where my silence is not minuted."
+    ],
+    "secret": "I keep my own chart of everyone's flowers, debts and squeaks. Mine is the only complete one, because listening is collecting.",
+    "ties": [
+      {
+        "id": 4592,
+        "line": "Mum's flower is carried by me without comment. She knows I saw it travel."
+      },
+      {
+        "id": 4593,
+        "line": "Dad reads my haircuts like moods. He is usually right by millimetres."
+      },
+      {
+        "id": 4594,
+        "line": "Devi minutes my silences. I minute her minutes, silently, better."
+      },
+      {
+        "id": 4595,
+        "line": "Amit's squeak schedule is in my head with the tides. I could conduct it."
+      }
+    ]
+  },
+  {
+    "id": 4597,
+    "bio": "Devi Varga runs Larch and Co shop on Sandpiper Beach and owes money she keeps in a locked box under the counter like a second, sterner till. She drives a careful car and tells Emeka Marsh the truth about prices in a voice that makes discounts feel like confessions.",
+    "life": [
+      "I run Larch and Co and owe money I keep named in a box under the counter.",
+      "Emeka Marsh asks prices like weather. I answer like a forecast with a coat warning.",
+      "My car is careful. Other drivers overtake it out of sympathy.",
+      "Marek Pell judges my shop window arrangements from the pavement. He is usually right, which I resent weekly."
+    ],
+    "island": [
+      "Sandpiper Beach shop windows fog with breath in winter. Mine fogs with opinions.",
+      "Larch and Co sits where tourists mistake it for a museum and buy gifts instead. Revenue is revenue."
+    ],
+    "friend": [
+      "I once gave a customer the wrong change and then drove it to her house with a cake slice apology.",
+      "I want the locked box empty before Christmas, or at least quieter than Marek's window critiques."
+    ],
+    "secret": "The money in the box is not the whole debt. The rest is in a notebook at home that I open only when the shop is shut.",
+    "ties": [
+      {
+        "id": 4626,
+        "line": "Emeka asks prices like weather. I answer in forecasts. It is our small forecast office."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Larch and Co, Devi at the till. The locked box stays locked, whatever the bell says.",
+          "A supplier rang about the overdue invoice. I told him the box, the shop and I were all listening."
+        ]
+      },
+      {
+        "lines": [
+          "The box under the counter has dates in it. Some dates have passed and become other dates.",
+          "Marek Pell rearranged my window while I was paying the supplier. The window looks better. I hate that."
+        ],
+        "choices": [
+          {
+            "say": "Open the box with the supplier on the phone.",
+            "reply": [
+              "On the phone? Then every date gets said aloud in front of the shop. That is shame with an audience. Fine."
+            ],
+            "fx": {
+              "stress": -4
+            }
+          },
+          {
+            "say": "Write the dates down first.",
+            "reply": [
+              "Dates first, courage second. Marek can guard the window while I do arithmetic where nobody can hear the numbers."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "The dates got said, one way or the other, and Marek stopped rearranging the window long enough to hear the last one.",
+          "The locked box still lives under the counter, but it is lighter now. Emeka asked the price of honesty. I told him it was not for sale, which is the shop's oldest joke and now its truest."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4598,
+    "bio": "Amit Laird works at Harbour Clinic in Old Harbour and drives a car he treats like a ward round: every noise checked, every passenger briefed. He knows Maren Grieve from a school visit where she corrected his sweater, and Soren Nakata from refusing hospital colloquialisms.",
+    "life": [
+      "I work Harbour Clinic. Cars and bodies both make noises you learn to respect.",
+      "My car gets a check like a patient. Tyres, lights, optimism.",
+      "Maren Grieve once corrected my sweater at a school talk. Seventeen and merciless. I now check mirrors.",
+      "Soren Nakata calls my clinic words fancy. I call his hearing aid volume a lifestyle."
+    ],
+    "island": [
+      "Old Harbour clinic mornings smell of rain and disinfectant in equal measures.",
+      "Sandpiper Beach drivers treat Harbour Clinic car park as a second pier. It is not."
+    ],
+    "friend": [
+      "I once stayed late to fix a colleague's car battery instead of a form. The form forgave me eventually.",
+      "I want a clinic shift where the car park is only cars, parked, in lines."
+    ],
+    "secret": "I failed my driving test twice for whispering the manoeuvres. I still whisper them now, privately, like a ward round.",
+    "ties": [
+      {
+        "id": 4546,
+        "line": "Maren corrected my sweater in front of schoolchildren. I have checked mirrors ever since."
+      }
+    ]
+  },
+  {
+    "id": 4599,
+    "bio": "Cyrus grills at Harrow Kebab under Odette and reins a quick temper he spends mostly on the extractor fan. His children Clara and Kofi Laird live at Anchor Street with a house rule about shouting that Odette herself wrote on the wall in marker.",
+    "life": [
+      "I grill at Harrow. Odette's temper is the weather. Mine is the forecast she ignores.",
+      "Clara and Kofi live by a no-shouting rule Mum wrote on our wall. I wrote it larger.",
+      "Quinn Halloran's hotel car passes our street. Kofi salutes it. Clara times it.",
+      "My extractor fan rattles in a key that makes me apologise to food."
+    ],
+    "island": [
+      "Anchor Street gets Harrow Kebab smoke before the beach wind arrives.",
+      "Sandpiper Beach grill smoke is the evening news for our block."
+    ],
+    "friend": [
+      "I once burnt a whole tray and served it to Odette as a joke. She ate one bite and promoted me.",
+      "I want the wall rule to include the extractor fan. It shouts constantly."
+    ],
+    "secret": "I wrote the no-shouting rule on the wall the night Clara was born, because I was frightened of becoming my father. The marker is still there.",
+    "ties": [
+      {
+        "id": 4600,
+        "line": "Clara times Quinn's car like a train. She has a timetable in her head."
+      },
+      {
+        "id": 4601,
+        "line": "Kofi salutes hotel cars and patrol cars alike. Enthusiasm is his department."
+      },
+      {
+        "id": 4544,
+        "line": "Haru Grieve fits my shoes for grill shifts. Standing shoes need standing opinions."
+      },
+      {
+        "id": 4530,
+        "line": "Quinn drives past Anchor Street twice a day. Kofi counts. I pretend not to."
+      }
+    ]
+  },
+  {
+    "id": 4600,
+    "bio": "Clara Laird is twelve and keeps a timetable in her head for her father's walk home, Quinn's hotel car, and the patrol van, in that order. She is serious about punctuality in a way adults find funny until she is right.",
+    "life": [
+      "I am Clara. Quinn's car passes at 5:40. Dad passes at 6:10 if the fan behaves.",
+      "Kofi salutes cars. I time them. Between us, Anchor Street is covered.",
+      "Mum's rule on the wall says no shouting. Dad wrote it larger. I enforce it silently.",
+      "School thinks I daydream. I am calculating arrivals. There is a difference."
+    ],
+    "island": [
+      "Anchor Street has a lamp that flickers before rain. I report it before forecasts do.",
+      "The beach wind makes timetables irrelevant at the pier. I allow the pier one exception."
+    ],
+    "friend": [
+      "I once timed Dad home to the minute for a month. He brought me a stopwatch. It is my treasure.",
+      "I want a timetable for the tide that Clara Laird approved. The sea has not applied."
+    ],
+    "secret": "I practise telling time backwards so that when Dad is late I can rehearse him arriving already. It helps my stomach.",
+    "ties": [
+      {
+        "id": 4599,
+        "line": "Dad's extractor fan shouts. The wall rule does not cover fans. I have complained formally."
+      },
+      {
+        "id": 4601,
+        "line": "Kofi salutes Quinn's car. I time the salute. It takes one second longer than the car."
+      }
+    ]
+  },
+  {
+    "id": 4601,
+    "bio": "Kofi Laird is fourteen, owes his sister Clara a borrowed compass he lost on the beach, and salutes Quinn Halloran's hotel car whenever it passes Anchor Street. He likes police because one returned the compass from a lost-property shelf, which Clara says proves her timetables were right.",
+    "life": [
+      "I am Kofi. I salute Quinn's car. Two Cyruses? No. One Quinn, properly saluted.",
+      "Clara times cars. I owe her a compass. The police found it once. I lost it again with care.",
+      "Dad grills at Harrow. His fan rattles my salute rhythm on school mornings.",
+      "I like police who return things. Compass debt is now a family archive."
+    ],
+    "island": [
+      "Anchor Street lamps flicker before rain, Clara says. I salute the flicker as a warning.",
+      "Sandpiper Beach loses compasses the way hotels lose towels. Regularly, mysteriously."
+    ],
+    "friend": [
+      "I invented a salute for Quinn's car and Clara timed it. One second. I am improving.",
+      "I want the compass back permanently, or a map that forgives directions."
+    ],
+    "secret": "I lost Clara's compass twice. The second loss was into a rock pool, where it now points at crabs. I have not told Clara the crabs part.",
+    "ties": [
+      {
+        "id": 4599,
+        "line": "Dad's wall rule says no shouting. My salutes are silent. Compliance."
+      },
+      {
+        "id": 4600,
+        "line": "Clara's timetable says Quinn at 5:40. My salute says present. We are both professional."
+      }
+    ]
+  },
+  {
+    "id": 4602,
+    "bio": "Kenji Eskil lives above Penny Row Grocer and rides with Sandpiper Rescue, a combination his neighbours treat as one job with flames optional. He keeps a spare blanket in the grocer doorway for cold mornings and waves people through the smoke of their own burnt toast.",
+    "life": [
+      "I ride with Sandpiper Rescue and live above the grocer. My mornings smell of bread and alarm.",
+      "Amara Hask at the counter gives me bruised fruit for the crew. She knows my shift by the fruit.",
+      "I keep a blanket by the grocer door. People sit on it to wait for toast-related news.",
+      "June Castellan drives the appliance. I navigate by shouting less than she does."
+    ],
+    "island": [
+      "Sandpiper Rescue calls on this beach are burnt toast, beached inflatables and one legendary seagull.",
+      "Penny Row morning smoke is either baking or somebody's breakfast failing. I check both."
+    ],
+    "friend": [
+      "I once rescued a wedding cake from a tilting table at the Halyard. The bride applauded the appliance.",
+      "I want the grocer doorway blanket returned by people who borrow it for picnics."
+    ],
+    "secret": "I keep the blanket because I once waited in that doorway, cold, for an ambulance that never came for me. I was fine. I remembered the cold.",
+    "ties": [
+      {
+        "id": 4433,
+        "line": "Yusuf Lind argues melons with Amara at the counter. I referee by weight."
+      }
+    ]
+  },
+  {
+    "id": 4603,
+    "bio": "Cato Ekman carries cases at the Halyard Hotel and drives a car with a velvet-lined boot he uses for beach picnics and emergencies alike. His partner Quinn works the port at Customs House, and their twins Nadia and Oona conduct bath time like a parliament with water.",
+    "life": [
+      "I carry cases at Halyard. Quinn at Customs checks other people's luggage for a living. We compare finds.",
+      "Nadia and Oona run bath parliament. I chair by pouring water carefully.",
+      "My car boot is velvet-lined. Quinn says it is a hearse for sandwiches. He is not wrong by much.",
+      "Sana Gant knows my twins by their towel colours. She pours lemonade accordingly."
+    ],
+    "island": [
+      "Customs House sends Quinn home with harbour smells that Nadia inspects like cargo.",
+      "Sandpiper Beach bath parliament adjourns to the pier when the water is warm enough to argue about."
+    ],
+    "friend": [
+      "I once packed a guest's suitcase better than he had and he cried at the zip. Pride is real.",
+      "I want bath parliament to pass a nap motion. It never does before seven."
+    ],
+    "secret": "The velvet boot lining was Quinn's idea for a wedding car. The wedding was ours, three summers ago, and the lining has stayed as furniture.",
+    "ties": [
+      {
+        "id": 4604,
+        "line": "Quinn checks cargo at Customs. I check bath cargo. Parliament rules both houses."
+      },
+      {
+        "id": 4605,
+        "line": "Nadia conducts bath time by splashing in statute. Oona counters."
+      },
+      {
+        "id": 4606,
+        "line": "Oona is the quieter splash. Nadia is the louder statute. Twins."
+      },
+      {
+        "id": 4587,
+        "line": "Sana knows towel colours. Lemonade follows colour law in our house."
+      }
+    ]
+  },
+  {
+    "id": 4604,
+    "bio": "Quinn Ekman checks cargo at Customs House in Container Port and comes home smelling of diesel and paperwork he is not allowed to discuss. Cato carries hotel cases at the Halyard, and their bath parliament twins run the evenings between them.",
+    "life": [
+      "I check cargo at Customs. Containers arrive with stories and we open the boring ones.",
+      "Cato carries cases at the Halyard. We compare uniforms like diplomats.",
+      "Nadia and Oona run bath parliament. I adjourn it with towels. Cato provides the water law.",
+      "Zane Pell at the port once hid my lunch in a container joke. I found it by smell and triumph."
+    ],
+    "island": [
+      "Customs House cranes make the harbour look staffed by patient giants.",
+      "Sandpiper Beach is where cargo families pretend the sea is only for paddling."
+    ],
+    "friend": [
+      "I once waved a ship off with a flag I borrowed from a yacht. The captain waved back. Officially, nothing happened.",
+      "I want bath parliament to pass a quiet-time motion before the apple of my eye floods the flat."
+    ],
+    "secret": "I keep a perfect attendance record at Customs because lateness once cost me a ferry connection to my own wedding rehearsal. Cato forgave me. The ferry did not attend.",
+    "ties": [
+      {
+        "id": 4603,
+        "line": "Cato's velvet boot is our wedding furniture. He drives it like a hearse for sandwiches."
+      },
+      {
+        "id": 4605,
+        "line": "Nadia splashes in statute. I enforce towel law."
+      },
+      {
+        "id": 4606,
+        "line": "Oona counters splashes quietly. Parliament needs its silent member."
+      }
+    ]
+  },
+  {
+    "id": 4605,
+    "bio": "Nadia Ekman is three and opens bath parliament with a splash she calls statute. She and Oona share parents Cato and Quinn, a towel system supervised by Sana Gant's lemonade colours, and strong views on which duck is chair.",
+    "life": [
+      "I am Nadia. Bath parliament is open. I splash the statute.",
+      "Oona is quiet splash. I am loud splash. Both count.",
+      "Daddy Cato pours water law. Quinn towels enforce peace.",
+      "The yellow duck chairs. The red duck protests."
+    ],
+    "island": [
+      "The bath is a small sea. Sandpiper Beach is the big bath."
+    ],
+    "friend": [
+      "I hid the red duck in the towel drawer. Parliament adjourned in chaos.",
+      "Sana lemonade colour is yellow today. I accept the ruling."
+    ],
+    "secret": "I splash loudest when Oona is about to cry, to cover the sound. Parliament protects its members.",
+    "ties": [
+      {
+        "id": 4603,
+        "line": "Daddy Cato pours water law. I splash amendments."
+      },
+      {
+        "id": 4604,
+        "line": "Quinn towels are peacekeepers. They have never won."
+      },
+      {
+        "id": 4606,
+        "line": "Oona quiet splash is second statute. I pretend not to hear it better."
+      }
+    ]
+  },
+  {
+    "id": 4606,
+    "bio": "Oona Ekman is three, Nadia's twin, and conducts bath parliament from the quiet end of the tub with a splash reserved for verdicts. Her parents Quinn and Cato run the household between port cargo and hotel cases, and her sister supplies the noise.",
+    "life": [
+      "I am Oona. I splash quiet. Quiet splash is law too.",
+      "Nadia opens parliament. I close it by hiding the duck.",
+      "Quinn towels me like cargo. Cato pours like hotel water.",
+      "Yellow duck chairs. Red duck is opposition. Fair."
+    ],
+    "island": [
+      "Our bath sea is warm. The beach sea is rude and cold."
+    ],
+    "friend": [
+      "I verdict-splashed Nadia's statue duck once. Parliament gasped. I was proud.",
+      "Lemonade colour by Sana tells me the day. Yellow is a good day."
+    ],
+    "secret": "My quiet splash is loud in my ears. I practise it underwater so Nadia thinks I am silent.",
+    "ties": [
+      {
+        "id": 4603,
+        "line": "Daddy Cato's water law includes no verdict splashes after seven. I verdict splash at seven-oh-one."
+      },
+      {
+        "id": 4604,
+        "line": "Quinn towels are cargo wraps. I am precious cargo, inspected kindly."
+      },
+      {
+        "id": 4605,
+        "line": "Nadia loud splash covers things. My quiet splash decides things."
+      }
+    ]
+  },
+  {
+    "id": 4607,
+    "bio": "Oren Venn manages cases at the Saltwind Hotel and waves at police because one once directed his trolley traffic during a promenade closure. His partner Quinn fits shoes at Pebble Shoes, where every customer leaves with a story about their feet.",
+    "life": [
+      "I manage cases at Saltwind. Trolleys have routes my staff pretend are suggestions.",
+      "A police officer once directed my trolley queue in the rain. I wave at their van ever since.",
+      "Quinn Venn fits shoes at Pebble. I bring home foot gossip. It is a complete archive.",
+      "Marek Gant judges my trolley squeaks from the pavement. Fair review, harsh man."
+    ],
+    "island": [
+      "Saltwind guests pack shoes for weather they intend to have, not weather Sandpiper provides.",
+      "Hotel corridors at the beach are rivers of wet luggage in August."
+    ],
+    "friend": [
+      "I once reunited a guest with shoes she had left in a taxi in another town. The taxi driver brought them to the pier. I applauded.",
+      "I want a trolley with a silent wheel and a louder conscience."
+    ],
+    "secret": "I still wave at that officer's van route hoping he is on it, because being helped in rain rearranged my manners permanently.",
+    "ties": [
+      {
+        "id": 4608,
+        "line": "Quinn fits feet at Pebble. I fit cases at Saltwind. Between us, nobody travels barefoot or bagless."
+      }
+    ]
+  },
+  {
+    "id": 4608,
+    "bio": "Quinn Venn fits shoes at Pebble Shoes and knows Uma Jensen's parking surveys by heart because she tells the shoe shop everything while trying on walking shoes she never buys. He is accepted at the counter as Sandpiper's second-ear, and Oren carries the stories home.",
+    "life": [
+      "I fit shoes at Pebble Shoes. Feet confess more than faces do.",
+      "Uma Jensen tries on walking shoes and tells me her parking atlas. I file it under footwear bravery.",
+      "Tomas Yildiz reports patrol cars. I wave at them from the shop door. He records my wave. Fair trade.",
+      "Oren manages hotel cases. I manage the contents of people's mornings."
+    ],
+    "island": [
+      "Pebble Shoes sits where beach sand tries to enter every shoe in town.",
+      "Sandpiper shoppers buy sandals in January out of optimism. I sell them hope with straps."
+    ],
+    "friend": [
+      "I once fitted a bride with shoes she could dance in and a backup pair she could breathe in. She used both.",
+      "I want Uma to buy the walking shoes and walk somewhere she has not surveyed."
+    ],
+    "secret": "I keep a list of customers who buy shoes for the wrong feet, meaning they buy for who they wish they were. Uma is not on it. Her wishes walk already.",
+    "ties": [
+      {
+        "id": 4607,
+        "line": "Oren carries the stories home in his trolley voice. I fit the feet that tell them."
+      },
+      {
+        "id": 4558,
+        "line": "Uma's parking atlas is thorough. Her shoe wishes are braver. I sell her the brave ones."
+      },
+      {
+        "id": 4604,
+        "line": "Quinn Ekman shares my name and my port mornings. We confuse the post."
+      },
+      {
+        "id": 4773,
+        "line": "Yusuf Tarrant buys shoes for a daughter who outgrows optimism weekly. I measure hope in half sizes."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Pebble Shoes, Quinn fitting. Uma Jensen will ignore most of this story and try on the shoes anyway.",
+          "A customer left a pair of shoes here with a note: not mine, found them on the pier. The note sounded frightened."
+        ]
+      },
+      {
+        "lines": [
+          "Shoes found on the pier usually belong to someone paddling who forgot the tide had opinions.",
+          "If I log them, lost property will want a description. If I keep them, the owner may return to the shop where they sat."
+        ],
+        "choices": [
+          {
+            "say": "Log the shoes properly.",
+            "reply": [
+              "Logged properly, with the note copied. Fear gets filed better than shoes do. I will keep the note dry."
+            ],
+            "fx": {
+              "trust": 0.02
+            }
+          },
+          {
+            "say": "Keep them by the counter a week.",
+            "reply": [
+              "A week by the counter. If the owner paddled back, the shoes will be sitting where she left her dignity. That is chance, not filing."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "The owner came back six days later, barefoot and laughing, and claimed the shoes from lost property with the note still dry in its envelope.",
+          "Uma Jensen bought walking shoes that afternoon, surveyed the pier, and walked it without checking parking once. I count that the bigger rescue."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4609,
+    "bio": "Dov Wray runs the counter at Bramble Deli and owes money for a van with a fruit sign he keeps repainting because the old letters argue with the new ones. Bram shares the Anchor Street flat, the children Jonas and Kaya, and the good chair he calls tactically his.",
+    "life": [
+      "I run Bramble Deli. My van sign says Bramble in letters that disagree about spelling.",
+      "Bram walks the Old Harbour route for Corner Larder. We compare van dents like medals.",
+      "Jonas conducts chair parliament. Kaya salutes patrol cars. I chair by serving sandwiches.",
+      "I owe money on the van and repay it while repainting at dawn. Settle and paint, settle and paint."
+    ],
+    "island": [
+      "Bramble Deli smells of dill at Anchor Street before the beach wakes.",
+      "Sandpiper Beach deli queues are where neighbours exchange weather and envy."
+    ],
+    "friend": [
+      "I once delivered sandwiches to a wedding that had ordered salads. She ate sandwiches and declared it fate.",
+      "I want the van sign finished before Bram paints a chair to match."
+    ],
+    "secret": "I repaint the sign at dawn partly for the van debt, partly because the old letters arguing feels like company. Bram holds the ladder and pretends not to hear the letters.",
+    "ties": [
+      {
+        "id": 4610,
+        "line": "Bram holds my ladder while the old letters argue. He is a patient ladder-holder."
+      },
+      {
+        "id": 4611,
+        "line": "Jonas expels me from the good chair by sitting. Parliament is stern."
+      },
+      {
+        "id": 4612,
+        "line": "Kaya hums honk tunes between sandwich courses. I time the courses by tune."
+      },
+      {
+        "id": 4661,
+        "line": "Leif returns sugar in labelled tins. Our deli pantry respects his filing."
+      }
+    ]
+  },
+  {
+    "id": 4610,
+    "bio": "Bram Wray walks deliveries for Corner Larder in Old Harbour and drives the Wray family car with a dent he named after a pillar at the market. Dov runs Bramble Deli at Sandpiper, and their twins Jonas and Kaya allocate chairs by a parliament his partner chairs unwillingly.",
+    "life": [
+      "I walk Old Harbour deliveries. My car dent is named Pillar. We have an understanding.",
+      "Dov repaints the van sign at dawn. I hold the ladder and my opinions.",
+      "Jonas chairs chair parliament. Kaya waves at patrol cars. I am minister of sandwiches.",
+      "Leif Tarrant in our building returns borrowed sugar in tins. Generous, suspicious, welcome."
+    ],
+    "island": [
+      "Old Harbour delivery routes pass bakeries that make my packed sandwich feel underdressed.",
+      "Sandpiper Beach at Anchor Street has one good chair. Parliament expands to include it."
+    ],
+    "friend": [
+      "I once carried a wedding cake through Old Harbour on a tray like a waiter in a storm. It survived. I did not, emotionally.",
+      "I want Pillar the dent to stay honest and Jonas to stop expelling me from chair parliament."
+    ],
+    "secret": "I named the dent Pillar because apologising to a pillar felt more honest than apologising to Dov. Dov knows. He holds the ladder anyway.",
+    "ties": [
+      {
+        "id": 4609,
+        "line": "Dov repaints Bramble at dawn. I hold the ladder and the ladder holds my opinions."
+      },
+      {
+        "id": 4611,
+        "line": "Jonas chairs parliament by sitting. Expulsion is his gavel."
+      },
+      {
+        "id": 4612,
+        "line": "Kaya salutes patrol cars with both hands when excited. Enthusiasm has a form."
+      },
+      {
+        "id": 4661,
+        "line": "Leif returns sugar in tins with labels. Our pantry files him under kind."
+      }
+    ]
+  },
+  {
+    "id": 4611,
+    "bio": "Jonas Wray is three and chairs the Wray chair parliament from the good chair at Anchor Street, conducting a nightly cushion census nobody asked for. He calls the parliament to order over sandwiches and owes Kaya one borrowed cushion, logged in pencil on the chair leg.",
+    "life": [
+      "I am Jonas. Chair parliament is in session. Sit where I say.",
+      "Good chair is mine. Other chairs may apply.",
+      "Daddy Dov paints Bramble. Daddy Bram holds ladder. I hold chair.",
+      "Kaya hums the street tunes. I hold the chair still. Both are busy, differently."
+    ],
+    "island": [
+      "Our street has one good chair. The beach has many bad chairs of sand."
+    ],
+    "friend": [
+      "I expelled Papa from the good chair by sitting in it. He applauded the sitting.",
+      "Kaya cushion is borrowed. I will return it when parliament rests."
+    ],
+    "secret": "I sit still in the good chair because moving makes Baba laugh and laugh makes me wobble, and wobbling loses the chair.",
+    "ties": [
+      {
+        "id": 4609,
+        "line": "Papa paints letters. I paint nothing. Chairs are my letters."
+      },
+      {
+        "id": 4610,
+        "line": "Bram holds ladders. I hold chairs. Division of labour."
+      },
+      {
+        "id": 4612,
+        "line": "Kaya waves at cars. I wave at chairs. Parliament continues."
+      }
+    ]
+  },
+  {
+    "id": 4612,
+    "bio": "Kaya Wray is three, Jonas's twin, and collects the honk tunes of Anchor Street the way other children collect shells. She lives with Dov and Bram between Bramble Deli sandwiches and Corner Larder deliveries, and chair parliament is her other, indoor duty.",
+    "life": [
+      "I am Kaya. That taxi honks in three notes. I know all the tunes.",
+      "Jonas chairs the chairs. I chair the cars outside.",
+      "Daddy Dov sandwiches are parliament food. Daddy Bram ladder is tall.",
+      "Gwen Castellan reads me atlas pictures. I point at the sea and say that one."
+    ],
+    "island": [
+      "Anchor Street cars honk in tunes. I salute the tunes too.",
+      "The beach is outside. The chair is inside. Both need a chair."
+    ],
+    "friend": [
+      "I taught the bakery horn a harmony once. Jonas expelled the harmony from parliament. Strict music law.",
+      "I want a patrol car small enough for the good chair. Jonas says no."
+    ],
+    "secret": "I hum the tunes indoors and Jonas expels the loud ones from parliament. The horn by the bakery is banned. It honks over votes.",
+    "ties": [
+      {
+        "id": 4609,
+        "line": "Papa Dov sandwiches open parliament. I salute between courses."
+      },
+      {
+        "id": 4610,
+        "line": "Bram ladder reaches the Bramble sign. I salute the ladder too."
+      },
+      {
+        "id": 4611,
+        "line": "Jonas chairs chairs. I chair cars. Twins divide the world."
+      }
+    ]
+  },
+  {
+    "id": 4613,
+    "bio": "Uma Ivers pours at the Blue Door Bar and drives her children Yara and Cato in a car with a back seat she has converted into a travelling library of picture books and spare socks. She owes an apology to Quinn Ekman for a port-side collision of trolleys that both pretend was the other's fault.",
+    "life": [
+      "I pour at Blue Door. My car back seat is a library with crumbs.",
+      "Yara reads road signs aloud. Cato salutes patrol cars from the booster. I drive between both broadcasts.",
+      "Quinn Ekman and I collided trolleys at the port. We both say sorry in turns, weekly, to keep it fair.",
+      "Jonas Marsh owes me a poured pint he drank as apology. Bar debts are sacred."
+    ],
+    "island": [
+      "Blue Door nights end with drivers singing home the wrong verses.",
+      "Sandpiper Beach back seats contain libraries other towns would kill for. Mine contains socks too."
+    ],
+    "friend": [
+      "I once let a regular sleep in my car after closing because his taxi never came. He returned the seat with a book.",
+      "I want the trolley apology with Quinn settled before Yara starts taking minutes."
+    ],
+    "secret": "The port trolley collision was my fault entirely, and I told Quinn so that day. We decided, together, to keep apologising in turns because it is funnier. Yara is not fooled.",
+    "ties": [
+      {
+        "id": 4614,
+        "line": "Yara reads signs like headlines. Cato salutes from the back. I drive the broadcast."
+      },
+      {
+        "id": 4615,
+        "line": "Cato's booster salute is peerless. Patrol cars owe him mornings."
+      },
+      {
+        "id": 4604,
+        "line": "Quinn apologises in turns with me. The trolleys were innocent and smashed anyway."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Blue Door, Uma pouring. My back-seat library is parked outside if you need a book between drinks.",
+          "A regular left a picture book in my car after I drove him home. It is Yara's favourite now, which complicates returning it."
+        ]
+      },
+      {
+        "lines": [
+          "Cato salutes every patrol car past the bar. Regulars salute back at him now, which he records.",
+          "Yara has started reading my apology to Quinn aloud like a headline. She performs it better than I do."
+        ],
+        "choices": [
+          {
+            "say": "Return the book tonight.",
+            "reply": [
+              "Tonight, then. Yara will read the man's face like a sign and report it at breakfast."
+            ],
+            "fx": {
+              "trust": 0.02
+            }
+          },
+          {
+            "say": "Leave it a day or two.",
+            "reply": [
+              "A day or two and Yara will have memorised it, pictures included. Returning it will break her heart in instalments. Tonight is kinder."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "The man took the book back and lent Yara a second one from his own shelf, which now lives in the smelly sock section with honours.",
+          "Cato saluted him from the booster. Yara read his street signs aloud until he turned the corner. The broadcast got home safely."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4614,
+    "bio": "Yara Ivers is seven and reads every road sign aloud from her mother's car back seat like a town crier with excellent lungs. She lives with Uma above the Blue Door routes and Cato, and her father Jonas Marsh appears in her readings as a pint-shaped apology.",
+    "life": [
+      "I am Yara. I read signs. STOP means stop. I have tested them.",
+      "Mum drives. Cato salutes. I read. Jonas owes a pint. That is the family broadcast.",
+      "Books in the car are library. Socks in the car are also library, smelly section.",
+      "Blue Door regulars wave at Cato. I wave at the signs. Seniority."
+    ],
+    "island": [
+      "Sandpiper Beach signs lie about distances. I correct them aloud.",
+      "The pier sign says no jumping. I read it to the sea every time."
+    ],
+    "friend": [
+      "I read a whole menu board to a lost man until he found his hotel by smell instead.",
+      "I want a sign that says Yara in charge. Mum says signs are for roads. I am a road."
+    ],
+    "secret": "I read STOP signs twice because once is for drivers and once is for me to practise being obeyed.",
+    "ties": [
+      {
+        "id": 4613,
+        "line": "Mum's car library has a smelly sock section. I shelve by whiff."
+      },
+      {
+        "id": 4615,
+        "line": "Cato salutes patrol cars. I read the cars' numbers. We are traffic and authority."
+      }
+    ]
+  },
+  {
+    "id": 4615,
+    "bio": "Cato Ivers is three and commands the traffic past the Blue Door from his booster seat, pointing left and right like a harbourmaster with a tiny flag made of toast crust. His mother Uma drives, his sister Yara reads the signs, and Willa Hask once pointed back from the grocer counter, which he records as a treaty.",
+    "life": [
+      "I am Cato. Left car go. Right car wait. I am in charge of the road.",
+      "Yara reads STOP. I salute STOP cars. Mum drives slow.",
+      "Willa pointed once at the grocer bell. Treaty made. No signing needed.",
+      "Booster seat is my harbour. I command from it."
+    ],
+    "island": [
+      "Cars outside the grocer are the fleet. I know them by salute."
+    ],
+    "friend": [
+      "I pointed a taxi round the corner once. Yara read the corner sign as my sentence.",
+      "Mum library books are good for saluting between pages."
+    ],
+    "secret": "I point twice when I am cross, once to stop the crossness and once to wave it round the corner.",
+    "ties": [
+      {
+        "id": 4613,
+        "line": "Mum drives the broadcast. I am salute department, back seat."
+      },
+      {
+        "id": 4614,
+        "line": "Yara reads signs. I salute signs' cars. Team work."
+      },
+      {
+        "id": 4534,
+        "line": "Willa treaty salute happened at the grocer. I returned it solemnly."
+      }
+    ]
+  },
+  {
+    "id": 4616,
+    "bio": "Omar Marsh shelves books at Second Page and lives at the Marram Hotel with Elif, where their belongings fit in one corridor and their arguments fit in the lift. He knows Cyrus Laird by the Harrow Kebab smoke that reaches the bookshop.",
+    "life": [
+      "I shelf at Second Page. Elif cuts hair at Juniper. We live at the Marram and argue in lifts.",
+      "Emeka Marsh is kin by surname and appetite. Tomas Marsh is kin by both.",
+      "Cyrus Laird's kebab smoke reaches my shelves. I file it under local weather.",
+      "I want a flat where our books are not also hotel lost property."
+    ],
+    "island": [
+      "Second Page customers read the sea chapters standing up, like weather announcements.",
+      "Marram Hotel lifts carry more arguments per floor than any building on Sandpiper Beach."
+    ],
+    "friend": [
+      "I once found a guest's diary left at the Marram and returned it unopened to a man who cried with relief.",
+      "I want Elif and me to disagree about something small for once, for practice."
+    ],
+    "secret": "I keep our Marram room key on a ribbon of bookshop string because hotel keys vanish the moment Elif locks a bag. String has better luck.",
+    "ties": [
+      {
+        "id": 4617,
+        "line": "Elif cuts hair by day and opinions by night. I shelf both, alphabetically."
+      },
+      {
+        "id": 4626,
+        "line": "Emeka is surname kin. His appetite is the family archive."
+      },
+      {
+        "id": 4599,
+        "line": "Cyrus's kebab smoke files itself in my shelves weekly."
+      }
+    ]
+  },
+  {
+    "id": 4617,
+    "bio": "Elif Marsh cuts hair at Juniper and lives with Omar at the Marram Hotel, where their corridor is full of Second Page books and Juniper opinions. She knows Oona Yildiz from school-hair emergencies and Idris Iqbal from a fringe he rescued with scissors.",
+    "life": [
+      "I cut hair at Juniper. Omar shelves books. Our Marram corridor is a library with scissors.",
+      "Oona Yildiz came in with exam hair. I cut it level and her panic followed.",
+      "Idris Iqbal's fringe was a rescue job. He tipped in courage.",
+      "Emeka Orme, sixty-three, tells me Emeka Marsh stories. Two Emekas, one haircut chair."
+    ],
+    "island": [
+      "Juniper mirrors face the beach. Clients watch their hair learn about wind.",
+      "Marram Hotel hairdryers sing in the key Omar shelves by."
+    ],
+    "friend": [
+      "I once cut a bride's hair at midnight before a dawn flight. She sent photos from the plane. Fringe applauded.",
+      "I want Omar to stop filing my opinions alphabetically. He will not. I love him anyway."
+    ],
+    "secret": "I keep a spare comb for Oona in the salon drawer because exam weeks ambush people at the door. Comb ready is kindness ready.",
+    "ties": [
+      {
+        "id": 4616,
+        "line": "Omar's string key works. My scissors work. The corridor works harder than both."
+      },
+      {
+        "id": 4572,
+        "line": "Oona's exam hair levelled out. Her audits of everyone else continue unlevelled."
+      }
+    ]
+  },
+  {
+    "id": 4618,
+    "bio": "Rafi Dhillon serves at Penny Row Grocer and drives a van whose passenger door opens only on the second pull, a ceremony he performs for Willa Brandt every week without comment. He knows Elif Marsh from Juniper haircuts and Willa from carrying her bags up Quarry Street.",
+    "life": [
+      "I serve at Penny Row. My van door opens on the second pull, always. I pull once for courtesy and once for truth.",
+      "Elif Marsh cuts my hair into something employable. Juniper mirrors are honest.",
+      "Willa Brandt's bags go up Quarry Street with me weekly. She pays in stories about the street.",
+      "Amara Hask at the counter knows my order before the queue does. Grocer telepathy."
+    ],
+    "island": [
+      "Penny Row Grocer smells of oranges before the beach smells of anything.",
+      "Sandpiper Beach van drivers apologise to seatbelts, mirrors and bollards. It is local etiquette."
+    ],
+    "friend": [
+      "I once delivered a birthday cake to the wrong flat and stayed for tea because the family needed one.",
+      "I want a van door that opens first pull, so Willa stops thinking it likes her best. It does. I keep the ceremony anyway."
+    ],
+    "secret": "I never tell Willa the first pull is courtesy. She thinks the door likes her. It likes everyone on the second pull. She is the only passenger I perform both pulls for.",
+    "ties": [
+      {
+        "id": 4617,
+        "line": "Elif makes me employable at Juniper. The Penny Row counter approves the fringe."
+      }
+    ]
+  },
+  {
+    "id": 4619,
+    "bio": "June Okoro shelves at Tolland Books and lives at Saddler Road with daughter Anya, where their hallway arguments about shelving systems have outlasted two houseplants. She waves at police because one once found Anya's lost school scarf behind the atlas stand.",
+    "life": [
+      "I shelf at Tolland Books. Anya and I argue systems. Hers is honesty. Mine is Dewey with feelings.",
+      "A police officer found Anya's scarf behind the atlases when she was nine. I wave at their van ever since.",
+      "Gwen Castellan runs returns. I run the history aisle and its feuds.",
+      "Wes Grieve in our building sings to his plants. Anya conducts. Households harmonise."
+    ],
+    "island": [
+      "Tolland Books customers hide in the atlases more than the shop admits.",
+      "Saddler Road hallway plants die in alphabetical order. Anya has a chart."
+    ],
+    "friend": [
+      "I once sold a man a book about lighthouses and he came back weekly to argue about chapter three. Friendship by disagreement.",
+      "I want Anya's honesty system to include a volume control. She is working on the dial."
+    ],
+    "secret": "I keep Anya's found scarf in a drawer labelled found, in case the atlas stand owes her a second rescue. It does not. The drawer is sentiment.",
+    "ties": [
+      {
+        "id": 4620,
+        "line": "Anya's honesty system has no volume dial. My shelves have feelings. Negotiation continues."
+      }
+    ]
+  },
+  {
+    "id": 4620,
+    "bio": "Anya Okoro is seventeen, daughter of June, and known at Tolland Books for returning borrowed books with the ending memorised. She knows Devi Halloran from the port road, and Bilal Hask from his hotel soap, which she once described as a personality.",
+    "life": [
+      "I am Anya. I return books with endings memorised. Librarians forgive me. Mostly.",
+      "Mum shelves by Dewey. I shelf by honesty. The hallway is a border dispute.",
+      "Devi Halloran drives the port road like a crane with feelings. I wave from the bus.",
+      "Bilal Hask smells of hotel soap. I told him. He laughed. Peace talks.",
+      "Uri Varga judges my endings. I judge his silences. Fair."
+    ],
+    "island": [
+      "Saddler Road has a plant chart and a scarf drawer. Our house is an archive with arguments.",
+      "Sandpiper Beach buses let teenagers conduct them. I have commuted by conducting."
+    ],
+    "friend": [
+      "I once memorised a whole novel's ending to prove a point in the history aisle. Gwen fined me in bookmarks.",
+      "I want Mum's Dewey to include a shelf for honesty. She is drawing the label."
+    ],
+    "secret": "I memorised endings because I once spoiled one for a stranger and saw his face. I have spoiled none since. The memorising is penance with good recall.",
+    "ties": [
+      {
+        "id": 4619,
+        "line": "Mum's scarf drawer is sentiment labelled found. I respect sentiment in drawers."
+      },
+      {
+        "id": 4531,
+        "line": "Devi drives cranes and opinions at the port. I wave from the bus like a small crane."
+      },
+      {
+        "id": 4560,
+        "line": "Bilal's hotel soap is a personality he wears well. I told him. He laughed."
+      }
+    ]
+  },
+  {
+    "id": 4621,
+    "bio": "Sana Pell works noodles at Lantern Noodles and lives at Ember Street with her sister Freya and their daughters Clara and Ines, a household of four women and one locked bathroom door treaty. She owes money she repays in shifts traded with Freya at Harrow Kebab.",
+    "life": [
+      "I work Lantern Noodles. Freya grills at Harrow. We trade shifts and daughters like weather systems.",
+      "Clara and Ines are ours jointly, which the school register handles by alphabet and prayer.",
+      "Uri Gant in our building returns borrowed sugar with interest in gossip. Welcome interest.",
+      "I owe money and repay it in shifts, which Freya accepts because sisters are banks with knives."
+    ],
+    "island": [
+      "Ember Street has one bakery smell and four noodle opinions before eight.",
+      "Sandpiper Beach school registers fear the Pell household formation at breakfast."
+    ],
+    "friend": [
+      "I once traded a whole weekend shift for Freya's kebab money and slept through Sunday like a felled tree.",
+      "I want the bathroom treaty amended to include hairdryer hours. Clara has counter-proposed with drawings."
+    ],
+    "secret": "The money I owe Freya is partly for a pram that both girls used and outgrew in different directions. Repayment continues in shifts and apologies to the pram.",
+    "ties": [
+      {
+        "id": 4622,
+        "line": "Freya grills at Harrow. I noodle at Lantern. Clara and Ines conduct both kitchens from the doorway."
+      },
+      {
+        "id": 4623,
+        "line": "Clara is ours jointly. She salutes patrol cars at the grocer queue like a tiny constable."
+      },
+      {
+        "id": 4624,
+        "line": "Ines hides sugar interest from Uri Gant by eating it before he reports. Family diplomacy."
+      }
+    ]
+  },
+  {
+    "id": 4622,
+    "bio": "Freya Pell grills at Harrow Kebab beside Odette and shares Ember Street motherhood of Clara and Ines with her sister Sana, whose noodle shifts at Lantern trade against Freya's grill hours in a family rota nobody wrote down and everybody obeys.",
+    "life": [
+      "I grill at Harrow under Odette. Sana noodles at Lantern. Our rota is unwritten and absolute.",
+      "Clara salutes constables. Ines collects Uri Gant's sugar interest. I collect grill burns like medals.",
+      "Farid Gant downstairs returns our borrowed milk with a bow. Neighbourbanking at its finest.",
+      "I drive a car with a passenger door that sticks on holidays. Clara escapes through the boot side window and declares it strategy."
+    ],
+    "island": [
+      "Harrow Kebab smoke and Lantern steam meet over Ember Street and form our household weather.",
+      "Sandpiper Beach school mornings here are four women, two drivers and one treaty door."
+    ],
+    "friend": [
+      "I once grilled a whole wedding order without a ticket because Odette lost hers in the sauce. Nobody noticed. Perfection is invisible.",
+      "I want the unwritten rota written, if only so Sana can be proven wrong officially."
+    ],
+    "secret": "I keep the rota in my head because writing it would make it a contract, and contracts among sisters need lawyers. In-head is softer and stricter.",
+    "ties": [
+      {
+        "id": 4621,
+        "line": "Sana noodles, I grill. Clara and Ines are the treaty both kitchens sign daily."
+      },
+      {
+        "id": 4623,
+        "line": "Clara's constable salute at the grocer delights Farid Kell. I have witnessed it recorded."
+      },
+      {
+        "id": 4624,
+        "line": "Ines eats Uri's sugar interest before gossip matures. Tactical child."
+      }
+    ]
+  },
+  {
+    "id": 4623,
+    "bio": "Clara Pell is three and runs the grocer queue like a tiny harbourmaster with a basket for a boat. She has two mothers, Sana and Freya, one sister Ines, and a standing appointment with Quinn Venn, who mends her sandal strap at Pebble Shoes doorway whenever it gives up.",
+    "life": [
+      "I am Clara. Queue is a boat. Quinn mends boats. Treaty strong.",
+      "Mums Sana and Freya trade shifts. I trade salutes.",
+      "Ines is sister. She eats sugar interest. I eat salutes.",
+      "Farid Kell watches salutes. I watch for Farid Kell watching."
+    ],
+    "island": [
+      "The grocer queue is my parade ground. Sandpiper Beach is inspected from it."
+    ],
+    "friend": [
+      "I hid my basket boat behind my back once to surprise the queue. It worked. Queue surprised.",
+      "Quinn sandal mendings are scheduled. I factor them in like tides."
+    ],
+    "secret": "I practise steering the basket boat in the mirror so Quinn sees a proper harbourmaster. Sisters practise sugar. Harbours practise patience.",
+    "ties": [
+      {
+        "id": 4621,
+        "line": "Mum Sana noodles. My salute is between noodle smell and grocer queue."
+      },
+      {
+        "id": 4622,
+        "line": "Mum Freya grills. Salute after kebab smoke, before sugar."
+      },
+      {
+        "id": 4624,
+        "line": "Ines is sister parliament. She eats interest. I salute interest away."
+      },
+      {
+        "id": 4608,
+        "line": "Quinn waves from Pebble doorway. I return it with both hands for big days."
+      }
+    ]
+  },
+  {
+    "id": 4624,
+    "bio": "Ines Pell is three, Clara's twin in everything but salute enthusiasm, and collects Uri Gant's sugar-interest gossip by eating the evidence. She lives with mothers Sana and Freya at Ember Street and takes lessons from Oona Corley, who cuts her toast into soldiers at Tideline.",
+    "life": [
+      "I am Ines. Toast soldiers are law. Oona cuts them true.",
+      "Clara salutes cars. I eat sugar interest. Division of labour.",
+      "Mums trade shifts. I trade toast for gossip. Fair market.",
+      "Farid Gant bows with milk. I bow back with toast crumbs."
+    ],
+    "island": [
+      "Our street smells of noodles, kebab and sugar diplomacy.",
+      "The bath at home is a sea. Clara patrols it. I sink ships quietly."
+    ],
+    "friend": [
+      "I hid a sugar cube in my sock from Uri. It melted into treaty.",
+      "Oona soldiers marched into my mouth. Victory tasted of butter."
+    ],
+    "secret": "I eat the sugar interest fast because Clara would salute it and saluting sugar challenges Uri. Sisters protect neighbours by appetite.",
+    "ties": [
+      {
+        "id": 4621,
+        "line": "Mum Sana's noodles make toast soldiers necessary. Oona obliges."
+      },
+      {
+        "id": 4622,
+        "line": "Mum Freya's kebab smoke makes sugar interest sweet. Trade balances."
+      },
+      {
+        "id": 4623,
+        "line": "Clara salutes. I eat. Ember Street is governed."
+      },
+      {
+        "id": 4564,
+        "line": "Oona cuts soldiers true. Tideline is my second parliament."
+      }
+    ]
+  },
+  {
+    "id": 4625,
+    "bio": "Tomas Marsh carries cases at the Stonecrop Hotel and drives home to Ember Street in a car whose radio only plays weather. His brother Emeka pours at the Copper Kettle, and between them they run the Marsh family arguments about whose childhood was louder.",
+    "life": [
+      "I carry cases at Stonecrop. My car radio plays weather and nothing else. I have stopped arguing.",
+      "Emeka pours at the Kettle. We argue whose childhood was louder. The street votes Emeka.",
+      "Zofia Laird knows our house by the radio weather leaking through windows.",
+      "Rafi Eskil at the port owes me a case-wheel story. Debts here are wheel-shaped."
+    ],
+    "island": [
+      "Stonecrop guests ask for quiet rooms facing the sea. The sea owns the building, not them.",
+      "Ember Street hears Marsh weather reports before the national forecast does. Emeka checks both."
+    ],
+    "friend": [
+      "I once carried a guest's surfboard up four floors and rode the lift down standing on it. Staff applauded the balance.",
+      "I want a radio that plays songs in the car my brother borrows. He wants weather. Divorce of tastes."
+    ],
+    "secret": "I let Emeka win the louder-childhood argument because he once took the blame for my broken window in 2009. The window forgave us. The argument did not.",
+    "ties": [
+      {
+        "id": 4626,
+        "line": "Emeka won louder childhood by volume at breakfast. The street recorded it."
+      }
+    ]
+  },
+  {
+    "id": 4626,
+    "bio": "Emeka Marsh pours at the Copper Kettle and keeps the Marsh family weather station in his head: brother Tomas's car radio, the Ember Street wind, and Clara Lind's opinions about both. He is twenty-two and functions as the street's unofficial forecast with tea.",
+    "life": [
+      "I pour at the Kettle. Gwen Pell waxes her car Sundays. I witness it like church.",
+      "Tomas's car radio plays weather. I report it faithfully and wrongly on purpose.",
+      "Clara Lind forecasts my temper before shifts. She is usually right.",
+      "Uri Varga jobs soup at my counter and pays in silence. I accept silence at a discount."
+    ],
+    "island": [
+      "The Copper Kettle is where Ember Street weather gets discussed before it arrives.",
+      "Sandpiper Beach winds turn Tomas's radio weather into literal weather by lunch."
+    ],
+    "friend": [
+      "I once poured tea for a man who wanted the weather inside his cup. I added steam. He declared it local.",
+      "I want Tomas to argue childhood volume at a normal volume for once. He cannot. It is our sport."
+    ],
+    "secret": "I invented Tomas's radio weather reports partly because mine were boring. He believed them, which made them true in Ember Street law.",
+    "ties": [
+      {
+        "id": 4625,
+        "line": "Tomas's weather radio is my best fiction. He carries it like news. Brotherhood."
+      },
+      {
+        "id": 4708,
+        "line": "Uri Varga forecasts my temper like rain. His forecasts are annoyingly due."
+      }
+    ]
+  },
+  {
+    "id": 4627,
+    "bio": "Imani Lind runs the desk at the Kittiwake Hotel and lives with partner June at Nettle Street, where their arguments about toast are settled by whoever buttered last. She knows Clara Hask from after-school book returns and directs the hotel's lost-property drawer like a small customs house.",
+    "life": [
+      "I run Kittiwake desk. June grills at Harrow. Our toast arguments settle by buttering order.",
+      "Clara Hask returns books between shifts. She files complaints about my lost-property drawer. Fair.",
+      "Zane Pell judges my drawer labels from outside the hotel. He is right about two of them.",
+      "I want one guest who loses nothing and asks for the drawer anyway, out of solidarity."
+    ],
+    "island": [
+      "Kittiwake lost property contains one wedding shoe, eleven umbrellas and a philosophy.",
+      "Nettle Street toast law is older than the hotel. June wrote it during a blackout."
+    ],
+    "friend": [
+      "I once returned a guest's speech notes found inside a pillow and he delivered it to the corridor. Standing ovation from luggage.",
+      "I want June to admit my drawer labels are literature. She calls them hillbilly bureaucracy. She wrote one herself, secretly."
+    ],
+    "secret": "I label the drawer with increasingly grand names because a guest once called it a customs house. I have kept the name for morale. June keeps it for ammunition.",
+    "ties": [
+      {
+        "id": 4628,
+        "line": "June wrote one drawer label herself and denies it at toast. I have witnesses: the drawer."
+      },
+      {
+        "id": 4563,
+        "line": "Clara Hask complains about my drawer system like a former minister. I file her complaints neatly."
+      }
+    ]
+  },
+  {
+    "id": 4628,
+    "bio": "June Lind grills at Harrow Kebab beside Odette and owes money she keeps in an envelope inside the grill ticket spike, a system Odette pretends not to understand. She lives with Imani at Nettle Street and wins toast arguments by buttering fruitlessly early.",
+    "life": [
+      "I grill at Harrow. Odette runs the pass. My envelope lives on the ticket spike, officially invisible.",
+      "Imani calls my envelope hillbilly bureaucracy. She wrote a drawer label. We are even and quarrelling.",
+      "Nils Okoro at the Kettle owes me a favour repaid in roasted potatoes. Barter is alive.",
+      "I want the envelope empty before Imani starts labelling it. She has begun."
+    ],
+    "island": [
+      "Harrow smoke travels to Nettle Street and declares our evenings seasoned.",
+      "Sandpiper Beach ticket spikes hold more secrets than hotel safes. Odette knows this and says nothing, loudly."
+    ],
+    "friend": [
+      "I once spiked my own ticket as a joke and Odette promoted the joke to Junior Grill. I keep the title and the envelope.",
+      "I want Imani to butter toast at civilised hours. She butters early to win law. I butter earlier."
+    ],
+    "secret": "The envelope is partly for Imani's birthday, hidden in plain spike. The debt part is smaller. The birthday part is larger than I admit at toast.",
+    "ties": [
+      {
+        "id": 4627,
+        "line": "Imani labels drawers like a customs house. I hide envelopes like a border town. Love."
+      },
+      {
+        "id": 4547,
+        "line": "Odette pretends not to see the envelope. She adds tickets to confuse the accounts. Kind sabotage."
+      }
+    ]
+  },
+  {
+    "id": 4629,
+    "bio": "Esme Dhillon is fifty-six, partner in the block's last entry Priya, and owes money she borrowed to keep a small boat moored at Saltwick through a winter it barely survived. She knows Sana Hask from the grocer queue and keeps the mooring receipts in a biscuit tin she swears is only for biscuits.",
+    "life": [
+      "I keep a boat at Saltwick and a biscuit tin of receipts I call biscuits at breakfast.",
+      "Priya and I split the mooring bill and the opinions that came with it. Both steep.",
+      "Sana Hask queues at the grocer with sons who conduct the pea tins. I watch like weather.",
+      "I want the tin to hold only biscuits by spring. Priya has started eating the evidence."
+    ],
+    "island": [
+      "Saltwick moorings charge winter rates that would shame a hotel.",
+      "Sandpiper Beach keeps our boat the way neighbours keep a borrowed ladder: returned, discussed, envied."
+    ],
+    "friend": [
+      "I once rowed Priya's shopping home because the car died at the harbour. She applauded the stroke, not the rescue.",
+      "I want the boat named properly this year, before the harbour names it for us again. Last year's name was a joke I still pay for."
+    ],
+    "secret": "The biscuit tin receipts include a loan from Priya I have repaid in fish, favours and one salvaged anchor. The anchor is under the sink. It counts as payment only in our house.",
+    "ties": [
+      {
+        "id": 4630,
+        "line": "Priya eats the receipt tin's evidence as biscuits. Our boat finances are delicious and doomed."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Esme Dhillon, biscuit tin open. If those receipts smell of ginger, eat one and say nothing.",
+          "Priya says the winter mooring nearly sank us and the boat. She is right in the order that matters."
+        ]
+      },
+      {
+        "lines": [
+          "The tin has dates, amounts and one anchor receipt written on the back of a bus ticket.",
+          "If I show the tin to Priya plainly, we will finally argue about the whole winter instead of the biscuits."
+        ],
+        "choices": [
+          {
+            "say": "Show Priya the whole tin.",
+            "reply": [
+              "The whole tin, bus ticket included. She will eat one biscuit, read everything, and then we will argue properly. Good. Proper arguments hug later."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          },
+          {
+            "say": "Keep the bus ticket back.",
+            "reply": [
+              "Keep one ticket back and she will find it in the glovebox by Thursday. Priya insures against my drama. I know this. Show all of it."
+            ],
+            "fx": {
+              "stress": -2
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "We argued about the whole winter, anchor included, and then Priya made tea and ate the evidence biscuits one by one.",
+          "The tin is lighter now, the glovebox is emptier, and the boat still floats. Rafi is naming the spring before we can. We let him."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4630,
+    "bio": "Priya Dhillon drives a small car between Sandpiper Beach and Saltwick and co-owns, with partner Esme, a boat whose winter mooring bill has funded six months of kitchen-table mathematics. She owes money alongside Esme and keeps her half of the tin receipts in the glovebox, where biscuits are safely out of reach.",
+    "life": [
+      "I drive Saltwick to Sandpiper with invoices in the glovebox and Esme in the passenger seat, supervising both.",
+      "Our boat survived winter mooring rates that would sink a hotel. Esme keeps the receipts as biscuits.",
+      "Sana Pell at Lantern serves my noodles with extra chilli because Esme asks. Diplomacy by spice.",
+      "Rafi Zeller senior judges boat names from the harbour wall. Our boat's current name is his favourite joke."
+    ],
+    "island": [
+      "Saltwick harbour charges by the sigh in winter. Sandpiper Beach waves it off in summer.",
+      "Our car glovebox is a second tin, drier and less edible. Esme prefers the kitchen tin for drama."
+    ],
+    "friend": [
+      "I once towed Esme's flooded dinghy home with the car boot open and a rope that sang. The street applauded.",
+      "I want the boat renamed after the winter ends, with a name Rafi cannot improve by shouting."
+    ],
+    "secret": "I keep a duplicate receipt set in the glovebox because Esme once dropped the tin in the sea. The sea returned it, smelling of biscuits. I now insure against both water and appetite.",
+    "ties": [
+      {
+        "id": 4629,
+        "line": "Esme's biscuit tin is our accounts department. I keep the glovebox backup and eat neither."
+      }
+    ],
+    "arc": [
+      {
+        "lines": [
+          "Priya Dhillon driving. The glovebox receipts are dry, Esme. The kitchen tin is your department.",
+          "Esme wants the boat renamed before spring. Rafi Zeller senior has opinions and a harbour wall to shout them from."
+        ]
+      },
+      {
+        "lines": [
+          "A name is a bill with better marketing. The harbour will charge me for the old joke name until it comes off.",
+          "Esme hid the anchor under the sink as payment. I have seen it. I choose not to invoice the sink."
+        ],
+        "choices": [
+          {
+            "say": "Help Esme pay off the mooring tin.",
+            "reply": [
+              "Pay it off together, tin and glovebox both. Then the boat can be renamed without the old bill following it like a gull."
+            ],
+            "fx": {
+              "trust": 0.03
+            }
+          },
+          {
+            "say": "Rename the boat first, pay later.",
+            "reply": [
+              "Rename first and the old bill follows like a gull with paperwork. No. Pay, then paint. Rafi can shout at a clean hull."
+            ],
+            "fx": {
+              "stress": -3
+            }
+          }
+        ]
+      },
+      {
+        "lines": [
+          "We paid the tin and the glovebox together, ate the evidence biscuits without reading them, and painted the new name on a windy Tuesday.",
+          "Rafi shouted his approval from the harbour wall. Esme saluted the boat. The anchor under the sink remains our smallest, heaviest receipt."
+        ]
+      }
+    ]
+  }
+]
